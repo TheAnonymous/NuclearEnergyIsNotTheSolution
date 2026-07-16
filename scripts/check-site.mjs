@@ -37,7 +37,24 @@ for (const language of languages) {
   expect(html.includes(escapeHtml(locale.meta.description)), `${language.code}: localized metadata missing`);
   expect(html.includes(escapeHtml(locale.cards["fleet-outages"].title)), `${language.code}: localized France card missing`);
   for (const card of content.cards) {
-    expect(html.includes(escapeHtml(locale.cards[card.id].title)), `${language.code}: localized card '${card.id}' missing`);
+    const localizedCard = locale.cards[card.id];
+    const renderedCardText = [
+      localizedCard.navTitle,
+      localizedCard.title,
+      localizedCard.claim,
+      ...localizedCard.evidence,
+      localizedCard.why,
+      localizedCard.context
+    ];
+    for (const value of renderedCardText) {
+      expect(html.includes(escapeHtml(value)), `${language.code}: localized text for card '${card.id}' is stale or missing`);
+    }
+    for (const sourceId of card.sources) {
+      expect(
+        html.includes(escapeHtml(locale.sourceLocators[sourceId])),
+        `${language.code}: localized source locator '${sourceId}' is stale or missing`
+      );
+    }
   }
   expect(!html.includes("\u2014"), `${language.code}: em dash found in generated page`);
   expect(!oldNamePattern.test(html), `${language.code}: old name found`);

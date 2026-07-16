@@ -458,7 +458,7 @@ ${argumentCards(locale, formattedDate)}
 
     <footer class="site-footer">
       <div class="container footer-layout">
-        <p>${escapeHtml(locale.ui.madeBy)} <a href="https://github.com/TheAnonymous">Jodie O.</a>. ${escapeHtml(locale.ui.reviewed)} <time datetime="${content.reviewedAt}">${escapeHtml(formattedDate)}</time>.</p>
+        <p>${escapeHtml(locale.ui.madeBy)} <a href="https://github.com/TheAnonymous">Jodie O.</a> · ${escapeHtml(locale.ui.reviewed)} <time datetime="${content.reviewedAt}">${escapeHtml(formattedDate)}</time>.</p>
         <p>
           <a href="${content.repository.url}">${escapeHtml(locale.ui.sourceCode)}</a>
           <span aria-hidden="true">·</span>
