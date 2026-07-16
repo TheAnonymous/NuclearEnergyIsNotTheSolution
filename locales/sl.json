@@ -4,17 +4,17 @@
   "name": "Slovenščina",
   "meta": {
     "title": "Jedrska energija ni rešitev",
-    "description": "Sedem z viri podprtih razlogov, zakaj nove jedrske elektrarne ne bi smele biti privzeta podnebna naložba.",
-    "ogDescription": "Z viri podprti argumenti proti temu, da bi nove jedrske elektrarne postale privzeta podnebna naložba."
+    "description": "Sedem z viri podprtih razlogov, zakaj nove jedrske elektrarne ne bi smele biti samoumevna izbira za podnebne naložbe.",
+    "ogDescription": "Z viri podprti argumenti proti temu, da bi nove jedrske elektrarne postale samoumevna izbira za podnebne naložbe."
   },
   "ui": {
     "skipToContent": "Preskoči na glavno vsebino",
-    "siteHomeLabel": "Jedrska energija ni rešitev, domača stran",
+    "siteHomeLabel": "Jedrska energija ni rešitev, začetna stran",
     "primaryNavigation": "Glavna navigacija",
     "argumentsNav": "Argumenti",
     "methodNav": "Metoda",
     "githubNav": "GitHub",
-    "evidenceStatus": "Stanje dokazov",
+    "evidenceStatus": "Stanje preverjanja virov",
     "reviewed": "Dokazi pregledani",
     "howWeCheck": "Kako preverjamo trditve",
     "javascriptRequired": "Interaktivni kontrolniki kartic zahtevajo JavaScript.",
@@ -50,9 +50,9 @@
   },
   "page": {
     "title": "Jedrska energija ni rešitev.",
-    "introduction": "Jedrska energija proizvaja nizkoogljično elektriko. V nekaterih primerih je nadaljnje obratovanje obstoječega reaktorja ekonomsko smiselno. Gradnja nove elektrarne je drugo vprašanje. Vedeti moramo, kdaj bo začela proizvajati, koliko bo stala, kdo bo nosil finančno tveganje ter kako bodo urejeni oskrba z gorivom, odpadki in varnostne zahteve. Po teh merilih nove jedrske elektrarne ne bi smele biti privzeta podnebna izbira. To je naših sedem razlogov.",
+    "introduction": "Jedrska energija proizvaja nizkoogljično elektriko. V nekaterih primerih je nadaljnje obratovanje obstoječega reaktorja ekonomsko smiselno. Gradnja nove elektrarne je drugo vprašanje. Vedeti moramo, kdaj bo začela proizvajati, koliko bo stala, kdo bo nosil finančno tveganje ter kako bodo zagotovljeni oskrba z gorivom, ravnanje z odpadki in varnost. Po teh merilih nove jedrske elektrarne ne bi smele biti samoumevna podnebna izbira. To je naših sedem razlogov.",
     "scope": "Tu obravnavamo širitev jedrske energetike, zlasti nove reaktorje v Evropi in Severni Ameriki. Ne trdimo, da ima jedrska energija visoke izpuste ogljika ali da je treba zdaj zapreti vsak obstoječi reaktor. Nadaljnje obratovanje in podaljšanje življenjske dobe zahtevata ločeno presojo vsakega primera.",
-    "method": "Trdimo, da Evropa novih reaktorjev ne bi smela obravnavati kot podnebno prednostno nalogo. Sprejemamo, da ima jedrska energija nizke izpuste v celotnem življenjskem ciklu in da je nekatere obstoječe elektrarne smiselno ohraniti v obratovanju. Vsak argument se povezuje s temeljnimi dokazi, pove, kje in kdaj velja, ter pojasni naš sklep. Vključujemo tudi dejstva, ki govorijo proti našemu stališču. Če je kateri od virov napačen ali zastarel, nam to sporočite."
+    "method": "Trdimo, da Evropa novih reaktorjev ne bi smela obravnavati kot podnebno prednostno nalogo. Sprejemamo, da ima jedrska energija nizke izpuste v celotnem življenjskem ciklu in da je nekatere obstoječe elektrarne smiselno ohraniti v obratovanju. Vsak argument vodi do izvornih dokazov, pove, kje in kdaj velja, ter pojasni naš sklep. Vključujemo tudi dejstva, ki govorijo proti našemu stališču. Če je kateri od virov napačen ali zastarel, nam to sporočite."
   },
   "cards": {
     "cost-and-finance": {
@@ -60,9 +60,9 @@
       "title": "Novi reaktorji obremenijo davkoplačevalce in vlagatelje",
       "claim": "Jedrska energija je poceni.",
       "evidence": [
-        "Novi veliki reaktorji zahtevajo ogromna začetna sredstva in nato leta financiranja, preden prodajo kakršno koli elektriko. IPCC je ugotovil, da je gradnja prvih tovrstnih projektov v Severni Ameriki in Evropi trajala več kot 13 let, stali pa so od tri- do štirikrat toliko kot njihovi prvotni proračuni."
+        "Novi veliki reaktorji zahtevajo ogromna začetna sredstva in nato leta financiranja, preden začnejo prodajati elektriko. IPCC je ugotovil, da je gradnja prvih tovrstnih projektov v Severni Ameriki in Evropi trajala več kot 13 let, projekti pa so stali od tri- do štirikrat toliko, kot je bilo prvotno predvideno."
       ],
-      "why": "Ko so podnebni proračuni omejeni, bi morali imeti prednost projekti z bolj predvidljivimi stroški in roki dokončanja.",
+      "why": "Ko so sredstva za podnebne ukrepe omejena, bi morali imeti prednost projekti z bolj predvidljivimi stroški in roki dokončanja.",
       "context": "Obstoječi reaktorji so ločen primer in so lahko stroškovno konkurenčni. Rezultati gradnje se razlikujejo tudi po regijah. Standardizirani projekti v vzhodni Aziji so bili hitrejši, zato prekoračitve niso neizogibne."
     },
     "construction-time": {
@@ -80,63 +80,63 @@
       "title": "Jedrske flote lahko izgubijo več reaktorjev hkrati",
       "claim": "Obratovanje v pasu pomeni, da je jedrska energija vedno zanesljiva.",
       "evidence": [
-        "Reaktorji pogosto dosegajo visoko letno razpoložljivost. Niso pa odporni proti skupnim okvaram. Leta 2022 so pregledi napetostnega korozijskega pokanja, popravila in zaostanki pri vzdrževanju zmanjšali povprečno razpoložljivost celotne francoske flote na 54%, s 73% v obdobju 2015–2019.",
-        "Vročina je junija in julija 2026 prinesla drugačno skupno omejitev. Pravila o segrevanju rek in toplotnih izpustih so povzročila popolno ali delno nerazpoložljivost francoskih reaktorjev ob rekah. RTE je izmeril dejansko izgubo razpoložljivosti do približno 8 GW konec junija in približno 9 GW okoli sredine julija."
+        "Reaktorji pogosto dosegajo visoko letno razpoložljivost. Niso pa odporni proti okvaram s skupnim vzrokom. Leta 2022 so pregledi napetostnega korozijskega pokanja, popravila in zaostanki pri vzdrževanju zmanjšali povprečno razpoložljivost celotne francoske flote na 54 %, s 73 % v obdobju 2015–2019.",
+        "Vročina je junija in julija 2026 prinesla drugačno skupno omejitev. Predpisi o segrevanju rek in toplotnih izpustih so povzročili popolno ali delno nerazpoložljivost francoskih reaktorjev ob rekah. RTE je izmeril izpad razpoložljive moči do približno 8 GW konec junija in približno 9 GW okoli sredine julija."
       ],
       "why": "Omrežje s številnimi podobnimi velikimi reaktorji potrebuje dovolj rezerv, medomrežnih povezav in nadomestnih virov, da pokrije redke, vendar velike izpade.",
-      "context": "Francija je leta 2022 ohranila oskrbo z elektriko, razpoložljivost jedrskih elektrarn pa se je pozneje izboljšala. RTE navaja, da je izguba proizvodnje zaradi vročine leta 2026 ostala omejena glede na skupno proizvodnjo flote in da je Francija ohranila pozitivne rezerve. Izpostavljenost se razlikuje glede na lokacijo in hladilni sistem."
+      "context": "Francija je leta 2022 ohranila oskrbo z elektriko, razpoložljivost jedrskih elektrarn pa se je pozneje izboljšala. RTE navaja, da je izguba proizvodnje zaradi vročine leta 2026 ostala omejena glede na skupno proizvodnjo flote in da je Francija ohranila pozitivno rezervo moči. Obseg omejitev se razlikuje glede na lokacijo in hladilni sistem."
     },
     "supply-chain": {
       "navTitle": "Uvoz",
       "title": "Jedrska energija ne odpravi odvisnosti od uvoza",
       "claim": "Jedrska energija zagotavlja energetsko neodvisnost.",
       "evidence": [
-        "Reaktor ne potrebuje plinovoda, še vedno pa potrebuje uran ter storitve pretvorbe, obogatitve in izdelave goriva. Leta 2025 je Rusija dobavila približno 16% urana, 24% storitev pretvorbe in 23% storitev obogatitve, dobavljenih energetskim podjetjem v EU."
+        "Reaktor ne potrebuje plinovoda, še vedno pa potrebuje uran ter storitve pretvorbe, obogatitve in izdelave goriva. Leta 2025 je iz Rusije izviralo približno 16 % urana, 24 % storitev pretvorbe in 23 % storitev obogatitve, dobavljenih energetskim podjetjem v EU."
       ],
       "why": "Doma zgrajen reaktor ni isto kot domača oskrba z gorivom.",
-      "context": "Uran je kompakten in ga je lahko skladiščiti, zato to tveganje ni enako kot pri uvoženem plinu. Konec leta 2025 so imela energetska podjetja v EU v povprečju dovolj zalog za več kot tri ponovne polnitve reaktorjev. Kanada je bila največja dobaviteljica urana."
+      "context": "Uran je kompakten in ga je lahko skladiščiti, zato to tveganje ni enako kot pri uvoženem plinu. Konec leta 2025 so imela energetska podjetja v EU v povprečju dovolj zalog za več kot tri menjave goriva v reaktorjih. Kanada je bila največja dobaviteljica urana."
     },
     "war-and-security": {
       "navTitle": "Varnost",
       "title": "Vojna ustvarja nevarnosti, ki trajajo desetletja",
       "claim": "Civilna jedrska energetika je zaščitena pred geopolitičnimi konflikti.",
       "evidence": [
-        "Vojna lahko poškoduje daljnovode, prekine dostop do elektrike in hlajenja, omeji vzdrževanje ter osebje izpostavi hudemu pritisku. Februarja 2026 je IAEA poročala o dveh novih popolnih izgubah zunanjega napajanja v jedrski elektrarni Zaporožje. Obogatitev in predelava odpirata ločeno vprašanje, saj sta obe občutljivi z vidika širjenja jedrskega orožja."
+        "Vojna lahko poškoduje daljnovode, prekine dostop do elektrike in hlajenja, omeji vzdrževanje ter osebje izpostavi hudemu pritisku. Februarja 2026 je IAEA poročala o dveh novih popolnih izgubah zunanjega napajanja v jedrski elektrarni Zaporožje. Obogatitev in ponovna predelava odpirata ločeno vprašanje, saj sta obe občutljivi z vidika širjenja jedrskega orožja."
       ],
       "why": "Reaktor in njegovo izrabljeno gorivo potrebujeta zaščito več desetletij, tudi med zaustavitvijo, politično nestabilnostjo in vojno.",
       "context": "Reaktor ne more eksplodirati kot jedrska bomba in napad ne povzroči samodejno taljenja sredice. Civilno obratovanje ni program jedrskega orožja. Mednarodni nadzorni ukrepi so namenjeni preverjanju miroljubne uporabe."
     },
     "waste-disposal": {
       "navTitle": "Odpadki",
-      "title": "Metoda odlaganja ni delujoče odlagališče",
+      "title": "Metoda odlaganja še ne pomeni delujočega odlagališča",
       "claim": "Težava z odpadki je že rešena.",
       "evidence": [
         "IAEA je leta 2024 poročala, da ne obratuje nobeno geološko odlagališče za visoko radioaktivne odpadke ali izrabljeno gorivo. Marca 2026 so bili objekti družbe Posiva v finskem Olkiluotu še vedno v postopku presoje obratovalnega dovoljenja."
       ],
-      "why": "Na datume teh poročil bi nov reaktor proizvajal dodatno izrabljeno gorivo, preden bi zanj začelo obratovati odlagališče.",
-      "context": "Znanost podpira globoko geološko odlaganje. Nerešena naloga je pridobiti dovoljenja za odlagališča, jih zgraditi in začeti uporabljati."
+      "why": "Na dan objave teh poročil bi nov reaktor proizvajal dodatno izrabljeno gorivo, preden bi zanj začelo obratovati odlagališče.",
+      "context": "Znanost podpira globoko geološko odlaganje. Nerešena naloga je pridobiti dovoljenja za odlagališča, jih zgraditi in spraviti v obratovanje."
     },
     "smr-scale": {
       "navTitle": "Mali reaktorji",
-      "title": "SMR še niso dokazali svoje upravičenosti v velikem obsegu",
+      "title": "SMR se v velikem obsegu še niso izkazali",
       "claim": "Mali modularni reaktorji so rešili težave jedrske energetike s stroški in hitrostjo gradnje.",
       "evidence": [
-        "SMR že obratujejo v Rusiji in na Kitajskem. Manjkajo pa izkušnje s ponovljivo uvedbo po konkurenčni ceni. Obljubljeni prihranki so odvisni od standardnih zasnov, tovarniške proizvodnje in velikega števila naročil, medtem ko manjši reaktorji izgubijo del ekonomije obsega."
+        "SMR že obratujejo v Rusiji in na Kitajskem. Manjkajo pa izkušnje s ponovljivo gradnjo po konkurenčni ceni. Obljubljeni prihranki so odvisni od standardiziranih zasnov, tovarniške proizvodnje in velikega števila naročil, medtem ko manjši reaktorji izgubijo del ekonomije obsega."
       ],
       "why": "Vlade bi morale SMR presojati po dokončanih projektih, ne po prihrankih, ki so še vedno odvisni od množične proizvodnje in prihodnjega znižanja stroškov.",
-      "context": "Manjše projekte je morda lažje financirati in lahko najdejo koristne vloge. Ambicioznejši scenariji IEA predpostavljajo podporo države, hitrejšo regulacijo, uspešno izvedbo in veliko znižanje stroškov."
+      "context": "Manjše projekte je morda lažje financirati in lahko najdejo koristne vloge. Ambicioznejši scenariji IEA predpostavljajo podporo države, hitrejše regulativne postopke, uspešno izvedbo in občutno znižanje stroškov."
     }
   },
   "sourceLocators": {
-    "ipcc-ar6-nuclear": "Oddelek 6.4.2.4 obravnava čas gradnje, prekoračitve projektov, začetne naložbe in regionalne nasprotne primere.",
+    "ipcc-ar6-nuclear": "Oddelek 6.4.2.4 obravnava čas gradnje, prekoračitve stroškov in rokov, začetne naložbe ter regionalne nasprotne primere.",
     "iea-new-era": "Povzetek obravnava financiranje, tveganje izvedbe, koncentracijo gorivnega cikla in pogojne scenarije SMR.",
     "iea-secure-transitions": "Povzetek ločeno od nove gradnje ocenjuje ekonomiko podaljšanja obratovanja obstoječih reaktorjev.",
-    "rte-france-2022": "Oddelek o jedrski energiji navaja 54% razpoložljivost flote, primerjavo z obdobjem 2015–2019, vzroke in rezultat za sistem.",
+    "rte-france-2022": "Oddelek o jedrski energiji navaja razpoložljivost flote v višini 54 %, primerjavo z obdobjem 2015–2019, vzroke in rezultat za sistem.",
     "rte-france-h1-2026": "PDF str. 22–23 za sliko 10 obravnava izgubo dejanske razpoložljivosti jedrskih elektrarn zaradi vročine v juniju in juliju, omejitve toplotnih izpustov in sistemske rezerve.",
-    "iaea-pris": "Svetovni podatki o razpoložljivosti reaktorjev. Dostopano 16. julija 2026.",
-    "euratom-market-2025": "Izvor urana v EU, pretvorba, bogatenje, ranljivost izdelave goriva in zaloge energetskih podjetij. Dostopano 16. julija 2026.",
+    "iaea-pris": "Svetovni podatki o razpoložljivosti reaktorjev. Dostop 16. julija 2026.",
+    "euratom-market-2025": "Izvor urana v EU, pretvorba, bogatenje, ranljivost izdelave goriva in zaloge energetskih podjetij. Dostop 16. julija 2026.",
     "iaea-ukraine-2026": "PDF str. 6, odstavek 14, beleži dve popolni izgubi zunanjega napajanja v jedrski elektrarni Zaporožje 6. in 13. decembra 2025.",
-    "iaea-proliferation-resistance": "Oddelek 2, tiskana str. 7 (PDF str. 17), pojasnjuje, zakaj so objekti ali tehnologije za obogatitev in civilno predelavo občutljivi z vidika širjenja jedrskega orožja.",
+    "iaea-proliferation-resistance": "Oddelek 2, tiskana str. 7 (PDF str. 17), pojasnjuje, zakaj so objekti ali tehnologije za obogatitev in civilno ponovno predelavo občutljivi z vidika širjenja jedrskega orožja.",
     "iaea-safeguards": "Pojasnjuje, kako mednarodni nadzorni ukrepi preverjajo, da se jedrski material in tehnologija še naprej uporabljata v miroljubne namene.",
     "iaea-disposal-roadmap": "Oddelek 1.1, tiskana str. 2 (PDF str. 12), navaja, da ob objavi ni obratovalo nobeno geološko odlagališče za visoko radioaktivne odpadke, vključno z izrabljenim gorivom.",
     "stuk-onkalo-2026": "Člen 19, sklic 125 (PDF str. 4), navaja, da so bili objekti družbe Posiva v Olkiluotu v postopku presoje obratovalnega dovoljenja.",

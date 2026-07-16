@@ -10,6 +10,8 @@ The site has static, crawlable pages for all 24 official EU languages plus Norwe
 
 English is the factual master. Every translation uses the same dated figures, card IDs and source IDs. Language corrections are welcome through the issue tracker.
 
+All 24 non-English pages received a language-by-language editorial pass on 16 July 2026. They are editorial translations, not official translations issued by the cited institutions.
+
 ## Editing the site
 
 - `content.js` holds shared source links, images, review dates and card structure.

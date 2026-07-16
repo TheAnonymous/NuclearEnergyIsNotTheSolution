@@ -13,7 +13,6 @@ const content = sandbox.SITE_CONTENT;
 const failures = [];
 const oldNamePattern = new RegExp(`${["Jakob", "Oesterling"].join(" ")}|${["Jakob", "O."].join(" ").replace(".", "\\.")}`);
 const englishLocale = JSON.parse(await readFile(path.join(root, "locales", "en.json"), "utf8"));
-const englishNumbers = numericTokens(englishLocale);
 const technicalTokens = ["IPCC", "RTE", "IAEA", "IEA", "SMR", "GW", "PDF"];
 
 for (const language of languages) {
@@ -37,10 +36,7 @@ for (const language of languages) {
   expect(html.includes(escapeHtml(locale.cards["fleet-outages"].title)), `${language.code}: localized France card missing`);
   expect(!html.includes("\u2014"), `${language.code}: em dash found in generated page`);
   expect(!oldNamePattern.test(html), `${language.code}: old name found`);
-  expect(JSON.stringify(numericTokens(locale)) === JSON.stringify(englishNumbers), `${language.code}: translated figures differ from English master`);
-  for (const token of technicalTokens) {
-    expect(count(JSON.stringify(locale), token) === count(JSON.stringify(englishLocale), token), `${language.code}: technical token count differs for ${token}`);
-  }
+  compareLocale(englishLocale, locale, language.code);
 
   const ids = Array.from(html.matchAll(/\sid="([^"]+)"/g), (match) => match[1]);
   expect(new Set(ids).size === ids.length, `${language.code}: duplicate HTML id`);
@@ -119,6 +115,48 @@ function escapeHtml(value) {
 
 function numericTokens(value) {
   return Array.from(JSON.stringify(value).matchAll(/\d+(?:[.,]\d+)?/g), (match) => match[0].replace(",", ".")).sort();
+}
+
+function compareLocale(master, translation, languageCode, pathLabel = "locale") {
+  if (Array.isArray(master)) {
+    expect(Array.isArray(translation), `${languageCode}: ${pathLabel} must remain an array`);
+    if (!Array.isArray(translation)) {
+      return;
+    }
+    expect(master.length === translation.length, `${languageCode}: array length differs at ${pathLabel}`);
+    master.forEach((item, index) => compareLocale(item, translation[index], languageCode, `${pathLabel}[${index}]`));
+    return;
+  }
+
+  if (master && typeof master === "object") {
+    expect(translation && typeof translation === "object" && !Array.isArray(translation), `${languageCode}: ${pathLabel} must remain an object`);
+    if (!translation || typeof translation !== "object" || Array.isArray(translation)) {
+      return;
+    }
+    const masterKeys = Object.keys(master).sort();
+    const translatedKeys = Object.keys(translation).sort();
+    expect(JSON.stringify(masterKeys) === JSON.stringify(translatedKeys), `${languageCode}: keys differ at ${pathLabel}`);
+    masterKeys.forEach((key) => compareLocale(master[key], translation[key], languageCode, `${pathLabel}.${key}`));
+    return;
+  }
+
+  expect(typeof master === typeof translation, `${languageCode}: value type differs at ${pathLabel}`);
+  if (typeof master !== "string" || typeof translation !== "string") {
+    return;
+  }
+
+  expect(
+    JSON.stringify(numericTokens(translation)) === JSON.stringify(numericTokens(master)),
+    `${languageCode}: translated figures differ at ${pathLabel}`
+  );
+  for (const token of technicalTokens) {
+    expect(count(translation, token) === count(master, token), `${languageCode}: ${token} count differs at ${pathLabel}`);
+  }
+
+  const isSubstantiveEnglish = master.length >= 28 && master.trim().split(/\s+/).length >= 5;
+  if (languageCode !== "en" && isSubstantiveEnglish) {
+    expect(translation !== master, `${languageCode}: untranslated English remains at ${pathLabel}`);
+  }
 }
 
 async function textFiles(directory) {

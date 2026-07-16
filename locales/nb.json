@@ -4,8 +4,8 @@
   "name": "Norsk bokmål",
   "meta": {
     "title": "Kjernekraft er ikke løsningen",
-    "description": "Syv kildebelagte grunner til at ny kjernekraft ikke bør være standardvalget for klimainvesteringer.",
-    "ogDescription": "En kildebelagt argumentasjon mot å gjøre ny kjernekraft til standardvalget for klimainvesteringer."
+    "description": "Syv kildebelagte grunner til at ny kjernekraft ikke bør være førstevalget for klimainvesteringer.",
+    "ogDescription": "En kildebelagt begrunnelse mot ny kjernekraft som førstevalg for klimainvesteringer."
   },
   "ui": {
     "skipToContent": "Gå til hovedinnholdet",
@@ -50,27 +50,27 @@
   },
   "page": {
     "title": "Kjernekraft er ikke løsningen.",
-    "introduction": "Kjernekraft produserer elektrisitet med lave karbonutslipp. I noen tilfeller er det økonomisk fornuftig å holde en eksisterende reaktor i drift. Å bygge et nytt anlegg er et annet spørsmål. Vi må vite når det begynner å produsere, hva det vil koste, hvem som bærer den økonomiske risikoen, og hvordan brenselforsyning, avfall og sikkerhetsbehov skal håndteres. Ut fra disse kriteriene bør ikke ny kjernekraft være standardvalget i klimapolitikken. Her er våre syv grunner.",
+    "introduction": "Kjernekraft produserer strøm med lave karbonutslipp. I noen tilfeller er det økonomisk fornuftig å holde en eksisterende reaktor i drift. Å bygge et nytt anlegg reiser andre spørsmål. Når begynner det å produsere? Hva vil det koste? Hvem bærer den økonomiske risikoen? Og hvordan skal brenselforsyning, avfall og sikkerhetskrav håndteres? Ut fra disse kriteriene bør ikke ny kjernekraft være førstevalget i klimapolitikken. Her er våre syv grunner.",
     "scope": "Her er vi opptatt av utbygging, særlig nye reaktorer i Europa og Nord-Amerika. Vi hevder ikke at kjernekraft har høye karbonutslipp, eller at alle eksisterende reaktorer bør stenges nå. Videre drift og levetidsforlengelser må vurderes fra sak til sak.",
     "method": "Vi argumenterer for at Europa ikke bør prioritere nye reaktorer som klimatiltak. Vi anerkjenner at kjernekraft har lave utslipp gjennom livsløpet, og at noen eksisterende anlegg er verdt å holde i drift. Hvert argument viser til dokumentasjonen det bygger på, sier hvor og når det gjelder, og forklarer konklusjonen vår. Vi tar også med fakta som taler mot vårt syn. Gi oss beskjed hvis en kilde er feil eller utdatert."
   },
   "cards": {
     "cost-and-finance": {
       "navTitle": "Kostnad",
-      "title": "Nye reaktorer legger ansvaret på skattebetalere og investorer",
+      "title": "Nye reaktorer legger risikoen på skattebetalere og investorer",
       "claim": "Kjernekraft er billig.",
       "evidence": [
-        "Nye store reaktorer krever enorme beløp på forskudd og deretter finansiering i årevis før de selger noe strøm. IPCC fant at førstegangsprosjekter i Nord-Amerika og Europa tok mer enn 13 år å bygge og kostet tre til fire ganger så mye som det opprinnelige budsjettet."
+        "Nye store reaktorer krever enorme investeringer på forskudd og deretter finansiering i årevis før de selger noe strøm. IPCC fant at de første prosjektene av en ny type i Nord-Amerika og Europa tok mer enn 13 år å bygge og kostet tre til fire ganger så mye som det opprinnelige budsjettet."
       ],
-      "why": "Når klimabudsjettene er begrenset, bør prosjekter med sikrere kostnader og ferdigstillelsesdatoer komme først.",
-      "context": "Eksisterende reaktorer er et eget tilfelle og kan være konkurransedyktige på kostnad. Byggeresultatene varierer også mellom regioner. Standardiserte prosjekter i Øst-Asia har gått raskere, så overskridelser er ikke uunngåelige."
+      "why": "Når klimabudsjettene er begrenset, bør prosjekter med mer forutsigbare kostnader og ferdigstillelsesdatoer komme først.",
+      "context": "Eksisterende reaktorer er et eget tilfelle og kan være konkurransedyktige på pris. Byggeresultatene varierer også mellom regioner. Standardiserte prosjekter i Øst-Asia har gått raskere, så overskridelser er ikke uunngåelige."
     },
     "construction-time": {
       "navTitle": "Tid",
       "title": "Byggetiden er viktig for klimaet",
       "claim": "Nye reaktorer er en rask klimaløsning.",
       "evidence": [
-        "En reaktor begynner først å unngå utslipp etter at den er koblet til strømnettet. IPCC oppgir fem til seks år for mange nyere utbygginger i Øst-Asia, men mer enn 13 år for førstegangsprosjekter i Nord-Amerika og Europa."
+        "En reaktor begynner først å unngå utslipp når den er koblet til strømnettet og produserer. IPCC oppgir fem til seks år for mange nyere utbygginger i Øst-Asia, men mer enn 13 år for de første prosjektene av en ny type i Nord-Amerika og Europa."
       ],
       "why": "Hvis utprøvd ren kraft kan bygges raskere, vil ny kjernekraft bidra mindre til å kutte utslipp på kort sikt.",
       "context": "Et standardisert kjernekraftprogram med en etablert leverandørkjede kan likevel være til hjelp på lengre sikt. Poenget vårt gjelder hva som bør bygges først, ikke om en reaktor har verdi gjennom hele levetiden."
@@ -80,18 +80,18 @@
       "title": "Flere reaktorer i en kjernekraftflåte kan falle ut samtidig",
       "claim": "Grunnlast betyr at kjernekraft alltid er pålitelig.",
       "evidence": [
-        "Reaktorer har ofte høy årlig tilgjengelighet. De er likevel ikke immune mot felles feil. I 2022 førte spenningskorrosjonskontroller, reparasjoner og et vedlikeholdsetterslep til at den gjennomsnittlige tilgjengeligheten i den franske reaktorflåten falt til 54%, fra 73% i 2015–2019.",
-        "Varmen ga en annen felles begrensning i juni og juli 2026. Regler om oppvarming av elver og termiske utslipp førte til at franske reaktorer ved elver var helt eller delvis utilgjengelige. RTE målte et faktisk tilgjengelighetstap på opptil rundt 8 GW i slutten av juni og rundt 9 GW ved midten av juli."
+        "Reaktorer har ofte høy årlig tilgjengelighet. De er likevel ikke immune mot feil med felles årsak. I 2022 førte kontroller for spenningskorrosjon, reparasjoner og et vedlikeholdsetterslep til at den gjennomsnittlige tilgjengeligheten i den franske reaktorparken falt til 54 %, fra 73 % i 2015–2019.",
+        "Varmen ga en annen felles begrensning i juni og juli 2026. Grenseverdier for oppvarming av elver og termiske utslipp førte til at franske reaktorer ved elver var helt eller delvis utilgjengelige. RTE målte et effektivt tilgjengelighetstap på opptil rundt 8 GW i slutten av juni og rundt 9 GW ved midten av juli."
       ],
       "why": "Et strømnett med mange like, store reaktorer trenger tilstrekkelige reserver, overføringsforbindelser og erstatningskraft til å dekke sjeldne, men omfattende utfall.",
-      "context": "Frankrike opprettholdt strømforsyningen i 2022, og tilgjengeligheten for kjernekraft tok seg senere opp igjen. RTE sier at produksjonstapet knyttet til varmen i 2026 var begrenset sammenlignet med flåtens samlede produksjon, og at Frankrike opprettholdt positive marginer. Eksponeringen varierer med plassering og kjølesystem."
+      "context": "Frankrike opprettholdt strømforsyningen i 2022, og tilgjengeligheten i reaktorparken tok seg senere opp igjen. RTE sier at produksjonstapet knyttet til varmen i 2026 var begrenset sammenlignet med parkens samlede produksjon, og at Frankrike opprettholdt positive marginer. Hvor utsatt et anlegg er, varierer med plassering og kjølesystem."
     },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Kjernekraft gjør ikke slutt på importavhengighet",
       "claim": "Kjernekraft garanterer energiuavhengighet.",
       "evidence": [
-        "En reaktor trenger ikke en gassrørledning, men den trenger fortsatt uran og tjenester for konvertering, anrikning og brenselsproduksjon. I 2025 leverte Russland rundt 16% av uranet, 24% av konverteringstjenestene og 23% av anrikningstjenestene som ble levert til kraftselskaper i EU."
+        "En reaktor trenger ikke en gassrørledning, men den trenger fortsatt uran og tjenester for konvertering, anrikning og brenselsproduksjon. I 2025 sto Russland for rundt 16 % av uranet, 24 % av konverteringstjenestene og 23 % av anrikningstjenestene som ble levert til kraftselskaper i EU."
       ],
       "why": "En reaktor som bygges innenlands, er ikke det samme som en innenlandsk brenselforsyning.",
       "context": "Uran er kompakt og lett å lagre, så risikoen er ikke den samme som for importert gass. Ved utgangen av 2025 hadde kraftselskapene i EU i gjennomsnitt nok på lager til mer enn tre brenselsbytter i en reaktor. Canada var den største leverandøren av uran."
@@ -103,18 +103,18 @@
       "evidence": [
         "Krig kan skade kraftlinjer, avbryte tilgangen til elektrisitet og kjøling, begrense vedlikehold og utsette ansatte for et svært stort press. I februar 2026 rapporterte IAEA ytterligere to fullstendige tap av ekstern strømforsyning ved Zaporizhzhia. Anrikning og reprosessering gir en egen bekymring fordi begge deler er sensitive med tanke på spredning av atomvåpen."
       ],
-      "why": "En reaktor og det brukte brenselet må beskyttes i tiår, også under nedstenging, politisk ustabilitet og krig.",
-      "context": "En reaktor kan ikke eksplodere som en atombombe, og et angrep fører ikke automatisk til en nedsmelting. Sivil drift er ikke et våpenprogram. Internasjonale sikkerhetskontroller skal verifisere fredelig bruk."
+      "why": "En reaktor og det brukte brenselet må beskyttes i tiår, også når reaktoren er stanset, under politisk ustabilitet og i krig.",
+      "context": "En reaktor kan ikke eksplodere som en atombombe, og et angrep fører ikke automatisk til en nedsmelting. Sivil drift er ikke et våpenprogram. Internasjonal sikkerhetskontroll skal verifisere fredelig bruk."
     },
     "waste-disposal": {
       "navTitle": "Avfall",
-      "title": "En deponeringsmetode er ikke et deponi i drift",
+      "title": "En metode for sluttdeponering er ikke et sluttdeponi i drift",
       "claim": "Avfallsproblemet er allerede løst.",
       "evidence": [
-        "IAEA rapporterte i 2024 at ingen geologiske deponier for høyaktivt avfall eller brukt brensel var i drift. I mars 2026 var Posivas anlegg ved Olkiluoto i Finland fortsatt under behandling for driftslisens."
+        "IAEA rapporterte i 2024 at det ikke var noe geologisk sluttdeponi for høyaktivt avfall eller brukt brensel i drift. I mars 2026 var Posivas anlegg ved Olkiluoto i Finland fortsatt under behandling for driftstillatelse."
       ],
-      "why": "På tidspunktene for disse rapportene ville en ny reaktor produsere mer brukt brensel før et deponi for det var i drift.",
-      "context": "Vitenskapen støtter dyp geologisk deponering. Den uløste oppgaven er å få deponier godkjent, bygget og satt i drift."
+      "why": "På tidspunktene for disse rapportene ville en ny reaktor produsere mer brukt brensel før et sluttdeponi for det var i drift.",
+      "context": "Dyp geologisk deponering har vitenskapelig støtte. Den uløste oppgaven er å få sluttdeponier godkjent, bygget og satt i drift."
     },
     "smr-scale": {
       "navTitle": "Små reaktorer",
@@ -124,22 +124,22 @@
         "SMR-er er allerede i drift i Russland og Kina. Det som mangler, er erfaring med repeterbar utbygging til konkurransedyktig pris. De lovede besparelsene avhenger av standardiserte konstruksjoner, fabrikkproduksjon og en stor ordrebok, mens mindre reaktorer mister noen av stordriftsfordelene."
       ],
       "why": "Myndighetene bør vurdere SMR-er ut fra fullførte prosjekter, ikke besparelser som fortsatt avhenger av masseproduksjon og fremtidige kostnadsreduksjoner.",
-      "context": "Mindre prosjekter kan være enklere å finansiere og kan fylle nyttige roller. IEAs mer positive scenarioer forutsetter statlig støtte, raskere regulering, vellykket gjennomføring og store kostnadsreduksjoner."
+      "context": "Mindre prosjekter kan være enklere å finansiere og kan fylle nyttige roller. IEAs mer ambisiøse scenarioer forutsetter statlig støtte, raskere godkjenningsprosesser, vellykket gjennomføring og store kostnadsreduksjoner."
     }
   },
   "sourceLocators": {
     "ipcc-ar6-nuclear": "Del 6.4.2.4 dekker byggetider, prosjektoverskridelser, forhåndsinvesteringer og regionale moteksempler.",
     "iea-new-era": "Sammendraget dekker finansiering, gjennomføringsrisiko, konsentrasjon i brenselskretsløpet og betingede SMR-scenarioer.",
     "iea-secure-transitions": "Sammendraget vurderer økonomien i å forlenge levetiden til eksisterende reaktorer separat fra nybygg.",
-    "rte-france-2022": "Kjernekraftdelen oppgir 54% tilgjengelighet i flåten, sammenligningen med 2015–2019, årsakene og utfallet for systemet.",
+    "rte-france-2022": "Kjernekraftdelen oppgir 54 % tilgjengelighet i reaktorparken, sammenligningen med 2015–2019, årsakene og utfallet for kraftsystemet.",
     "rte-france-h1-2026": "PDF s. 22–23, etter figur 10, dekker tapet av faktisk tilgjengelig kjernekraft på grunn av varmen i juni–juli, grensene for termiske utslipp og systemmarginene.",
     "iaea-pris": "Globale data for reaktortilgjengelighet. Åpnet 16. juli 2026.",
     "euratom-market-2025": "Opprinnelsen til uran i EU, sårbarheter innen konvertering, anrikning og brenselsproduksjon samt kraftselskapenes lagre. Åpnet 16. juli 2026.",
     "iaea-ukraine-2026": "PDF s. 6, avsnitt 14, registrerer to fullstendige tap av ekstern strømforsyning ved Zaporizhzhia 6. og 13. desember 2025.",
     "iaea-proliferation-resistance": "Del 2, trykt s. 7 (PDF s. 17), forklarer hvorfor anlegg eller teknologi for anrikning og sivil reprosessering er sensitive med tanke på spredning av atomvåpen.",
-    "iaea-safeguards": "Forklarer hvordan internasjonale sikkerhetskontroller verifiserer at kjernefysisk materiale og teknologi forblir i fredelig bruk.",
-    "iaea-disposal-roadmap": "Del 1.1, trykt s. 2 (PDF s. 12), slår fast at ingen geologiske deponier for høyaktivt avfall, inkludert brukt brensel, var i drift ved publisering.",
-    "stuk-onkalo-2026": "Artikkel 19, referanse 125 (PDF s. 4), sier at Posivas anlegg ved Olkiluoto var under behandling for driftslisens.",
+    "iaea-safeguards": "Forklarer hvordan internasjonal sikkerhetskontroll verifiserer at nukleært materiale og teknologi forblir i fredelig bruk.",
+    "iaea-disposal-roadmap": "Del 1.1, trykt s. 2 (PDF s. 12), slår fast at det ikke var noe geologisk sluttdeponi for høyaktivt avfall, inkludert brukt brensel, i drift ved publisering.",
+    "stuk-onkalo-2026": "Artikkel 19, referanse 125 (PDF s. 4), sier at Posivas anlegg ved Olkiluoto var under behandling for driftstillatelse.",
     "nrc-radioactive-waste": "Definerer brukt reaktorbrensel og høyaktivt radioaktivt avfall og beskriver dagens håndtering.",
     "iaea-smr-2025": "Rapporterer om den globale utviklingen av SMR-er, inkludert enheter i drift i Kina og Russland."
   }

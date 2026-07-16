@@ -4,8 +4,8 @@
   "name": "Dansk",
   "meta": {
     "title": "Atomkraft er ikke løsningen",
-    "description": "Syv dokumenterede grunde til, at ny atomkraft ikke bør være standardinvesteringen på klimaområdet.",
-    "ogDescription": "En dokumenteret argumentation imod at gøre ny atomkraft til standardinvesteringen på klimaområdet."
+    "description": "Syv dokumenterede grunde til, at ny atomkraft ikke bør være førstevalget for klimainvesteringer.",
+    "ogDescription": "En dokumenteret argumentation imod ny atomkraft som førstevalg for klimainvesteringer."
   },
   "ui": {
     "skipToContent": "Gå til hovedindhold",
@@ -18,11 +18,11 @@
     "reviewed": "Dokumentation gennemgået",
     "howWeCheck": "Sådan kontrollerer vi påstande",
     "javascriptRequired": "JavaScript er påkrævet til kortenes interaktive funktioner.",
-    "factCheckAvailable": "Den fulde gennemgåede tekst og alle kilder findes i faktatjekdokumentet.",
+    "factCheckAvailable": "Faktatjekdokumentet indeholder den fulde gennemgåede tekst og alle kilder.",
     "factCheckLink": "Åbn faktatjekdokumentet",
     "scopeHeading": "Afgrænsning",
     "argumentsHeading": "Syv problemer ved ny atomkraft",
-    "argumentsIntroduction": "Fakta kommer først. Derefter giver hvert kort vores konklusion og det vigtigste forbehold.",
+    "argumentsIntroduction": "Først fakta. Derefter giver hvert kort vores konklusion og det vigtigste forbehold.",
     "claim": "Påstanden",
     "why": "Hvorfor det er vigtigt for nybyggeri",
     "context": "Hvad man bør være opmærksom på",
@@ -50,9 +50,9 @@
   },
   "page": {
     "title": "Atomkraft er ikke løsningen.",
-    "introduction": "Atomkraft producerer elektricitet med lave CO₂-udledninger. I nogle tilfælde giver det økonomisk mening at holde en eksisterende reaktor i drift. At bygge et nyt værk er et andet spørgsmål. Vi skal vide, hvornår det begynder at producere, hvad det kommer til at koste, hvem der bærer den økonomiske risiko, og hvordan forsyningen af brændsel, affaldet og sikkerhedsbehovene håndteres. Ud fra den vurdering bør ny atomkraft ikke være standardvalget på klimaområdet. Her er vores syv grunde.",
+    "introduction": "Atomkraft producerer elektricitet med lave CO₂-udledninger. I nogle tilfælde giver det økonomisk mening at holde en eksisterende reaktor i drift. At bygge et nyt værk rejser andre spørgsmål. Hvornår begynder det at producere? Hvad kommer det til at koste? Hvem bærer den økonomiske risiko? Og hvordan håndteres brændselsforsyning, affald og sikkerhedskrav? Ud fra den vurdering bør ny atomkraft ikke være førstevalget på klimaområdet. Her er vores syv grunde.",
     "scope": "Her beskæftiger vi os med udbygning, især nye reaktorer i Europa og Nordamerika. Vi hævder ikke, at atomkraft har høje CO₂-udledninger, eller at alle eksisterende reaktorer skal lukke nu. Fortsat drift og levetidsforlængelser kræver en konkret vurdering i hvert enkelt tilfælde.",
-    "method": "Vi argumenterer for, at Europa ikke bør gøre nye reaktorer til en klimaprioritet. Vi anerkender, at atomkraft har lave udledninger over hele livscyklussen, og at nogle eksisterende værker med fordel kan holdes i drift. Hvert argument henviser til den underliggende dokumentation, angiver, hvor og hvornår det gælder, og forklarer vores konklusion. Vi medtager også fakta, der taler imod vores synspunkt. Fortæl os det, hvis en kilde er forkert eller forældet."
+    "method": "Vi mener ikke, at Europa bør gøre nye reaktorer til en klimaprioritet. Vi anerkender, at atomkraft har lave udledninger over hele livscyklussen, og at nogle eksisterende værker med fordel kan holdes i drift. Hvert argument henviser til den underliggende dokumentation, angiver, hvor og hvornår det gælder, og forklarer vores konklusion. Vi medtager også fakta, der taler imod vores synspunkt. Giv os besked, hvis en kilde er forkert eller forældet."
   },
   "cards": {
     "cost-and-finance": {
@@ -60,17 +60,17 @@
       "title": "Nye reaktorer lægger risikoen hos skatteydere og investorer",
       "claim": "Atomkraft er billig.",
       "evidence": [
-        "Nye store reaktorer kræver enorme beløb på forhånd og derefter flere års finansiering, før de sælger strøm. IPCC konstaterede, at førstegangsprojekter i Nordamerika og Europa tog mere end 13 år at bygge og kostede tre til fire gange deres oprindelige budget."
+        "Nye store reaktorer kræver enorme investeringer på forhånd og derefter flere års finansiering, før de sælger strøm. IPCC konstaterede, at de første projekter af en ny type i Nordamerika og Europa tog mere end 13 år at bygge og kostede tre til fire gange deres oprindelige budget."
       ],
       "why": "Når klimabudgetterne er begrænsede, bør projekter med mere pålidelige omkostninger og færdiggørelsesdatoer komme først.",
-      "context": "Eksisterende reaktorer er et særskilt tilfælde og kan være konkurrencedygtige på prisen. Byggeresultaterne varierer også fra region til region. Standardiserede projekter i Østasien er blevet bygget hurtigere, så overskridelser er ikke uundgåelige."
+      "context": "Eksisterende reaktorer er et særskilt tilfælde og kan være konkurrencedygtige på prisen. Byggeerfaringerne varierer også fra region til region. Standardiserede projekter i Østasien er blevet bygget hurtigere, så overskridelser er ikke uundgåelige."
     },
     "construction-time": {
       "navTitle": "Byggetid",
       "title": "Byggetiden er vigtig for klimaet",
       "claim": "Nye reaktorer er en hurtig klimaløsning.",
       "evidence": [
-        "En reaktor begynder først at undgå udledninger, når den er tilsluttet elnettet. IPCC oplyser fem til seks år for mange nyere byggerier i Østasien, men mere end 13 år for førstegangsprojekter i Nordamerika og Europa."
+        "En reaktor begynder først at undgå udledninger, når den er tilsluttet elnettet og producerer strøm. IPCC oplyser fem til seks år for mange nyere byggerier i Østasien, men mere end 13 år for de første projekter af en ny type i Nordamerika og Europa."
       ],
       "why": "Hvis velafprøvet ren energi kan bygges hurtigere, vil ny atomkraft gøre mindre for at reducere udledningerne på kort sigt.",
       "context": "Et standardiseret atomkraftprogram med en etableret forsyningskæde kan stadig bidrage på længere sigt. Vores pointe handler om, hvad der skal bygges først, ikke om hvorvidt en reaktor har værdi i hele sin levetid."
@@ -80,65 +80,65 @@
       "title": "Flere reaktorer i en atomkraftflåde kan falde ud samtidig",
       "claim": "Grundlast betyder, at atomkraft altid er driftssikker.",
       "evidence": [
-        "Reaktorer har ofte en høj årlig tilgængelighed. De er ikke immune over for fælles fejl. I 2022 sænkede inspektioner for spændingskorrosion, reparationer og et efterslæb på vedligeholdelsen den gennemsnitlige tilgængelighed i den franske flåde til 54 % fra 73 % i 2015–2019.",
-        "Varme skabte en anden fælles begrænsning i juni og juli 2026. Regler om opvarmning af floder og termiske udledninger medførte hel eller delvis utilgængelighed ved franske reaktorer langs floder. RTE målte et effektivt tilgængelighedstab på op til cirka 8 GW sidst i juni og cirka 9 GW omkring midten af juli."
+        "Reaktorer har ofte en høj årlig tilgængelighed. De er ikke immune over for fejl med fælles årsag. I 2022 sænkede inspektioner for spændingskorrosion, reparationer og et efterslæb på vedligeholdelsen den gennemsnitlige tilgængelighed i den franske reaktorpark til 54 % fra 73 % i 2015–2019.",
+        "Varme skabte en anden fælles begrænsning i juni og juli 2026. Grænseværdier for opvarmning af floder og termiske udledninger gjorde franske reaktorer langs floder helt eller delvist utilgængelige. RTE målte et effektivt tilgængelighedstab på op til cirka 8 GW sidst i juni og cirka 9 GW omkring midten af juli."
       ],
-      "why": "Et elnet med mange ens store reaktorer har brug for tilstrækkelige reserver, netforbindelser og erstatningskapacitet til at dække sjældne, men omfattende udfald.",
-      "context": "Frankrig opretholdt elforsyningen i 2022, og tilgængeligheden af atomkraft blev senere genoprettet. RTE oplyser, at det varmerelaterede produktionstab i 2026 forblev begrænset i forhold til flådens samlede produktion, og at Frankrig fastholdt positive marginer. Eksponeringen varierer efter placering og kølesystem."
+      "why": "Et elnet med mange ens store reaktorer har brug for tilstrækkelige reserver, netforbindelser og reservekapacitet til at dække sjældne, men omfattende udfald.",
+      "context": "Frankrig opretholdt elforsyningen i 2022, og reaktorparkens tilgængelighed blev senere genoprettet. RTE oplyser, at det varmerelaterede produktionstab i 2026 forblev begrænset i forhold til parkens samlede produktion, og at Frankrig fastholdt positive marginer. Hvor udsat et anlæg er, afhænger af placeringen og kølesystemet."
     },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Atomkraft gør ikke ende på importafhængigheden",
       "claim": "Atomkraft garanterer energiuafhængighed.",
       "evidence": [
-        "En reaktor har ikke brug for en gasrørledning, men den har stadig brug for uran og tjenester til konvertering, berigelse og fremstilling af brændsel. I 2025 leverede Rusland cirka 16 % af uranen, 24 % af konverteringstjenesterne og 23 % af berigelsestjenesterne til forsyningsselskaber i EU."
+        "En reaktor har ikke brug for en gasrørledning, men den har stadig brug for uran og tjenester til konvertering, berigelse og brændselsfremstilling. I 2025 leverede Rusland cirka 16 % af uranen, 24 % af konverteringstjenesterne og 23 % af berigelsestjenesterne til forsyningsselskaber i EU."
       ],
       "why": "En reaktor bygget i hjemlandet er ikke det samme som en indenlandsk brændselsforsyning.",
-      "context": "Uran er kompakt og let at lagre, så risikoen er ikke den samme som ved importeret gas. Ved udgangen af 2025 havde forsyningsselskaber i EU i gennemsnit lagre nok til mere end tre genladninger af reaktorer. Canada var den største uranleverandør."
+      "context": "Uran er kompakt og let at lagre, så risikoen er ikke den samme som ved importeret gas. Ved udgangen af 2025 havde forsyningsselskaber i EU i gennemsnit lagre nok til mere end tre reaktorgenladninger. Canada var den største uranleverandør."
     },
     "war-and-security": {
       "navTitle": "Sikkerhed",
       "title": "Krig skaber farer, der varer i årtier",
       "claim": "Civil atomkraft er afskærmet fra geopolitiske konflikter.",
       "evidence": [
-        "Krig kan beskadige elledninger, afbryde adgangen til elektricitet og køling, begrænse vedligeholdelsen og sætte personalet under et alvorligt pres. I februar 2026 rapporterede IAEA om yderligere to fuldstændige tab af ekstern strømforsyning ved Zaporizhzhia. Berigelse og oparbejdning giver anledning til en særskilt bekymring, fordi begge dele er følsomme i forhold til spredning."
+        "Krig kan beskadige elledninger, afbryde strømforsyning og køling, begrænse vedligeholdelsen og sætte personalet under et alvorligt pres. I februar 2026 rapporterede IAEA om yderligere to fuldstændige tab af ekstern strømforsyning ved Zaporizhzhia. Berigelse og oparbejdning giver anledning til en særskilt bekymring, fordi begge dele er følsomme i forhold til spredning af atomvåben."
       ],
-      "why": "En reaktor og dens brugte brændsel har brug for beskyttelse i årtier, også under nedlukning, politisk ustabilitet og krig.",
-      "context": "En reaktor kan ikke eksplodere som en atombombe, og et angreb medfører ikke automatisk en kernenedsmeltning. Civil drift er ikke et våbenprogram. Internationale kontrolforanstaltninger skal verificere fredelig anvendelse."
+      "why": "En reaktor og dens brugte brændsel har brug for beskyttelse i årtier, også når reaktoren er lukket ned, under politisk ustabilitet og i krig.",
+      "context": "En reaktor kan ikke eksplodere som en atombombe, og et angreb medfører ikke automatisk en kernenedsmeltning. Civil drift er ikke et våbenprogram. Internationale sikkerhedskontroller skal verificere fredelig anvendelse."
     },
     "waste-disposal": {
       "navTitle": "Affald",
-      "title": "En deponeringsmetode er ikke et depot i drift",
+      "title": "En slutdeponeringsmetode er ikke et slutdepot i drift",
       "claim": "Affaldsproblemet er allerede løst.",
       "evidence": [
-        "IAEA rapporterede i 2024, at intet geologisk depot til højradioaktivt affald eller brugt brændsel var i drift. I marts 2026 var Posivas anlæg i Olkiluoto i Finland stadig under behandling med henblik på en driftstilladelse."
+        "IAEA rapporterede i 2024, at intet geologisk slutdepot til højradioaktivt affald eller brugt brændsel var i drift. I marts 2026 var Posivas anlæg i Olkiluoto i Finland stadig under behandling med henblik på en driftstilladelse."
       ],
-      "why": "På datoerne for disse rapporter ville en ny reaktor have produceret mere brugt brændsel, før et depot til det var i drift.",
-      "context": "Videnskaben støtter dyb geologisk deponering. Den uløste opgave er at få depoter godkendt, bygget og sat i drift."
+      "why": "På datoerne for disse rapporter ville en ny reaktor have produceret mere brugt brændsel, før et slutdepot til det var i drift.",
+      "context": "Den videnskabelige viden støtter dyb geologisk deponering. Den uløste opgave er at få slutdepoter godkendt, bygget og sat i drift."
     },
     "smr-scale": {
       "navTitle": "Små reaktorer",
       "title": "SMR’er har ikke bevist deres værdi i stor skala",
       "claim": "Små modulære reaktorer har løst atomkraftens problemer med omkostninger og hastighed.",
       "evidence": [
-        "SMR’er er allerede i drift i Rusland og Kina. Det, der mangler, er dokumenterede resultater for en gentagelig udrulning til konkurrencedygtige priser. De lovede besparelser afhænger af standarddesign, fabriksproduktion og en stor ordrebog, mens mindre reaktorer mister nogle stordriftsfordele."
+        "SMR’er er allerede i drift i Rusland og Kina. Det, der mangler, er dokumenteret serieudbygning til konkurrencedygtige priser. De lovede besparelser afhænger af standarddesign, fabriksproduktion og et stort ordregrundlag, mens mindre reaktorer mister nogle stordriftsfordele."
       ],
       "why": "Regeringer bør bedømme SMR’er på færdiggjorte projekter, ikke på besparelser, der stadig afhænger af masseproduktion og fremtidige omkostningsreduktioner.",
-      "context": "Mindre projekter kan være lettere at finansiere og kan få nyttige funktioner. IEA’s mere ambitiøse scenarier forudsætter statsstøtte, hurtigere regulering, vellykket gennemførelse og store omkostningsreduktioner."
+      "context": "Mindre projekter kan være lettere at finansiere og kan få nyttige funktioner. IEA’s mere ambitiøse scenarier forudsætter statsstøtte, hurtigere godkendelsesprocesser, vellykket gennemførelse og store omkostningsreduktioner."
     }
   },
   "sourceLocators": {
     "ipcc-ar6-nuclear": "Afsnit 6.4.2.4 omhandler byggetider, projektoverskridelser, startinvesteringer og regionale modeksempler.",
     "iea-new-era": "Resuméet omhandler finansiering, leveringsrisiko, koncentration i brændselskredsløbet og betingede SMR-scenarier.",
     "iea-secure-transitions": "Resuméet vurderer økonomien i at forlænge eksisterende reaktorers levetid adskilt fra nybyggeri.",
-    "rte-france-2022": "Afsnittet om atomkraft angiver en flådetilgængelighed på 54 %, sammenligningen med 2015–2019, årsagerne og resultatet for systemet.",
+    "rte-france-2022": "Afsnittet om atomkraft angiver en tilgængelighed i reaktorparken på 54 %, sammenligningen med 2015–2019, årsagerne og resultatet for elsystemet.",
     "rte-france-h1-2026": "PDF s. 22–23, efter figur 10, omhandler det varmerelaterede tab af effektiv tilgængelighed for atomkraft i juni og juli, grænser for termiske udledninger og systemmarginer.",
     "iaea-pris": "Globale data om reaktortilgængelighed. Tilgået 16. juli 2026.",
     "euratom-market-2025": "Oprindelsen af EU’s uran, sårbarheder ved konvertering, berigelse og fremstilling af brændsel samt forsyningsselskabernes lagre. Tilgået 16. juli 2026.",
     "iaea-ukraine-2026": "PDF s. 6, afsnit 14, registrerer to fuldstændige tab af ekstern strømforsyning ved Zaporizhzhia den 6. og 13. december 2025.",
     "iaea-proliferation-resistance": "Afsnit 2, trykt s. 7 (PDF s. 17), forklarer, hvorfor anlæg eller teknologier til berigelse og civil oparbejdning er følsomme i forhold til spredning.",
-    "iaea-safeguards": "Forklarer, hvordan internationale kontrolforanstaltninger verificerer, at nukleart materiale og teknologi fortsat bruges fredeligt.",
-    "iaea-disposal-roadmap": "Afsnit 1.1, trykt s. 2 (PDF s. 12), angiver, at intet geologisk depot til højradioaktivt affald, herunder brugt brændsel, var i drift på udgivelsestidspunktet.",
+    "iaea-safeguards": "Forklarer, hvordan internationale sikkerhedskontroller verificerer, at nukleart materiale og teknologi fortsat bruges fredeligt.",
+    "iaea-disposal-roadmap": "Afsnit 1.1, trykt s. 2 (PDF s. 12), angiver, at intet geologisk slutdepot til højradioaktivt affald, herunder brugt brændsel, var i drift på udgivelsestidspunktet.",
     "stuk-onkalo-2026": "Artikel 19, reference 125 (PDF s. 4), oplyser, at Posivas anlæg i Olkiluoto var under behandling med henblik på en driftstilladelse.",
     "nrc-radioactive-waste": "Definerer brugt reaktorbrændsel og højradioaktivt affald og beskriver den nuværende håndtering.",
     "iaea-smr-2025": "Rapporterer om den globale udvikling af SMR’er, herunder enheder i drift i Kina og Rusland."

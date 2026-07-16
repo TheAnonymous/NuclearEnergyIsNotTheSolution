@@ -4,8 +4,8 @@
   "name": "Français",
   "meta": {
     "title": "L’énergie nucléaire n’est pas la solution",
-    "description": "Sept raisons étayées par des sources de ne pas faire du nouveau nucléaire l’investissement climatique par défaut.",
-    "ogDescription": "Un argumentaire sourcé contre le choix du nouveau nucléaire comme investissement climatique par défaut."
+    "description": "Sept raisons, sources à l’appui, de ne pas faire du nouveau nucléaire l’investissement climatique par défaut.",
+    "ogDescription": "Un dossier étayé contre le choix du nouveau nucléaire comme investissement climatique par défaut."
   },
   "ui": {
     "skipToContent": "Aller au contenu principal",
@@ -14,15 +14,15 @@
     "argumentsNav": "Arguments",
     "methodNav": "Méthode",
     "githubNav": "GitHub",
-    "evidenceStatus": "Statut des preuves",
-    "reviewed": "Preuves vérifiées",
-    "howWeCheck": "Comment nous vérifions les affirmations",
+    "evidenceStatus": "État des sources",
+    "reviewed": "Sources vérifiées",
+    "howWeCheck": "Notre méthode de vérification",
     "javascriptRequired": "JavaScript est nécessaire pour utiliser les commandes interactives des fiches.",
-    "factCheckAvailable": "Le texte intégral vérifié et toutes les sources figurent dans le document de vérification des faits.",
+    "factCheckAvailable": "Le texte intégral vérifié et toutes les sources figurent dans le dossier de vérification.",
     "factCheckLink": "Ouvrir le document de vérification",
     "scopeHeading": "Périmètre",
     "argumentsHeading": "Sept problèmes posés par le nouveau nucléaire",
-    "argumentsIntroduction": "Les faits passent en premier. Chaque fiche présente ensuite notre conclusion et la réserve la plus importante.",
+    "argumentsIntroduction": "D’abord les faits. Chaque fiche présente ensuite notre conclusion et la principale réserve à garder en tête.",
     "claim": "L’affirmation",
     "why": "Pourquoi cela compte pour les nouvelles constructions",
     "context": "Ce qu’il faut garder à l’esprit",
@@ -32,7 +32,7 @@
     "expandSources": "Ouvrir toutes les sources",
     "collapseSources": "Fermer toutes les sources",
     "jumpToArgument": "Accéder à un argument",
-    "argumentList": "Arguments fondés sur des preuves",
+    "argumentList": "Arguments étayés par des sources",
     "methodHeading": "Notre méthode de travail",
     "reportError": "Signaler une erreur",
     "readEditorialNotes": "Lire les notes éditoriales",
@@ -43,16 +43,16 @@
     "chooseLanguage": "Choisir une langue",
     "contentError": "Le contenu vérifié n’a pas pu être affiché.",
     "contentErrorLink": "Ouvrir le document de vérification.",
-    "correctionIssueTitle": "Correction des éléments probants",
+    "correctionIssueTitle": "Correction des sources",
     "correctionArgument": "Argument",
     "correctionQuestion": "Qu’est-ce qui semble incorrect ou incomplet ?",
     "correctionSource": "Source ou correction proposée :"
   },
   "page": {
     "title": "L’énergie nucléaire n’est pas la solution.",
-    "introduction": "L’énergie nucléaire produit de l’électricité bas carbone. Dans certains cas, maintenir un réacteur existant en service se justifie économiquement. Construire une nouvelle centrale est une autre question. Il faut savoir quand elle commencera à produire, combien elle coûtera, qui assumera le risque financier et comment seront gérés son approvisionnement en combustible, ses déchets et ses impératifs de sécurité. À l’aune de ces critères, le nouveau nucléaire ne devrait pas être le choix climatique par défaut. Voici nos sept raisons.",
+    "introduction": "L’énergie nucléaire produit une électricité bas-carbone. Dans certains cas, maintenir un réacteur existant en service se justifie économiquement. Construire une nouvelle centrale soulève d’autres questions. Quand commencera-t-elle à produire ? Combien coûtera-t-elle ? Qui assumera le risque financier ? Comment seront gérés l’approvisionnement en combustible, les déchets et les impératifs de sécurité ? Au vu de ces critères, le nouveau nucléaire ne devrait pas être le choix climatique par défaut. Voici nos sept raisons.",
     "scope": "Nous nous intéressons ici à l’expansion du parc, en particulier aux nouveaux réacteurs en Europe et en Amérique du Nord. Nous ne prétendons ni que l’énergie nucléaire est fortement carbonée, ni que tous les réacteurs existants doivent fermer maintenant. La poursuite de l’exploitation et les prolongations de durée de vie doivent être évaluées au cas par cas.",
-    "method": "Nous estimons que l’Europe ne devrait pas faire des nouveaux réacteurs une priorité climatique. Nous reconnaissons que l’énergie nucléaire présente de faibles émissions sur l’ensemble de son cycle de vie et qu’il est pertinent de maintenir certaines centrales existantes en service. Chaque argument renvoie aux éléments probants qui le fondent, précise où et quand il s’applique et expose notre conclusion. Nous incluons aussi les faits qui vont à l’encontre de notre position. Si une source est erronée ou obsolète, merci de nous le signaler."
+    "method": "Nous estimons que l’Europe ne devrait pas faire des nouveaux réacteurs une priorité climatique. Nous reconnaissons que l’énergie nucléaire émet peu de carbone sur l’ensemble de son cycle de vie et qu’il peut être pertinent de maintenir certaines centrales existantes en service. Chaque argument renvoie à ses sources, précise où et quand il s’applique et expose notre conclusion. Nous présentons aussi les faits qui vont à l’encontre de notre position. Si une source est erronée ou obsolète, merci de nous le signaler."
   },
   "cards": {
     "cost-and-finance": {
@@ -60,17 +60,17 @@
       "title": "Les nouveaux réacteurs font peser le risque sur les contribuables et les investisseurs",
       "claim": "L’énergie nucléaire est peu coûteuse.",
       "evidence": [
-        "Les nouveaux réacteurs de grande taille exigent d’énormes sommes au départ, puis des années de financement avant de vendre la moindre quantité d’électricité. L’IPCC a constaté que les projets de tête de série en Amérique du Nord et en Europe avaient demandé plus de 13 ans de construction et coûté trois à quatre fois leur budget initial."
+        "Les nouveaux réacteurs de grande taille mobilisent des sommes énormes dès le départ, puis accumulent des frais de financement pendant des années avant de vendre le moindre kilowattheure. L’IPCC a constaté que les projets de tête de série en Amérique du Nord et en Europe avaient demandé plus de 13 ans de construction et coûté trois à quatre fois leur budget initial."
       ],
       "why": "Lorsque les budgets climatiques sont limités, la priorité devrait aller aux projets dont les coûts et les dates d’achèvement sont plus fiables.",
-      "context": "Les réacteurs existants constituent un cas distinct et peuvent être compétitifs. Le bilan des constructions varie aussi selon les régions. Les projets standardisés d’Asie de l’Est ont été plus rapides, les dépassements ne sont donc pas inévitables."
+      "context": "Les réacteurs existants constituent un cas distinct et peuvent être compétitifs. Le bilan des constructions varie aussi selon les régions. Les projets standardisés d’Asie de l’Est ont été plus rapides. Les dépassements ne sont donc pas inévitables."
     },
     "construction-time": {
       "navTitle": "Délais",
       "title": "La durée de construction compte pour le climat",
       "claim": "Les nouveaux réacteurs apportent une réponse climatique rapide.",
       "evidence": [
-        "Un réacteur ne commence à éviter des émissions qu’une fois raccordé au réseau. L’IPCC fait état de cinq à six ans pour de nombreuses constructions récentes en Asie de l’Est, mais de plus de 13 ans pour les projets de tête de série en Amérique du Nord et en Europe."
+        "Un réacteur ne commence à éviter des émissions qu’une fois raccordé au réseau et en production. L’IPCC fait état de cinq à six ans pour de nombreuses constructions récentes en Asie de l’Est, mais de plus de 13 ans pour les projets de tête de série en Amérique du Nord et en Europe."
       ],
       "why": "Si des moyens éprouvés de produire une électricité propre peuvent être construits plus tôt, le nouveau nucléaire contribuera moins à réduire les émissions à court terme.",
       "context": "Un programme nucléaire standardisé disposant d’une chaîne d’approvisionnement bien établie pourrait néanmoins être utile à plus long terme. Notre propos porte sur ce qu’il faut construire en premier, et non sur la valeur d’un réacteur pendant toute sa durée de vie."
@@ -80,18 +80,18 @@
       "title": "Plusieurs réacteurs d’un parc nucléaire peuvent être indisponibles en même temps",
       "claim": "La production en base signifie que l’énergie nucléaire est toujours fiable.",
       "evidence": [
-        "Les réacteurs affichent souvent une disponibilité annuelle élevée. Ils ne sont pas à l’abri de défaillances communes. En 2022, les inspections liées à la corrosion sous contrainte, les réparations et un retard de maintenance ont ramené la disponibilité moyenne du parc français à 54 %, contre 73 % en 2015–2019.",
-        "La chaleur a créé une autre contrainte commune en juin et juillet 2026. Les règles relatives au réchauffement des cours d’eau et aux rejets thermiques ont entraîné l’indisponibilité totale ou partielle de réacteurs français situés en bord de rivière. RTE a mesuré une perte de disponibilité effective atteignant environ 8 GW fin juin et environ 9 GW vers la mi-juillet."
+        "Les réacteurs affichent souvent une disponibilité annuelle élevée. Ils ne sont pas à l’abri de défaillances de cause commune. En 2022, les contrôles liés à la corrosion sous contrainte, les réparations et le retard accumulé dans la maintenance ont ramené la disponibilité moyenne du parc français à 54 %, contre 73 % en 2015–2019.",
+        "La chaleur a créé une autre contrainte commune en juin et juillet 2026. Les limites réglementaires concernant le réchauffement des cours d’eau et les rejets thermiques ont rendu certains réacteurs français en bord de rivière totalement ou partiellement indisponibles. RTE a mesuré une perte de disponibilité effective atteignant environ 8 GW fin juin et environ 9 GW vers la mi-juillet."
       ],
       "why": "Un réseau comptant de nombreux grands réacteurs similaires doit disposer de réserves, d’interconnexions et de moyens de remplacement suffisants pour faire face à des indisponibilités rares mais importantes.",
-      "context": "La France a maintenu l’alimentation électrique en 2022, et la disponibilité nucléaire s’est rétablie par la suite. Selon RTE, la perte de production liée à la chaleur en 2026 est restée limitée par rapport à la production totale du parc, et la France a conservé des marges positives. L’exposition varie selon le site et le système de refroidissement."
+      "context": "La France a assuré l’alimentation électrique en 2022, puis la disponibilité du parc nucléaire s’est rétablie. Selon RTE, la perte de production liée à la chaleur en 2026 est restée limitée par rapport à la production totale du parc, et la France a conservé des marges positives. Le degré d’exposition varie selon le site et le système de refroidissement."
     },
     "supply-chain": {
       "navTitle": "Importations",
       "title": "L’énergie nucléaire ne met pas fin à la dépendance aux importations",
       "claim": "L’énergie nucléaire garantit l’indépendance énergétique.",
       "evidence": [
-        "Un réacteur n’a pas besoin d’un gazoduc, mais il lui faut toujours de l’uranium et des services de conversion, d’enrichissement et de fabrication du combustible. En 2025, la Russie a fourni environ 16 % de l’uranium, 24 % des services de conversion et 23 % des services d’enrichissement livrés aux énergéticiens de l’UE."
+        "Un réacteur n’a pas besoin d’un gazoduc, mais il lui faut toujours de l’uranium et des services de conversion, d’enrichissement et de fabrication du combustible. En 2025, la Russie a fourni environ 16 % de l’uranium, 24 % des services de conversion et 23 % des services d’enrichissement livrés aux entreprises d’électricité de l’UE."
       ],
       "why": "Un réacteur construit dans le pays n’équivaut pas à un approvisionnement national en combustible.",
       "context": "L’uranium est compact et facile à stocker, le risque n’est donc pas le même que pour le gaz importé. Fin 2025, les énergéticiens de l’UE détenaient en moyenne des stocks suffisants pour plus de trois rechargements de réacteur. Le Canada était le premier fournisseur d’uranium."
@@ -101,44 +101,44 @@
       "title": "La guerre crée des risques qui persistent pendant des décennies",
       "claim": "Le nucléaire civil est à l’abri des conflits géopolitiques.",
       "evidence": [
-        "La guerre peut endommager les lignes électriques, interrompre l’accès à l’électricité et au refroidissement, restreindre la maintenance et soumettre le personnel à une pression extrême. En février 2026, l’IAEA a signalé deux nouvelles pertes totales de l’alimentation électrique hors site à Zaporijjia. L’enrichissement et le retraitement soulèvent une préoccupation distincte, car tous deux présentent un risque de prolifération."
+        "La guerre peut endommager les lignes électriques, couper l’alimentation et le refroidissement, entraver la maintenance et soumettre le personnel à une pression extrême. En février 2026, l’IAEA a signalé deux nouvelles pertes totales de l’alimentation électrique externe à Zaporijjia. L’enrichissement et le retraitement soulèvent une préoccupation distincte, car tous deux présentent un risque de prolifération."
       ],
       "why": "Un réacteur et son combustible usé doivent être protégés pendant des décennies, y compris lors de l’arrêt, en période d’instabilité politique et en temps de guerre.",
       "context": "Un réacteur ne peut pas exploser comme une bombe nucléaire, et une attaque ne provoque pas automatiquement une fusion du cœur. L’exploitation civile n’est pas un programme d’armement. Les garanties internationales visent à vérifier l’usage pacifique."
     },
     "waste-disposal": {
       "navTitle": "Déchets",
-      "title": "Une méthode de stockage n’est pas un site de stockage en exploitation",
+      "title": "Une méthode de stockage n’est pas un centre de stockage en exploitation",
       "claim": "Le problème des déchets est déjà résolu.",
       "evidence": [
-        "En 2024, l’IAEA indiquait qu’aucun site de stockage géologique pour déchets de haute activité ou combustible usé n’était en exploitation. En mars 2026, les installations de Posiva à Olkiluoto, en Finlande, faisaient toujours l’objet d’un examen en vue de l’autorisation d’exploitation."
+        "En 2024, l’IAEA indiquait qu’aucun centre de stockage géologique pour déchets de haute activité ou combustible usé n’était en exploitation. En mars 2026, les installations de Posiva à Olkiluoto, en Finlande, faisaient toujours l’objet d’un examen en vue de l’autorisation d’exploitation."
       ],
-      "why": "Aux dates de ces rapports, un nouveau réacteur aurait produit davantage de combustible usé avant qu’un site destiné à le stocker ne soit en exploitation.",
-      "context": "Les données scientifiques étayent le stockage géologique profond. La tâche qui reste à accomplir consiste à faire autoriser, construire et exploiter les sites de stockage."
+      "why": "Aux dates de ces rapports, un nouveau réacteur aurait produit davantage de combustible usé avant qu’un centre destiné à le stocker ne soit en exploitation.",
+      "context": "Les connaissances scientifiques étayent le stockage géologique profond. Reste à faire autoriser et construire les centres de stockage, puis à les mettre en exploitation."
     },
     "smr-scale": {
       "navTitle": "Petits réacteurs",
       "title": "Les SMR n’ont pas fait leurs preuves à grande échelle",
       "claim": "Les petits réacteurs modulaires ont résolu les problèmes de coût et de délai du nucléaire.",
       "evidence": [
-        "Des SMR sont déjà exploités en Russie et en Chine. Ce qui manque, c’est un bilan de déploiements reproductibles à des prix compétitifs. Les économies annoncées reposent sur des modèles standard, une production en usine et un carnet de commandes fourni, tandis que les réacteurs plus petits perdent une partie des économies d’échelle."
+        "Des SMR sont déjà exploités en Russie et en Chine. Ce qui manque, c’est un bilan de déploiements en série à des prix compétitifs. Les économies annoncées reposent sur des conceptions standardisées, une production en usine et un carnet de commandes fourni, tandis que les réacteurs plus petits perdent une partie des économies d’échelle."
       ],
       "why": "Les pouvoirs publics devraient juger les SMR sur des projets achevés, et non sur des économies qui dépendent encore d’une production de masse et de futures baisses de coûts.",
-      "context": "Les projets de plus petite taille pourraient être plus faciles à financer et trouver des applications utiles. Les scénarios les plus ambitieux de l’IEA supposent un soutien public, une réglementation plus rapide, une mise en œuvre réussie et d’importantes baisses de coûts."
+      "context": "Les projets de plus petite taille pourraient être plus faciles à financer et trouver des applications utiles. Les scénarios les plus ambitieux de l’IEA supposent un soutien public, des procédures réglementaires plus rapides, une mise en œuvre réussie et d’importantes baisses de coûts."
     }
   },
   "sourceLocators": {
     "ipcc-ar6-nuclear": "La section 6.4.2.4 traite des durées de construction, des dépassements de projet, de l’investissement initial et des contre-exemples régionaux.",
     "iea-new-era": "Le résumé analytique traite du financement, du risque de réalisation, de la concentration du cycle du combustible et des scénarios conditionnels relatifs aux SMR.",
     "iea-secure-transitions": "Le résumé analytique évalue l’intérêt économique de la prolongation des réacteurs existants séparément des nouvelles constructions.",
-    "rte-france-2022": "La section sur le nucléaire indique une disponibilité du parc de 54 %, la comparaison avec 2015–2019, les causes et le résultat pour le système.",
+    "rte-france-2022": "La section sur le nucléaire indique une disponibilité du parc de 54 %, la comparaison avec 2015–2019, les causes et les conséquences pour le système électrique.",
     "rte-france-h1-2026": "PDF p. 22–23, après la figure 10, traite de la perte de disponibilité nucléaire effective liée à la chaleur en juin et juillet, des limites de rejet thermique et des marges du système.",
     "iaea-pris": "Données mondiales sur la disponibilité des réacteurs. Consulté le 16 juillet 2026.",
     "euratom-market-2025": "Origine de l’uranium de l’UE, vulnérabilités concernant la conversion, l’enrichissement et la fabrication du combustible, et stocks des énergéticiens. Consulté le 16 juillet 2026.",
-    "iaea-ukraine-2026": "PDF p. 6, paragraphe 14, consigne deux pertes totales de l’alimentation électrique hors site à Zaporijjia les 6 et 13 décembre 2025.",
+    "iaea-ukraine-2026": "PDF p. 6, paragraphe 14, consigne deux pertes totales de l’alimentation électrique externe à Zaporijjia les 6 et 13 décembre 2025.",
     "iaea-proliferation-resistance": "La section 2, p. 7 de la version imprimée (p. 17 du PDF), explique pourquoi les installations ou technologies d’enrichissement et de retraitement civil présentent un risque de prolifération.",
     "iaea-safeguards": "Explique comment les garanties internationales vérifient que les matières et les technologies nucléaires restent affectées à des usages pacifiques.",
-    "iaea-disposal-roadmap": "La section 1.1, p. 2 de la version imprimée (p. 12 du PDF), indique qu’aucun site de stockage géologique pour déchets de haute activité, y compris le combustible usé, n’était en exploitation lors de la publication.",
+    "iaea-disposal-roadmap": "La section 1.1, p. 2 de la version imprimée (p. 12 du PDF), indique qu’aucun centre de stockage géologique pour déchets de haute activité, y compris le combustible usé, n’était en exploitation lors de la publication.",
     "stuk-onkalo-2026": "L’article 19, référence 125 (p. 4 du PDF), indique que les installations de Posiva à Olkiluoto faisaient l’objet d’un examen en vue de l’autorisation d’exploitation.",
     "nrc-radioactive-waste": "Définit le combustible usé des réacteurs et les déchets radioactifs de haute activité, et décrit leur gestion actuelle.",
     "iaea-smr-2025": "Rend compte des évolutions mondiales concernant les SMR, notamment des unités en exploitation en Chine et en Russie."

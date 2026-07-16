@@ -4,8 +4,8 @@
   "name": "Nederlands",
   "meta": {
     "title": "Kernenergie is niet de oplossing",
-    "description": "Zeven onderbouwde redenen waarom nieuwe kernenergie niet de standaardinvestering voor het klimaat zou moeten zijn.",
-    "ogDescription": "Een onderbouwd betoog tegen nieuwe kernenergie als standaardinvestering voor het klimaat."
+    "description": "Zeven met bronnen onderbouwde redenen waarom nieuwbouw van kerncentrales niet de standaardkeuze voor klimaatinvesteringen zou moeten zijn.",
+    "ogDescription": "Een onderbouwd betoog tegen nieuwbouw van kerncentrales als standaardkeuze voor klimaatinvesteringen."
   },
   "ui": {
     "skipToContent": "Ga naar de hoofdinhoud",
@@ -14,15 +14,15 @@
     "argumentsNav": "Argumenten",
     "methodNav": "Methode",
     "githubNav": "GitHub",
-    "evidenceStatus": "Status van het bewijs",
-    "reviewed": "Bewijs gecontroleerd",
+    "evidenceStatus": "Status van de onderbouwing",
+    "reviewed": "Onderbouwing gecontroleerd",
     "howWeCheck": "Hoe we beweringen controleren",
     "javascriptRequired": "JavaScript is vereist voor de interactieve bediening van de kaarten.",
     "factCheckAvailable": "De volledige gecontroleerde tekst en alle bronnen staan in het factcheckdocument.",
     "factCheckLink": "Factcheckdocument openen",
     "scopeHeading": "Reikwijdte",
     "argumentsHeading": "Zeven problemen met nieuwe kernenergie",
-    "argumentsIntroduction": "De feiten komen eerst. Daarna geeft elke kaart onze conclusie en het belangrijkste voorbehoud.",
+    "argumentsIntroduction": "Eerst de feiten. Daarna geeft elke kaart onze conclusie en het belangrijkste voorbehoud.",
     "claim": "De bewering",
     "why": "Waarom dit van belang is voor nieuwbouw",
     "context": "Wat u in gedachten moet houden",
@@ -32,7 +32,7 @@
     "expandSources": "Alle bronnen openen",
     "collapseSources": "Alle bronnen sluiten",
     "jumpToArgument": "Naar een argument gaan",
-    "argumentList": "Onderbouwde argumenten",
+    "argumentList": "Met bronnen onderbouwde argumenten",
     "methodHeading": "Hoe we werken",
     "reportError": "Een fout melden",
     "readEditorialNotes": "Redactionele notities lezen",
@@ -43,16 +43,16 @@
     "chooseLanguage": "Taal kiezen",
     "contentError": "De gecontroleerde inhoud kon niet worden weergegeven.",
     "contentErrorLink": "Factcheckdocument openen.",
-    "correctionIssueTitle": "Correctie van het bewijs",
+    "correctionIssueTitle": "Correctie van de onderbouwing",
     "correctionArgument": "Argument",
     "correctionQuestion": "Wat lijkt onjuist of onvolledig?",
     "correctionSource": "Voorgestelde bron of correctie:"
   },
   "page": {
     "title": "Kernenergie is niet de oplossing.",
-    "introduction": "Kernenergie produceert koolstofarme elektriciteit. In sommige gevallen is het economisch zinvol om een bestaande reactor open te houden. De bouw van een nieuwe centrale is een andere vraag. We moeten weten wanneer die elektriciteit gaat produceren, wat de centrale zal kosten, wie het financiële risico draagt en hoe de brandstofvoorziening, het afval en de veiligheidsbehoeften worden aangepakt. Op basis van die toets zou nieuwe kernenergie niet de standaardkeuze voor het klimaat moeten zijn. Dit zijn onze zeven redenen.",
-    "scope": "Het gaat ons hier om uitbreiding, met name om nieuwe reactoren in Europa en Noord-Amerika. We stellen niet dat kernenergie koolstofintensief is of dat elke bestaande reactor nu moet sluiten. Voortzetting van de bedrijfsvoering en levensduurverlengingen moeten per geval worden beoordeeld.",
-    "method": "Wij betogen dat Europa nieuwe reactoren niet tot klimaatprioriteit moet maken. We erkennen dat kernenergie over de hele levenscyclus lage emissies heeft en dat het de moeite waard is sommige bestaande centrales open te houden. Elk argument verwijst naar het onderliggende bewijs, vermeldt waar en wanneer het van toepassing is en licht onze conclusie toe. We nemen ook feiten op die tegen ons standpunt pleiten. Laat het ons weten als een bron onjuist of verouderd is."
+    "introduction": "Kernenergie produceert CO₂-arme elektriciteit. In sommige gevallen is het economisch zinvol om een bestaande reactor in bedrijf te houden. Bij de bouw van een nieuwe centrale spelen andere vragen. Wanneer gaat die elektriciteit leveren? Wat gaat de centrale kosten? Wie draagt het financiële risico? En hoe worden de brandstofvoorziening, het afval en de veiligheidsvereisten geregeld? Op basis van die toets zou nieuwbouw van kerncentrales niet de standaardkeuze voor het klimaat moeten zijn. Dit zijn onze zeven redenen.",
+    "scope": "Het gaat ons hier om uitbreiding, met name om nieuwe reactoren in Europa en Noord-Amerika. We stellen niet dat kernenergie veel CO₂ uitstoot of dat elke bestaande reactor nu moet sluiten. Voortzetting van de bedrijfsvoering en levensduurverlengingen moeten per geval worden beoordeeld.",
+    "method": "Wij vinden dat Europa nieuwe reactoren niet tot klimaatprioriteit moet maken. We erkennen dat kernenergie over de hele levenscyclus weinig uitstoot veroorzaakt en dat het de moeite waard kan zijn sommige bestaande centrales in bedrijf te houden. Elk argument verwijst naar de onderliggende bronnen, vermeldt waar en wanneer het van toepassing is en licht onze conclusie toe. We nemen ook feiten op die tegen ons standpunt pleiten. Laat het ons weten als een bron onjuist of verouderd is."
   },
   "cards": {
     "cost-and-finance": {
@@ -60,17 +60,17 @@
       "title": "Nieuwe reactoren leggen het risico bij belastingbetalers en investeerders",
       "claim": "Kernenergie is goedkoop.",
       "evidence": [
-        "Nieuwe grote reactoren vergen vooraf enorme bedragen en vervolgens jarenlange financiering voordat ze elektriciteit verkopen. Het IPCC stelde vast dat eerste projecten in hun soort in Noord-Amerika en Europa meer dan 13 jaar bouwtijd vergden en drie tot vier keer hun oorspronkelijke budget kostten."
+        "Nieuwe grote reactoren vergen enorme investeringen vooraf en daarna jarenlang financiering voordat ze elektriciteit verkopen. Het IPCC stelde vast dat de eerste exemplaren van een nieuw ontwerp in Noord-Amerika en Europa meer dan 13 jaar bouwtijd vergden en drie tot vier keer hun oorspronkelijke budget kostten."
       ],
       "why": "Als de klimaatbudgetten beperkt zijn, moeten projecten met betrouwbaardere kosten en opleverdata voorrang krijgen.",
-      "context": "Bestaande reactoren zijn een afzonderlijk geval en kunnen concurrerend zijn in kosten. Ook de bouwprestaties verschillen per regio. Gestandaardiseerde projecten in Oost-Azië waren sneller, dus overschrijdingen zijn niet onvermijdelijk."
+      "context": "Bestaande reactoren zijn een afzonderlijk geval en kunnen qua kosten concurrerend zijn. Ook de bouwresultaten verschillen per regio. Gestandaardiseerde projecten in Oost-Azië waren sneller, dus overschrijdingen zijn niet onvermijdelijk."
     },
     "construction-time": {
       "navTitle": "Bouwtijd",
       "title": "De bouwtijd is van belang voor het klimaat",
       "claim": "Nieuwe reactoren zijn een snelle klimaatoplossing.",
       "evidence": [
-        "Een reactor begint pas emissies te vermijden nadat hij op het elektriciteitsnet is aangesloten. Het IPCC meldt vijf tot zes jaar voor veel recente bouwprojecten in Oost-Azië, maar meer dan 13 jaar voor eerste projecten in hun soort in Noord-Amerika en Europa."
+        "Een reactor begint pas emissies te vermijden wanneer hij op het elektriciteitsnet is aangesloten en stroom levert. Het IPCC meldt vijf tot zes jaar voor veel recente bouwprojecten in Oost-Azië, maar meer dan 13 jaar voor de eerste exemplaren van een nieuw ontwerp in Noord-Amerika en Europa."
       ],
       "why": "Als bewezen schone energie eerder kan worden gebouwd, zal nieuwe kernenergie op korte termijn minder bijdragen aan het terugdringen van emissies.",
       "context": "Een gestandaardiseerd kernenergieprogramma met een gevestigde toeleveringsketen zou op langere termijn nog steeds kunnen bijdragen. Ons punt gaat over wat eerst moet worden gebouwd, niet over de waarde van een reactor gedurende zijn gehele levensduur."
@@ -80,18 +80,18 @@
       "title": "In een kerncentralepark kunnen meerdere reactoren tegelijk uitvallen",
       "claim": "Basislast betekent dat kernenergie altijd betrouwbaar is.",
       "evidence": [
-        "Reactoren hebben vaak een hoge jaarlijkse beschikbaarheid. Ze zijn niet immuun voor gemeenschappelijke storingen. In 2022 brachten inspecties wegens spanningscorrosie, reparaties en een onderhoudsachterstand de gemiddelde beschikbaarheid van de Franse vloot terug tot 54 %, tegenover 73 % in 2015–2019.",
-        "Hitte vormde in juni en juli 2026 een andere gemeenschappelijke beperking. Regels voor de opwarming van rivieren en thermische lozingen veroorzaakten volledige of gedeeltelijke onbeschikbaarheid van Franse reactoren aan rivieren. RTE mat eind juni een effectief beschikbaarheidsverlies van maximaal ongeveer 8 GW en rond half juli van ongeveer 9 GW."
+        "Reactoren hebben vaak een hoge jaarlijkse beschikbaarheid. Ze zijn niet immuun voor storingen met een gemeenschappelijke oorzaak. In 2022 brachten inspecties wegens spanningscorrosie, reparaties en een onderhoudsachterstand de gemiddelde beschikbaarheid van het Franse reactorpark terug tot 54 %, tegenover 73 % in 2015–2019.",
+        "Hitte vormde in juni en juli 2026 een andere gemeenschappelijke beperking. Normen voor de opwarming van rivieren en thermische lozingen maakten Franse reactoren aan rivieren geheel of gedeeltelijk onbeschikbaar. RTE mat eind juni een effectief beschikbaarheidsverlies van maximaal ongeveer 8 GW en rond half juli van ongeveer 9 GW."
       ],
-      "why": "Een elektriciteitsnet met veel vergelijkbare grote reactoren heeft voldoende reserves, interconnectie en vervangend vermogen nodig om zeldzame maar omvangrijke uitval op te vangen.",
-      "context": "Frankrijk hield in 2022 de stroomvoorziening in stand en de nucleaire beschikbaarheid herstelde zich later. Volgens RTE bleef het hittegerelateerde productieverlies in 2026 beperkt ten opzichte van de totale productie van de vloot en behield Frankrijk positieve marges. De blootstelling verschilt per locatie en koelsysteem."
+      "why": "Een elektriciteitsnet met veel vergelijkbare grote reactoren heeft voldoende reserves, interconnecties en vervangende productiecapaciteit nodig om zeldzame maar omvangrijke uitval op te vangen.",
+      "context": "Frankrijk hield in 2022 de stroomvoorziening in stand en de beschikbaarheid van het reactorpark herstelde zich later. Volgens RTE bleef het hittegerelateerde productieverlies in 2026 beperkt ten opzichte van de totale productie van het park en behield Frankrijk positieve marges. De mate van blootstelling verschilt per locatie en koelsysteem."
     },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Kernenergie maakt geen einde aan importafhankelijkheid",
       "claim": "Kernenergie garandeert energieonafhankelijkheid.",
       "evidence": [
-        "Een reactor heeft geen gaspijpleiding nodig, maar nog wel uranium en diensten voor conversie, verrijking en brandstoffabricage. In 2025 leverde Rusland ongeveer 16 % van het uranium, 24 % van de conversiediensten en 23 % van de verrijkingsdiensten die aan nutsbedrijven in de EU werden geleverd."
+        "Een reactor heeft geen gasleiding nodig, maar nog wel uranium en diensten voor conversie, verrijking en brandstoffabricage. In 2025 leverde Rusland ongeveer 16 % van het uranium, 24 % van de conversiediensten en 23 % van de verrijkingsdiensten voor nutsbedrijven in de EU."
       ],
       "why": "Een in eigen land gebouwde reactor is niet hetzelfde als een binnenlandse brandstofvoorziening.",
       "context": "Uranium is compact en gemakkelijk op te slaan, dus het risico is niet hetzelfde als bij geïmporteerd gas. Eind 2025 hadden nutsbedrijven in de EU gemiddeld voldoende voorraad voor meer dan drie herladingen van een reactor. Canada was de grootste uraniumleverancier."
@@ -103,25 +103,25 @@
       "evidence": [
         "Oorlog kan elektriciteitsleidingen beschadigen, de toegang tot elektriciteit en koeling onderbreken, onderhoud beperken en het personeel onder zware druk zetten. In februari 2026 meldde de IAEA nog twee volledige uitvallen van de externe stroomvoorziening in Zaporizhzhia. Verrijking en opwerking vormen een afzonderlijk punt van zorg omdat beide proliferatiegevoelig zijn."
       ],
-      "why": "Een reactor en zijn gebruikte splijtstof moeten tientallen jaren worden beschermd, ook tijdens stillegging, politieke instabiliteit en oorlog.",
+      "why": "Een reactor en zijn gebruikte splijtstof moeten tientallen jaren worden beschermd, ook wanneer de reactor stilligt, tijdens politieke instabiliteit en in oorlogstijd.",
       "context": "Een reactor kan niet ontploffen als een kernbom en een aanval veroorzaakt niet automatisch een kernsmelting. Civiele bedrijfsvoering is geen wapenprogramma. Internationale waarborgen zijn bedoeld om vreedzaam gebruik te verifiëren."
     },
     "waste-disposal": {
       "navTitle": "Afval",
-      "title": "Een bergingsmethode is nog geen operationele bergingsfaciliteit",
+      "title": "Een methode voor eindberging is nog geen eindberging in bedrijf",
       "claim": "Het afvalprobleem is al opgelost.",
       "evidence": [
-        "De IAEA meldde in 2024 dat er geen geologische bergingsfaciliteit voor hoogradioactief afval of gebruikte splijtstof in bedrijf was. In maart 2026 werden de installaties van Posiva in Olkiluoto, Finland, nog beoordeeld voor een bedrijfsvergunning."
+        "De IAEA meldde in 2024 dat er geen geologische eindberging voor hoogradioactief afval of gebruikte splijtstof in bedrijf was. In maart 2026 werden de installaties van Posiva in Olkiluoto, Finland, nog beoordeeld voor een bedrijfsvergunning."
       ],
-      "why": "Op de data van die rapporten zou een nieuwe reactor meer gebruikte splijtstof produceren voordat daarvoor een bergingsfaciliteit in bedrijf was.",
-      "context": "De wetenschap ondersteunt diepe geologische berging. De resterende opgave is bergingsfaciliteiten te laten vergunnen, te bouwen en in bedrijf te nemen."
+      "why": "Op de data van die rapporten zou een nieuwe reactor meer gebruikte splijtstof produceren voordat daarvoor een eindberging in bedrijf was.",
+      "context": "De wetenschappelijke kennis ondersteunt diepe geologische berging. De resterende opgave is eindbergingen te laten vergunnen, te bouwen en in bedrijf te nemen."
     },
     "smr-scale": {
       "navTitle": "Kleine reactoren",
-      "title": "SMR’s hebben zich nog niet op grote schaal bewezen",
+      "title": "SMR’s hebben zich op grote schaal nog niet bewezen",
       "claim": "Kleine modulaire reactoren hebben de kosten- en snelheidsproblemen van kernenergie opgelost.",
       "evidence": [
-        "Er zijn al SMR’s in bedrijf in Rusland en China. Wat ontbreekt, is een staat van dienst met herhaalbare implementatie tegen concurrerende prijzen. De beloofde besparingen zijn afhankelijk van standaardontwerpen, fabrieksproductie en een groot orderboek, terwijl kleinere reactoren een deel van de schaalvoordelen verliezen."
+        "Er zijn al SMR’s in bedrijf in Rusland en China. Wat ontbreekt, is een reeks herhaalbare projecten tegen concurrerende prijzen. De beloofde besparingen zijn afhankelijk van standaardontwerpen, fabrieksproductie en een groot bestelvolume, terwijl kleinere reactoren een deel van de schaalvoordelen verliezen."
       ],
       "why": "Overheden moeten SMR’s beoordelen op voltooide projecten, niet op besparingen die nog afhankelijk zijn van massaproductie en toekomstige kostenverlagingen.",
       "context": "Kleinere projecten zijn mogelijk gemakkelijker te financieren en zouden nuttige functies kunnen vervullen. De ambitieuzere scenario’s van de IEA veronderstellen overheidssteun, snellere regelgeving, succesvolle uitvoering en grote kostenverlagingen."
@@ -131,14 +131,14 @@
     "ipcc-ar6-nuclear": "Paragraaf 6.4.2.4 behandelt bouwtijden, projectoverschrijdingen, investeringen vooraf en regionale tegenvoorbeelden.",
     "iea-new-era": "De samenvatting behandelt financiering, uitvoeringsrisico, concentratie in de splijtstofcyclus en voorwaardelijke SMR-scenario’s.",
     "iea-secure-transitions": "De samenvatting beoordeelt de economische aspecten van levensduurverlenging van bestaande reactoren afzonderlijk van nieuwbouw.",
-    "rte-france-2022": "Het deel over kernenergie vermeldt een vlootbeschikbaarheid van 54 %, de vergelijking met 2015–2019, de oorzaken en het resultaat voor het systeem.",
+    "rte-france-2022": "Het deel over kernenergie vermeldt een beschikbaarheid van het reactorpark van 54 %, de vergelijking met 2015–2019, de oorzaken en het resultaat voor het elektriciteitssysteem.",
     "rte-france-h1-2026": "PDF pp. 22–23, na figuur 10, behandelt het hittegerelateerde verlies van effectieve nucleaire beschikbaarheid in juni en juli, grenzen aan thermische lozingen en systeemmarges.",
     "iaea-pris": "Wereldwijde gegevens over reactorbeschikbaarheid. Geraadpleegd op 16 juli 2026.",
     "euratom-market-2025": "Herkomst van uranium in de EU, kwetsbaarheden bij conversie, verrijking en brandstoffabricage en voorraden van nutsbedrijven. Geraadpleegd op 16 juli 2026.",
     "iaea-ukraine-2026": "PDF p. 6, alinea 14, registreert twee volledige uitvallen van de externe stroomvoorziening in Zaporizhzhia op 6 en 13 december 2025.",
     "iaea-proliferation-resistance": "Paragraaf 2, gedrukte p. 7 (PDF p. 17), legt uit waarom installaties of technologieën voor verrijking en civiele opwerking proliferatiegevoelig zijn.",
     "iaea-safeguards": "Legt uit hoe internationale waarborgen verifiëren dat nucleair materiaal en nucleaire technologie voor vreedzaam gebruik bestemd blijven.",
-    "iaea-disposal-roadmap": "Paragraaf 1.1, gedrukte p. 2 (PDF p. 12), stelt dat bij publicatie geen geologische bergingsfaciliteit voor hoogradioactief afval, inclusief gebruikte splijtstof, in bedrijf was.",
+    "iaea-disposal-roadmap": "Paragraaf 1.1, gedrukte p. 2 (PDF p. 12), stelt dat bij publicatie geen geologische eindberging voor hoogradioactief afval, inclusief gebruikte splijtstof, in bedrijf was.",
     "stuk-onkalo-2026": "Artikel 19, referentie 125 (PDF p. 4), vermeldt dat de installaties van Posiva in Olkiluoto werden beoordeeld voor een bedrijfsvergunning.",
     "nrc-radioactive-waste": "Definieert gebruikte reactorsplijtstof en hoogradioactief afval en beschrijft het huidige beheer ervan.",
     "iaea-smr-2025": "Doet verslag van wereldwijde SMR-ontwikkelingen, waaronder operationele eenheden in China en Rusland."

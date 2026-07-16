@@ -22,9 +22,9 @@
     "factCheckLink": "A tényellenőrzési dokumentum megnyitása",
     "scopeHeading": "Hatókör",
     "argumentsHeading": "Hét probléma az új atomerőművekkel",
-    "argumentsIntroduction": "A tények az elsők. Ezután minden kártya bemutatja a következtetésünket és a legfontosabb fenntartást.",
+    "argumentsIntroduction": "A tényekkel kezdünk. Ezután minden kártya bemutatja a következtetésünket és a legfontosabb fenntartást.",
     "claim": "Az állítás",
-    "why": "Jelentősége az új létesítményeknél",
+    "why": "Miért számít az új beruházásoknál",
     "context": "Amit érdemes szem előtt tartani",
     "sources": "Források",
     "cardReviewed": "Ellenőrizve",
@@ -50,8 +50,8 @@
   },
   "page": {
     "title": "Az atomenergia nem a megoldás.",
-    "introduction": "Az atomerőművek alacsony szén-dioxid-kibocsátású villamos energiát termelnek. Bizonyos esetekben gazdaságilag indokolt egy meglévő reaktor további üzemeltetése. Egy új erőmű építése más kérdés. Tudnunk kell, mikor kezd termelni, mennyibe kerül majd, ki viseli a pénzügyi kockázatot, valamint hogyan kezelik az üzemanyag-ellátást, a hulladékot és a biztonsági igényeket. E szempontok alapján az új atomerőművek nem lehetnek magától értetődő éghajlatvédelmi választás. Íme a hét okunk.",
-    "scope": "Itt az atomenergia bővítésével, különösen az Európában és Észak-Amerikában épülő új reaktorokkal foglalkozunk. Nem állítjuk, hogy az atomenergia nagy szén-dioxid-kibocsátással jár, vagy hogy most minden meglévő reaktort le kell állítani. A további üzemeltetést és az üzemidő-hosszabbítást minden esetben külön kell megvizsgálni.",
+    "introduction": "Az atomerőművek alacsony szén-dioxid-kibocsátású villamos energiát termelnek. Bizonyos esetekben gazdaságilag indokolt egy meglévő reaktor további üzemeltetése. Egy új erőmű építése más kérdés. Tudnunk kell, mikor kezd termelni, mennyibe kerül majd, ki viseli a pénzügyi kockázatot, valamint hogyan kezelik az üzemanyag-ellátást, a hulladékot és a biztonsági követelményeket. E szempontok alapján az új atomerőművek ne legyenek magától értetődő éghajlatvédelmi választás. Íme a hét okunk.",
+    "scope": "Itt az atomenergia bővítésével, különösen az európai és észak-amerikai új reaktorokkal foglalkozunk. Nem állítjuk, hogy az atomenergia nagy szén-dioxid-kibocsátással jár, vagy hogy most minden meglévő reaktort le kell állítani. A további üzemeltetést és az üzemidő-hosszabbítást minden esetben külön kell megvizsgálni.",
     "method": "Amellett érvelünk, hogy Európa ne tegye éghajlatvédelmi prioritássá az új reaktorokat. Elfogadjuk, hogy az atomenergia életciklusra vetített kibocsátása alacsony, és hogy egyes meglévő erőműveket érdemes üzemben tartani. Minden érv a mögöttes bizonyítékokra hivatkozik, megjelöli, hogy hol és mikor érvényes, és ismerteti a következtetésünket. Az álláspontunknak ellentmondó tényeket is közöljük. Ha egy forrás hibás vagy elavult, kérjük, jelezze."
   },
   "cards": {
@@ -60,17 +60,17 @@
       "title": "Az új reaktorok az adófizetőkre és a befektetőkre hárítják a terhet",
       "claim": "Az atomenergia olcsó.",
       "evidence": [
-        "Az új nagy reaktorok hatalmas kezdeti összegeket, majd több évnyi finanszírozást igényelnek, mielőtt egyáltalán villamos energiát értékesítenének. Az IPCC megállapította, hogy Észak-Amerikában és Európában az első ilyen projektek építése több mint 13 évig tartott, költségük pedig az eredeti költségvetés három-négyszerese volt."
+        "Az új nagy reaktorok hatalmas kezdeti tőkét, majd több évnyi finanszírozást igényelnek, mielőtt egyáltalán villamos energiát értékesítenének. Az IPCC megállapította, hogy Észak-Amerikában és Európában az első ilyen projektek építése több mint 13 évig tartott, költségük pedig az eredeti költségvetés három-négyszerese volt."
       ],
-      "why": "Ha az éghajlatvédelmi költségvetés korlátozott, a kiszámíthatóbb költségű és befejezési idejű projekteknek kell elsőbbséget kapniuk.",
-      "context": "A meglévő reaktorok külön esetet jelentenek, és költségük versenyképes lehet. Az építési eredmények régiónként is eltérnek. A szabványosított kelet-ázsiai projektek gyorsabbak voltak, így a túllépések nem elkerülhetetlenek."
+      "why": "Ha az éghajlatvédelmi költségvetés korlátozott, a kiszámíthatóbb költségű és határidejű projekteknek kell elsőbbséget kapniuk.",
+      "context": "A meglévő reaktorok külön esetet jelentenek, és költségük versenyképes lehet. Az építési eredmények régiónként is eltérnek. A szabványosított kelet-ázsiai projektek gyorsabbak voltak, így a költség- és határidő-túllépések nem elkerülhetetlenek."
     },
     "construction-time": {
       "navTitle": "Idő",
       "title": "Az építési idő számít az éghajlat szempontjából",
       "claim": "Az új reaktorok gyors megoldást jelentenek az éghajlatváltozásra.",
       "evidence": [
-        "Egy reaktor csak a hálózatra kapcsolása után kezdi el kiváltani a kibocsátásokat. Az IPCC számos közelmúltbeli kelet-ázsiai építkezésnél öt-hat évről, az Észak-Amerikában és Európában megvalósult első ilyen projekteknél viszont több mint 13 évről számol be."
+        "Egy reaktor csak a hálózatra kapcsolása után kezdi el csökkenteni a kibocsátást. Az IPCC számos közelmúltbeli kelet-ázsiai építkezésnél öt-hat évről, az Észak-Amerikában és Európában megvalósult első ilyen projekteknél viszont több mint 13 évről számol be."
       ],
       "why": "Ha bevált tisztaenergia-források hamarabb megépíthetők, az új atomerőművek rövid távon kevésbé csökkentik a kibocsátást.",
       "context": "Egy szabványosított, kiépült ellátási láncra támaszkodó atomenergia-program hosszabb távon továbbra is segíthet. Arról beszélünk, hogy mit kell először megépíteni, nem pedig arról, hogy egy reaktor értékes-e a teljes élettartama alatt."
@@ -80,8 +80,8 @@
       "title": "Egy atomerőművi flottából egyszerre több reaktor is kieshet",
       "claim": "Az alapterhelésű üzem azt jelenti, hogy az atomenergia mindig megbízható.",
       "evidence": [
-        "A reaktorok éves rendelkezésre állása gyakran magas. A közös hibákkal szemben azonban nem védettek. 2022-ben a feszültségkorróziós vizsgálatok, a javítások és a felhalmozódott karbantartási munkák 54%-ra csökkentették a teljes francia flotta átlagos rendelkezésre állását a 2015–2019 közötti 73%-ról.",
-        "A hőség 2026 júniusában és júliusában másfajta közös korlátot okozott. A folyók felmelegedésére és a hőkibocsátásra vonatkozó szabályok a folyóparti francia reaktorok teljes vagy részleges kieséséhez vezettek. Az RTE június végén mintegy 8 GW, július közepe körül pedig mintegy 9 GW tényleges rendelkezésreállás-kiesést mért."
+        "A reaktorok éves rendelkezésre állása gyakran magas. Az azonos eredetű meghibásodásokkal szemben azonban nem védettek. 2022-ben a feszültségkorróziós repedések vizsgálata, a javítások és a felhalmozódott karbantartási munkák 54%-ra csökkentették a teljes francia flotta átlagos rendelkezésre állását a 2015–2019 közötti 73%-ról.",
+        "A hőség 2026 júniusában és júliusában másfajta közös korlátot okozott. A folyók felmelegedésére és a hőkibocsátásra vonatkozó szabályok a folyóparti francia reaktorok teljes vagy részleges kieséséhez vezettek. Az RTE június végén mintegy 8 GW, július közepe körül pedig mintegy 9 GW tényleges csökkenést mért a rendelkezésre álló teljesítményben."
       ],
       "why": "A sok hasonló nagy reaktorral működő hálózatnak elegendő tartalékra, rendszerösszeköttetésre és helyettesítő kapacitásra van szüksége a ritka, de nagy kiesések fedezésére.",
       "context": "Franciaországban 2022-ben nem szakadt meg a villamosenergia-ellátás, az atomerőművek rendelkezésre állása pedig később helyreállt. Az RTE szerint a hőség miatti 2026-os termeléskiesés a flotta teljes termeléséhez képest korlátozott maradt, és Franciaország megőrizte pozitív tartalékait. A kitettség telephelyenként és hűtőrendszerenként eltér."
@@ -91,27 +91,27 @@
       "title": "Az atomenergia nem szünteti meg az importfüggőséget",
       "claim": "Az atomenergia garantálja az energiafüggetlenséget.",
       "evidence": [
-        "Egy reaktornak nincs szüksége gázvezetékre, uránra, valamint konverziós, dúsítási és üzemanyaggyártási szolgáltatásokra azonban igen. 2025-ben Oroszország szállította az uniós energiaszolgáltatóknak átadott urán mintegy 16%-át, a konverziós szolgáltatások 24%-át és a dúsítási szolgáltatások 23%-át."
+        "Egy reaktornak nincs szüksége gázvezetékre, uránra, valamint konverziós, dúsítási és üzemanyaggyártási szolgáltatásokra azonban igen. 2025-ben az uniós energetikai vállalatoknak szállított urán mintegy 16%-a, a konverziós szolgáltatások 24%-a és a dúsítási szolgáltatások 23%-a Oroszországból származott."
       ],
       "why": "Egy belföldön épített reaktor nem jelent belföldi üzemanyag-ellátást.",
-      "context": "Az urán kis helyen elfér és könnyen készletezhető, ezért ez nem ugyanolyan kockázat, mint az importált gáz. 2025 végén az uniós energiaszolgáltatóknak átlagosan több mint három reaktor-üzemanyagcsere elvégzésére elegendő készletük volt. Kanada volt a legnagyobb uránszállító."
+      "context": "Az urán kis helyen elfér és könnyen készletezhető, ezért ez nem ugyanolyan kockázat, mint az importált gáz. 2025 végén az uniós energetikai vállalatoknak átlagosan a reaktorok több mint háromszori újratöltéséhez elegendő készletük volt. Kanada volt a legnagyobb uránszállító."
     },
     "war-and-security": {
       "navTitle": "Biztonság",
       "title": "A háború évtizedekig fennálló veszélyeket teremt",
       "claim": "A polgári atomenergia védett a geopolitikai konfliktusoktól.",
       "evidence": [
-        "A háború megrongálhatja az elektromos vezetékeket, megszakíthatja az áramellátást és a hűtést, korlátozhatja a karbantartást, és súlyos nyomás alá helyezheti a személyzetet. 2026 februárjában az IAEA két újabb teljes külsőáram-kiesésről számolt be a zaporizzsjai atomerőműben. A dúsítás és az újrafeldolgozás külön aggályt vet fel, mert mindkettő érzékeny a nukleáris fegyverek elterjedése szempontjából."
+        "A háború megrongálhatja a villamos távvezetékeket, megszakíthatja az áramellátást és a hűtést, korlátozhatja a karbantartást, és súlyos nyomás alá helyezheti a személyzetet. 2026 februárjában az IAEA két újabb alkalommal számolt be a külső villamosenergia-ellátás teljes kieséséről a zaporizzsjai atomerőműben. A dúsítás és az újrafeldolgozás külön aggályt vet fel, mert mindkettő érzékeny a nukleáris fegyverek elterjedése szempontjából."
       ],
       "why": "A reaktort és kiégett fűtőelemeit évtizedeken át védeni kell, a leállás, a politikai instabilitás és a háború idején is.",
       "context": "Egy reaktor nem robbanhat fel úgy, mint egy atombomba, és egy támadás nem okoz automatikusan zónaolvadást. A polgári üzemeltetés nem fegyverprogram. A nemzetközi biztosítéki rendszer célja a békés célú felhasználás ellenőrzése."
     },
     "waste-disposal": {
       "navTitle": "Hulladék",
-      "title": "Egy elhelyezési módszer még nem működő tároló",
+      "title": "Az elhelyezés módszere még nem jelent működő tárolót",
       "claim": "A hulladék problémája már megoldódott.",
       "evidence": [
-        "Az IAEA 2024-ben arról számolt be, hogy nem működött nagy aktivitású hulladék vagy kiégett fűtőelem elhelyezésére szolgáló geológiai tároló. 2026 márciusában a finnországi Olkiluotóban található Posiva-létesítmények még mindig az üzemeltetési engedély felülvizsgálata alatt álltak."
+        "Az IAEA 2024-ben arról számolt be, hogy nem működött nagy aktivitású hulladék vagy kiégett fűtőelem elhelyezésére szolgáló geológiai tároló. 2026 márciusában még tartott a finnországi Olkiluotóban található Posiva-létesítmények üzemeltetési engedélyének elbírálása."
       ],
       "why": "E jelentések időpontjában egy új reaktor úgy termelt volna további kiégett fűtőelemeket, hogy a befogadásukra szolgáló tároló még nem működött.",
       "context": "A tudományos eredmények alátámasztják a mélygeológiai elhelyezést. A megoldatlan feladat a tárolók engedélyezése, megépítése és üzembe helyezése."
@@ -121,20 +121,20 @@
       "title": "Az SMR-ek nagy léptékben még nem bizonyítottak",
       "claim": "A kis moduláris reaktorok megoldották az atomenergia költségekkel és építési idővel kapcsolatos problémáit.",
       "evidence": [
-        "Oroszországban és Kínában már működnek SMR-ek. Ami hiányzik, az a versenyképes árú, megismételhető telepítések eredménysora. Az ígért megtakarítások szabványos tervektől, gyári gyártástól és nagy rendelésállománytól függnek, miközben a kisebb reaktorok elveszítik a méretgazdaságosság egy részét."
+        "Oroszországban és Kínában már működnek SMR-ek. Ami hiányzik, az a versenyképes árú, megismételhető telepítések igazolt gyakorlata. Az ígért megtakarítások szabványosított tervektől, gyári gyártástól és nagy rendelésállománytól függnek, miközben a kisebb reaktorok elveszítik a méretgazdaságosság egy részét."
       ],
       "why": "A kormányoknak az elkészült projektek, nem pedig továbbra is a tömegtermeléstől és a jövőbeni költségcsökkenéstől függő megtakarítások alapján kellene megítélniük az SMR-eket.",
-      "context": "A kisebb projekteket könnyebb lehet finanszírozni, és hasznos szerepeket tölthetnek be. Az IEA ambiciózusabb forgatókönyvei állami támogatást, gyorsabb szabályozást, sikeres megvalósítást és jelentős költségcsökkenést feltételeznek."
+      "context": "A kisebb projekteket könnyebb lehet finanszírozni, és hasznos alkalmazási területeket találhatnak. Az IEA ambiciózusabb forgatókönyvei állami támogatást, gyorsabb engedélyezést, sikeres megvalósítást és jelentős költségcsökkenést feltételeznek."
     }
   },
   "sourceLocators": {
-    "ipcc-ar6-nuclear": "A 6.4.2.4. szakasz az építési időket, a projektek túllépéseit, a kezdeti beruházást és a regionális ellenpéldákat tárgyalja.",
+    "ipcc-ar6-nuclear": "A 6.4.2.4. szakasz az építési időket, a projektek költség- és határidő-túllépéseit, a kezdeti beruházást és a regionális ellenpéldákat tárgyalja.",
     "iea-new-era": "A vezetői összefoglaló a finanszírozást, a megvalósítási kockázatot, az üzemanyagciklus koncentrációját és a feltételekhez kötött SMR-forgatókönyveket tárgyalja.",
     "iea-secure-transitions": "A vezetői összefoglaló az új építésektől elkülönítve értékeli a meglévő reaktorok üzemidő-hosszabbításának gazdaságosságát.",
     "rte-france-2022": "Az atomenergiáról szóló szakasz megadja a flotta 54%-os rendelkezésre állását, a 2015–2019 közötti összehasonlítást, az okokat és a rendszerszintű eredményt.",
-    "rte-france-h1-2026": "A PDF 22–23. oldalán, a 10. ábra után szerepel a hőség okozta tényleges atomerőművi rendelkezésreállás-kiesés júniusban és júliusban, a hőkibocsátási korlátok és a rendszer tartalékai.",
+    "rte-france-h1-2026": "A PDF 22–23. oldalán, a 10. ábra után szerepel a hőség okozta tényleges csökkenés a rendelkezésre álló atomerőművi teljesítményben júniusban és júliusban, továbbá a hőkibocsátási korlátok és a rendszer tartalékai.",
     "iaea-pris": "A reaktorok rendelkezésre állására vonatkozó globális adatok. Hozzáférés: 2026. július 16.",
-    "euratom-market-2025": "Az uniós urán eredete, konverzió, dúsítás, az üzemanyaggyártás sérülékenységei és az energiaszolgáltatók készletei. Hozzáférés: 2026. július 16.",
+    "euratom-market-2025": "Az uniós urán eredete, konverzió, dúsítás, az üzemanyaggyártás sérülékenységei és az energetikai vállalatok készletei. Hozzáférés: 2026. július 16.",
     "iaea-ukraine-2026": "A PDF 6. oldalának 14. bekezdése két teljes külsőáram-kiesést rögzít a zaporizzsjai atomerőműben 2025. december 6-án és 13-án.",
     "iaea-proliferation-resistance": "A 2. szakasz, a nyomtatott változat 7. oldala (a PDF 17. oldala) ismerteti, hogy a dúsító és polgári újrafeldolgozó létesítmények vagy technológiák miért érzékenyek a nukleáris fegyverek elterjedése szempontjából.",
     "iaea-safeguards": "Ismerteti, hogyan ellenőrzi a nemzetközi biztosítéki rendszer, hogy a nukleáris anyagokat és technológiát továbbra is békés célra használják-e.",

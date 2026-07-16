@@ -4,8 +4,8 @@
   "name": "Eesti",
   "meta": {
     "title": "Tuumaenergia ei ole lahendus",
-    "description": "Seitse allikatega põhjendatud põhjust, miks uus tuumaenergia ei peaks olema vaikimisi kliimainvesteering.",
-    "ogDescription": "Allikatega põhjendatud seisukoht selle vastu, et uus tuumaenergia oleks vaikimisi kliimainvesteering."
+    "description": "Seitse allikatele tuginevat põhjust, miks uue tuumaenergia rajamine ei peaks olema kliimainvesteeringute põhivalik.",
+    "ogDescription": "Allikatele tuginev seisukoht selle vastu, et uue tuumaenergia rajamine oleks kliimainvesteeringute põhivalik."
   },
   "ui": {
     "skipToContent": "Liigu põhisisu juurde",
@@ -14,17 +14,17 @@
     "argumentsNav": "Argumendid",
     "methodNav": "Meetod",
     "githubNav": "GitHub",
-    "evidenceStatus": "Tõendite staatus",
-    "reviewed": "Tõendid on läbi vaadatud",
+    "evidenceStatus": "Tõendite seis",
+    "reviewed": "Tõendid kontrollitud",
     "howWeCheck": "Kuidas me väiteid kontrollime",
-    "javascriptRequired": "Interaktiivsete kaardijuhtelementide kasutamiseks on vaja JavaScripti.",
+    "javascriptRequired": "Kaartide interaktiivsed juhtnupud vajavad JavaScripti.",
     "factCheckAvailable": "Kogu kontrollitud tekst ja kõik allikad on esitatud faktikontrolli dokumendis.",
     "factCheckLink": "Ava faktikontrolli dokument",
     "scopeHeading": "Käsitlusala",
-    "argumentsHeading": "Seitse uue tuumaenergia probleemi",
-    "argumentsIntroduction": "Faktid on esikohal. Seejärel annab iga kaart meie järelduse ja kõige olulisema möönduse.",
+    "argumentsHeading": "Seitse probleemi uute tuumajaamadega",
+    "argumentsIntroduction": "Kõigepealt faktid. Seejärel esitab iga kaart meie järelduse ja kõige olulisema möönduse.",
     "claim": "Väide",
-    "why": "Miks see on uute rajatiste puhul oluline",
+    "why": "Miks see on uute jaamade puhul oluline",
     "context": "Mida silmas pidada",
     "sources": "Allikad",
     "cardReviewed": "Kontrollitud",
@@ -50,9 +50,9 @@
   },
   "page": {
     "title": "Tuumaenergia ei ole lahendus.",
-    "introduction": "Tuumaenergia toodab vähese süsinikuheitega elektrit. Mõnel juhul on olemasoleva reaktori töös hoidmine majanduslikult mõistlik. Uue jaama ehitamine on teine küsimus. Peame teadma, millal see hakkab elektrit tootma, kui palju see maksab, kes kannab finantsriski ning kuidas lahendatakse kütusevarustuse, jäätmete ja julgeoleku küsimused. Selle hindamise põhjal ei peaks uus tuumaenergia olema vaikimisi kliimavalik. Siin on meie seitse põhjust.",
-    "scope": "Käsitleme siin tuumaenergia laiendamist, eelkõige uusi reaktoreid Euroopas ja Põhja-Ameerikas. Me ei väida, et tuumaenergia on suure süsinikuheitega või et iga olemasolev reaktor tuleks kohe sulgeda. Töö jätkamist ja kasutusea pikendamist tuleb hinnata iga juhtumi puhul eraldi.",
-    "method": "Meie seisukoht on, et Euroopa ei peaks seadma uusi reaktoreid kliimapoliitiliseks prioriteediks. Mööname, et tuumaenergia olelusringi heitkogused on väikesed ja et mõne olemasoleva jaama töös hoidmine on põhjendatud. Iga argument viitab aluseks olevatele tõenditele, täpsustab, kus ja millal see kehtib, ning selgitab meie järeldust. Lisame ka faktid, mis räägivad meie seisukohale vastu. Kui mõni allikas on vale või aegunud, andke meile teada."
+    "introduction": "Tuumaenergia toodab väikese süsinikuheitega elektrit. Mõnel juhul on olemasoleva reaktori töös hoidmine majanduslikult mõistlik. Uue jaama ehitamist tuleb aga hinnata teisiti. Peame teadma, millal see elektrit tootma hakkab, kui palju see maksab, kes võtab finantsriski enda kanda ning kuidas tagatakse kütusevarustus ja lahendatakse jäätmete ning julgeolekuga seotud küsimused. Selle mõõdupuu järgi ei peaks uue tuumaenergia rajamine olema kliimapoliitika põhivalik. Siin on meie seitse põhjust.",
+    "scope": "Keskendume siin tuumaenergia laiendamisele, eelkõige uutele reaktoritele Euroopas ja Põhja-Ameerikas. Me ei väida, et tuumaenergia oleks suure süsinikuheitega või et kõik olemasolevad reaktorid tuleks kohe sulgeda. Töö jätkamist ja kasutusea pikendamist tuleb hinnata juhtumipõhiselt.",
+    "method": "Leiame, et Euroopa ei peaks seadma uusi reaktoreid kliimapoliitika prioriteediks. Mööname, et tuumaenergia olelusringi heitkogused on väikesed ja et mõne olemasoleva jaama töös hoidmine on põhjendatud. Iga argument viitab selle aluseks olevatele tõenditele, täpsustab, kus ja millal see kehtib, ning selgitab meie järeldust. Esitame ka meie seisukoha vastu rääkivad faktid. Kui mõni allikas on ekslik või aegunud, andke meile teada."
   },
   "cards": {
     "cost-and-finance": {
@@ -60,31 +60,31 @@
       "title": "Uute reaktorite kulud jäävad maksumaksjate ja investorite kanda",
       "claim": "Tuumaenergia on odav.",
       "evidence": [
-        "Uued suured reaktorid nõuavad alguses tohutuid summasid ja seejärel aastatepikkust rahastamist, enne kui nad elektrit müüma hakkavad. IPCC leidis, et esmakordsed projektid Põhja-Ameerikas ja Euroopas kestsid ehitusest valmimiseni üle 13 aasta ning maksid algsest eelarvest kolm kuni neli korda rohkem."
+        "Uued suured reaktorid nõuavad alguses tohutuid summasid ja seejärel aastaid rahastamist, enne kui nad elektrit müüma hakkavad. IPCC leidis, et esimeste omataoliste projektide ehitamine võttis Põhja-Ameerikas ja Euroopas üle 13 aasta ning need läksid maksma kolm kuni neli korda rohkem kui algselt eelarvestatud."
       ],
       "why": "Kui kliimaeelarved on piiratud, tuleks eelistada projekte, mille kulud ja valmimistähtajad on kindlamad.",
-      "context": "Olemasolevad reaktorid on eraldi juhtum ja võivad olla kulukonkurentsivõimelised. Ehitustulemused erinevad ka piirkonniti. Ida-Aasia standarditud projektid on valminud kiiremini, seega ei ole kulude ületamine vältimatu."
+      "context": "Olemasolevad reaktorid on eraldi juhtum ja võivad olla kulukonkurentsivõimelised. Ehituskogemus erineb ka piirkonniti. Ida-Aasia standarditud projektid on valminud kiiremini, seega ei ole eelarve ületamine vältimatu."
     },
     "construction-time": {
       "navTitle": "Aeg",
       "title": "Ehitusaeg on kliima jaoks oluline",
       "claim": "Uued reaktorid on kiire kliimalahendus.",
       "evidence": [
-        "Reaktor hakkab heitkoguseid vältima alles pärast elektrivõrguga ühendamist. IPCC andmetel kulus paljude hiljutiste Ida-Aasia projektide ehitamiseks viis kuni kuus aastat, kuid Põhja-Ameerika ja Euroopa esmakordsetel projektidel üle 13 aasta."
+        "Reaktor hakkab heitkoguseid vältima alles pärast elektrivõrguga ühendamist. IPCC andmetel võttis paljude hiljutiste Ida-Aasia projektide ehitamine viis kuni kuus aastat, ent esimestel omataolistel projektidel Põhja-Ameerikas ja Euroopas üle 13 aasta."
       ],
       "why": "Kui end tõestanud puhast energiat saab rajada varem, vähendab uus tuumaenergia lähiajal heitkoguseid vähem.",
       "context": "Standarditud tuumaenergiaprogramm koos väljakujunenud tarneahelaga võiks pikemas perspektiivis siiski kasulik olla. Meie küsimus on selles, mida ehitada esimesena, mitte selles, kas reaktoril on kogu kasutusea jooksul väärtus."
     },
     "fleet-outages": {
       "navTitle": "Töökindlus",
-      "title": "Tuumaenergiapargis võib korraga seiskuda mitu reaktorit",
+      "title": "Tuumaenergiapargis võib korraga kasutusest välja langeda mitu reaktorit",
       "claim": "Baasvõimsus tähendab, et tuumaenergia on alati töökindel.",
       "evidence": [
-        "Reaktorid töötavad sageli suure aastase käideldavusega. Ühised rikked võivad siiski ka neid tabada. 2022. aastal vähendasid pingekorrosiooni kontrollid, remonditööd ja kuhjunud hooldustööd Prantsusmaa reaktorite keskmise käideldavuse 54%-ni, võrreldes 73%-ga aastatel 2015–2019.",
-        "Kuumus tekitas 2026. aasta juunis ja juulis teistsuguse ühise piirangu. Jõgede soojenemist ja soojusheidet käsitlevad eeskirjad põhjustasid Prantsusmaa jõeäärsetes reaktorites täielikku või osalist mittekättesaadavust. RTE mõõtis juuni lõpus tegeliku käideldavuse vähenemiseks kuni umbes 8 GW ja juuli keskpaiku umbes 9 GW."
+        "Reaktorite aastane käideldavus on sageli suur. Samast põhjusest tingitud probleemid võivad siiski mõjutada korraga mitut reaktorit. 2022. aastal vähendasid pingekorrosiooniga seotud kontrollid, remonditööd ja kuhjunud hooldusvõlg Prantsusmaa reaktoripargi keskmise käideldavuse 54%-ni, võrreldes 73%-ga aastatel 2015–2019.",
+        "2026. aasta juuni ja juuli kuumus piiras mitut reaktorit teisel ühisel põhjusel. Jõgede soojenemise ja soojusheidete piirnormid tõid Prantsusmaa jõeäärsetes reaktorites kaasa täieliku või osalise käideldamatuse. RTE mõõdetud tegeliku käideldavuse kadu ulatus juuni lõpus kuni umbes 8 GW-ni ja juuli keskpaiku umbes 9 GW-ni."
       ],
       "why": "Elektrivõrk, kus on palju sarnaseid suuri reaktoreid, vajab harvade, kuid ulatuslike seisakute katmiseks piisavalt reserve, võrguühendusi ja asendusvõimsust.",
-      "context": "Prantsusmaal säilis 2022. aastal elektrivarustus ja tuumaenergia käideldavus hiljem taastus. RTE sõnul jäi kuumusest tingitud tootmiskadu 2026. aastal kogu reaktoripargi toodanguga võrreldes piiratuks ning Prantsusmaal säilisid positiivsed varumarginaalid. Risk sõltub asukohast ja jahutussüsteemist."
+      "context": "Prantsusmaa elektrivarustus toimis 2022. aastal ja tuumaenergia käideldavus hiljem taastus. RTE sõnul jäi kuumusest tingitud tootmiskadu 2026. aastal kogu reaktoripargi toodanguga võrreldes piiratuks ning Prantsusmaa võimsusvarud jäid positiivseks. Mõju ulatus sõltub asukohast ja jahutussüsteemist."
     },
     "supply-chain": {
       "navTitle": "Import",
@@ -94,48 +94,48 @@
         "Reaktor ei vaja gaasijuhet, kuid vajab siiski uraani ning konversiooni-, rikastamis- ja kütuse valmistamise teenuseid. 2025. aastal tarnis Venemaa ELi energiaettevõtetele üle antud uraanist umbes 16%, konversiooniteenustest 24% ja rikastamisteenustest 23%."
       ],
       "why": "Kodumaal ehitatud reaktor ei tähenda kodumaist kütusevarustust.",
-      "context": "Uraan on kompaktne ja seda on lihtne varuda, mistõttu ei ole risk sama mis imporditud gaasi puhul. 2025. aasta lõpus oli ELi energiaettevõtetel keskmiselt piisavalt varusid enam kui kolmeks reaktori kütusevahetuseks. Kanada oli suurim uraanitarnija."
+      "context": "Uraan võtab vähe ruumi ja seda on lihtne varuda, mistõttu ei ole risk sama mis imporditud gaasi puhul. 2025. aasta lõpus oli ELi energiaettevõtetel keskmiselt piisavalt varusid enam kui kolmeks reaktori kütuse ümberlaadimiseks. Kanada oli suurim uraanitarnija."
     },
     "war-and-security": {
       "navTitle": "Julgeolek",
       "title": "Sõda tekitab aastakümneid kestvaid ohte",
-      "claim": "Tsiviilotstarbeline tuumaenergia on geopoliitiliste konfliktide eest kaitstud.",
+      "claim": "Geopoliitilised konfliktid ei mõjuta tsiviilotstarbelist tuumaenergiat.",
       "evidence": [
-        "Sõda võib kahjustada elektriliine, katkestada elektri- ja jahutusvarustuse, piirata hooldust ning panna töötajad äärmise surve alla. 2026. aasta veebruaris teatas IAEA veel kahest välise elektritoite täielikust kaotusest Zaporizhzhia jaamas. Rikastamine ja ümbertöötlemine tekitavad eraldi mure, sest mõlemad on tuumarelva leviku suhtes tundlikud."
+        "Sõda võib kahjustada elektriliine, katkestada elektrivarustuse ja jahutuse, piirata hooldust ning panna töötajad äärmise surve alla. 2026. aasta veebruaris teatas IAEA veel kahest välise elektritoite täielikust kaotusest Zaporižžja tuumaelektrijaamas. Rikastamine ja ümbertöötlemine tekitavad eraldi mure, sest mõlemad on tuumarelvade leviku seisukohalt tundlikud."
       ],
-      "why": "Reaktorit ja selle kasutatud tuumkütust tuleb kaitsta aastakümneid, sealhulgas seiskamise, poliitilise ebastabiilsuse ja sõja ajal.",
-      "context": "Reaktor ei saa plahvatada nagu tuumapomm ja rünnak ei põhjusta automaatselt südamiku sulamist. Tsiviilkäitlus ei ole relvaprogramm. Rahvusvaheliste kaitsemeetmete eesmärk on kontrollida rahumeelset kasutust."
+      "why": "Reaktorit ja selle kasutatud tuumkütust tuleb kaitsta aastakümneid, ka siis, kui reaktor on seisatud, ning poliitilise ebastabiilsuse ja sõja ajal.",
+      "context": "Reaktor ei saa plahvatada nagu tuumapomm ja rünnak ei põhjusta automaatselt reaktorisüdamiku sulamist. Tsiviilotstarbeline tuumaenergeetika ei ole relvaprogramm. Rahvusvaheliste kaitsemeetmete eesmärk on kontrollida rahumeelset kasutust."
     },
     "waste-disposal": {
       "navTitle": "Jäätmed",
-      "title": "Jäätmekäitlusmeetod ei ole sama mis töötav lõppladustuspaik",
+      "title": "Lõppladustusmeetodi olemasolu ei tähenda, et lõppladustuspaik juba töötab",
       "claim": "Jäätmeprobleem on juba lahendatud.",
       "evidence": [
-        "IAEA teatas 2024. aastal, et ükski kõrgaktiivsete jäätmete või kasutatud tuumkütuse geoloogiline lõppladustuspaik ei olnud töös. 2026. aasta märtsis oli Soomes Olkiluotos asuvate Posiva rajatiste tegevusloa menetlus endiselt pooleli."
+        "IAEA teatas 2024. aastal, et ükski kõrgaktiivsete radioaktiivsete jäätmete või kasutatud tuumkütuse geoloogiline lõppladustuspaik ei olnud töös. 2026. aasta märtsis oli Posiva Olkiluoto rajatiste tegevusloa menetlus Soomes endiselt pooleli."
       ],
       "why": "Nende aruannete kuupäevade seisuga toodaks uus reaktor kasutatud tuumkütust juurde enne, kui selle lõppladustuspaik tööle hakkaks.",
-      "context": "Teadus toetab sügavale geoloogilistesse kihtidesse lõppladustamist. Lahendamata ülesanne on lõppladustuspaigad litsentsida, valmis ehitada ja käiku anda."
+      "context": "Sügav geoloogiline lõppladustamine on teaduslikult põhjendatud. Lahendamata ülesanne on lõppladustuspaigad litsentsida, valmis ehitada ja käiku anda."
     },
     "smr-scale": {
       "navTitle": "Väikesed reaktorid",
-      "title": "SMRid ei ole oma sobivust suures mahus tõestanud",
+      "title": "SMRid pole end suures mahus veel tõestanud",
       "claim": "Väikesed moodulreaktorid on lahendanud tuumaenergia kulu- ja kiirusprobleemid.",
       "evidence": [
-        "SMRid töötavad juba Venemaal ja Hiinas. Puudub aga kogemus, mis näitaks korratavat ja konkurentsivõimelise hinnaga kasutuselevõttu. Lubatud kokkuhoid sõltub standardlahendustest, tehasetootmisest ja suurest tellimusmahust, samal ajal kui väiksemad reaktorid kaotavad osa mastaabisäästust."
+        "SMRid töötavad juba Venemaal ja Hiinas. Puudu on kogemus nende korduvast konkurentsivõimelise hinnaga kasutuselevõtust. Lubatud kokkuhoid sõltub standardlahendustest, tehasetootmisest ja suurest tellimusmahust, samal ajal kui väiksemad reaktorid kaotavad osa mastaabisäästust."
       ],
-      "why": "Valitsused peaksid hindama SMRe lõpetatud projektide, mitte sellise kokkuhoiu järgi, mis sõltub endiselt masstootmisest ja tulevastest kulukärbetest.",
-      "context": "Väiksemaid projekte võib olla lihtsam rahastada ja neil võib leiduda kasulikke rolle. IEA optimistlikumad stsenaariumid eeldavad valitsuse toetust, kiiremat reguleerimist, edukat elluviimist ja kulude suurt vähenemist."
+      "why": "Valitsused peaksid hindama SMRe valminud projektide, mitte eeldatava kokkuhoiu järgi, mis sõltub endiselt masstootmisest ja tulevasest kulude vähenemisest.",
+      "context": "Väiksemaid projekte võib olla lihtsam rahastada ja neile võib leiduda kasulikke rolle. IEA tuumaenergia jõulisemat kasvu kirjeldavad stsenaariumid eeldavad valitsuse toetust, kiiremat reguleerimist, edukat elluviimist ja kulude suurt vähenemist."
     }
   },
   "sourceLocators": {
     "ipcc-ar6-nuclear": "Jaotis 6.4.2.4 käsitleb ehitusaegu, projektide kulude ületamist, alginvesteeringuid ja piirkondlikke vastunäiteid.",
-    "iea-new-era": "Kokkuvõte käsitleb rahastamist, teostusriski, kütusetsükli koondumist ja tingimuslikke SMRi stsenaariume.",
+    "iea-new-era": "Kokkuvõte käsitleb rahastamist, projektide elluviimise riski, kütusetsükli koondumist ja tingimuslikke SMRi stsenaariume.",
     "iea-secure-transitions": "Kokkuvõttes hinnatakse olemasolevate reaktorite kasutusea pikendamise majanduslikku külge uutest ehitistest eraldi.",
     "rte-france-2022": "Tuumaenergia jaotises esitatakse reaktoripargi 54% käideldavus, võrdlus aastatega 2015–2019, põhjused ja mõju süsteemile.",
     "rte-france-h1-2026": "PDFi lk 22–23, pärast joonist 10, käsitlevad juuni–juuli kuumusest tingitud tuumaenergia tegeliku käideldavuse vähenemist, soojusheite piiranguid ja süsteemi varumarginaale.",
     "iaea-pris": "Reaktorite üleilmse käideldavuse andmed. Vaadatud 16. juulil 2026.",
     "euratom-market-2025": "ELi uraani päritolu, konversiooni, rikastamise ja kütuse valmistamise haavatavused ning energiaettevõtete varud. Vaadatud 16. juulil 2026.",
-    "iaea-ukraine-2026": "PDFi lk 6, lõik 14, kajastab kahte välise elektritoite täielikku kaotust Zaporizhzhia jaamas 6. ja 13. detsembril 2025.",
+    "iaea-ukraine-2026": "PDFi lk 6, lõik 14, kajastab kahte välise elektritoite täielikku kaotust Zaporižžja tuumaelektrijaamas 6. ja 13. detsembril 2025.",
     "iaea-proliferation-resistance": "Jaotis 2, trükiversiooni lk 7 (PDFi lk 17), selgitab, miks rikastamisrajatised ja tsiviilotstarbelised ümbertöötlemisrajatised või -tehnoloogiad on tuumarelva leviku suhtes tundlikud.",
     "iaea-safeguards": "Selgitab, kuidas rahvusvahelised kaitsemeetmed kontrollivad, et tuumamaterjali ja -tehnoloogiat kasutatakse jätkuvalt rahumeelsel otstarbel.",
     "iaea-disposal-roadmap": "Jaotis 1.1, trükiversiooni lk 2 (PDFi lk 12), märgib, et avaldamise ajal ei töötanud ükski kõrgaktiivsete jäätmete, sealhulgas kasutatud tuumkütuse geoloogiline lõppladustuspaik.",

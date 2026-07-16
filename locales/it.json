@@ -4,8 +4,8 @@
   "name": "Italiano",
   "meta": {
     "title": "L’energia nucleare non è la soluzione",
-    "description": "Sette ragioni documentate per cui il nuovo nucleare non dovrebbe essere l’investimento climatico predefinito.",
-    "ogDescription": "Un’argomentazione documentata contro la scelta del nuovo nucleare come investimento climatico predefinito."
+    "description": "Sette ragioni documentate per cui il nuovo nucleare non dovrebbe essere la scelta scontata per gli investimenti sul clima.",
+    "ogDescription": "Un’analisi documentata contro il nuovo nucleare come scelta scontata per gli investimenti sul clima."
   },
   "ui": {
     "skipToContent": "Vai al contenuto principale",
@@ -14,17 +14,17 @@
     "argumentsNav": "Argomenti",
     "methodNav": "Metodo",
     "githubNav": "GitHub",
-    "evidenceStatus": "Stato delle prove",
-    "reviewed": "Prove verificate",
+    "evidenceStatus": "Stato della documentazione",
+    "reviewed": "Fonti verificate",
     "howWeCheck": "Come verifichiamo le affermazioni",
     "javascriptRequired": "JavaScript è necessario per i comandi interattivi delle schede.",
-    "factCheckAvailable": "Il testo completo verificato e tutte le fonti sono disponibili nel documento di verifica dei fatti.",
+    "factCheckAvailable": "Il documento di verifica contiene il testo completo rivisto e tutte le fonti.",
     "factCheckLink": "Apri il documento di verifica",
     "scopeHeading": "Ambito",
     "argumentsHeading": "Sette problemi del nuovo nucleare",
-    "argumentsIntroduction": "I fatti vengono prima. Ogni scheda presenta poi la nostra conclusione e la riserva più importante.",
+    "argumentsIntroduction": "Prima i fatti. Ogni scheda presenta poi la nostra conclusione e la riserva più importante.",
     "claim": "L’affermazione",
-    "why": "Perché è importante per le nuove costruzioni",
+    "why": "Perché è importante per le nuove centrali",
     "context": "Cosa tenere presente",
     "sources": "Fonti",
     "cardReviewed": "Verificato",
@@ -32,7 +32,7 @@
     "expandSources": "Apri tutte le fonti",
     "collapseSources": "Chiudi tutte le fonti",
     "jumpToArgument": "Vai a un argomento",
-    "argumentList": "Argomenti basati su prove",
+    "argumentList": "Argomenti documentati",
     "methodHeading": "Come lavoriamo",
     "reportError": "Segnala un errore",
     "readEditorialNotes": "Leggi le note redazionali",
@@ -43,16 +43,16 @@
     "chooseLanguage": "Scegli la lingua",
     "contentError": "Non è stato possibile visualizzare il contenuto verificato.",
     "contentErrorLink": "Apri il documento di verifica.",
-    "correctionIssueTitle": "Correzione delle prove",
+    "correctionIssueTitle": "Correzione della documentazione",
     "correctionArgument": "Argomento",
     "correctionQuestion": "Cosa sembra errato o incompleto?",
     "correctionSource": "Fonte o correzione proposta:"
   },
   "page": {
     "title": "L’energia nucleare non è la soluzione.",
-    "introduction": "L’energia nucleare produce elettricità a basse emissioni di carbonio. In alcuni casi, mantenere in funzione un reattore esistente ha senso dal punto di vista economico. Costruire una nuova centrale è una questione diversa. Dobbiamo sapere quando inizierà a produrre, quanto costerà, chi sosterrà il rischio finanziario e come saranno gestiti l’approvvigionamento del combustibile, i rifiuti e le esigenze di sicurezza. Sulla base di questi criteri, il nuovo nucleare non dovrebbe essere la scelta climatica predefinita. Ecco le nostre sette ragioni.",
+    "introduction": "L’energia nucleare produce elettricità a basse emissioni di carbonio. In alcuni casi, mantenere in funzione un reattore esistente ha senso dal punto di vista economico. Costruire una nuova centrale è un’altra questione. Quando inizierà a produrre? Quanto costerà? Chi sosterrà il rischio finanziario? Come saranno gestiti l’approvvigionamento del combustibile, i rifiuti e le esigenze di sicurezza? Sulla base di questi criteri, il nuovo nucleare non dovrebbe essere la scelta scontata per il clima. Ecco le nostre sette ragioni.",
     "scope": "Qui ci occupiamo dell’espansione, in particolare dei nuovi reattori in Europa e Nord America. Non sosteniamo che l’energia nucleare abbia elevate emissioni di carbonio o che ogni reattore esistente debba chiudere subito. La prosecuzione dell’esercizio e le estensioni della vita utile richiedono una valutazione caso per caso.",
-    "method": "Sosteniamo che l’Europa non dovrebbe fare dei nuovi reattori una priorità climatica. Riconosciamo che l’energia nucleare ha basse emissioni nell’intero ciclo di vita e che vale la pena mantenere in funzione alcune centrali esistenti. Ogni argomento rimanda alle prove su cui si basa, indica dove e quando si applica e spiega la nostra conclusione. Includiamo anche fatti contrari alla nostra posizione. Se una fonte è errata o non aggiornata, vi preghiamo di segnalarcelo."
+    "method": "Riteniamo che l’Europa non debba fare dei nuovi reattori una priorità climatica. Riconosciamo che l’energia nucleare ha basse emissioni nell’intero ciclo di vita e che vale la pena mantenere in funzione alcune centrali esistenti. Ogni argomento rimanda alle fonti su cui si basa, indica dove e quando si applica e spiega la nostra conclusione. Riportiamo anche fatti contrari alla nostra posizione. Se una fonte è errata o non aggiornata, segnalatecelo."
   },
   "cards": {
     "cost-and-finance": {
@@ -60,17 +60,17 @@
       "title": "I nuovi reattori fanno ricadere il rischio su contribuenti e investitori",
       "claim": "L’energia nucleare è economica.",
       "evidence": [
-        "I nuovi reattori di grandi dimensioni richiedono enormi somme in anticipo e poi anni di finanziamento prima di vendere energia. L’IPCC ha rilevato che i progetti primi nel loro genere in Nord America e in Europa hanno richiesto più di 13 anni per essere costruiti e sono costati da tre a quattro volte il budget originario."
+        "I nuovi reattori di grandi dimensioni richiedono enormi capitali iniziali e poi anni di finanziamento prima di vendere energia. L’IPCC ha rilevato che i primi esemplari di un nuovo progetto in Nord America e in Europa hanno richiesto più di 13 anni per essere costruiti e sono costati da tre a quattro volte il budget originario."
       ],
       "why": "Quando i fondi per il clima sono limitati, dovrebbero avere la precedenza i progetti con costi e date di completamento più affidabili.",
-      "context": "I reattori esistenti sono un caso distinto e possono essere competitivi sotto il profilo dei costi. Anche i risultati delle costruzioni variano da una regione all’altra. I progetti standardizzati dell’Asia orientale sono stati più rapidi, quindi gli sforamenti non sono inevitabili."
+      "context": "I reattori esistenti sono un caso distinto e possono essere competitivi sotto il profilo dei costi. Anche i risultati dei nuovi progetti variano da una regione all’altra. I progetti standardizzati dell’Asia orientale sono stati più rapidi, quindi gli sforamenti non sono inevitabili."
     },
     "construction-time": {
       "navTitle": "Tempi",
       "title": "I tempi di costruzione contano per il clima",
       "claim": "I nuovi reattori sono una soluzione climatica rapida.",
       "evidence": [
-        "Un reattore inizia a evitare emissioni solo dopo essersi collegato alla rete. L’IPCC riporta tempi da cinque a sei anni per molte costruzioni recenti nell’Asia orientale, ma più di 13 anni per i progetti primi nel loro genere in Nord America e in Europa."
+        "Un reattore inizia a evitare emissioni solo quando si collega alla rete e comincia a produrre. L’IPCC riporta tempi da cinque a sei anni per molte costruzioni recenti nell’Asia orientale, ma più di 13 anni per i primi esemplari di un nuovo progetto in Nord America e in Europa."
       ],
       "why": "Se è possibile realizzare prima fonti di energia pulita già collaudate, il nuovo nucleare contribuirà meno a ridurre le emissioni nel breve periodo.",
       "context": "Un programma nucleare standardizzato con una catena di approvvigionamento consolidata potrebbe comunque contribuire nel lungo periodo. La nostra tesi riguarda cosa costruire per primo, non l’utilità di un reattore nell’arco della sua intera vita."
@@ -80,18 +80,18 @@
       "title": "Le flotte nucleari possono perdere più reattori contemporaneamente",
       "claim": "La produzione di base significa che l’energia nucleare è sempre affidabile.",
       "evidence": [
-        "I reattori hanno spesso un’elevata disponibilità annuale. Non sono immuni da guasti comuni. Nel 2022, le ispezioni per la tensocorrosione, le riparazioni e un arretrato nella manutenzione hanno ridotto la disponibilità media della flotta francese al 54 %, rispetto al 73 % nel 2015–2019.",
-        "Il caldo ha imposto un altro vincolo comune nel giugno e luglio 2026. Le norme sul riscaldamento dei fiumi e sugli scarichi termici hanno causato l’indisponibilità totale o parziale di reattori francesi lungo i fiumi. RTE ha misurato una perdita di disponibilità effettiva fino a circa 8 GW a fine giugno e di circa 9 GW intorno alla metà di luglio."
+        "I reattori hanno spesso un’elevata disponibilità annuale. Non sono immuni da guasti con cause comuni. Nel 2022, i controlli per la corrosione sotto tensione, le riparazioni e un arretrato nella manutenzione hanno ridotto la disponibilità media del parco francese al 54 %, rispetto al 73 % nel 2015–2019.",
+        "Il caldo ha imposto un altro vincolo comune nel giugno e luglio 2026. I limiti al riscaldamento dei fiumi e agli scarichi termici hanno reso alcuni reattori francesi lungo i fiumi totalmente o parzialmente indisponibili. RTE ha misurato una perdita di disponibilità effettiva fino a circa 8 GW a fine giugno e di circa 9 GW intorno alla metà di luglio."
       ],
-      "why": "Una rete con molti grandi reattori simili ha bisogno di riserve, interconnessioni e capacità sostitutiva sufficienti a coprire interruzioni rare ma estese.",
-      "context": "Nel 2022 la Francia ha mantenuto la fornitura di elettricità e in seguito la disponibilità nucleare si è ripresa. RTE afferma che nel 2026 la perdita di produzione legata al caldo è rimasta limitata rispetto alla produzione totale della flotta e che la Francia ha conservato margini positivi. L’esposizione varia a seconda del sito e del sistema di raffreddamento."
+      "why": "Una rete con molti grandi reattori simili ha bisogno di riserve, interconnessioni e capacità di riserva sufficienti a coprire interruzioni rare ma estese.",
+      "context": "Nel 2022 la Francia ha mantenuto la fornitura di elettricità e in seguito la disponibilità del parco nucleare si è ripresa. RTE afferma che nel 2026 la perdita di produzione legata al caldo è rimasta limitata rispetto alla produzione totale del parco e che la Francia ha conservato margini positivi. Il grado di esposizione varia a seconda del sito e del sistema di raffreddamento."
     },
     "supply-chain": {
       "navTitle": "Importazioni",
       "title": "L’energia nucleare non pone fine alla dipendenza dalle importazioni",
       "claim": "L’energia nucleare garantisce l’indipendenza energetica.",
       "evidence": [
-        "Un reattore non ha bisogno di un gasdotto, ma necessita comunque di uranio e di servizi di conversione, arricchimento e fabbricazione del combustibile. Nel 2025, la Russia ha fornito circa il 16 % dell’uranio, il 24 % dei servizi di conversione e il 23 % dei servizi di arricchimento consegnati alle aziende energetiche dell’UE."
+        "Un reattore non ha bisogno di un gasdotto, ma necessita comunque di uranio e di servizi di conversione, arricchimento e fabbricazione del combustibile. Nel 2025, la Russia ha fornito circa il 16 % dell’uranio, il 24 % dei servizi di conversione e il 23 % dei servizi di arricchimento consegnati alle società elettriche dell’UE."
       ],
       "why": "Un reattore costruito nel proprio paese non equivale a una fornitura nazionale di combustibile.",
       "context": "L’uranio è compatto e facile da stoccare, quindi non presenta lo stesso rischio del gas importato. Alla fine del 2025, le aziende energetiche dell’UE detenevano in media scorte sufficienti per più di tre ricariche di un reattore. Il Canada era il principale fornitore di uranio."
@@ -103,35 +103,35 @@
       "evidence": [
         "La guerra può danneggiare le linee elettriche, interrompere l’accesso all’elettricità e al raffreddamento, limitare la manutenzione e sottoporre il personale a forti pressioni. Nel febbraio 2026, la IAEA ha segnalato altre due perdite totali dell’alimentazione elettrica esterna a Zaporizhzhia. L’arricchimento e il riprocessamento sollevano una preoccupazione distinta perché entrambi sono sensibili sotto il profilo della proliferazione."
       ],
-      "why": "Un reattore e il suo combustibile esaurito devono essere protetti per decenni, anche durante la fermata, l’instabilità politica e la guerra.",
+      "why": "Un reattore e il suo combustibile esaurito devono essere protetti per decenni, anche a reattore spento, durante periodi di instabilità politica e in guerra.",
       "context": "Un reattore non può esplodere come una bomba nucleare e un attacco non causa automaticamente la fusione del nocciolo. L’esercizio civile non è un programma di armamento. Le salvaguardie internazionali sono concepite per verificare l’uso pacifico."
     },
     "waste-disposal": {
       "navTitle": "Rifiuti",
-      "title": "Un metodo di smaltimento non equivale a un deposito operativo",
+      "title": "Un metodo di smaltimento non equivale a un deposito in esercizio",
       "claim": "Il problema dei rifiuti è già risolto.",
       "evidence": [
-        "Nel 2024 la IAEA ha riferito che non era operativo alcun deposito geologico per rifiuti ad alta attività o combustibile esaurito. Nel marzo 2026, gli impianti di Posiva a Olkiluoto, in Finlandia, erano ancora sottoposti all’esame per la licenza di esercizio."
+        "Nel 2024 la IAEA ha riferito che non era in esercizio alcun deposito geologico per rifiuti ad alta attività o combustibile esaurito. Nel marzo 2026, gli impianti di Posiva a Olkiluoto, in Finlandia, erano ancora sottoposti all’esame per l’autorizzazione all’esercizio."
       ],
-      "why": "Alle date di quei rapporti, un nuovo reattore avrebbe prodotto altro combustibile esaurito prima che fosse operativo un deposito destinato ad accoglierlo.",
-      "context": "La scienza sostiene lo smaltimento geologico profondo. Resta da ottenere le licenze, costruire i depositi e metterli in funzione."
+      "why": "Alle date di quei rapporti, un nuovo reattore avrebbe prodotto altro combustibile esaurito prima che fosse in esercizio un deposito destinato ad accoglierlo.",
+      "context": "Le conoscenze scientifiche sostengono lo smaltimento geologico profondo. Resta da ottenere le autorizzazioni, costruire i depositi e metterli in esercizio."
     },
     "smr-scale": {
       "navTitle": "Piccoli reattori",
       "title": "Gli SMR non hanno dimostrato la loro validità su larga scala",
       "claim": "I piccoli reattori modulari hanno risolto i problemi di costi e tempi dell’energia nucleare.",
       "evidence": [
-        "Gli SMR sono già operativi in Russia e in Cina. Manca una serie di risultati che dimostri la possibilità di ripetere le installazioni a prezzi competitivi. I risparmi promessi dipendono da progetti standard, produzione in fabbrica e un ampio portafoglio ordini, mentre i reattori più piccoli perdono parte delle economie di scala."
+        "Gli SMR sono già operativi in Russia e in Cina. Manca una serie di progetti replicabili a prezzi competitivi. I risparmi promessi dipendono da progetti standardizzati, produzione in fabbrica e un ampio portafoglio ordini, mentre i reattori più piccoli perdono parte delle economie di scala."
       ],
       "why": "I governi dovrebbero valutare gli SMR sulla base dei progetti completati, non di risparmi che dipendono ancora dalla produzione di massa e da future riduzioni dei costi.",
-      "context": "I progetti più piccoli possono essere più facili da finanziare e potrebbero trovare impieghi utili. Gli scenari più ambiziosi della IEA presuppongono sostegno pubblico, una regolamentazione più rapida, una realizzazione efficace e grandi riduzioni dei costi."
+      "context": "I progetti più piccoli possono essere più facili da finanziare e potrebbero trovare impieghi utili. Gli scenari più ambiziosi della IEA presuppongono sostegno pubblico, iter autorizzativi più rapidi, una realizzazione efficace e grandi riduzioni dei costi."
     }
   },
   "sourceLocators": {
     "ipcc-ar6-nuclear": "La sezione 6.4.2.4 tratta i tempi di costruzione, gli sforamenti dei progetti, l’investimento iniziale e i controesempi regionali.",
     "iea-new-era": "La sintesi tratta il finanziamento, il rischio di realizzazione, la concentrazione del ciclo del combustibile e gli scenari condizionati per gli SMR.",
     "iea-secure-transitions": "La sintesi valuta gli aspetti economici dell’estensione dei reattori esistenti separatamente dalle nuove costruzioni.",
-    "rte-france-2022": "La sezione sul nucleare indica una disponibilità della flotta del 54 %, il confronto con il 2015–2019, le cause e l’esito per il sistema.",
+    "rte-france-2022": "La sezione sul nucleare indica una disponibilità del parco del 54 %, il confronto con il 2015–2019, le cause e l’esito per il sistema elettrico.",
     "rte-france-h1-2026": "PDF pp. 22–23, dopo la figura 10, tratta la perdita di disponibilità nucleare effettiva legata al caldo in giugno e luglio, i limiti agli scarichi termici e i margini del sistema.",
     "iaea-pris": "Dati globali sulla disponibilità dei reattori. Consultato il 16 luglio 2026.",
     "euratom-market-2025": "Origine dell’uranio dell’UE, vulnerabilità nella conversione, nell’arricchimento e nella fabbricazione del combustibile, e scorte delle aziende energetiche. Consultato il 16 luglio 2026.",
@@ -139,7 +139,7 @@
     "iaea-proliferation-resistance": "La sezione 2, p. 7 stampata (p. 17 del PDF), spiega perché gli impianti o le tecnologie di arricchimento e riprocessamento civile sono sensibili sotto il profilo della proliferazione.",
     "iaea-safeguards": "Spiega come le salvaguardie internazionali verificano che i materiali e la tecnologia nucleari restino destinati a un uso pacifico.",
     "iaea-disposal-roadmap": "La sezione 1.1, p. 2 stampata (p. 12 del PDF), afferma che al momento della pubblicazione non era operativo alcun deposito geologico per rifiuti ad alta attività, compreso il combustibile esaurito.",
-    "stuk-onkalo-2026": "L’articolo 19, riferimento 125 (p. 4 del PDF), afferma che gli impianti di Posiva a Olkiluoto erano sottoposti all’esame per la licenza di esercizio.",
+    "stuk-onkalo-2026": "L’articolo 19, riferimento 125 (p. 4 del PDF), afferma che gli impianti di Posiva a Olkiluoto erano sottoposti all’esame per l’autorizzazione all’esercizio.",
     "nrc-radioactive-waste": "Definisce il combustibile esaurito dei reattori e i rifiuti radioattivi ad alta attività e ne descrive la gestione attuale.",
     "iaea-smr-2025": "Riferisce sugli sviluppi globali degli SMR, comprese le unità operative in Cina e in Russia."
   }

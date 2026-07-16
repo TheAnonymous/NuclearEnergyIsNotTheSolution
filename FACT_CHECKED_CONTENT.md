@@ -6,7 +6,7 @@
 
 **Scope:** The case against treating **new nuclear power plants** as a priority climate solution, especially in Europe and North America.
 
-The English text is the factual master for every language page. Translations are not separate fact checks. The build verifies their card structure, figures, source IDs and source locators; corrections from fluent speakers are welcome.
+The English text is the factual master for every language page. All 24 non-English pages received a language-by-language editorial pass on 16 July 2026. They remain editorial translations, not separate fact checks or official translations of the cited sources. The build verifies their card structure, figures, source IDs and source locators; corrections from fluent speakers are welcome.
 
 ## Page introduction
 

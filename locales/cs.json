@@ -4,8 +4,8 @@
   "name": "Čeština",
   "meta": {
     "title": "Jaderná energetika není řešením",
-    "description": "Sedm důvodů podložených zdroji, proč by nové jaderné elektrárny neměly být výchozí klimatickou investicí.",
-    "ogDescription": "Argumenty podložené zdroji proti tomu, aby se nové jaderné elektrárny staly výchozí klimatickou investicí."
+    "description": "Sedm důvodů podložených zdroji, proč by nové jaderné elektrárny neměly být první volbou pro investice do ochrany klimatu.",
+    "ogDescription": "Argumenty podložené zdroji proti tomu, aby se nové jaderné elektrárny staly první volbou pro investice do ochrany klimatu."
   },
   "ui": {
     "skipToContent": "Přejít k hlavnímu obsahu",
@@ -14,7 +14,7 @@
     "argumentsNav": "Argumenty",
     "methodNav": "Metoda",
     "githubNav": "GitHub",
-    "evidenceStatus": "Stav důkazů",
+    "evidenceStatus": "Stav ověření podkladů",
     "reviewed": "Důkazy ověřeny",
     "howWeCheck": "Jak ověřujeme tvrzení",
     "javascriptRequired": "Interaktivní ovládací prvky karet vyžadují JavaScript.",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Jaderná energetika není řešením.",
-    "introduction": "Jaderná energetika vyrábí nízkouhlíkovou elektřinu. V některých případech dává ekonomický smysl ponechat stávající reaktor v provozu. Výstavba nové elektrárny je jiná otázka. Potřebujeme vědět, kdy začne vyrábět, kolik bude stát, kdo ponese finanční riziko a jak budou řešeny dodávky paliva, odpad a bezpečnostní požadavky. Podle těchto kritérií by nové jaderné elektrárny neměly být výchozí klimatickou volbou. Zde je našich sedm důvodů.",
+    "introduction": "Jaderná energetika vyrábí nízkouhlíkovou elektřinu. V některých případech dává ekonomický smysl ponechat stávající reaktor v provozu. Výstavba nové elektrárny je jiná otázka. Potřebujeme vědět, kdy začne vyrábět, kolik bude stát, kdo ponese finanční riziko a jak se zajistí dodávky paliva, nakládání s odpadem a bezpečnost. Podle těchto kritérií by nové jaderné elektrárny neměly být první volbou pro ochranu klimatu. Zde je našich sedm důvodů.",
     "scope": "Zabýváme se zde rozšiřováním jaderné energetiky, zejména novými reaktory v Evropě a Severní Americe. Netvrdíme, že jaderná energetika má vysoké emise uhlíku ani že by se nyní měl odstavit každý stávající reaktor. Pokračování provozu a prodlužování životnosti vyžadují samostatné posouzení každého případu.",
     "method": "Tvrdíme, že Evropa by z nových reaktorů neměla dělat klimatickou prioritu. Uznáváme, že jaderná energetika má nízké emise během celého životního cyklu a že některé stávající elektrárny stojí za to ponechat v provozu. Každý argument odkazuje na podkladové důkazy, uvádí, kde a kdy platí, a vysvětluje náš závěr. Zahrnujeme také fakta, která hovoří proti našemu stanovisku. Pokud je některý zdroj chybný nebo zastaralý, dejte nám prosím vědět."
   },
@@ -60,10 +60,10 @@
       "title": "Nové reaktory přenášejí riziko na daňové poplatníky a investory",
       "claim": "Jaderná energetika je levná.",
       "evidence": [
-        "Nové velké reaktory vyžadují obrovské počáteční částky a poté roky financování, než prodají jakoukoli elektřinu. IPCC zjistil, že výstavba prvních projektů svého druhu v Severní Americe a Evropě trvala déle než 13 let a stála trojnásobek až čtyřnásobek původních rozpočtů."
+        "Nové velké reaktory vyžadují obrovské počáteční investice a poté roky financování, než začnou prodávat elektřinu. IPCC zjistil, že výstavba prvních projektů svého druhu v Severní Americe a Evropě trvala déle než 13 let a stála trojnásobek až čtyřnásobek původních rozpočtů."
       ],
       "why": "Jsou-li rozpočty na ochranu klimatu omezené, měly by mít přednost projekty s předvídatelnějšími náklady a termíny dokončení.",
-      "context": "Stávající reaktory jsou samostatným případem a mohou být nákladově konkurenceschopné. Výsledky výstavby se také liší podle regionu. Standardizované projekty ve východní Asii byly rychlejší, takže překračování nákladů a termínů není nevyhnutelné."
+      "context": "Stávající reaktory jsou samostatným případem a mohou být nákladově konkurenceschopné. Výsledky výstavby se také liší podle regionu. Standardizované projekty ve východní Asii byly rychlejší, takže překročení nákladů a termínů není nevyhnutelné."
     },
     "construction-time": {
       "navTitle": "Čas",
@@ -72,7 +72,7 @@
       "evidence": [
         "Reaktor začíná snižovat emise až po připojení k síti. IPCC uvádí pět až šest let u mnoha nedávných staveb ve východní Asii, ale více než 13 let u prvních projektů svého druhu v Severní Americe a Evropě."
       ],
-      "why": "Pokud lze osvědčené čisté zdroje elektřiny postavit dříve, nové jaderné elektrárny sníží emise v blízké budoucnosti méně.",
+      "why": "Pokud lze osvědčené čisté zdroje elektřiny zprovoznit dříve, nové jaderné elektrárny přispějí v blízké budoucnosti ke snížení emisí méně.",
       "context": "Standardizovaný jaderný program se zavedeným dodavatelským řetězcem by přesto mohl pomoci v delším časovém horizontu. Jde nám o to, co stavět nejdříve, nikoli o to, zda má reaktor hodnotu za celou dobu své životnosti."
     },
     "fleet-outages": {
@@ -80,18 +80,18 @@
       "title": "Jaderné flotily mohou přijít o několik reaktorů najednou",
       "claim": "Provoz v základním zatížení znamená, že jaderná energetika je vždy spolehlivá.",
       "evidence": [
-        "Reaktory často dosahují vysoké roční disponibilnosti. Nejsou však imunní vůči společným závadám. V roce 2022 snížily kontroly korozního praskání pod napětím, opravy a nahromaděná údržba průměrnou disponibilnost celé francouzské flotily na 54 % oproti 73 % v letech 2015–2019.",
-        "Vedra přinesla v červnu a červenci 2026 jiné společné omezení. Pravidla pro oteplování řek a vypouštění tepla způsobila úplnou nebo částečnou nedostupnost francouzských reaktorů u řek. RTE naměřila efektivní ztrátu disponibilního výkonu až přibližně 8 GW koncem června a přibližně 9 GW kolem poloviny července."
+        "Reaktory často dosahují vysoké roční disponibilnosti. Nejsou však imunní vůči poruchám se společnou příčinou. V roce 2022 snížily kontroly korozního praskání pod napětím, opravy a nahromaděný dluh v údržbě průměrnou disponibilnost celé francouzské flotily na 54 % oproti 73 % v letech 2015–2019.",
+        "Vedra přinesla v červnu a červenci 2026 jiné společné omezení. Pravidla pro oteplování řek a tepelné výpusti způsobila úplnou nebo částečnou nedostupnost francouzských reaktorů u řek. Podle měření RTE dosáhl úbytek disponibilního výkonu přibližně 8 GW koncem června a přibližně 9 GW kolem poloviny července."
       ],
       "why": "Síť s mnoha podobnými velkými reaktory potřebuje dostatečné rezervy, přeshraniční propojení a náhradní zdroje, aby zvládla vzácné, ale rozsáhlé výpadky.",
-      "context": "Francie v roce 2022 udržela dodávky elektřiny a disponibilnost jaderných zdrojů se později zotavila. RTE uvádí, že ztráta výroby způsobená vedry v roce 2026 zůstala v porovnání s celkovou výrobou flotily omezená a Francie si zachovala kladné rezervy. Míra vystavení se liší podle lokality a chladicího systému."
+      "context": "Francie v roce 2022 udržela dodávky elektřiny a disponibilnost jaderných zdrojů se později zotavila. RTE uvádí, že ztráta výroby způsobená vedry v roce 2026 zůstala v porovnání s celkovou výrobou flotily omezená a Francie si zachovala kladnou výkonovou rezervu. Rozsah omezení se liší podle lokality a chladicího systému."
     },
     "supply-chain": {
       "navTitle": "Dovoz",
       "title": "Jaderná energetika neukončuje závislost na dovozu",
       "claim": "Jaderná energetika zaručuje energetickou nezávislost.",
       "evidence": [
-        "Reaktor nepotřebuje plynovod, ale stále potřebuje uran a služby pro konverzi, obohacování a výrobu paliva. V roce 2025 dodalo Rusko přibližně 16 % uranu, 24 % konverzních služeb a 23 % obohacovacích služeb dodaných energetickým společnostem v EU."
+        "Reaktor nepotřebuje plynovod, ale stále potřebuje uran a služby pro konverzi, obohacování a výrobu paliva. V roce 2025 pocházelo z Ruska přibližně 16 % uranu, 24 % konverzních služeb a 23 % obohacovacích služeb dodaných energetickým společnostem v EU."
       ],
       "why": "Reaktor postavený doma není totéž co domácí dodávky paliva.",
       "context": "Uran je kompaktní a snadno se skladuje, takže nejde o stejné riziko jako u dováženého plynu. Na konci roku 2025 měly energetické společnosti v EU zásoby v průměru na více než tři výměny paliva v reaktoru. Kanada byla největším dodavatelem uranu."
@@ -108,33 +108,33 @@
     },
     "waste-disposal": {
       "navTitle": "Odpad",
-      "title": "Metoda ukládání není totéž co provozované úložiště",
+      "title": "Metoda ukládání ještě neznamená úložiště v provozu",
       "claim": "Problém s odpadem je již vyřešen.",
       "evidence": [
         "IAEA v roce 2024 uvedla, že nebylo v provozu žádné geologické úložiště vysoce radioaktivního odpadu ani vyhořelého paliva. V březnu 2026 zařízení společnosti Posiva ve finském Olkiluotu stále procházela posuzováním provozní licence."
       ],
-      "why": "K datům uvedených zpráv by nový reaktor vyráběl další vyhořelé palivo ještě před zprovozněním úložiště, které je pro něj určeno.",
+      "why": "Podle stavu k datu těchto zpráv by nový reaktor vyráběl další vyhořelé palivo ještě před zprovozněním úložiště, které je pro něj určeno.",
       "context": "Vědecké poznatky podporují hlubinné geologické ukládání. Nevyřešeným úkolem zůstává úložiště povolit, postavit a uvést do provozu."
     },
     "smr-scale": {
       "navTitle": "Malé reaktory",
-      "title": "SMR svou opodstatněnost ve velkém měřítku neprokázaly",
+      "title": "SMR se ve velkém měřítku ještě neosvědčily",
       "claim": "Malé modulární reaktory vyřešily problémy jaderné energetiky s náklady a rychlostí výstavby.",
       "evidence": [
-        "SMR již fungují v Rusku a Číně. Chybí však historie opakovatelného nasazování za konkurenceschopnou cenu. Slibované úspory závisejí na standardních konstrukcích, tovární výrobě a velkém objemu objednávek, zatímco menší reaktory přicházejí o část úspor z rozsahu."
+        "SMR již fungují v Rusku a Číně. Chybějí však zkušenosti s opakovatelným nasazováním za konkurenceschopnou cenu. Slibované úspory závisejí na standardizovaných konstrukcích, tovární výrobě a velkém objemu objednávek, zatímco menší reaktory přicházejí o část úspor z rozsahu."
       ],
       "why": "Vlády by měly SMR hodnotit podle dokončených projektů, nikoli podle úspor, které stále závisejí na hromadné výrobě a budoucím snižování nákladů.",
       "context": "Menší projekty se mohou snáze financovat a mohly by najít užitečné uplatnění. Ambicióznější scénáře IEA předpokládají vládní podporu, rychlejší regulaci, úspěšnou realizaci a výrazné snížení nákladů."
     }
   },
   "sourceLocators": {
-    "ipcc-ar6-nuclear": "Oddíl 6.4.2.4 se zabývá dobou výstavby, překračováním projektových plánů, počátečními investicemi a regionálními protipříklady.",
+    "ipcc-ar6-nuclear": "Oddíl 6.4.2.4 se zabývá dobou výstavby, překračováním rozpočtů a harmonogramů, počátečními investicemi a regionálními protipříklady.",
     "iea-new-era": "Shrnutí se zabývá financováním, rizikem realizace, koncentrací palivového cyklu a podmíněnými scénáři SMR.",
     "iea-secure-transitions": "Shrnutí posuzuje ekonomiku prodlužování provozu stávajících reaktorů odděleně od nové výstavby.",
     "rte-france-2022": "Oddíl o jaderné energetice uvádí disponibilnost flotily 54 %, srovnání s lety 2015–2019, příčiny a dopad na soustavu.",
-    "rte-france-h1-2026": "PDF s. 22–23 za obrázkem 10 popisuje červnovou a červencovou ztrátu efektivní disponibilnosti jaderných zdrojů způsobenou vedry, omezení vypouštění tepla a rezervy soustavy.",
-    "iaea-pris": "Globální údaje o disponibilnosti reaktorů. Přístup 16. července 2026.",
-    "euratom-market-2025": "Původ uranu v EU, konverze, obohacování, zranitelnost výroby paliva a zásoby energetických společností. Přístup 16. července 2026.",
+    "rte-france-h1-2026": "PDF s. 22–23 za obrázkem 10 popisuje červnový a červencový úbytek disponibilního výkonu jaderných zdrojů způsobený vedry, omezení tepelných výpustí a rezervy soustavy.",
+    "iaea-pris": "Globální údaje o disponibilnosti reaktorů. Navštíveno 16. července 2026.",
+    "euratom-market-2025": "Původ uranu v EU, konverze, obohacování, zranitelnost výroby paliva a zásoby energetických společností. Navštíveno 16. července 2026.",
     "iaea-ukraine-2026": "PDF s. 6, odstavec 14, zaznamenává dvě úplné ztráty vnějšího napájení Záporožské jaderné elektrárny 6. a 13. prosince 2025.",
     "iaea-proliferation-resistance": "Oddíl 2, tištěná s. 7 (PDF s. 17), vysvětluje, proč jsou zařízení nebo technologie pro obohacování a civilní přepracování citlivé z hlediska šíření jaderných zbraní.",
     "iaea-safeguards": "Vysvětluje, jak mezinárodní záruky ověřují, že jaderný materiál a technologie zůstávají využívány k mírovým účelům.",

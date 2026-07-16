@@ -4,8 +4,8 @@
   "name": "Malti",
   "meta": {
     "title": "L-enerġija nukleari mhijiex is-soluzzjoni",
-    "description": "Seba' raġunijiet sostnuti b'sorsi għaliex l-enerġija nukleari ġdida m'għandhiex tkun l-investiment klimatiku awtomatiku.",
-    "ogDescription": "Argument sostnut b'sorsi kontra l-għażla tal-enerġija nukleari ġdida bħala l-investiment klimatiku awtomatiku."
+    "description": "Seba' raġunijiet ibbażati fuq sorsi għaliex l-investiment f'enerġija nukleari ġdida m'għandux ikun l-għażla standard għall-klima.",
+    "ogDescription": "Argument ibbażat fuq sorsi kontra li l-investiment f'enerġija nukleari ġdida jsir l-għażla standard għall-klima."
   },
   "ui": {
     "skipToContent": "Aqbeż għall-kontenut ewlieni",
@@ -15,23 +15,23 @@
     "methodNav": "Metodu",
     "githubNav": "GitHub",
     "evidenceStatus": "Status tal-evidenza",
-    "reviewed": "Evidenza riveduta",
+    "reviewed": "Evidenza vverifikata",
     "howWeCheck": "Kif nivverifikaw l-istqarrijiet",
-    "javascriptRequired": "JavaScript huwa meħtieġ għall-kontrolli interattivi tal-kards.",
+    "javascriptRequired": "Il-kontrolli interattivi tal-kards jeħtieġu JavaScript.",
     "factCheckAvailable": "It-test sħiħ rivedut u s-sorsi kollha huma disponibbli fid-dokument tal-verifika tal-fatti.",
     "factCheckLink": "Iftaħ id-dokument tal-verifika tal-fatti",
     "scopeHeading": "Ambitu",
-    "argumentsHeading": "Seba' problemi tal-enerġija nukleari ġdida",
-    "argumentsIntroduction": "Il-fatti jiġu l-ewwel. Imbagħad kull kard tagħti l-konklużjoni tagħna u l-aktar riżerva importanti.",
+    "argumentsHeading": "Seba' problemi b'impjanti nukleari ġodda",
+    "argumentsIntroduction": "Il-fatti l-ewwel. Imbagħad kull kard tagħti l-konklużjoni tagħna u l-aktar punt importanti li wieħed għandu jżomm f'moħħu.",
     "claim": "L-istqarrija",
-    "why": "Għaliex dan huwa importanti għal impjanti ġodda",
+    "why": "Għaliex dan huwa importanti għall-bini ta' impjanti ġodda",
     "context": "X'għandu jinżamm f'moħħna",
     "sources": "Sorsi",
     "cardReviewed": "Riveduta",
     "reportCardError": "Irrapporta żball",
     "expandSources": "Iftaħ is-sorsi kollha",
     "collapseSources": "Agħlaq is-sorsi kollha",
-    "jumpToArgument": "Aqbeż għal argument",
+    "jumpToArgument": "Mur għal argument",
     "argumentList": "Argumenti bbażati fuq l-evidenza",
     "methodHeading": "Kif naħdmu",
     "reportError": "Irrapporta żball",
@@ -45,14 +45,14 @@
     "contentErrorLink": "Iftaħ id-dokument tal-verifika tal-fatti.",
     "correctionIssueTitle": "Korrezzjoni tal-evidenza",
     "correctionArgument": "Argument",
-    "correctionQuestion": "X'jidher li mhuwiex korrett jew huwa nieqes?",
+    "correctionQuestion": "X'jidher li huwa żbaljat jew mhux komplut?",
     "correctionSource": "Sors jew korrezzjoni ssuġġerita:"
   },
   "page": {
     "title": "L-enerġija nukleari mhijiex is-soluzzjoni.",
-    "introduction": "L-enerġija nukleari tipproduċi elettriku b'livell baxx ta' karbonju. F'xi każijiet, jagħmel sens ekonomiku li reattur eżistenti jinżamm miftuħ. Il-bini ta' impjant ġdid huwa kwistjoni oħra. Irridu nkunu nafu meta se jibda jiġġenera, kemm se jiswa, min se jġorr ir-riskju finanzjarju u kif se jiġu indirizzati l-provvista tal-fjuwil, l-iskart u l-ħtiġijiet tas-sigurtà tiegħu. Skont dan it-test, l-enerġija nukleari ġdida m'għandhiex tkun l-għażla klimatika awtomatika. Dawn huma s-seba' raġunijiet tagħna.",
+    "introduction": "L-enerġija nukleari tipproduċi elettriku b'livell baxx ta' karbonju. F'xi każijiet, jagħmel sens ekonomiku li reattur eżistenti jinżamm jaħdem. Il-bini ta' impjant ġdid huwa kwistjoni oħra. Irridu nkunu nafu meta se jibda jipproduċi l-elettriku, kemm se jiswa, min se jerfa' r-riskju finanzjarju u kif se jiġu ġestiti l-provvista tal-fjuwil, l-iskart u l-ħtiġijiet tas-sigurtà. Skont dawn il-kriterji, l-enerġija nukleari ġdida m'għandhiex tkun l-għażla ewlenija tal-politika dwar il-klima. Dawn huma s-seba' raġunijiet tagħna.",
     "scope": "Hawnhekk qed nindirizzaw l-espansjoni, b'mod partikolari reatturi ġodda fl-Ewropa u fl-Amerika ta' Fuq. M'aħniex qed ngħidu li l-enerġija nukleari għandha emissjonijiet għoljin tal-karbonju jew li kull reattur eżistenti għandu jagħlaq issa. It-tħaddim kontinwu u l-estensjonijiet tal-ħajja operattiva jeħtieġu rieżami separat għal kull każ.",
-    "method": "Aħna nargumentaw li l-Ewropa m'għandhiex tagħmel reatturi ġodda prijorità klimatika. Naċċettaw li l-enerġija nukleari għandha emissjonijiet baxxi tul iċ-ċiklu tal-ħajja u li ta' min iżomm xi impjanti eżistenti miftuħa. Kull argument jgħaqqad mal-evidenza sottostanti, jgħid fejn u meta japplika, u jispjega l-konklużjoni tagħna. Ninkludu wkoll fatti li jmorru kontra l-pożizzjoni tagħna. Jekk sors huwa żbaljat jew skadut, jekk jogħġbok għidilna."
+    "method": "Il-pożizzjoni tagħna hija li l-Ewropa m'għandhiex tagħmel reatturi ġodda prijorità klimatika. Naċċettaw li l-enerġija nukleari għandha emissjonijiet baxxi tul iċ-ċiklu tal-ħajja u li ta' min iżomm xi impjanti eżistenti jaħdmu. Kull argument jorbot mal-evidenza li fuqu huwa bbażat, jgħid fejn u meta japplika, u jispjega l-konklużjoni tagħna. Ninkludu wkoll fatti li jmorru kontra l-pożizzjoni tagħna. Jekk sors fih żball jew huwa skadut, jekk jogħġbok għidilna."
   },
   "cards": {
     "cost-and-finance": {
@@ -62,29 +62,29 @@
       "evidence": [
         "Reatturi kbar ġodda jeħtieġu somom enormi bil-quddiem, imbagħad snin ta' finanzjament qabel ma jbigħu xi elettriku. L-IPCC sab li proġetti tal-ewwel tax-xorta tagħhom fl-Amerika ta' Fuq u fl-Ewropa damu aktar minn 13-il sena biex jinbnew u swew minn tlieta sa erba' darbiet il-baġits oriġinali tagħhom."
       ],
-      "why": "Meta l-baġits għall-klima jkunu limitati, għandhom jiġu l-ewwel proġetti bi spejjeż u dati ta' tlestija aktar affidabbli.",
-      "context": "Reatturi eżistenti huma każ separat u jistgħu jkunu kompetittivi fl-ispiża. Ir-rekord tal-kostruzzjoni jvarja wkoll skont ir-reġjun. Proġetti standardizzati fl-Asja tal-Lvant kienu aktar mgħaġġla, għalhekk il-qbiż tal-baġit mhuwiex inevitabbli."
+      "why": "Meta l-baġits għall-klima jkunu limitati, għandhom jingħataw prijorità proġetti bi spejjeż u dati ta' tlestija aktar affidabbli.",
+      "context": "Ir-reatturi eżistenti huma każ separat u jistgħu jkunu kompetittivi fl-ispiża. L-esperjenza tal-kostruzzjoni tvarja wkoll skont ir-reġjun. Proġetti standardizzati fl-Asja tal-Lvant kienu aktar mgħaġġla, għalhekk il-qbiż tal-baġit mhuwiex inevitabbli."
     },
     "construction-time": {
       "navTitle": "Żmien",
       "title": "Iż-żmien tal-kostruzzjoni huwa importanti għall-klima",
-      "claim": "Reatturi ġodda huma soluzzjoni klimatika ta' malajr.",
+      "claim": "Reatturi ġodda huma soluzzjoni ta' malajr għall-klima.",
       "evidence": [
-        "Reattur jibda jevita l-emissjonijiet biss wara li jitqabbad mal-grilja. L-IPCC jirrapporta ħames sa sitt snin għal ħafna proġetti riċenti fl-Asja tal-Lvant, iżda aktar minn 13-il sena għal proġetti tal-ewwel tax-xorta tagħhom fl-Amerika ta' Fuq u fl-Ewropa."
+        "Reattur jibda jevita l-emissjonijiet biss wara li jitqabbad mal-grilja tal-elettriku. L-IPCC jirrapporta ħames sa sitt snin għal ħafna proġetti riċenti fl-Asja tal-Lvant, iżda aktar minn 13-il sena għal proġetti tal-ewwel tax-xorta tagħhom fl-Amerika ta' Fuq u fl-Ewropa."
       ],
-      "why": "Jekk enerġija nadifa ppruvata tista' tinbena qabel, l-enerġija nukleari ġdida se tagħmel inqas biex tnaqqas l-emissjonijiet fil-futur qarib.",
-      "context": "Programm nukleari standardizzat b'katina tal-provvista stabbilita xorta jista' jgħin fuq żmien itwal. Il-punt tagħna huwa dwar x'għandu jinbena l-ewwel, mhux jekk reattur għandux valur tul ħajtu kollha."
+      "why": "Jekk sorsi ta' enerġija nadifa li diġà wrew li jaħdmu jistgħu jinbnew aktar malajr, l-enerġija nukleari ġdida se tnaqqas inqas emissjonijiet fil-futur qarib.",
+      "context": "Programm nukleari standardizzat b'katina tal-provvista stabbilita xorta jista' jgħin fuq żmien itwal. Il-punt tagħna huwa dwar x'għandu jinbena l-ewwel, mhux jekk reattur għandux valur tul il-ħajja operattiva kollha tiegħu."
     },
     "fleet-outages": {
       "navTitle": "Affidabbiltà",
       "title": "Flotot nukleari jistgħu jitilfu diversi reatturi f'daqqa",
-      "claim": "Il-baseload ifisser li l-enerġija nukleari hija dejjem affidabbli.",
+      "claim": "Il-produzzjoni bażilari tfisser li l-enerġija nukleari hija dejjem affidabbli.",
       "evidence": [
-        "Ir-reatturi spiss jaħdmu b'disponibbiltà annwali għolja. Mhumiex immuni għal ħsarat komuni. Fl-2022, spezzjonijiet ta' korrużjoni taħt tensjoni, tiswijiet u arretrat ta' manutenzjoni naqqsu d-disponibbiltà medja tal-flotta ta' Franza għal 54%, minn 73% fl-2015–2019.",
-        "Is-sħana ġabet restrizzjoni komuni differenti f'Ġunju u Lulju 2026. Regoli dwar it-tisħin tax-xmajjar u r-rilaxxi termali kkawżaw indisponibbiltà totali jew parzjali f'reatturi Franċiżi maġenb ix-xmajjar. RTE kejjel telf ta' disponibbiltà effettiva sa madwar 8 GW lejn l-aħħar ta' Ġunju u madwar 9 GW lejn nofs Lulju."
+        "Ir-reatturi spiss jaħdmu b'disponibbiltà annwali għolja. Madankollu, diversi reatturi jistgħu jintlaqtu minn ħsarat bl-istess kawża. Fl-2022, spezzjonijiet ta' korrużjoni taħt tensjoni, tiswijiet u xogħol ta' manutenzjoni li kien inġema' naqqsu d-disponibbiltà medja tal-flotta Franċiża għal 54%, minn 73% fl-2015–2019.",
+        "F'Ġunju u Lulju 2026, is-sħana ħolqot limitazzjoni komuni ta' xorta oħra. Regoli dwar it-tisħin tax-xmajjar u r-rilaxxi termali kkawżaw indisponibbiltà totali jew parzjali f'reatturi Franċiżi maġenb ix-xmajjar. RTE kejjel telf ta' disponibbiltà effettiva sa madwar 8 GW lejn l-aħħar ta' Ġunju u madwar 9 GW lejn nofs Lulju."
       ],
-      "why": "Grilja b'ħafna reatturi kbar simili teħtieġ biżżejjed riżervi, interkonnessjoni u enerġija sostituttiva biex tkopri waqfien rari iżda kbir.",
-      "context": "Franza żammet id-dawl mixgħul fl-2022, u d-disponibbiltà nukleari rkuprat aktar tard. RTE jgħid li t-telf fil-produzzjoni relatat mas-sħana fl-2026 baqa' limitat meta mqabbel mal-produzzjoni totali tal-flotta, u Franza żammet marġnijiet pożittivi. L-esponiment ivarja skont is-sit u s-sistema tat-tkessiħ."
+      "why": "Grilja b'ħafna reatturi kbar simili teħtieġ biżżejjed riżervi, interkonnessjonijiet u kapaċità ta' sostituzzjoni biex tkopri interruzzjonijiet rari iżda kbar.",
+      "context": "Franza żammet il-provvista tal-elettriku fl-2022, u d-disponibbiltà nukleari rkuprat aktar tard. RTE jgħid li t-telf fil-produzzjoni relatat mas-sħana fl-2026 baqa' limitat meta mqabbel mal-produzzjoni totali tal-flotta, u Franza żammet marġnijiet ta' riżerva pożittivi. L-effett ivarja skont is-sit u s-sistema tat-tkessiħ."
     },
     "supply-chain": {
       "navTitle": "Importazzjonijiet",
@@ -94,53 +94,53 @@
         "Reattur m'għandux bżonn pipeline tal-gass, iżda xorta jeħtieġ uranju u servizzi ta' konverżjoni, arrikkiment u manifattura tal-fjuwil. Fl-2025, ir-Russja pprovdiet madwar 16% tal-uranju, 24% tas-servizzi ta' konverżjoni u 23% tas-servizzi ta' arrikkiment ikkonsenjati lill-kumpaniji tal-utilitajiet tal-UE."
       ],
       "why": "Reattur mibni fil-pajjiż mhuwiex l-istess bħal provvista domestika tal-fjuwil.",
-      "context": "L-uranju huwa kompatt u faċli biex jinħażen f'riżerva, għalhekk dan mhuwiex l-istess riskju bħall-gass importat. Fi tmiem l-2025, il-kumpaniji tal-utilitajiet tal-UE kellhom biżżejjed inventarju għal aktar minn tliet rikarigi ta' reattur bħala medja. Il-Kanada kienet l-akbar fornitur tal-uranju."
+      "context": "L-uranju jieħu ftit spazju u huwa faċli biex jinħażen f'riżerva, għalhekk dan mhuwiex l-istess riskju bħall-gass importat. Fi tmiem l-2025, il-kumpaniji tal-utilitajiet tal-UE kellhom biżżejjed inventarju għal aktar minn tliet rikarigi ta' reattur bħala medja. Il-Kanada kienet l-akbar fornitur tal-uranju."
     },
     "war-and-security": {
       "navTitle": "Sigurtà",
       "title": "Il-gwerra toħloq perikli li jdumu għexieren ta' snin",
       "claim": "L-enerġija nukleari ċivili hija iżolata minn kunflitti ġeopolitiċi.",
       "evidence": [
-        "Il-gwerra tista' tagħmel ħsara lil linji tal-elettriku, tinterrompi l-aċċess għall-elettriku u t-tkessiħ, tirrestrinġi l-manutenzjoni u tqiegħed lill-ħaddiema taħt pressjoni kbira. Fi Frar 2026, l-IAEA rrappurtat żewġ każijiet oħra ta' telf totali tal-provvista tal-elettriku minn barra f'Zaporizhzhia. L-arrikkiment u r-riproċessar iqajmu tħassib separat għax it-tnejn huma sensittivi għall-proliferazzjoni."
+        "Il-gwerra tista' tagħmel ħsara lill-linji tal-elettriku, tinterrompi l-provvista tal-elettriku u t-tkessiħ, tirrestrinġi l-manutenzjoni u tqiegħed lill-ħaddiema taħt pressjoni kbira. Fi Frar 2026, l-IAEA rrappurtat żewġ każijiet oħra ta' telf totali tal-provvista esterna tal-elettriku fl-impjant ta' Zaporizhzhia. L-arrikkiment u r-riproċessar iqajmu tħassib separat għax it-tnejn huma sensittivi għall-proliferazzjoni tal-armi nukleari."
       ],
-      "why": "Reattur u l-fjuwil użat tiegħu jeħtieġu protezzjoni għal għexieren ta' snin, inkluż waqt l-għeluq, l-instabbiltà politika u l-gwerra.",
-      "context": "Reattur ma jistax jisplodi bħal bomba nukleari, u attakk ma jikkawżax awtomatikament tidwib tal-qalba. It-tħaddim ċivili mhuwiex programm tal-armi. Is-salvagwardji internazzjonali huma maħsuba biex jivverifikaw l-użu paċifiku."
+      "why": "Reattur u l-fjuwil użat tiegħu jeħtieġu protezzjoni għal għexieren ta' snin, inkluż meta r-reattur ikun mitfi u waqt l-instabbiltà politika u l-gwerra.",
+      "context": "Reattur ma jistax jisplodi bħal bomba nukleari, u attakk ma jikkawżax awtomatikament tidwib tal-qalba tar-reattur. It-tħaddim ċivili mhuwiex programm tal-armi. Is-salvagwardji internazzjonali huma maħsuba biex jivverifikaw l-użu paċifiku."
     },
     "waste-disposal": {
       "navTitle": "Skart",
-      "title": "Metodu ta' rimi mhuwiex repożitorju li qed jopera",
+      "title": "Metodu għar-rimi ma jfissirx li teżisti faċilità ta' rimi li diġà qed topera",
       "claim": "Il-problema tal-iskart diġà ġiet solvuta.",
       "evidence": [
-        "L-IAEA rrappurtat fl-2024 li ma kien qed jopera l-ebda repożitorju ġeoloġiku għal skart ta' livell għoli jew fjuwil użat. F'Marzu 2026, il-faċilitajiet ta' Posiva f'Olkiluoto fil-Finlandja kienu għadhom taħt rieżami għal liċenzja operattiva."
+        "L-IAEA rrappurtat fl-2024 li ma kienet qed topera l-ebda faċilità ta' rimi ġeoloġiku għal skart ta' livell għoli jew fjuwil użat. F'Marzu 2026, l-applikazzjoni għal-liċenzja operattiva tal-faċilitajiet ta' Posiva f'Olkiluoto fil-Finlandja kienet għadha qed tiġi eżaminata."
       ],
-      "why": "Fid-dati ta' dawk ir-rapporti, reattur ġdid kien jipproduċi aktar fjuwil użat qabel ma jkun qed jopera repożitorju għalih.",
-      "context": "Ix-xjenza tappoġġja r-rimi ġeoloġiku fil-fond. Il-kompitu li għadu mhux solvut huwa li r-repożitorji jingħataw liċenzja, jinbnew u jibdew joperaw."
+      "why": "Fid-dati ta' dawk ir-rapporti, reattur ġdid kien jipproduċi aktar fjuwil użat qabel ma tibda topera faċilità għar-rimi tiegħu.",
+      "context": "Ix-xjenza tappoġġja r-rimi ġeoloġiku fil-fond. Il-kompitu li għadu mhux solvut huwa li l-faċilitajiet ta' rimi jingħataw liċenzja, jinbnew u jibdew joperaw."
     },
     "smr-scale": {
       "navTitle": "Reatturi żgħar",
-      "title": "L-SMRs għadhom ma wrewx il-każ tagħhom fuq skala kbira",
-      "claim": "Reatturi modulari żgħar solvew il-problemi tal-ispiża u l-ħeffa tal-enerġija nukleari.",
+      "title": "L-SMRs għadhom ma wrewx li jistgħu jirnexxu fuq skala kbira",
+      "claim": "Reatturi modulari żgħar solvew il-problemi tal-ispejjeż u ż-żmien tal-enerġija nukleari.",
       "evidence": [
-        "SMRs diġà joperaw fir-Russja u fiċ-Ċina. Li jonqos huwa rekord ta' skjerament ripetibbli bi prezz kompetittiv. L-iffrankar imwiegħed jiddependi fuq disinji standard, produzzjoni fil-fabbrika u volum kbir ta' ordnijiet, filwaqt li reatturi iżgħar jitilfu parti mill-ekonomiji ta' skala."
+        "SMRs diġà joperaw fir-Russja u fiċ-Ċina. Għad m'hemmx esperjenza ppruvata ta' skjerament ripetibbli bi prezz kompetittiv. L-iffrankar imwiegħed jiddependi fuq disinji standard, produzzjoni fil-fabbrika u volum kbir ta' ordnijiet, filwaqt li reatturi iżgħar jitilfu parti mill-ekonomiji ta' skala."
       ],
       "why": "Il-gvernijiet għandhom jiġġudikaw l-SMRs skont proġetti lesti, mhux skont iffrankar li għadu jiddependi fuq produzzjoni tal-massa u tnaqqis futur fl-ispejjeż.",
-      "context": "Proġetti iżgħar jistgħu jkunu aktar faċli biex jiġu ffinanzjati u jistgħu jsibu rwoli utli. Ix-xenarji aktar b'saħħithom tal-IEA jassumu appoġġ tal-gvern, regolamentazzjoni aktar mgħaġġla, twettiq b'suċċess u tnaqqis kbir fl-ispejjeż."
+      "context": "Proġetti iżgħar jistgħu jkunu aktar faċli biex jiġu ffinanzjati u jistgħu jsibu rwoli utli. Ix-xenarji aktar ambizzjużi tal-IEA jassumu appoġġ tal-gvern, proċessi regolatorji aktar mgħaġġla, twettiq b'suċċess u tnaqqis kbir fl-ispejjeż."
     }
   },
   "sourceLocators": {
-    "ipcc-ar6-nuclear": "It-Taqsima 6.4.2.4 tkopri ż-żminijiet tal-kostruzzjoni, il-qbiż fil-proġetti, l-investiment bil-quddiem u l-kontroeżempji reġjonali.",
+    "ipcc-ar6-nuclear": "It-Taqsima 6.4.2.4 tkopri ż-żminijiet tal-kostruzzjoni, il-qbiż tal-ispejjeż tal-proġetti, l-investiment bil-quddiem u l-kontroeżempji reġjonali.",
     "iea-new-era": "Is-sommarju eżekuttiv ikopri l-finanzjament, ir-riskju tat-twettiq, il-konċentrazzjoni taċ-ċiklu tal-fjuwil u xenarji SMR kundizzjonali.",
-    "iea-secure-transitions": "Is-sommarju eżekuttiv jivvaluta l-ekonomija tal-estensjoni tal-ħajja ta' reatturi eżistenti separatament minn kostruzzjoni ġdida.",
+    "iea-secure-transitions": "Is-sommarju eżekuttiv jivvaluta l-vijabbiltà ekonomika tal-estensjoni tal-ħajja ta' reatturi eżistenti separatament minn kostruzzjoni ġdida.",
     "rte-france-2022": "It-taqsima nukleari tagħti disponibbiltà tal-flotta ta' 54%, it-tqabbil tal-2015–2019, il-kawżi u r-riżultat għas-sistema.",
-    "rte-france-h1-2026": "Il-pp. 22–23 tal-PDF, wara l-Figura 10, ikopru t-telf fid-disponibbiltà nukleari effettiva relatat mas-sħana ta' Ġunju–Lulju, il-limiti tar-rilaxxi termali u l-marġnijiet tas-sistema.",
+    "rte-france-h1-2026": "Il-pp. 22–23 tal-PDF, wara l-Figura 10, ikopru t-telf fid-disponibbiltà nukleari effettiva relatat mas-sħana ta' Ġunju–Lulju, il-limiti tar-rilaxxi termali u l-marġnijiet ta' riżerva tas-sistema.",
     "iaea-pris": "Dejta globali dwar id-disponibbiltà tar-reatturi. Aċċessata fis-16 ta' Lulju 2026.",
     "euratom-market-2025": "L-oriġini tal-uranju tal-UE, il-vulnerabbiltajiet fil-konverżjoni, l-arrikkiment u l-manifattura tal-fjuwil, u l-inventarji tal-kumpaniji tal-utilitajiet. Aċċessata fis-16 ta' Lulju 2026.",
-    "iaea-ukraine-2026": "Il-p. 6 tal-PDF, paragrafu 14, tirreġistra żewġ każijiet ta' telf totali tal-provvista tal-elettriku minn barra f'Zaporizhzhia fis-6 u t-13 ta' Diċembru 2025.",
-    "iaea-proliferation-resistance": "It-Taqsima 2, p. stampata 7 (p. 17 tal-PDF), tispjega għaliex faċilitajiet jew teknoloġiji ta' arrikkiment u riproċessar ċivili huma sensittivi għall-proliferazzjoni.",
+    "iaea-ukraine-2026": "Il-p. 6 tal-PDF, paragrafu 14, tirreġistra żewġ każijiet ta' telf totali tal-provvista esterna tal-elettriku fl-impjant ta' Zaporizhzhia fis-6 u t-13 ta' Diċembru 2025.",
+    "iaea-proliferation-resistance": "It-Taqsima 2, p. stampata 7 (p. 17 tal-PDF), tispjega għaliex faċilitajiet jew teknoloġiji ta' arrikkiment u riproċessar ċivili huma sensittivi għall-proliferazzjoni tal-armi nukleari.",
     "iaea-safeguards": "Tispjega kif is-salvagwardji internazzjonali jivverifikaw li l-materjal u t-teknoloġija nukleari jibqgħu jintużaw għal skopijiet paċifiċi.",
-    "iaea-disposal-roadmap": "It-Taqsima 1.1, p. stampata 2 (p. 12 tal-PDF), tgħid li ma kien qed jopera l-ebda repożitorju ġeoloġiku għal skart ta' livell għoli, inkluż fjuwil użat, fiż-żmien tal-pubblikazzjoni.",
+    "iaea-disposal-roadmap": "It-Taqsima 1.1, p. stampata 2 (p. 12 tal-PDF), tgħid li ma kienet qed topera l-ebda faċilità ta' rimi ġeoloġiku għal skart ta' livell għoli, inkluż fjuwil użat, fiż-żmien tal-pubblikazzjoni.",
     "stuk-onkalo-2026": "L-Artikolu 19, referenza 125 (p. 4 tal-PDF), jgħid li l-faċilitajiet ta' Posiva f'Olkiluoto kienu taħt rieżami għal liċenzja operattiva.",
-    "nrc-radioactive-waste": "Jiddefinixxi fjuwil użat tar-reatturi u skart radjuattiv ta' livell għoli u jiddeskrivi l-ġestjoni attwali tagħhom.",
+    "nrc-radioactive-waste": "Jiddefinixxi fjuwil nukleari użat tar-reatturi u skart radjuattiv ta' livell għoli u jiddeskrivi l-ġestjoni attwali tagħhom.",
     "iaea-smr-2025": "Jirrapporta żviluppi globali tal-SMR, inklużi unitajiet li qed joperaw fiċ-Ċina u fir-Russja."
   }
 }
