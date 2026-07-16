@@ -1,0 +1,146 @@
+{
+  "code": "hr",
+  "languageTag": "hr-HR",
+  "name": "Hrvatski",
+  "meta": {
+    "title": "Nuklearna energija nije rješenje",
+    "description": "Sedam razloga potkrijepljenih izvorima zbog kojih nove nuklearne elektrane ne bi trebale biti zadano ulaganje u zaštitu klime.",
+    "ogDescription": "Izvorima potkrijepljeni argumenti protiv toga da nove nuklearne elektrane postanu zadano ulaganje u zaštitu klime."
+  },
+  "ui": {
+    "skipToContent": "Prijeđi na glavni sadržaj",
+    "siteHomeLabel": "Nuklearna energija nije rješenje, početna stranica",
+    "primaryNavigation": "Glavna navigacija",
+    "argumentsNav": "Argumenti",
+    "methodNav": "Metoda",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Status dokaza",
+    "reviewed": "Dokazi pregledani",
+    "howWeCheck": "Kako provjeravamo tvrdnje",
+    "javascriptRequired": "Za interaktivne kontrole kartica potreban je JavaScript.",
+    "factCheckAvailable": "Cijeli pregledani tekst i svi izvori dostupni su u dokumentu za provjeru činjenica.",
+    "factCheckLink": "Otvori dokument za provjeru činjenica",
+    "scopeHeading": "Opseg",
+    "argumentsHeading": "Sedam problema novih nuklearnih elektrana",
+    "argumentsIntroduction": "Činjenice su na prvome mjestu. Svaka kartica zatim donosi naš zaključak i najvažniju ogradu.",
+    "claim": "Tvrdnja",
+    "why": "Važnost za nove projekte",
+    "context": "Što treba imati na umu",
+    "sources": "Izvori",
+    "cardReviewed": "Pregledano",
+    "reportCardError": "Prijavi pogrešku",
+    "expandSources": "Otvori sve izvore",
+    "collapseSources": "Zatvori sve izvore",
+    "jumpToArgument": "Prijeđi na argument",
+    "argumentList": "Argumenti utemeljeni na dokazima",
+    "methodHeading": "Kako radimo",
+    "reportError": "Prijavi pogrešku",
+    "readEditorialNotes": "Pročitaj uredničke bilješke",
+    "madeBy": "Izradio",
+    "sourceCode": "Izvorni kod",
+    "corrections": "Ispravci",
+    "language": "Jezik",
+    "chooseLanguage": "Odaberi jezik",
+    "contentError": "Pregledani sadržaj nije se mogao prikazati.",
+    "contentErrorLink": "Otvori dokument za provjeru činjenica.",
+    "correctionIssueTitle": "Ispravak dokaza",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "Što se čini netočnim ili nepotpunim?",
+    "correctionSource": "Predloženi izvor ili ispravak:"
+  },
+  "page": {
+    "title": "Nuklearna energija nije rješenje.",
+    "introduction": "Nuklearne elektrane proizvode električnu energiju s niskim emisijama ugljika. U nekim slučajevima nastavak rada postojećeg reaktora ima ekonomskog smisla. Izgradnja nove elektrane zasebno je pitanje. Moramo znati kada će početi proizvoditi, koliko će stajati, tko će snositi financijski rizik te kako će se riješiti opskrba gorivom, otpad i sigurnosni zahtjevi. Prema tim mjerilima nove nuklearne elektrane ne bi trebale biti zadani klimatski izbor. Ovo je naših sedam razloga.",
+    "scope": "Ovdje se bavimo širenjem nuklearne energetike, osobito novim reaktorima u Europi i Sjevernoj Americi. Ne tvrdimo da nuklearna energija ima visoke emisije ugljika niti da sada treba zatvoriti svaki postojeći reaktor. Nastavak rada i produljenje radnog vijeka zahtijevaju zasebnu procjenu svakog pojedinog slučaja.",
+    "method": "Tvrdimo da Europa nove reaktore ne bi trebala postaviti kao klimatski prioritet. Prihvaćamo da nuklearna energija ima niske emisije tijekom cijelog životnog ciklusa i da neke postojeće elektrane vrijedi zadržati u pogonu. Svaki argument povezan je s temeljnim dokazima, navodi gdje i kada vrijedi te objašnjava naš zaključak. Uključujemo i činjenice koje ne idu u prilog našem stajalištu. Ako je neki izvor pogrešan ili zastario, obavijestite nas."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Trošak",
+      "title": "Novi reaktori teret prebacuju na porezne obveznike i ulagače",
+      "claim": "Nuklearna energija je jeftina.",
+      "evidence": [
+        "Novi veliki reaktori zahtijevaju goleme početne iznose, a potom godine financiranja prije nego što prodaju ijednu jedinicu električne energije. IPCC je utvrdio da je izgradnja prvih projekata takve vrste u Sjevernoj Americi i Europi trajala više od 13 godina te da su stajali tri do četiri puta više od svojih izvornih proračuna."
+      ],
+      "why": "Kada su klimatski proračuni ograničeni, prednost trebaju imati projekti s pouzdanijim troškovima i rokovima dovršetka.",
+      "context": "Postojeći reaktori zaseban su slučaj i mogu biti troškovno konkurentni. Rezultati izgradnje razlikuju se i po regijama. Standardizirani projekti u istočnoj Aziji bili su brži, pa prekoračenja nisu neizbježna."
+    },
+    "construction-time": {
+      "navTitle": "Vrijeme",
+      "title": "Vrijeme izgradnje važno je za klimu",
+      "claim": "Novi reaktori brzo su rješenje za klimu.",
+      "evidence": [
+        "Reaktor počinje smanjivati emisije tek nakon priključenja na mrežu. IPCC navodi pet do šest godina za mnoge nedavne gradnje u istočnoj Aziji, ali više od 13 godina za prve projekte takve vrste u Sjevernoj Americi i Europi."
+      ],
+      "why": "Ako se provjereni čisti izvori električne energije mogu izgraditi prije, nove nuklearne elektrane manje će pridonijeti smanjenju emisija u kratkom roku.",
+      "context": "Standardizirani nuklearni program s uspostavljenim lancem opskrbe ipak bi mogao pomoći u duljem roku. Govorimo o tome što prvo graditi, a ne o tome ima li reaktor vrijednost tijekom cijelog svojeg radnog vijeka."
+    },
+    "fleet-outages": {
+      "navTitle": "Pouzdanost",
+      "title": "Nuklearne flote mogu izgubiti više reaktora odjednom",
+      "claim": "Rad u osnovnom opterećenju znači da je nuklearna energija uvijek pouzdana.",
+      "evidence": [
+        "Reaktori često ostvaruju visoku godišnju raspoloživost. Ipak, nisu otporni na zajedničke kvarove. Godine 2022. pregledi pukotina nastalih naponskom korozijom, popravci i zaostaci u održavanju smanjili su prosječnu raspoloživost cijele francuske flote na 54%, sa 73% u razdoblju 2015–2019.",
+        "Vrućina je u lipnju i srpnju 2026. donijela drugo zajedničko ograničenje. Pravila o zagrijavanju rijeka i ispuštanju topline uzrokovala su potpunu ili djelomičnu neraspoloživost francuskih reaktora uz rijeke. RTE je izmjerio stvarni gubitak raspoloživosti do približno 8 GW krajem lipnja i približno 9 GW oko sredine srpnja."
+      ],
+      "why": "Mreža s mnogo sličnih velikih reaktora treba dovoljno pričuve, međusobnih veza i zamjenskih izvora kako bi pokrila rijetke, ali velike ispade.",
+      "context": "Francuska je 2022. održala opskrbu električnom energijom, a raspoloživost nuklearnih elektrana poslije se oporavila. RTE navodi da je gubitak proizvodnje zbog vrućine 2026. ostao ograničen u odnosu na ukupnu proizvodnju flote te da je Francuska zadržala pozitivne rezerve. Izloženost se razlikuje ovisno o lokaciji i sustavu hlađenja."
+    },
+    "supply-chain": {
+      "navTitle": "Uvoz",
+      "title": "Nuklearna energija ne ukida ovisnost o uvozu",
+      "claim": "Nuklearna energija jamči energetsku neovisnost.",
+      "evidence": [
+        "Reaktoru nije potreban plinovod, ali su mu i dalje potrebni uran te usluge konverzije, obogaćivanja i proizvodnje goriva. Rusija je 2025. isporučila približno 16% urana, 24% usluga konverzije i 23% usluga obogaćivanja isporučenih energetskim poduzećima u EU-u."
+      ],
+      "why": "Reaktor izgrađen u zemlji nije isto što i domaća opskrba gorivom.",
+      "context": "Uran je kompaktan i lako ga je skladištiti, pa to nije isti rizik kao kod uvezenog plina. Krajem 2025. energetska poduzeća u EU-u u prosjeku su imala dovoljno zaliha za više od tri ponovna punjenja reaktora. Kanada je bila najveći dobavljač urana."
+    },
+    "war-and-security": {
+      "navTitle": "Sigurnost",
+      "title": "Rat stvara opasnosti koje traju desetljećima",
+      "claim": "Civilna nuklearna energetika zaštićena je od geopolitičkih sukoba.",
+      "evidence": [
+        "Rat može oštetiti dalekovode, prekinuti pristup električnoj energiji i hlađenju, ograničiti održavanje i izložiti osoblje teškom pritisku. U veljači 2026. IAEA je izvijestila o još dva potpuna gubitka vanjskog napajanja u nuklearnoj elektrani Zaporižja. Obogaćivanje i prerada izazivaju zasebnu zabrinutost jer su oba postupka osjetljiva s gledišta širenja nuklearnog oružja."
+      ],
+      "why": "Reaktor i njegovo istrošeno gorivo trebaju zaštitu desetljećima, uključujući tijekom obustave rada, političke nestabilnosti i rata.",
+      "context": "Reaktor ne može eksplodirati poput nuklearne bombe, a napad ne uzrokuje automatski taljenje jezgre. Civilni rad nije program nuklearnog naoružanja. Međunarodne zaštitne mjere služe za provjeru mirnodopske uporabe."
+    },
+    "waste-disposal": {
+      "navTitle": "Otpad",
+      "title": "Metoda odlaganja nije isto što i odlagalište u pogonu",
+      "claim": "Problem otpada već je riješen.",
+      "evidence": [
+        "IAEA je 2024. izvijestila da ne radi nijedno geološko odlagalište visokoaktivnog otpada ili istrošenog goriva. U ožujku 2026. objekti tvrtke Posiva na lokaciji Olkiluoto u Finskoj još su bili u postupku ocjene dozvole za rad."
+      ],
+      "why": "Na datume tih izvješća novi bi reaktor proizvodio dodatno istrošeno gorivo prije nego što bi odlagalište za njega počelo raditi.",
+      "context": "Znanost podupire duboko geološko odlaganje. Neriješeni je zadatak ishoditi dozvole za odlagališta, izgraditi ih i pustiti u rad."
+    },
+    "smr-scale": {
+      "navTitle": "Mali reaktori",
+      "title": "SMR-ovi nisu dokazali opravdanost u velikom opsegu",
+      "claim": "Mali modularni reaktori riješili su probleme nuklearne energetike s troškovima i brzinom izgradnje.",
+      "evidence": [
+        "SMR-ovi već rade u Rusiji i Kini. Nedostaju, međutim, rezultati ponovljive primjene po konkurentnoj cijeni. Obećane uštede ovise o standardnim projektima, tvorničkoj proizvodnji i velikom broju narudžbi, dok manji reaktori gube dio ekonomije razmjera."
+      ],
+      "why": "Vlade bi SMR-ove trebale ocjenjivati prema dovršenim projektima, a ne prema uštedama koje još ovise o masovnoj proizvodnji i budućem smanjenju troškova.",
+      "context": "Manje projekte možda je lakše financirati i mogli bi pronaći korisne namjene. Ambiciozniji scenariji agencije IEA pretpostavljaju državnu potporu, bržu regulaciju, uspješnu provedbu i velika smanjenja troškova."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Odjeljak 6.4.2.4 obuhvaća vrijeme izgradnje, prekoračenja projekata, početna ulaganja i regionalne protuprimjere.",
+    "iea-new-era": "Izvršni sažetak obuhvaća financiranje, rizik provedbe, koncentraciju gorivnog ciklusa i uvjetne scenarije za SMR-ove.",
+    "iea-secure-transitions": "Izvršni sažetak zasebno od nove izgradnje procjenjuje ekonomsku opravdanost produljenja rada postojećih reaktora.",
+    "rte-france-2022": "Odjeljak o nuklearnoj energiji navodi raspoloživost flote od 54%, usporedbu s razdobljem 2015–2019, uzroke i ishod za sustav.",
+    "rte-france-h1-2026": "PDF str. 22–23, nakon slike 10, obuhvaća gubitak stvarne raspoloživosti nuklearnih elektrana zbog vrućine u lipnju i srpnju, ograničenja ispuštanja topline i rezerve sustava.",
+    "iaea-pris": "Globalni podatci o raspoloživosti reaktora. Pristupljeno 16. srpnja 2026.",
+    "euratom-market-2025": "Podrijetlo urana u EU-u, konverzija, obogaćivanje, ranjivosti proizvodnje goriva i zalihe energetskih poduzeća. Pristupljeno 16. srpnja 2026.",
+    "iaea-ukraine-2026": "PDF str. 6, odlomak 14, bilježi dva potpuna gubitka vanjskog napajanja nuklearne elektrane Zaporižja 6. i 13. prosinca 2025.",
+    "iaea-proliferation-resistance": "Odjeljak 2, tiskana str. 7 (PDF str. 17), objašnjava zašto su objekti ili tehnologije za obogaćivanje i civilnu preradu osjetljivi s gledišta širenja nuklearnog oružja.",
+    "iaea-safeguards": "Objašnjava kako se međunarodnim zaštitnim mjerama provjerava ostaju li nuklearni materijal i tehnologija u mirnodopskoj uporabi.",
+    "iaea-disposal-roadmap": "Odjeljak 1.1, tiskana str. 2 (PDF str. 12), navodi da u trenutku objave nije radilo nijedno geološko odlagalište visokoaktivnog otpada, uključujući istrošeno gorivo.",
+    "stuk-onkalo-2026": "Članak 19, upućivanje 125 (PDF str. 4), navodi da su objekti tvrtke Posiva na lokaciji Olkiluoto bili u postupku ocjene dozvole za rad.",
+    "nrc-radioactive-waste": "Definira istrošeno reaktorsko gorivo i visokoaktivni radioaktivni otpad te opisuje sadašnje postupanje s njima.",
+    "iaea-smr-2025": "Izvješćuje o razvoju SMR-ova u svijetu, uključujući jedinice u pogonu u Kini i Rusiji."
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "code": "lt",
+  "languageTag": "lt-LT",
+  "name": "Lietuvių",
+  "meta": {
+    "title": "Branduolinė energetika nėra išeitis",
+    "description": "Septynios šaltiniais pagrįstos priežastys, kodėl nauja branduolinė energetika neturėtų būti numatytoji investicija į klimato apsaugą.",
+    "ogDescription": "Šaltiniais pagrįsti argumentai prieš naujos branduolinės energetikos pasirinkimą kaip numatytosios investicijos į klimato apsaugą."
+  },
+  "ui": {
+    "skipToContent": "Pereiti prie pagrindinio turinio",
+    "siteHomeLabel": "Branduolinė energetika nėra išeitis, pradinis puslapis",
+    "primaryNavigation": "Pagrindinis naršymas",
+    "argumentsNav": "Argumentai",
+    "methodNav": "Metodas",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Įrodymų būsena",
+    "reviewed": "Įrodymai patikrinti",
+    "howWeCheck": "Kaip tikriname teiginius",
+    "javascriptRequired": "Interaktyviems kortelių valdikliams reikalingas JavaScript.",
+    "factCheckAvailable": "Visas patikrintas tekstas ir visi šaltiniai pateikti faktų patikros dokumente.",
+    "factCheckLink": "Atverti faktų patikros dokumentą",
+    "scopeHeading": "Apimtis",
+    "argumentsHeading": "Septynios naujos branduolinės energetikos problemos",
+    "argumentsIntroduction": "Pirmiausia pateikiami faktai. Tada kiekvienoje kortelėje nurodoma mūsų išvada ir svarbiausia išlyga.",
+    "claim": "Teiginys",
+    "why": "Kodėl tai svarbu naujiems projektams",
+    "context": "Ką reikėtų turėti omenyje",
+    "sources": "Šaltiniai",
+    "cardReviewed": "Patikrinta",
+    "reportCardError": "Pranešti apie klaidą",
+    "expandSources": "Atverti visus šaltinius",
+    "collapseSources": "Užverti visus šaltinius",
+    "jumpToArgument": "Pereiti prie argumento",
+    "argumentList": "Įrodymais pagrįsti argumentai",
+    "methodHeading": "Kaip dirbame",
+    "reportError": "Pranešti apie klaidą",
+    "readEditorialNotes": "Skaityti redakcines pastabas",
+    "madeBy": "Parengė",
+    "sourceCode": "Pirminis kodas",
+    "corrections": "Pataisymai",
+    "language": "Kalba",
+    "chooseLanguage": "Pasirinkti kalbą",
+    "contentError": "Patikrinto turinio parodyti nepavyko.",
+    "contentErrorLink": "Atverti faktų patikros dokumentą.",
+    "correctionIssueTitle": "Įrodymų pataisa",
+    "correctionArgument": "Argumentas",
+    "correctionQuestion": "Kas atrodo netikslu arba neišsamiai pateikta?",
+    "correctionSource": "Siūlomas šaltinis arba pataisa:"
+  },
+  "page": {
+    "title": "Branduolinė energetika nėra išeitis.",
+    "introduction": "Branduolinės elektrinės gamina mažo anglies dioksido pėdsako elektros energiją. Kai kuriais atvejais ekonomiškai pagrįsta palikti esamą reaktorių veikti. Naujos elektrinės statyba yra kitas klausimas. Turime žinoti, kada ji pradės gaminti energiją, kiek kainuos, kas prisiims finansinę riziką ir kaip bus sprendžiami jos kuro tiekimo, atliekų ir saugumo poreikiai. Pagal šiuos kriterijus nauja branduolinė energetika neturėtų būti numatytasis klimato politikos pasirinkimas. Štai septynios mūsų priežastys.",
+    "scope": "Čia nagrinėjame plėtrą, ypač naujus reaktorius Europoje ir Šiaurės Amerikoje. Neteigiame, kad branduolinė energetika išskiria daug anglies dioksido arba kad dabar reikėtų uždaryti kiekvieną esamą reaktorių. Tolesnę eksploataciją ir eksploatavimo trukmės pratęsimą reikia vertinti kiekvienu konkrečiu atveju.",
+    "method": "Teigiame, kad Europa neturėtų naujų reaktorių laikyti klimato politikos prioritetu. Pripažįstame, kad branduolinės energetikos viso gyvavimo ciklo emisijos yra mažos ir kad kai kurias esamas elektrines verta palikti veikti. Prie kiekvieno argumento pateikiami jį pagrindžiantys įrodymai, nurodoma, kur ir kada jis taikytinas, ir paaiškinama mūsų išvada. Taip pat įtraukiame mūsų pozicijai prieštaraujančius faktus. Jei šaltinis yra klaidingas arba pasenęs, praneškite mums."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Kaina",
+      "title": "Nauji reaktoriai užkrauna naštą mokesčių mokėtojams ir investuotojams",
+      "claim": "Branduolinė energetika yra pigi.",
+      "evidence": [
+        "Naujiems dideliems reaktoriams iš pradžių reikia milžiniškų sumų, o tada dar ne vienus metus trunkančio finansavimo, kol jie pradeda parduoti elektros energiją. IPCC nustatė, kad pirmieji tokio tipo projektai Šiaurės Amerikoje ir Europoje buvo statomi ilgiau nei 13 metų ir kainavo tris ar keturis kartus daugiau už pradinį biudžetą."
+      ],
+      "why": "Kai klimato apsaugai skiriamos lėšos ribotos, pirmenybė turėtų būti teikiama projektams, kurių kaina ir užbaigimo terminai patikimesni.",
+      "context": "Esami reaktoriai yra atskiras atvejis ir gali būti konkurencingi kainos požiūriu. Statybos rezultatai taip pat skiriasi pagal regioną. Standartizuoti projektai Rytų Azijoje įgyvendinti greičiau, todėl biudžeto viršijimas nėra neišvengiamas."
+    },
+    "construction-time": {
+      "navTitle": "Laikas",
+      "title": "Statybos trukmė svarbi klimatui",
+      "claim": "Nauji reaktoriai yra greitas klimato problemos sprendimas.",
+      "evidence": [
+        "Reaktorius pradeda padėti išvengti emisijų tik prijungtas prie elektros tinklo. IPCC nurodo, kad daugelio pastarųjų projektų Rytų Azijoje statyba truko penkerius ar šešerius metus, tačiau pirmieji tokio tipo projektai Šiaurės Amerikoje ir Europoje truko ilgiau nei 13 metų."
+      ],
+      "why": "Jei patikrintus švarios energijos pajėgumus galima įrengti greičiau, nauja branduolinė energetika artimiausiu metu emisijas sumažins mažiau.",
+      "context": "Standartizuota branduolinės energetikos programa su išplėtota tiekimo grandine ilgesniu laikotarpiu vis tiek galėtų būti naudinga. Kalbame apie tai, ką statyti pirmiausia, o ne apie tai, ar reaktorius yra vertingas per visą savo eksploatavimo laiką."
+    },
+    "fleet-outages": {
+      "navTitle": "Patikimumas",
+      "title": "Branduolinių reaktorių parke keli reaktoriai gali sustoti vienu metu",
+      "claim": "Bazinė galia reiškia, kad branduolinė energetika visada yra patikima.",
+      "evidence": [
+        "Reaktoriai dažnai pasižymi dideliu metiniu parengties koeficientu. Vis dėlto jie nėra apsaugoti nuo bendrų gedimų. 2022 m. įtempių korozijos patikros, remontas ir susikaupę techninės priežiūros darbai sumažino vidutinį Prancūzijos reaktorių parko parengties koeficientą iki 54%, palyginti su 73% 2015–2019 m.",
+        "2026 m. birželį ir liepą karštis sukėlė kitokį bendrą apribojimą. Upių šilimo ir šiluminių išmetimų taisyklės lėmė visišką arba dalinį Prancūzijos paupiuose esančių reaktorių neprieinamumą. RTE nustatė, kad birželio pabaigoje faktinis parengties praradimas siekė iki maždaug 8 GW, o apie liepos vidurį maždaug 9 GW."
+      ],
+      "why": "Elektros tinklui, kuriame veikia daug panašių didelių reaktorių, reikia pakankamų rezervų, jungčių ir pakaitinių pajėgumų retiems, bet dideliems veiklos sutrikimams kompensuoti.",
+      "context": "2022 m. Prancūzijai pavyko išlaikyti elektros tiekimą, o vėliau branduolinių pajėgumų parengtis atsigavo. RTE teigia, kad 2026 m. karščio sukeltas gamybos praradimas buvo ribotas, palyginti su bendra reaktorių parko gamyba, ir Prancūzija išlaikė teigiamą galios rezervą. Rizika skiriasi pagal vietą ir aušinimo sistemą."
+    },
+    "supply-chain": {
+      "navTitle": "Importas",
+      "title": "Branduolinė energetika nepanaikina priklausomybės nuo importo",
+      "claim": "Branduolinė energetika užtikrina energetinę nepriklausomybę.",
+      "evidence": [
+        "Reaktoriui nereikia dujotiekio, bet vis tiek reikia urano ir konversijos, sodrinimo bei kuro gamybos paslaugų. 2025 m. Rusija tiekė apie 16% urano, 24% konversijos paslaugų ir 23% sodrinimo paslaugų, pristatytų ES energetikos bendrovėms."
+      ],
+      "why": "Šalyje pastatytas reaktorius nėra tas pats, kas vietinis kuro tiekimas.",
+      "context": "Uranas yra kompaktiškas ir jį lengva kaupti, todėl ši rizika nėra tokia pati kaip importuojamų dujų. 2025 m. pabaigoje ES energetikos bendrovės turėjo atsargų, kurių vidutiniškai pakaktų daugiau nei trims reaktoriaus kuro perkrovimams. Kanada buvo didžiausia urano tiekėja."
+    },
+    "war-and-security": {
+      "navTitle": "Saugumas",
+      "title": "Karas sukuria dešimtmečius trunkančius pavojus",
+      "claim": "Civilinė branduolinė energetika yra apsaugota nuo geopolitinių konfliktų.",
+      "evidence": [
+        "Karas gali sugadinti elektros linijas, nutraukti elektros tiekimą ir aušinimą, apriboti techninę priežiūrą bei sukelti darbuotojams didžiulę įtampą. 2026 m. vasarį IAEA pranešė apie dar du visiškus išorinio elektros tiekimo praradimus Zaporizhzhia. Sodrinimas ir perdirbimas kelia atskirą susirūpinimą, nes abi veiklos yra jautrios branduolinių ginklų platinimo požiūriu."
+      ],
+      "why": "Reaktorių ir jo panaudotą kurą reikia saugoti dešimtmečius, taip pat veiklos nutraukimo, politinio nestabilumo ir karo metu.",
+      "context": "Reaktorius negali sprogti kaip atominė bomba, o užpuolimas savaime nesukelia aktyviosios zonos išsilydymo. Civilinė eksploatacija nėra ginklavimosi programa. Tarptautinių garantijų paskirtis yra patikrinti taikų naudojimą."
+    },
+    "waste-disposal": {
+      "navTitle": "Atliekos",
+      "title": "Atliekų šalinimo metodas dar nėra veikiantis atliekynas",
+      "claim": "Atliekų problema jau išspręsta.",
+      "evidence": [
+        "IAEA 2024 m. pranešė, kad neveikė nė vienas didelio aktyvumo atliekų ar panaudoto kuro geologinis atliekynas. 2026 m. kovą Posiva objektų Olkiluoto, Suomijoje, eksploatavimo licencija vis dar buvo svarstoma."
+      ],
+      "why": "Tų ataskaitų datomis naujas reaktorius būtų gaminęs daugiau panaudoto kuro dar iki jam skirto atliekyno veiklos pradžios.",
+      "context": "Moksliniai duomenys pagrindžia giluminį geologinį atliekų šalinimą. Neišspręstas uždavinys yra gauti atliekynų licencijas, juos pastatyti ir pradėti eksploatuoti."
+    },
+    "smr-scale": {
+      "navTitle": "Mažieji reaktoriai",
+      "title": "SMR dar neįrodė savo tinkamumo dideliu mastu",
+      "claim": "Mažieji moduliniai reaktoriai išsprendė branduolinės energetikos kainos ir statybos trukmės problemas.",
+      "evidence": [
+        "SMR jau veikia Rusijoje ir Kinijoje. Trūksta pakartojamo diegimo konkurencinga kaina patirties. Žadamas sutaupymas priklauso nuo standartizuotų projektų, gamyklinės gamybos ir didelio užsakymų portfelio, o mažesni reaktoriai praranda dalį masto ekonomijos."
+      ],
+      "why": "Vyriausybės turėtų vertinti SMR pagal užbaigtus projektus, o ne pagal sutaupymą, kuris vis dar priklauso nuo masinės gamybos ir kainų mažėjimo ateityje.",
+      "context": "Mažesnius projektus gali būti lengviau finansuoti ir jie galėtų atlikti naudingas funkcijas. Palankesniuose IEA scenarijuose daroma prielaida, kad bus teikiama vyriausybės parama, reguliavimas vyks greičiau, projektai bus sėkmingai įgyvendinti ir išlaidos smarkiai sumažės."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "6.4.2.4 skyriuje aptariama statybos trukmė, projektų biudžeto viršijimas, pradinės investicijos ir regioniniai priešingi pavyzdžiai.",
+    "iea-new-era": "Santraukoje aptariamas finansavimas, įgyvendinimo rizika, kuro ciklo koncentracija ir sąlyginiai SMR scenarijai.",
+    "iea-secure-transitions": "Santraukoje esamų reaktorių eksploatavimo trukmės pratęsimo ekonomika vertinama atskirai nuo naujų statybų.",
+    "rte-france-2022": "Branduolinės energetikos skyriuje nurodomas 54% reaktorių parko parengties koeficientas, palyginimas su 2015–2019 m., priežastys ir poveikis sistemai.",
+    "rte-france-h1-2026": "PDF 22–23 p., po 10 pav., aptariamas birželio–liepos karščio sukeltas faktinio branduolinių pajėgumų parengties praradimas, šiluminių išmetimų ribos ir sistemos galios rezervas.",
+    "iaea-pris": "Pasauliniai reaktorių parengties duomenys. Žiūrėta 2026 m. liepos 16 d.",
+    "euratom-market-2025": "ES urano kilmė, konversijos, sodrinimo ir kuro gamybos pažeidžiamumas bei energetikos bendrovių atsargos. Žiūrėta 2026 m. liepos 16 d.",
+    "iaea-ukraine-2026": "PDF 6 p. 14 pastraipoje užfiksuoti du visiški išorinio elektros tiekimo praradimai Zaporizhzhia 2025 m. gruodžio 6 ir 13 d.",
+    "iaea-proliferation-resistance": "2 skyriuje, spausdinto leidinio 7 p. (PDF 17 p.), aiškinama, kodėl sodrinimo ir civilinio perdirbimo objektai arba technologijos yra jautrūs branduolinių ginklų platinimo požiūriu.",
+    "iaea-safeguards": "Aiškinama, kaip tarptautinės garantijos padeda tikrinti, ar branduolinės medžiagos ir technologijos tebenaudojamos taikiems tikslams.",
+    "iaea-disposal-roadmap": "1.1 skyriuje, spausdinto leidinio 2 p. (PDF 12 p.), nurodoma, kad paskelbimo metu neveikė nė vienas didelio aktyvumo atliekų, įskaitant panaudotą kurą, geologinis atliekynas.",
+    "stuk-onkalo-2026": "19 straipsnyje, 125 nuorodoje (PDF 4 p.), teigiama, kad Posiva objektų Olkiluoto eksploatavimo licencija buvo svarstoma.",
+    "nrc-radioactive-waste": "Apibrėžiamas panaudotas reaktorių kuras ir didelio aktyvumo radioaktyviosios atliekos bei aprašomas dabartinis jų tvarkymas.",
+    "iaea-smr-2025": "Pranešama apie SMR plėtrą pasaulyje, įskaitant veikiančius blokus Kinijoje ir Rusijoje."
+  }
+}

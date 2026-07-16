@@ -1,0 +1,146 @@
+{
+  "code": "sv",
+  "languageTag": "sv-SE",
+  "name": "Svenska",
+  "meta": {
+    "title": "Kärnkraft är inte lösningen",
+    "description": "Sju källbelagda skäl till att ny kärnkraft inte bör vara standardinvesteringen för klimatet.",
+    "ogDescription": "Ett källbelagt argument mot att göra ny kärnkraft till standardinvesteringen för klimatet."
+  },
+  "ui": {
+    "skipToContent": "Gå till huvudinnehållet",
+    "siteHomeLabel": "Kärnkraft är inte lösningen, startsida",
+    "primaryNavigation": "Huvudnavigering",
+    "argumentsNav": "Argument",
+    "methodNav": "Metod",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Underlagets status",
+    "reviewed": "Underlaget granskat",
+    "howWeCheck": "Så granskar vi påståenden",
+    "javascriptRequired": "JavaScript krävs för kortens interaktiva funktioner.",
+    "factCheckAvailable": "Den fullständiga granskade texten och alla källor finns i faktagranskningsdokumentet.",
+    "factCheckLink": "Öppna faktagranskningsdokumentet",
+    "scopeHeading": "Avgränsning",
+    "argumentsHeading": "Sju problem med ny kärnkraft",
+    "argumentsIntroduction": "Fakta kommer först. Därefter ger varje kort vår slutsats och det viktigaste förbehållet.",
+    "claim": "Påståendet",
+    "why": "Varför det är viktigt för nybyggen",
+    "context": "Vad man bör tänka på",
+    "sources": "Källor",
+    "cardReviewed": "Granskat",
+    "reportCardError": "Rapportera ett fel",
+    "expandSources": "Öppna alla källor",
+    "collapseSources": "Stäng alla källor",
+    "jumpToArgument": "Gå till ett argument",
+    "argumentList": "Källbelagda argument",
+    "methodHeading": "Så arbetar vi",
+    "reportError": "Rapportera ett fel",
+    "readEditorialNotes": "Läs de redaktionella kommentarerna",
+    "madeBy": "Skapad av",
+    "sourceCode": "Källkod",
+    "corrections": "Rättelser",
+    "language": "Språk",
+    "chooseLanguage": "Välj språk",
+    "contentError": "Det granskade innehållet kunde inte visas.",
+    "contentErrorLink": "Öppna faktagranskningsdokumentet.",
+    "correctionIssueTitle": "Rättelse av underlaget",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "Vad verkar vara felaktigt eller ofullständigt?",
+    "correctionSource": "Föreslagen källa eller rättelse:"
+  },
+  "page": {
+    "title": "Kärnkraft är inte lösningen.",
+    "introduction": "Kärnkraft producerar el med låga koldioxidutsläpp. I vissa fall är det ekonomiskt motiverat att hålla en befintlig reaktor i drift. Att bygga ett nytt kraftverk är en annan fråga. Vi behöver veta när det börjar producera, vad det kommer att kosta, vem som bär den ekonomiska risken och hur bränsleförsörjningen, avfallet och säkerhetsbehoven ska hanteras. Utifrån den bedömningen bör ny kärnkraft inte vara standardvalet för klimatet. Här är våra sju skäl.",
+    "scope": "Här behandlar vi utbyggnad, särskilt nya reaktorer i Europa och Nordamerika. Vi hävdar inte att kärnkraft har höga koldioxidutsläpp eller att alla befintliga reaktorer bör stängas nu. Fortsatt drift och livstidsförlängningar behöver prövas från fall till fall.",
+    "method": "Vi argumenterar för att Europa inte bör göra nya reaktorer till en klimatprioritering. Vi medger att kärnkraft har låga utsläpp under hela livscykeln och att vissa befintliga kraftverk bör hållas i drift. Varje argument länkar till det underliggande underlaget, anger var och när det gäller och förklarar vår slutsats. Vi tar också med fakta som talar emot vår ståndpunkt. Meddela oss om en källa är felaktig eller inaktuell."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Kostnad",
+      "title": "Nya reaktorer lägger risken på skattebetalare och investerare",
+      "claim": "Kärnkraft är billig.",
+      "evidence": [
+        "Nya stora reaktorer kräver enorma belopp i förskott och sedan flera års finansiering innan de säljer någon el. IPCC konstaterade att de första projekten av sitt slag i Nordamerika och Europa tog mer än 13 år att bygga och kostade tre till fyra gånger den ursprungliga budgeten."
+      ],
+      "why": "När klimatbudgetarna är begränsade bör projekt med mer tillförlitliga kostnader och slutdatum komma först.",
+      "context": "Befintliga reaktorer är ett separat fall och kan vara kostnadsmässigt konkurrenskraftiga. Byggresultaten varierar också mellan regioner. Standardiserade projekt i Östasien har gått snabbare, så överskridanden är inte oundvikliga."
+    },
+    "construction-time": {
+      "navTitle": "Byggtid",
+      "title": "Byggtiden är viktig för klimatet",
+      "claim": "Nya reaktorer är en snabb klimatlösning.",
+      "evidence": [
+        "En reaktor börjar undvika utsläpp först när den ansluts till elnätet. IPCC anger fem till sex år för många nyare byggen i Östasien, men mer än 13 år för de första projekten av sitt slag i Nordamerika och Europa."
+      ],
+      "why": "Om beprövad ren elproduktion kan byggas tidigare kommer ny kärnkraft att göra mindre för att minska utsläppen på kort sikt.",
+      "context": "Ett standardiserat kärnkraftsprogram med en etablerad leveranskedja skulle ändå kunna bidra på längre sikt. Vår poäng gäller vad som ska byggas först, inte om en reaktor har ett värde under hela sin livslängd."
+    },
+    "fleet-outages": {
+      "navTitle": "Tillförlitlighet",
+      "title": "Flera reaktorer i en kärnkraftsflotta kan falla bort samtidigt",
+      "claim": "Baskraft betyder att kärnkraft alltid är tillförlitlig.",
+      "evidence": [
+        "Reaktorer har ofta hög årlig tillgänglighet. De är inte immuna mot gemensamma fel. Under 2022 sänkte inspektioner för spänningskorrosion, reparationer och eftersatt underhåll den genomsnittliga tillgängligheten i Frankrikes flotta till 54 %, från 73 % under 2015–2019.",
+        "Värmen skapade en annan gemensam begränsning i juni och juli 2026. Regler om uppvärmning av floder och termiska utsläpp ledde till fullständig eller partiell otillgänglighet för franska reaktorer vid floder. RTE mätte en effektiv tillgänglighetsförlust på upp till cirka 8 GW i slutet av juni och cirka 9 GW omkring mitten av juli."
+      ],
+      "why": "Ett elnät med många likartade stora reaktorer behöver tillräckliga reserver, överföringsförbindelser och ersättningskraft för att täcka sällsynta men omfattande bortfall.",
+      "context": "Frankrike upprätthöll elförsörjningen 2022 och kärnkraftens tillgänglighet återhämtade sig senare. Enligt RTE förblev den värmerelaterade produktionsförlusten 2026 begränsad i förhållande till flottans totala produktion, och Frankrike hade fortsatt positiva marginaler. Exponeringen varierar beroende på plats och kylsystem."
+    },
+    "supply-chain": {
+      "navTitle": "Import",
+      "title": "Kärnkraft gör inte slut på importberoendet",
+      "claim": "Kärnkraft garanterar energioberoende.",
+      "evidence": [
+        "En reaktor behöver ingen gasledning, men behöver fortfarande uran och tjänster för konvertering, anrikning och bränsletillverkning. Under 2025 levererade Ryssland cirka 16 % av uranet, 24 % av konverteringstjänsterna och 23 % av anrikningstjänsterna till energibolag i EU."
+      ],
+      "why": "En reaktor som byggs i hemlandet är inte detsamma som en inhemsk bränsleförsörjning.",
+      "context": "Uran är kompakt och lätt att lagra, så risken är inte densamma som med importerad gas. I slutet av 2025 hade energibolagen i EU i genomsnitt tillräckliga lager för mer än tre omladdningar av reaktorer. Kanada var den största uranleverantören."
+    },
+    "war-and-security": {
+      "navTitle": "Säkerhet",
+      "title": "Krig skapar faror som varar i årtionden",
+      "claim": "Civil kärnkraft är avskärmad från geopolitiska konflikter.",
+      "evidence": [
+        "Krig kan skada kraftledningar, avbryta tillgången till el och kylning, begränsa underhållet och utsätta personalen för svåra påfrestningar. I februari 2026 rapporterade IAEA ytterligare två fullständiga bortfall av extern strömförsörjning vid Zaporizhzhia. Anrikning och upparbetning väcker en separat oro eftersom båda är känsliga ur spridningssynpunkt."
+      ],
+      "why": "En reaktor och dess använda bränsle behöver skydd i årtionden, även under avställning, politisk instabilitet och krig.",
+      "context": "En reaktor kan inte explodera som en atombomb, och en attack orsakar inte automatiskt en härdsmälta. Civil drift är inget vapenprogram. Internationella säkerhetskontroller är utformade för att verifiera fredlig användning."
+    },
+    "waste-disposal": {
+      "navTitle": "Avfall",
+      "title": "En slutförvarsmetod är inte ett slutförvar i drift",
+      "claim": "Avfallsproblemet är redan löst.",
+      "evidence": [
+        "IAEA rapporterade 2024 att inget geologiskt slutförvar för högaktivt avfall eller använt bränsle var i drift. I mars 2026 granskades Posivas anläggningar i Olkiluoto i Finland fortfarande inför ett drifttillstånd."
+      ],
+      "why": "Vid tidpunkterna för dessa rapporter skulle en ny reaktor ha producerat mer använt bränsle innan ett slutförvar för det var i drift.",
+      "context": "Vetenskapen stöder djup geologisk slutförvaring. Den återstående uppgiften är att få slutförvaren godkända, byggda och tagna i drift."
+    },
+    "smr-scale": {
+      "navTitle": "Små reaktorer",
+      "title": "SMR har inte bevisat sin förmåga i stor skala",
+      "claim": "Små modulära reaktorer har löst kärnkraftens kostnads- och tidsproblem.",
+      "evidence": [
+        "SMR är redan i drift i Ryssland och Kina. Det som saknas är dokumenterade resultat för upprepningsbar utbyggnad till konkurrenskraftiga priser. De utlovade besparingarna är beroende av standardkonstruktioner, fabrikstillverkning och en stor orderbok, medan mindre reaktorer förlorar vissa stordriftsfördelar."
+      ],
+      "why": "Regeringar bör bedöma SMR utifrån slutförda projekt, inte utifrån besparingar som fortfarande är beroende av massproduktion och framtida kostnadsminskningar.",
+      "context": "Mindre projekt kan vara lättare att finansiera och skulle kunna fylla användbara funktioner. IEA:s mer ambitiösa scenarier förutsätter statligt stöd, snabbare reglering, framgångsrikt genomförande och stora kostnadsminskningar."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Avsnitt 6.4.2.4 behandlar byggtider, projektöverskridanden, initiala investeringar och regionala motexempel.",
+    "iea-new-era": "Sammanfattningen behandlar finansiering, genomföranderisk, koncentration i bränslecykeln och villkorade SMR-scenarier.",
+    "iea-secure-transitions": "Sammanfattningen bedömer ekonomin i att förlänga befintliga reaktorers livslängd separat från nybyggnation.",
+    "rte-france-2022": "Avsnittet om kärnkraft anger en tillgänglighet i flottan på 54 %, jämförelsen med 2015–2019, orsakerna och utfallet för systemet.",
+    "rte-france-h1-2026": "PDF s. 22–23, efter figur 10, behandlar den värmerelaterade förlusten av effektiv tillgänglighet för kärnkraft i juni och juli, gränser för termiska utsläpp och systemmarginaler.",
+    "iaea-pris": "Globala data om reaktortillgänglighet. Hämtat 16 juli 2026.",
+    "euratom-market-2025": "Ursprunget för EU:s uran, sårbarheter inom konvertering, anrikning och bränsletillverkning samt energibolagens lager. Hämtat 16 juli 2026.",
+    "iaea-ukraine-2026": "PDF s. 6, punkt 14, dokumenterar två fullständiga bortfall av extern strömförsörjning vid Zaporizhzhia den 6 och 13 december 2025.",
+    "iaea-proliferation-resistance": "Avsnitt 2, tryckt s. 7 (PDF s. 17), förklarar varför anläggningar eller tekniker för anrikning och civil upparbetning är känsliga ur spridningssynpunkt.",
+    "iaea-safeguards": "Förklarar hur internationella säkerhetskontroller verifierar att kärnmaterial och kärnteknik fortsätter att användas för fredliga ändamål.",
+    "iaea-disposal-roadmap": "Avsnitt 1.1, tryckt s. 2 (PDF s. 12), anger att inget geologiskt slutförvar för högaktivt avfall, inklusive använt bränsle, var i drift vid publiceringen.",
+    "stuk-onkalo-2026": "Artikel 19, referens 125 (PDF s. 4), anger att Posivas anläggningar i Olkiluoto granskades inför ett drifttillstånd.",
+    "nrc-radioactive-waste": "Definierar använt reaktorbränsle och högaktivt radioaktivt avfall och beskriver den nuvarande hanteringen.",
+    "iaea-smr-2025": "Redovisar den globala utvecklingen av SMR, inklusive enheter i drift i Kina och Ryssland."
+  }
+}

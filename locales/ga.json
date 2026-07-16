@@ -1,0 +1,146 @@
+{
+  "code": "ga",
+  "languageTag": "ga-IE",
+  "name": "Gaeilge",
+  "meta": {
+    "title": "Ní hé an fuinneamh núicléach an réiteach",
+    "description": "Seacht gcúis le foinsí nár cheart infheistíocht i núicléach nua a bheith mar rogha réamhshocraithe don aeráid.",
+    "ogDescription": "Argóint le foinsí in aghaidh núicléach nua a dhéanamh mar an infheistíocht réamhshocraithe don aeráid."
+  },
+  "ui": {
+    "skipToContent": "Léim go dtí an príomhábhar",
+    "siteHomeLabel": "Ní hé an fuinneamh núicléach an réiteach, baile",
+    "primaryNavigation": "Príomh-nascleanúint",
+    "argumentsNav": "Argóintí",
+    "methodNav": "Modh",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Stádas na fianaise",
+    "reviewed": "Fianaise athbhreithnithe",
+    "howWeCheck": "Conas a sheiceálaimid maímh",
+    "javascriptRequired": "Tá JavaScript riachtanach do rialtáin idirghníomhacha na gcártaí.",
+    "factCheckAvailable": "Tá an téacs athbhreithnithe iomlán agus na foinsí uile ar fáil sa doiciméad seiceála fíricí.",
+    "factCheckLink": "Oscail an doiciméad seiceála fíricí",
+    "scopeHeading": "Raon feidhme",
+    "argumentsHeading": "Seacht bhfadhb le núicléach nua",
+    "argumentsIntroduction": "Tagann na fíricí ar dtús. Ansin tugann gach cárta ár gconclúid agus an forchoimeádas is tábhachtaí.",
+    "claim": "An maíomh",
+    "why": "An fáth a bhfuil tábhacht leis do thógálacha nua",
+    "context": "Rudaí le cur san áireamh",
+    "sources": "Foinsí",
+    "cardReviewed": "Athbhreithnithe",
+    "reportCardError": "Tuairiscigh earráid",
+    "expandSources": "Oscail na foinsí uile",
+    "collapseSources": "Dún na foinsí uile",
+    "jumpToArgument": "Léim go hargóint",
+    "argumentList": "Argóintí bunaithe ar fhianaise",
+    "methodHeading": "Conas a oibrímid",
+    "reportError": "Tuairiscigh earráid",
+    "readEditorialNotes": "Léigh na nótaí eagarthóireachta",
+    "madeBy": "Déanta ag",
+    "sourceCode": "Cód foinseach",
+    "corrections": "Ceartúcháin",
+    "language": "Teanga",
+    "chooseLanguage": "Roghnaigh teanga",
+    "contentError": "Níorbh fhéidir an t-ábhar athbhreithnithe a thaispeáint.",
+    "contentErrorLink": "Oscail an doiciméad seiceála fíricí.",
+    "correctionIssueTitle": "Ceartú fianaise",
+    "correctionArgument": "Argóint",
+    "correctionQuestion": "Cad is cosúil atá mícheart nó neamhiomlán?",
+    "correctionSource": "Foinse nó ceartú molta:"
+  },
+  "page": {
+    "title": "Ní hé an fuinneamh núicléach an réiteach.",
+    "introduction": "Táirgeann cumhacht núicléach leictreachas ísealcharbóin. I gcásanna áirithe, bíonn ciall eacnamaíoch le himoibreoir atá ann cheana a choinneáil ar oscailt. Ceist eile is ea stáisiún nua a thógáil. Ní mór dúinn fios a bheith againn cathain a thosóidh sé ag giniúint, cén costas a bheidh air, cé a iompróidh an riosca airgeadais agus conas a láimhseálfar a sholáthar breosla, a dhramhaíl agus a riachtanais slándála. De réir na tástála sin, níor cheart do núicléach nua a bheith mar an rogha réamhshocraithe don aeráid. Seo iad na seacht gcúis atá againn.",
+    "scope": "Is é an leathnú atá faoi chaibidil anseo, go háirithe imoibreoirí nua san Eoraip agus i Meiriceá Thuaidh. Nílimid ag maíomh gur foinse ardcharbóin í an chumhacht núicléach ná gur cheart gach imoibreoir atá ann a dhúnadh anois. Ní mór leanúint oibríochta agus síneadh saoil a mheas ina n-aonar de réir an cháis.",
+    "method": "Áitímid nár cheart don Eoraip tús áite a thabhairt d'imoibreoirí nua mar bheart aeráide. Glacaimid leis go mbíonn astaíochtaí ísle ag cumhacht núicléach ar feadh a saolré agus gur fiú roinnt stáisiún atá ann cheana a choinneáil ar oscailt. Nascann gach argóint leis an bhfianaise bhunúsach, deir sí cén áit agus cén uair a bhfuil feidhm aici, agus míníonn sí ár gconclúid. Cuirimid san áireamh freisin fíricí a théann in aghaidh ár gcáis. Má tá foinse mícheart nó as dáta, inis dúinn le do thoil."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Costas",
+      "title": "Fágann imoibreoirí nua cáiníocóirí agus infheisteoirí freagrach as an gcostas",
+      "claim": "Tá cumhacht núicléach saor.",
+      "evidence": [
+        "Teastaíonn suimeanna ollmhóra roimh ré ó imoibreoirí móra nua, agus ansin blianta maoinithe sula ndíolfaidh siad aon chumhacht. Chinn an IPCC gur thóg sé breis agus 13 bliana tionscadail cheannródaíocha i Meiriceá Thuaidh agus san Eoraip a thógáil agus gur chosain siad trí nó ceithre oiread a mbuiséad bunaidh."
+      ],
+      "why": "Nuair atá buiséid aeráide teoranta, ba cheart tús áite a thabhairt do thionscadail a bhfuil costais agus dátaí críochnaithe níos iontaofa acu.",
+      "context": "Is cás ar leith iad imoibreoirí atá ann cheana agus féadfaidh siad a bheith iomaíoch ó thaobh costais de. Athraíonn an taifead tógála de réir réigiúin freisin. Bhí tionscadail chaighdeánaithe in Oirthear na hÁise níos tapúla, mar sin níl róchaiteachas dosheachanta."
+    },
+    "construction-time": {
+      "navTitle": "Am",
+      "title": "Tá tábhacht ag baint le ham tógála don aeráid",
+      "claim": "Is réiteach tapa aeráide iad imoibreoirí nua.",
+      "evidence": [
+        "Ní thosaíonn imoibreoir ag seachaint astaíochtaí go dtí go nasctar leis an eangach é. Tuairiscíonn an IPCC cúig go sé bliana do go leor tógálacha in Oirthear na hÁise le déanaí, ach breis agus 13 bliana do thionscadail cheannródaíocha i Meiriceá Thuaidh agus san Eoraip."
+      ],
+      "why": "Más féidir cumhacht ghlan a bhfuil a héifeacht cruthaithe a thógáil níos luaithe, is lú a dhéanfaidh núicléach nua chun astaíochtaí a laghdú sa ghearrthéarma.",
+      "context": "D'fhéadfadh clár caighdeánaithe núicléach le slabhra soláthair bunaithe cabhrú fós san fhadtéarma. Baineann ár bpointe leis an rud ba cheart a thógáil ar dtús, ní le cibé acu a bhíonn luach ag imoibreoir thar a shaolré iomlán."
+    },
+    "fleet-outages": {
+      "navTitle": "Iontaofacht",
+      "title": "Is féidir le roinnt imoibreoirí i bhflít núicléach éirí as feidhm ag an am céanna",
+      "claim": "Ciallaíonn bonnualach go mbíonn cumhacht núicléach iontaofa i gcónaí.",
+      "evidence": [
+        "Is minic a bhíonn infhaighteacht bhliantúil ard ag imoibreoirí. Níl siad díolmhaithe ó lochtanna coiteanna. In 2022, laghdaigh iniúchtaí creimthe struis, deisiúcháin agus riaráiste cothabhála meán-infhaighteacht fhlít na Fraince go 54%, anuas ó 73% in 2015–2019.",
+        "Chuir teas srian comhroinnte eile i bhfeidhm i mí an Mheithimh agus i mí Iúil 2026. Ba chúis le rialacha faoi théamh aibhneacha agus sceitheadh teirmeach neamh-infhaighteacht iomlán nó pháirteach ag imoibreoirí Francacha cois abhann. Thomhais RTE caillteanas san infhaighteacht éifeachtach suas le thart ar 8 GW ag deireadh mhí an Mheithimh agus thart ar 9 GW timpeall lár mhí Iúil."
+      ],
+      "why": "Teastaíonn dóthain cúlchistí, idirnaisc agus cumhachta ionadaí ó eangach ina bhfuil go leor imoibreoirí móra comhchosúla chun bristí neamhchoitianta ach móra a chumhdach.",
+      "context": "Choinnigh an Fhrainc an soláthar leictreachais ar bun in 2022, agus tháinig infhaighteacht núicléach chuici féin arís ina dhiaidh sin. Deir RTE gur fhan an caillteanas táirgeachta de bharr teasa in 2026 teoranta i gcomparáid le haschur iomlán an fhlít, agus gur choinnigh an Fhrainc corrlaigh dhearfacha. Braitheann an nochtadh ar an suíomh agus ar an gcóras fuaraithe."
+    },
+    "supply-chain": {
+      "navTitle": "Allmhairí",
+      "title": "Ní chuireann cumhacht núicléach deireadh le spleáchas ar allmhairí",
+      "claim": "Ráthaíonn cumhacht núicléach neamhspleáchas fuinnimh.",
+      "evidence": [
+        "Ní theastaíonn píblíne gáis ó imoibreoir, ach teastaíonn úráiniam agus seirbhísí tiontaithe, saibhrithe agus monaraithe breosla uaidh fós. In 2025, sholáthair an Rúis thart ar 16% den úráiniam, 24% de na seirbhísí tiontaithe agus 23% de na seirbhísí saibhrithe a seachadadh do chuideachtaí fóntais an AE."
+      ],
+      "why": "Ní hionann imoibreoir a thógtar sa bhaile agus soláthar breosla intíre.",
+      "context": "Tá úráiniam dlúth agus is furasta é a stoc-charnadh, mar sin ní hionann an riosca agus riosca an gháis allmhairithe. Ag deireadh 2025, bhí dóthain fardail ag cuideachtaí fóntais an AE do níos mó ná trí athluchtú imoibreora ar an meán. Ba é Ceanada an soláthraí úráiniam ba mhó."
+    },
+    "war-and-security": {
+      "navTitle": "Slándáil",
+      "title": "Cruthaíonn cogadh guaiseacha a mhaireann ar feadh na mblianta",
+      "claim": "Tá cumhacht núicléach shibhialta slán ó choinbhleacht gheopholaitiúil.",
+      "evidence": [
+        "Is féidir le cogadh damáiste a dhéanamh do línte cumhachta, rochtain ar leictreachas agus ar fhuarú a bhriseadh, cothabháil a shrianadh agus foireann a chur faoi bhrú tromchúiseach. I mí Feabhra 2026, thuairiscigh an IAEA dhá chaillteanas iomlána eile ar chumhacht sheachtrach ag Zaporizhzhia. Is ábhar imní ar leith iad saibhriú agus athphróiseáil toisc go bhfuil an dá cheann íogair ó thaobh iomadú arm núicléach de."
+      ],
+      "why": "Teastaíonn cosaint ó imoibreoir agus óna bhreosla caite ar feadh na mblianta, lena n-áirítear le linn múchta, éagobhsaíochta polaitiúla agus cogaidh.",
+      "context": "Ní féidir le himoibreoir pléascadh mar bhuama núicléach, agus ní bhíonn leá croíleacáin mar thoradh uathoibríoch ar ionsaí. Ní clár arm í oibríocht shibhialta. Ceaptar coimircí idirnáisiúnta chun úsáid shíochánta a fhíorú."
+    },
+    "waste-disposal": {
+      "navTitle": "Dramhaíl",
+      "title": "Ní hionann modh diúscartha agus stór atá ag feidhmiú",
+      "claim": "Tá fadhb na dramhaíola réitithe cheana féin.",
+      "evidence": [
+        "Thuairiscigh an IAEA in 2024 nach raibh aon stór geolaíoch do dhramhaíl ardleibhéil ná do bhreosla caite ag feidhmiú. I mí an Mhárta 2026, bhí saoráidí Posiva ag Olkiluoto san Fhionlainn fós faoi athbhreithniú ar cheadúnas oibriúcháin."
+      ],
+      "why": "Ar dhátaí na dtuarascálacha sin, tháirgfeadh imoibreoir nua tuilleadh breosla chaite sula mbeadh stór dó ag feidhmiú.",
+      "context": "Tacaíonn an eolaíocht le diúscairt dhomhain gheolaíoch. Is é an cúram gan réiteach ná ceadúnais a thabhairt do stórtha, iad a thógáil agus iad a chur i mbun oibríochta."
+    },
+    "smr-scale": {
+      "navTitle": "Imoibreoirí beaga",
+      "title": "Níl a bhfiúntas cruthaithe ar scála ag SMRanna",
+      "claim": "Tá fadhbanna costais agus luais na cumhachta núicléiche réitithe ag imoibreoirí beaga modúlacha.",
+      "evidence": [
+        "Tá SMRanna ag feidhmiú sa Rúis agus sa tSín cheana féin. Is é atá ar iarraidh ná cuntas teiste ar chur in úsáid in-athdhéanta ar phraghas iomaíoch. Braitheann an coigilteas geallta ar dhearaí caighdeánacha, táirgeadh monarchan agus leabhar mór orduithe, agus cailleann imoibreoirí níos lú cuid de bharainneachtaí scála."
+      ],
+      "why": "Ba cheart do rialtais SMRanna a mheas de réir tionscadail chríochnaithe, ní de réir coigiltis atá fós ag brath ar olltáirgeadh agus ar laghduithe costais amach anseo.",
+      "context": "D'fhéadfadh sé a bheith níos éasca tionscadail níos lú a mhaoiniú agus d'fhéadfaí róil úsáideacha a aimsiú dóibh. Glacann cásanna níos láidre an IEA leis go mbeidh tacaíocht rialtais, rialáil níos tapúla, cur i gcrích rathúil agus laghduithe móra costais ann."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Clúdaíonn Roinn 6.4.2.4 amanna tógála, róchaiteachas tionscadail, infheistíocht tosaigh agus frithshamplaí réigiúnacha.",
+    "iea-new-era": "Clúdaíonn an achoimre feidhmiúcháin maoiniú, riosca cur i gcrích, comhchruinniú an timthrialla breosla agus cásanna coinníollacha SMR.",
+    "iea-secure-transitions": "Déanann an achoimre feidhmiúcháin measúnú ar an eacnamaíocht a bhaineann le saol imoibreoirí atá ann cheana a shíneadh, ar leithligh ó thógáil nua.",
+    "rte-france-2022": "Tugann an chuid núicléach infhaighteacht fhlít 54%, an chomparáid 2015–2019, na cúiseanna agus toradh an chórais.",
+    "rte-france-h1-2026": "Clúdaíonn lgh. 22–23 den PDF, i ndiaidh Fhíor 10, an caillteanas in infhaighteacht éifeachtach núicléach de bharr theas Mheitheamh–Iúil, teorainneacha sceite theirmigh agus corrlaigh an chórais.",
+    "iaea-pris": "Sonraí domhanda faoi infhaighteacht imoibreoirí. Arna rochtain an 16 Iúil 2026.",
+    "euratom-market-2025": "Bunús úráiniam an AE, leochaileachtaí tiontaithe, saibhrithe agus monaraithe breosla, agus fardail cuideachtaí fóntais. Arna rochtain an 16 Iúil 2026.",
+    "iaea-ukraine-2026": "Taifeadann lch. 6 den PDF, mír 14, dhá chaillteanas iomlána ar chumhacht sheachtrach ag Zaporizhzhia an 6 agus an 13 Nollaig 2025.",
+    "iaea-proliferation-resistance": "Míníonn Roinn 2, lch. chlóite 7 (lch. 17 den PDF), cén fáth a bhfuil saoráidí nó teicneolaíochtaí saibhrithe agus athphróiseála sibhialta íogair ó thaobh iomadú arm núicléach de.",
+    "iaea-safeguards": "Míníonn sé conas a fhíoraíonn coimircí idirnáisiúnta go bhfanann ábhar agus teicneolaíocht núicléach in úsáid shíochánta.",
+    "iaea-disposal-roadmap": "Deir Roinn 1.1, lch. chlóite 2 (lch. 12 den PDF), nach raibh aon stór geolaíoch do dhramhaíl ardleibhéil, lena n-áirítear breosla caite, ag feidhmiú tráth a fhoilsithe.",
+    "stuk-onkalo-2026": "Deir Airteagal 19, tagairt 125 (lch. 4 den PDF), go raibh saoráidí Posiva ag Olkiluoto faoi athbhreithniú ar cheadúnas oibriúcháin.",
+    "nrc-radioactive-waste": "Sainmhíníonn sé breosla imoibreora caite agus dramhaíl radaighníomhach ardleibhéil agus déanann sé cur síos ar an mbainistíocht atá orthu faoi láthair.",
+    "iaea-smr-2025": "Tuairiscíonn sé forbairtí domhanda SMR, lena n-áirítear aonaid atá ag feidhmiú sa tSín agus sa Rúis."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "nuclear-energy-is-not-the-solution",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate-pages.mjs",
+    "check": "node scripts/check-site.mjs"
+  }
+}

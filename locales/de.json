@@ -1,0 +1,146 @@
+{
+  "code": "de",
+  "languageTag": "de-DE",
+  "name": "Deutsch",
+  "meta": {
+    "title": "Kernenergie ist nicht die Lösung",
+    "description": "Sieben belegte Gründe, warum neue Kernkraftwerke nicht die Standardinvestition für den Klimaschutz sein sollten.",
+    "ogDescription": "Ein quellenbasierter Einwand dagegen, neue Kernkraftwerke zur Standardinvestition für den Klimaschutz zu machen."
+  },
+  "ui": {
+    "skipToContent": "Zum Hauptinhalt springen",
+    "siteHomeLabel": "Kernenergie ist nicht die Lösung, Startseite",
+    "primaryNavigation": "Hauptnavigation",
+    "argumentsNav": "Argumente",
+    "methodNav": "Methode",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Prüfstatus der Belege",
+    "reviewed": "Belege geprüft",
+    "howWeCheck": "So prüfen wir Aussagen",
+    "javascriptRequired": "Für die interaktiven Kartenfunktionen ist JavaScript erforderlich.",
+    "factCheckAvailable": "Der vollständige geprüfte Text und alle Quellen sind im Faktencheck-Dokument verfügbar.",
+    "factCheckLink": "Faktencheck-Dokument öffnen",
+    "scopeHeading": "Geltungsbereich",
+    "argumentsHeading": "Sieben Probleme neuer Kernkraftwerke",
+    "argumentsIntroduction": "Die Fakten stehen an erster Stelle. Jede Karte enthält anschließend unsere Schlussfolgerung und den wichtigsten Vorbehalt.",
+    "claim": "Die Behauptung",
+    "why": "Warum dies für Neubauten relevant ist",
+    "context": "Was zu berücksichtigen ist",
+    "sources": "Quellen",
+    "cardReviewed": "Geprüft",
+    "reportCardError": "Fehler melden",
+    "expandSources": "Alle Quellen öffnen",
+    "collapseSources": "Alle Quellen schließen",
+    "jumpToArgument": "Zu einem Argument springen",
+    "argumentList": "Beleggestützte Argumente",
+    "methodHeading": "Unsere Arbeitsweise",
+    "reportError": "Fehler melden",
+    "readEditorialNotes": "Redaktionelle Hinweise lesen",
+    "madeBy": "Erstellt von",
+    "sourceCode": "Quellcode",
+    "corrections": "Korrekturen",
+    "language": "Sprache",
+    "chooseLanguage": "Sprache auswählen",
+    "contentError": "Der geprüfte Inhalt konnte nicht angezeigt werden.",
+    "contentErrorLink": "Faktencheck-Dokument öffnen.",
+    "correctionIssueTitle": "Korrektur der Beleglage",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "Was scheint falsch oder unvollständig zu sein?",
+    "correctionSource": "Vorgeschlagene Quelle oder Korrektur:"
+  },
+  "page": {
+    "title": "Kernenergie ist nicht die Lösung.",
+    "introduction": "Kernkraft erzeugt CO₂-armen Strom. In manchen Fällen ist es wirtschaftlich sinnvoll, einen bestehenden Reaktor weiterzubetreiben. Der Bau einer neuen Anlage ist eine andere Frage. Wir müssen wissen, wann sie Strom erzeugen wird, was sie kosten wird, wer das finanzielle Risiko trägt und wie Brennstoffversorgung, Abfallentsorgung und Sicherheitsanforderungen bewältigt werden. Nach diesen Kriterien sollten neue Kernkraftwerke nicht die Standardwahl für den Klimaschutz sein. Dies sind unsere sieben Gründe.",
+    "scope": "Hier geht es uns um den Ausbau, insbesondere um neue Reaktoren in Europa und Nordamerika. Wir behaupten weder, dass Kernenergie CO₂-intensiv ist, noch, dass jeder bestehende Reaktor jetzt abgeschaltet werden sollte. Weiterbetrieb und Laufzeitverlängerungen müssen jeweils im Einzelfall geprüft werden.",
+    "method": "Wir vertreten die Auffassung, dass Europa neue Reaktoren nicht zu einer Priorität des Klimaschutzes machen sollte. Wir erkennen an, dass Kernenergie über den gesamten Lebenszyklus geringe Emissionen verursacht und dass es sich lohnt, manche bestehenden Anlagen weiterzubetreiben. Jedes Argument verweist auf die zugrunde liegenden Belege, nennt seinen örtlichen und zeitlichen Geltungsbereich und erläutert unsere Schlussfolgerung. Wir führen auch Fakten an, die gegen unsere Position sprechen. Falls eine Quelle falsch oder veraltet ist, teilen Sie uns dies bitte mit."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Kosten",
+      "title": "Bei neuen Reaktoren tragen Steuerzahler und Investoren das Risiko",
+      "claim": "Kernenergie ist günstig.",
+      "evidence": [
+        "Neue große Reaktoren erfordern enorme Anfangsinvestitionen und anschließend eine jahrelange Finanzierung, bevor sie Strom verkaufen. Der IPCC stellte fest, dass neuartige Erstprojekte in Nordamerika und Europa mehr als 13 Jahre Bauzeit benötigten und das Drei- bis Vierfache ihres ursprünglichen Budgets kosteten."
+      ],
+      "why": "Wenn die Mittel für den Klimaschutz begrenzt sind, sollten Projekte mit verlässlicheren Kosten und Fertigstellungsterminen Vorrang haben.",
+      "context": "Bestehende Reaktoren sind gesondert zu betrachten und können wettbewerbsfähig sein. Auch die Bilanz beim Bau unterscheidet sich je nach Region. Standardisierte Projekte in Ostasien wurden schneller fertiggestellt, Kostenüberschreitungen sind daher nicht unvermeidlich."
+    },
+    "construction-time": {
+      "navTitle": "Bauzeit",
+      "title": "Die Bauzeit ist für den Klimaschutz entscheidend",
+      "claim": "Neue Reaktoren sind eine schnelle Lösung für den Klimaschutz.",
+      "evidence": [
+        "Ein Reaktor vermeidet erst dann Emissionen, wenn er an das Stromnetz angeschlossen ist. Der IPCC nennt für viele neuere Bauprojekte in Ostasien fünf bis sechs Jahre, für neuartige Erstprojekte in Nordamerika und Europa jedoch mehr als 13 Jahre."
+      ],
+      "why": "Wenn sich bewährte saubere Stromerzeugung schneller errichten lässt, tragen neue Kernkraftwerke kurzfristig weniger zur Emissionssenkung bei.",
+      "context": "Ein standardisiertes Kernenergieprogramm mit etablierter Lieferkette könnte langfristig dennoch einen Beitrag leisten. Es geht uns darum, was zuerst gebaut werden sollte, nicht darum, ob ein Reaktor über seine gesamte Lebensdauer einen Nutzen hat."
+    },
+    "fleet-outages": {
+      "navTitle": "Zuverlässigkeit",
+      "title": "In Kernkraftwerksflotten können mehrere Reaktoren gleichzeitig ausfallen",
+      "claim": "Grundlastfähigkeit bedeutet, dass Kernenergie immer zuverlässig ist.",
+      "evidence": [
+        "Reaktoren erreichen häufig eine hohe Jahresverfügbarkeit. Gegen gemeinsame Fehlerursachen sind sie nicht gefeit. Im Jahr 2022 sank die durchschnittliche Verfügbarkeit der französischen Reaktorflotte durch Prüfungen auf Spannungsrisskorrosion, Reparaturen und einen Wartungsstau auf 54 %, gegenüber 73 % in den Jahren 2015–2019.",
+        "Hitze führte im Juni und Juli 2026 zu einer anderen gemeinsamen Einschränkung. Vorgaben zur Flusserwärmung und zu Wärmeeinleitungen verursachten die vollständige oder teilweise Nichtverfügbarkeit französischer Reaktoren an Flüssen. RTE ermittelte Ende Juni einen effektiven Verfügbarkeitsverlust von bis zu etwa 8 GW und um die Julimitte von etwa 9 GW."
+      ],
+      "why": "Ein Stromnetz mit vielen ähnlichen Großreaktoren benötigt ausreichende Reserven, Verbindungsleitungen und Ersatzkapazitäten, um seltene, aber umfangreiche Ausfälle aufzufangen.",
+      "context": "Frankreich konnte 2022 die Stromversorgung aufrechterhalten, und die Verfügbarkeit der Kernkraftwerke erholte sich später. Laut RTE blieb der hitzebedingte Produktionsverlust 2026 im Verhältnis zur Gesamtproduktion der Flotte begrenzt, und Frankreich verfügte weiterhin über positive Reserven. Die Gefährdung unterscheidet sich je nach Standort und Kühlsystem."
+    },
+    "supply-chain": {
+      "navTitle": "Importe",
+      "title": "Kernenergie beendet die Importabhängigkeit nicht",
+      "claim": "Kernenergie garantiert Energieunabhängigkeit.",
+      "evidence": [
+        "Ein Reaktor benötigt keine Gaspipeline, ist aber weiterhin auf Uran sowie Dienstleistungen für Konversion, Anreicherung und Brennstofffertigung angewiesen. Im Jahr 2025 lieferte Russland etwa 16 % des Urans, 24 % der Konversionsdienstleistungen und 23 % der Anreicherungsdienstleistungen, die an Versorgungsunternehmen in der EU geliefert wurden."
+      ],
+      "why": "Ein im Inland gebauter Reaktor ist nicht mit einer inländischen Brennstoffversorgung gleichzusetzen.",
+      "context": "Uran ist kompakt und lässt sich leicht bevorraten, das Risiko ist daher nicht mit dem von importiertem Gas gleichzusetzen. Ende 2025 verfügten die Versorgungsunternehmen in der EU im Durchschnitt über Bestände für mehr als drei Neubeladungen von Reaktoren. Kanada war der größte Uranlieferant."
+    },
+    "war-and-security": {
+      "navTitle": "Sicherheit",
+      "title": "Krieg schafft Gefahren, die Jahrzehnte fortbestehen",
+      "claim": "Die zivile Kernenergie ist von geopolitischen Konflikten abgeschirmt.",
+      "evidence": [
+        "Krieg kann Stromleitungen beschädigen, die Stromversorgung und Kühlung unterbrechen, Wartungsarbeiten einschränken und das Personal extrem belasten. Im Februar 2026 berichtete die IAEA über zwei weitere vollständige Verluste der externen Stromversorgung in Saporischschja. Anreicherung und Wiederaufarbeitung geben gesonderten Anlass zur Sorge, da beide proliferationsrelevant sind."
+      ],
+      "why": "Ein Reaktor und seine abgebrannten Brennelemente müssen jahrzehntelang geschützt werden, auch während der Stilllegung, bei politischer Instabilität und im Krieg.",
+      "context": "Ein Reaktor kann nicht wie eine Atombombe explodieren, und ein Angriff führt nicht automatisch zu einer Kernschmelze. Der zivile Betrieb ist kein Waffenprogramm. Internationale Sicherungsmaßnahmen sollen die friedliche Nutzung verifizieren."
+    },
+    "waste-disposal": {
+      "navTitle": "Abfall",
+      "title": "Eine Entsorgungsmethode ist noch kein Endlager in Betrieb",
+      "claim": "Das Abfallproblem ist bereits gelöst.",
+      "evidence": [
+        "Die IAEA berichtete 2024, dass weltweit kein geologisches Endlager für hochradioaktive Abfälle oder abgebrannte Brennelemente in Betrieb war. Im März 2026 wurde die Betriebsgenehmigung für die Anlagen von Posiva in Olkiluoto, Finnland, weiterhin geprüft."
+      ],
+      "why": "Zum Zeitpunkt dieser Berichte hätte ein neuer Reaktor weitere abgebrannte Brennelemente erzeugt, bevor ein dafür vorgesehenes Endlager in Betrieb war.",
+      "context": "Die Wissenschaft stützt die geologische Tiefenlagerung. Die ungelöste Aufgabe besteht darin, Endlager zu genehmigen, zu bauen und in Betrieb zu nehmen."
+    },
+    "smr-scale": {
+      "navTitle": "Kleine Reaktoren",
+      "title": "SMR haben ihre Eignung im großen Maßstab noch nicht bewiesen",
+      "claim": "Kleine modulare Reaktoren haben die Kosten- und Geschwindigkeitsprobleme der Kernenergie gelöst.",
+      "evidence": [
+        "SMR sind bereits in Russland und China in Betrieb. Was fehlt, ist eine Erfolgsbilanz für eine wiederholbare Einführung zu wettbewerbsfähigen Preisen. Die versprochenen Einsparungen hängen von standardisierten Entwürfen, Fabrikfertigung und einem großen Auftragsbestand ab, während kleinere Reaktoren einen Teil der Größenvorteile verlieren."
+      ],
+      "why": "Regierungen sollten SMR anhand abgeschlossener Projekte beurteilen, nicht anhand von Einsparungen, die weiterhin von Massenproduktion und künftigen Kostensenkungen abhängen.",
+      "context": "Kleinere Projekte lassen sich möglicherweise leichter finanzieren und könnten sinnvolle Aufgaben übernehmen. Die ambitionierteren Szenarien der IEA setzen staatliche Unterstützung, schnellere Regulierung, erfolgreiche Umsetzung und erhebliche Kostensenkungen voraus."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Abschnitt 6.4.2.4 behandelt Bauzeiten, Projektüberschreitungen, Anfangsinvestitionen und regionale Gegenbeispiele.",
+    "iea-new-era": "Die Zusammenfassung behandelt Finanzierung, Umsetzungsrisiken, die Konzentration im Brennstoffkreislauf und an Bedingungen geknüpfte SMR-Szenarien.",
+    "iea-secure-transitions": "Die Zusammenfassung bewertet die Wirtschaftlichkeit von Laufzeitverlängerungen bestehender Reaktoren getrennt von Neubauten.",
+    "rte-france-2022": "Der Abschnitt zur Kernenergie nennt eine Flottenverfügbarkeit von 54 %, den Vergleichswert für 2015–2019, die Ursachen und das Ergebnis für das Stromsystem.",
+    "rte-france-h1-2026": "PDF, S. 22–23, im Anschluss an Abbildung 10: hitzebedingter Verlust der effektiven Verfügbarkeit von Kernkraftwerken im Juni und Juli, Grenzwerte für Wärmeeinleitungen und Systemreserven.",
+    "iaea-pris": "Globale Daten zur Reaktorverfügbarkeit. Abgerufen am 16. Juli 2026.",
+    "euratom-market-2025": "Herkunft des Urans in der EU, Schwachstellen bei Konversion, Anreicherung und Brennstofffertigung sowie Bestände der Versorgungsunternehmen. Abgerufen am 16. Juli 2026.",
+    "iaea-ukraine-2026": "PDF, S. 6, Absatz 14, dokumentiert zwei vollständige Verluste der externen Stromversorgung in Saporischschja am 6. und 13. Dezember 2025.",
+    "iaea-proliferation-resistance": "Abschnitt 2, gedruckte S. 7 (PDF-S. 17), erläutert, warum Anlagen oder Technologien zur Anreicherung und zivilen Wiederaufarbeitung proliferationsrelevant sind.",
+    "iaea-safeguards": "Erläutert, wie internationale Sicherungsmaßnahmen überprüfen, dass Kernmaterial und Kerntechnik weiterhin friedlich genutzt werden.",
+    "iaea-disposal-roadmap": "Abschnitt 1.1, gedruckte S. 2 (PDF-S. 12), stellt fest, dass zum Zeitpunkt der Veröffentlichung kein geologisches Endlager für hochradioaktive Abfälle einschließlich abgebrannter Brennelemente in Betrieb war.",
+    "stuk-onkalo-2026": "Artikel 19, Fundstelle 125 (PDF-S. 4), besagt, dass die Betriebsgenehmigung für die Anlagen von Posiva in Olkiluoto geprüft wurde.",
+    "nrc-radioactive-waste": "Definiert abgebrannte Reaktorbrennelemente und hochradioaktive Abfälle und beschreibt deren derzeitige Handhabung.",
+    "iaea-smr-2025": "Berichtet über die weltweite Entwicklung von SMR, einschließlich in Betrieb befindlicher Anlagen in China und Russland."
+  }
+}

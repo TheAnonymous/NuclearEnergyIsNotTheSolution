@@ -1,0 +1,146 @@
+{
+  "code": "pl",
+  "languageTag": "pl-PL",
+  "name": "Polski",
+  "meta": {
+    "title": "Energia jądrowa nie jest rozwiązaniem",
+    "description": "Siedem popartych źródłami powodów, dla których nowe elektrownie jądrowe nie powinny być domyślną inwestycją klimatyczną.",
+    "ogDescription": "Poparte źródłami argumenty przeciwko traktowaniu nowych elektrowni jądrowych jako domyślnej inwestycji klimatycznej."
+  },
+  "ui": {
+    "skipToContent": "Przejdź do głównej treści",
+    "siteHomeLabel": "Energia jądrowa nie jest rozwiązaniem, strona główna",
+    "primaryNavigation": "Główna nawigacja",
+    "argumentsNav": "Argumenty",
+    "methodNav": "Metoda",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Status dowodów",
+    "reviewed": "Dowody zweryfikowane",
+    "howWeCheck": "Jak weryfikujemy twierdzenia",
+    "javascriptRequired": "Do korzystania z interaktywnych elementów kart wymagany jest JavaScript.",
+    "factCheckAvailable": "Pełny zweryfikowany tekst i wszystkie źródła są dostępne w dokumencie weryfikacyjnym.",
+    "factCheckLink": "Otwórz dokument weryfikacyjny",
+    "scopeHeading": "Zakres",
+    "argumentsHeading": "Siedem problemów związanych z nowymi elektrowniami jądrowymi",
+    "argumentsIntroduction": "Najpierw fakty. Każda karta przedstawia następnie nasz wniosek oraz najważniejsze zastrzeżenie.",
+    "claim": "Twierdzenie",
+    "why": "Znaczenie dla nowych inwestycji",
+    "context": "O czym trzeba pamiętać",
+    "sources": "Źródła",
+    "cardReviewed": "Zweryfikowano",
+    "reportCardError": "Zgłoś błąd",
+    "expandSources": "Otwórz wszystkie źródła",
+    "collapseSources": "Zamknij wszystkie źródła",
+    "jumpToArgument": "Przejdź do argumentu",
+    "argumentList": "Argumenty oparte na dowodach",
+    "methodHeading": "Jak pracujemy",
+    "reportError": "Zgłoś błąd",
+    "readEditorialNotes": "Przeczytaj uwagi redakcyjne",
+    "madeBy": "Autorzy",
+    "sourceCode": "Kod źródłowy",
+    "corrections": "Sprostowania",
+    "language": "Język",
+    "chooseLanguage": "Wybierz język",
+    "contentError": "Nie udało się wyświetlić zweryfikowanej treści.",
+    "contentErrorLink": "Otwórz dokument weryfikacyjny.",
+    "correctionIssueTitle": "Sprostowanie dotyczące dowodów",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "Co wydaje się nieprawidłowe lub niepełne?",
+    "correctionSource": "Sugerowane źródło lub sprostowanie:"
+  },
+  "page": {
+    "title": "Energia jądrowa nie jest rozwiązaniem.",
+    "introduction": "Energia jądrowa wytwarza niskoemisyjną energię elektryczną. W niektórych przypadkach dalsza eksploatacja istniejącego reaktora ma uzasadnienie ekonomiczne. Budowa nowej elektrowni to odrębna kwestia. Musimy wiedzieć, kiedy zacznie wytwarzać energię, ile będzie kosztować, kto poniesie ryzyko finansowe oraz jak zostaną rozwiązane kwestie dostaw paliwa, odpadów i bezpieczeństwa. Według tych kryteriów nowe elektrownie jądrowe nie powinny być domyślnym wyborem w polityce klimatycznej. Oto siedem powodów.",
+    "scope": "Zajmujemy się tutaj rozbudową energetyki jądrowej, zwłaszcza nowymi reaktorami w Europie i Ameryce Północnej. Nie twierdzimy, że energia jądrowa jest wysokoemisyjna ani że każdy istniejący reaktor należy teraz wyłączyć. Dalsza eksploatacja i przedłużanie okresu użytkowania wymagają osobnej oceny w każdym przypadku.",
+    "method": "Uważamy, że Europa nie powinna traktować nowych reaktorów jako priorytetu polityki klimatycznej. Przyjmujemy, że energia jądrowa ma niskie emisje w całym cyklu życia i że część istniejących elektrowni warto pozostawić w eksploatacji. Każdy argument odsyła do materiału źródłowego, wskazuje, gdzie i kiedy ma zastosowanie, oraz wyjaśnia nasz wniosek. Uwzględniamy także fakty przemawiające przeciwko naszemu stanowisku. Jeśli źródło jest błędne lub nieaktualne, prosimy o informację."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Koszty",
+      "title": "Nowe reaktory obciążają podatników i inwestorów",
+      "claim": "Energia jądrowa jest tania.",
+      "evidence": [
+        "Nowe duże reaktory wymagają ogromnych nakładów początkowych, a następnie wieloletniego finansowania, zanim sprzedadzą choćby jednostkę energii. IPCC ustalił, że budowa pierwszych tego rodzaju projektów w Ameryce Północnej i Europie trwała ponad 13 lat, a ich koszt był od trzech do czterech razy wyższy od pierwotnych budżetów."
+      ],
+      "why": "Gdy budżety na ochronę klimatu są ograniczone, pierwszeństwo powinny mieć projekty o bardziej przewidywalnych kosztach i terminach ukończenia.",
+      "context": "Istniejące reaktory są odrębnym przypadkiem i mogą być konkurencyjne kosztowo. Wyniki budowy różnią się też w zależności od regionu. Standaryzowane projekty w Azji Wschodniej realizowano szybciej, więc przekroczenia kosztów i terminów nie są nieuniknione."
+    },
+    "construction-time": {
+      "navTitle": "Czas",
+      "title": "Czas budowy ma znaczenie dla klimatu",
+      "claim": "Nowe reaktory są szybkim rozwiązaniem problemu klimatycznego.",
+      "evidence": [
+        "Reaktor zaczyna ograniczać emisje dopiero po podłączeniu do sieci. IPCC podaje okres od pięciu do sześciu lat dla wielu niedawnych inwestycji w Azji Wschodniej, lecz ponad 13 lat dla pierwszych tego rodzaju projektów w Ameryce Północnej i Europie."
+      ],
+      "why": "Jeśli sprawdzone źródła czystej energii można zbudować wcześniej, nowe elektrownie jądrowe w mniejszym stopniu ograniczą emisje w najbliższej przyszłości.",
+      "context": "Standaryzowany program jądrowy z ugruntowanym łańcuchem dostaw może mimo to pomóc w dłuższej perspektywie. Chodzi nam o to, co budować w pierwszej kolejności, a nie o to, czy reaktor ma wartość w całym okresie eksploatacji."
+    },
+    "fleet-outages": {
+      "navTitle": "Niezawodność",
+      "title": "Wiele reaktorów jednej floty może przestać działać jednocześnie",
+      "claim": "Praca w podstawie obciążenia oznacza, że energia jądrowa jest zawsze niezawodna.",
+      "evidence": [
+        "Reaktory często osiągają wysoką roczną dyspozycyjność. Nie są jednak odporne na wspólne usterki. W 2022 r. kontrole korozji naprężeniowej, naprawy i zaległości w pracach konserwacyjnych obniżyły średnią dyspozycyjność francuskiej floty do 54%, z 73% w latach 2015–2019.",
+        "Upały przyniosły inne wspólne ograniczenie w czerwcu i lipcu 2026 r. Przepisy dotyczące ogrzewania rzek i zrzutów cieplnych spowodowały całkowitą lub częściową niedyspozycyjność francuskich reaktorów położonych nad rzekami. RTE zmierzył rzeczywisty ubytek dyspozycyjności sięgający około 8 GW pod koniec czerwca i około 9 GW w połowie lipca."
+      ],
+      "why": "Sieć z wieloma podobnymi dużymi reaktorami potrzebuje wystarczających rezerw, połączeń międzysystemowych i mocy zastępczych, aby pokryć rzadkie, lecz rozległe przestoje.",
+      "context": "W 2022 r. Francja utrzymała ciągłość dostaw energii, a dyspozycyjność elektrowni jądrowych później wzrosła. Według RTE spadek produkcji spowodowany upałami w 2026 r. pozostał ograniczony w stosunku do całkowitej produkcji floty, a Francja zachowała dodatnie rezerwy mocy. Narażenie zależy od lokalizacji i systemu chłodzenia."
+    },
+    "supply-chain": {
+      "navTitle": "Import",
+      "title": "Energia jądrowa nie eliminuje zależności od importu",
+      "claim": "Energia jądrowa gwarantuje niezależność energetyczną.",
+      "evidence": [
+        "Reaktor nie potrzebuje gazociągu, ale nadal wymaga uranu oraz usług konwersji, wzbogacania i produkcji paliwa. W 2025 r. Rosja dostarczyła około 16% uranu, 24% usług konwersji i 23% usług wzbogacania dostarczonych przedsiębiorstwom energetycznym w UE."
+      ],
+      "why": "Reaktor zbudowany w kraju nie oznacza krajowych dostaw paliwa.",
+      "context": "Uran jest zwarty i łatwy do magazynowania, więc nie jest to takie samo ryzyko jak w przypadku importowanego gazu. Pod koniec 2025 r. przedsiębiorstwa energetyczne w UE posiadały zapasy wystarczające średnio na ponad trzy przeładunki paliwa w reaktorach. Kanada była największym dostawcą uranu."
+    },
+    "war-and-security": {
+      "navTitle": "Bezpieczeństwo",
+      "title": "Wojna stwarza zagrożenia utrzymujące się przez dziesięciolecia",
+      "claim": "Cywilna energetyka jądrowa jest odizolowana od konfliktów geopolitycznych.",
+      "evidence": [
+        "Wojna może uszkodzić linie energetyczne, przerwać dostęp do energii elektrycznej i chłodzenia, ograniczyć konserwację oraz poddać personel ogromnej presji. W lutym 2026 r. IAEA poinformowała o dwóch kolejnych przypadkach całkowitej utraty zewnętrznego zasilania w Zaporoskiej Elektrowni Jądrowej. Wzbogacanie i ponowne przetwarzanie rodzą odrębne obawy, ponieważ oba procesy są wrażliwe z punktu widzenia proliferacji."
+      ],
+      "why": "Reaktor i jego wypalone paliwo wymagają ochrony przez dziesięciolecia, także podczas wyłączenia, niestabilności politycznej i wojny.",
+      "context": "Reaktor nie może wybuchnąć jak bomba atomowa, a atak nie prowadzi automatycznie do stopienia rdzenia. Cywilna eksploatacja nie jest programem zbrojeniowym. Międzynarodowe zabezpieczenia służą weryfikacji pokojowego wykorzystania."
+    },
+    "waste-disposal": {
+      "navTitle": "Odpady",
+      "title": "Metoda składowania to nie działające składowisko",
+      "claim": "Problem odpadów został już rozwiązany.",
+      "evidence": [
+        "IAEA podała w 2024 r., że nie działało żadne składowisko geologiczne odpadów wysokoaktywnych ani wypalonego paliwa. W marcu 2026 r. obiekty Posiva w Olkiluoto w Finlandii nadal przechodziły procedurę oceny wniosku o zezwolenie na eksploatację."
+      ],
+      "why": "W terminach tych raportów nowy reaktor wytwarzałby kolejne wypalone paliwo, zanim przeznaczone dla niego składowisko rozpoczęłoby działalność.",
+      "context": "Wiedza naukowa przemawia za głębokim składowaniem geologicznym. Nierozwiązanym zadaniem pozostaje uzyskanie zezwoleń, budowa i uruchomienie składowisk."
+    },
+    "smr-scale": {
+      "navTitle": "Małe reaktory",
+      "title": "SMR-y nie potwierdziły swoich zalet na dużą skalę",
+      "claim": "Małe reaktory modułowe rozwiązały problemy energetyki jądrowej z kosztami i czasem budowy.",
+      "evidence": [
+        "SMR-y działają już w Rosji i Chinach. Brakuje natomiast historii powtarzalnych wdrożeń po konkurencyjnej cenie. Obiecywane oszczędności zależą od standaryzowanych projektów, produkcji fabrycznej i dużego portfela zamówień, podczas gdy mniejsze reaktory tracą część korzyści skali."
+      ],
+      "why": "Rządy powinny oceniać SMR-y na podstawie ukończonych projektów, a nie oszczędności, które nadal zależą od produkcji masowej i przyszłego spadku kosztów.",
+      "context": "Mniejsze projekty mogą być łatwiejsze do sfinansowania i znaleźć przydatne zastosowania. Bardziej ambitne scenariusze IEA zakładają wsparcie rządowe, szybsze procedury regulacyjne, pomyślną realizację i znaczne obniżki kosztów."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Sekcja 6.4.2.4 omawia czas budowy, przekroczenia założeń projektowych, nakłady początkowe i regionalne kontrprzykłady.",
+    "iea-new-era": "Streszczenie wykonawcze omawia finansowanie, ryzyko realizacji, koncentrację cyklu paliwowego i warunkowe scenariusze SMR.",
+    "iea-secure-transitions": "Streszczenie wykonawcze ocenia ekonomikę przedłużania eksploatacji istniejących reaktorów oddzielnie od nowych inwestycji.",
+    "rte-france-2022": "Sekcja dotycząca energetyki jądrowej podaje dyspozycyjność floty na poziomie 54%, porównanie z latami 2015–2019, przyczyny i wynik dla systemu.",
+    "rte-france-h1-2026": "PDF, s. 22–23, po rysunku 10, omawia czerwcowo-lipcowy spadek rzeczywistej dyspozycyjności elektrowni jądrowych spowodowany upałami, ograniczenia zrzutów cieplnych i rezerwy systemu.",
+    "iaea-pris": "Globalne dane dotyczące dyspozycyjności reaktorów. Dostęp 16 lipca 2026 r.",
+    "euratom-market-2025": "Pochodzenie uranu w UE, konwersja, wzbogacanie, podatność produkcji paliwa na zakłócenia oraz zapasy przedsiębiorstw energetycznych. Dostęp 16 lipca 2026 r.",
+    "iaea-ukraine-2026": "PDF, s. 6, akapit 14, odnotowuje dwa przypadki całkowitej utraty zewnętrznego zasilania w Zaporoskiej Elektrowni Jądrowej 6 i 13 grudnia 2025 r.",
+    "iaea-proliferation-resistance": "Sekcja 2, s. 7 w druku (s. 17 pliku PDF), wyjaśnia, dlaczego obiekty lub technologie wzbogacania i cywilnego ponownego przetwarzania są wrażliwe z punktu widzenia proliferacji.",
+    "iaea-safeguards": "Wyjaśnia, w jaki sposób międzynarodowe zabezpieczenia weryfikują, czy materiały i technologie jądrowe pozostają wykorzystywane do celów pokojowych.",
+    "iaea-disposal-roadmap": "Sekcja 1.1, s. 2 w druku (s. 12 pliku PDF), stwierdza, że w chwili publikacji nie działało żadne składowisko geologiczne odpadów wysokoaktywnych, w tym wypalonego paliwa.",
+    "stuk-onkalo-2026": "Artykuł 19, przypis 125 (s. 4 pliku PDF), podaje, że obiekty Posiva w Olkiluoto przechodziły procedurę oceny wniosku o zezwolenie na eksploatację.",
+    "nrc-radioactive-waste": "Definiuje wypalone paliwo reaktorowe i wysokoaktywne odpady promieniotwórcze oraz opisuje obecne sposoby postępowania z nimi.",
+    "iaea-smr-2025": "Przedstawia rozwój SMR na świecie, w tym działające jednostki w Chinach i Rosji."
+  }
+}

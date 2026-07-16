@@ -1,0 +1,146 @@
+{
+  "code": "ro",
+  "languageTag": "ro-RO",
+  "name": "Română",
+  "meta": {
+    "title": "Energia nucleară nu este soluția",
+    "description": "Șapte motive susținute de surse pentru care noile centrale nucleare nu ar trebui să fie opțiunea implicită pentru investițiile climatice.",
+    "ogDescription": "Argumente susținute de surse împotriva alegerii noilor centrale nucleare ca opțiune implicită pentru investițiile climatice."
+  },
+  "ui": {
+    "skipToContent": "Sari la conținutul principal",
+    "siteHomeLabel": "Energia nucleară nu este soluția, pagina principală",
+    "primaryNavigation": "Navigare principală",
+    "argumentsNav": "Argumente",
+    "methodNav": "Metodă",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Starea dovezilor",
+    "reviewed": "Dovezi verificate",
+    "howWeCheck": "Cum verificăm afirmațiile",
+    "javascriptRequired": "Elementele interactive de control ale cardurilor necesită JavaScript.",
+    "factCheckAvailable": "Textul verificat integral și toate sursele sunt disponibile în documentul de verificare a faptelor.",
+    "factCheckLink": "Deschide documentul de verificare a faptelor",
+    "scopeHeading": "Domeniu",
+    "argumentsHeading": "Șapte probleme ale noilor centrale nucleare",
+    "argumentsIntroduction": "Faptele sunt pe primul loc. Fiecare card prezintă apoi concluzia noastră și cea mai importantă rezervă.",
+    "claim": "Afirmația",
+    "why": "Importanța pentru proiectele noi",
+    "context": "Ce trebuie avut în vedere",
+    "sources": "Surse",
+    "cardReviewed": "Verificat",
+    "reportCardError": "Raportează o eroare",
+    "expandSources": "Deschide toate sursele",
+    "collapseSources": "Închide toate sursele",
+    "jumpToArgument": "Mergi la un argument",
+    "argumentList": "Argumente bazate pe dovezi",
+    "methodHeading": "Cum lucrăm",
+    "reportError": "Raportează o eroare",
+    "readEditorialNotes": "Citește notele editoriale",
+    "madeBy": "Realizat de",
+    "sourceCode": "Cod sursă",
+    "corrections": "Corecturi",
+    "language": "Limbă",
+    "chooseLanguage": "Alege limba",
+    "contentError": "Conținutul verificat nu a putut fi afișat.",
+    "contentErrorLink": "Deschide documentul de verificare a faptelor.",
+    "correctionIssueTitle": "Corectarea dovezilor",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "Ce pare incorect sau incomplet?",
+    "correctionSource": "Sursă sau corectură sugerată:"
+  },
+  "page": {
+    "title": "Energia nucleară nu este soluția.",
+    "introduction": "Energia nucleară produce electricitate cu emisii reduse de carbon. În unele cazuri, menținerea în funcțiune a unui reactor existent are sens economic. Construirea unei centrale noi este o chestiune diferită. Trebuie să știm când va începe să producă, cât va costa, cine va suporta riscul financiar și cum vor fi gestionate alimentarea cu combustibil, deșeurile și cerințele de securitate. După aceste criterii, noile centrale nucleare nu ar trebui să fie alegerea climatică implicită. Iată cele șapte motive ale noastre.",
+    "scope": "Ne preocupă aici extinderea energiei nucleare, în special reactoarele noi din Europa și America de Nord. Nu afirmăm că energia nucleară are emisii ridicate de carbon sau că fiecare reactor existent ar trebui oprit acum. Continuarea funcționării și prelungirea duratei de viață necesită o evaluare separată, de la caz la caz.",
+    "method": "Susținem că Europa nu ar trebui să transforme reactoarele noi într-o prioritate climatică. Acceptăm că energia nucleară are emisii reduse pe întregul ciclu de viață și că unele centrale existente merită păstrate în funcțiune. Fiecare argument trimite la dovezile pe care se bazează, precizează unde și când se aplică și explică concluzia noastră. Includem și fapte care nu ne susțin poziția. Dacă o sursă este greșită sau depășită, vă rugăm să ne spuneți."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Cost",
+      "title": "Noile reactoare îi obligă pe contribuabili și investitori să suporte riscul",
+      "claim": "Energia nucleară este ieftină.",
+      "evidence": [
+        "Noile reactoare mari necesită sume uriașe la început, apoi ani de finanțare înainte să vândă orice cantitate de electricitate. IPCC a constatat că primele proiecte de acest tip din America de Nord și Europa au avut nevoie de peste 13 ani pentru a fi construite și au costat de trei până la patru ori mai mult decât bugetele inițiale."
+      ],
+      "why": "Când bugetele pentru climă sunt limitate, proiectele cu costuri și termene de finalizare mai previzibile ar trebui să aibă prioritate.",
+      "context": "Reactoarele existente reprezintă un caz separat și pot fi competitive din punctul de vedere al costurilor. Rezultatele construcțiilor diferă și în funcție de regiune. Proiectele standardizate din Asia de Est au fost mai rapide, așadar depășirile nu sunt inevitabile."
+    },
+    "construction-time": {
+      "navTitle": "Timp",
+      "title": "Durata construcției contează pentru climă",
+      "claim": "Noile reactoare sunt o soluție climatică rapidă.",
+      "evidence": [
+        "Un reactor începe să evite emisiile abia după conectarea la rețea. IPCC raportează între cinci și șase ani pentru multe construcții recente din Asia de Est, dar peste 13 ani pentru primele proiecte de acest tip din America de Nord și Europa."
+      ],
+      "why": "Dacă surse de electricitate curată deja dovedite pot fi construite mai repede, noile centrale nucleare vor contribui mai puțin la reducerea emisiilor pe termen scurt.",
+      "context": "Un program nuclear standardizat, cu un lanț de aprovizionare bine stabilit, ar putea totuși să ajute pe termen mai lung. Argumentul nostru privește ce trebuie construit mai întâi, nu dacă un reactor are valoare pe întreaga sa durată de viață."
+    },
+    "fleet-outages": {
+      "navTitle": "Fiabilitate",
+      "title": "Flotele nucleare pot pierde mai multe reactoare simultan",
+      "claim": "Funcționarea în bandă înseamnă că energia nucleară este întotdeauna fiabilă.",
+      "evidence": [
+        "Reactoarele au adesea o disponibilitate anuală ridicată. Totuși, nu sunt imune la defecțiuni comune. În 2022, inspecțiile pentru coroziunea sub tensiune, reparațiile și restanțele la lucrările de mentenanță au redus disponibilitatea medie a întregii flote franceze la 54%, de la 73% în perioada 2015–2019.",
+        "Căldura a adus o altă constrângere comună în iunie și iulie 2026. Normele privind încălzirea râurilor și evacuările termice au cauzat indisponibilitatea totală sau parțială a reactoarelor franceze de pe malurile râurilor. RTE a măsurat o pierdere efectivă de disponibilitate de până la aproximativ 8 GW la sfârșitul lunii iunie și aproximativ 9 GW în jurul jumătății lunii iulie."
+      ],
+      "why": "O rețea cu multe reactoare mari și similare are nevoie de suficiente rezerve, interconexiuni și surse de înlocuire pentru a acoperi întreruperile rare, dar extinse.",
+      "context": "Franța a menținut alimentarea cu electricitate în 2022, iar disponibilitatea centralelor nucleare și-a revenit ulterior. RTE afirmă că pierderea de producție cauzată de căldură în 2026 a rămas limitată în raport cu producția totală a flotei și că Franța și-a menținut marjele pozitive. Expunerea diferă în funcție de amplasament și de sistemul de răcire."
+    },
+    "supply-chain": {
+      "navTitle": "Importuri",
+      "title": "Energia nucleară nu pune capăt dependenței de importuri",
+      "claim": "Energia nucleară garantează independența energetică.",
+      "evidence": [
+        "Un reactor nu are nevoie de o conductă de gaz, dar are în continuare nevoie de uraniu și de servicii de conversie, îmbogățire și fabricare a combustibilului. În 2025, Rusia a furnizat aproximativ 16% din uraniul, 24% din serviciile de conversie și 23% din serviciile de îmbogățire livrate companiilor de utilități din UE."
+      ],
+      "why": "Un reactor construit în țară nu este același lucru cu o sursă internă de combustibil.",
+      "context": "Uraniul este compact și ușor de stocat, deci nu prezintă același risc ca gazul importat. La sfârșitul anului 2025, companiile de utilități din UE dețineau, în medie, stocuri suficiente pentru mai mult de trei reîncărcări ale reactoarelor. Canada a fost cel mai mare furnizor de uraniu."
+    },
+    "war-and-security": {
+      "navTitle": "Securitate",
+      "title": "Războiul creează pericole care durează decenii",
+      "claim": "Energia nucleară civilă este izolată de conflictele geopolitice.",
+      "evidence": [
+        "Războiul poate avaria liniile electrice, întrerupe accesul la electricitate și răcire, restrânge mentenanța și supune personalul unei presiuni extreme. În februarie 2026, IAEA a raportat încă două pierderi totale ale alimentării externe la centrala nucleară Zaporijjea. Îmbogățirea și reprocesarea ridică o problemă separată, deoarece ambele sunt sensibile din perspectiva proliferării."
+      ],
+      "why": "Un reactor și combustibilul său uzat au nevoie de protecție timp de decenii, inclusiv în timpul opririi, al instabilității politice și al războiului.",
+      "context": "Un reactor nu poate exploda precum o bombă nucleară, iar un atac nu provoacă automat topirea miezului. Exploatarea civilă nu este un program de armament. Garanțiile internaționale sunt concepute să verifice utilizarea pașnică."
+    },
+    "waste-disposal": {
+      "navTitle": "Deșeuri",
+      "title": "O metodă de depozitare nu este un depozit în funcțiune",
+      "claim": "Problema deșeurilor este deja rezolvată.",
+      "evidence": [
+        "IAEA a raportat în 2024 că nu funcționa niciun depozit geologic pentru deșeuri de nivel înalt sau combustibil uzat. În martie 2026, instalațiile Posiva de la Olkiluoto, în Finlanda, erau încă în curs de evaluare pentru obținerea licenței de exploatare."
+      ],
+      "why": "La datele acelor rapoarte, un reactor nou ar fi produs mai mult combustibil uzat înainte să funcționeze un depozit destinat acestuia.",
+      "context": "Datele științifice susțin depozitarea geologică de adâncime. Sarcina nerezolvată este autorizarea, construirea și punerea în funcțiune a depozitelor."
+    },
+    "smr-scale": {
+      "navTitle": "Reactoare mici",
+      "title": "SMR-urile nu și-au demonstrat utilitatea la scară largă",
+      "claim": "Reactoarele modulare mici au rezolvat problemele energiei nucleare legate de cost și viteză.",
+      "evidence": [
+        "SMR-uri funcționează deja în Rusia și China. Lipsește însă un istoric de implementare repetabilă, la prețuri competitive. Economiile promise depind de proiecte standard, producție în fabrică și un volum mare de comenzi, în timp ce reactoarele mai mici pierd o parte din economiile de scară."
+      ],
+      "why": "Guvernele ar trebui să evalueze SMR-urile după proiectele finalizate, nu după economii care depind încă de producția de masă și de reduceri viitoare ale costurilor.",
+      "context": "Proiectele mai mici pot fi mai ușor de finanțat și ar putea avea roluri utile. Scenariile mai ambițioase ale IEA presupun sprijin guvernamental, reglementare mai rapidă, realizare cu succes și reduceri mari ale costurilor."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Secțiunea 6.4.2.4 tratează duratele de construcție, depășirile de proiect, investițiile inițiale și contraexemplele regionale.",
+    "iea-new-era": "Rezumatul executiv tratează finanțarea, riscul de realizare, concentrarea ciclului combustibilului și scenariile SMR condiționate.",
+    "iea-secure-transitions": "Rezumatul executiv evaluează separat de construcțiile noi rentabilitatea prelungirii exploatării reactoarelor existente.",
+    "rte-france-2022": "Secțiunea nucleară indică o disponibilitate a flotei de 54%, comparația cu perioada 2015–2019, cauzele și rezultatul pentru sistem.",
+    "rte-france-h1-2026": "PDF pp. 22–23, după Figura 10, tratează pierderea disponibilității nucleare efective cauzată de căldură în iunie și iulie, limitele evacuărilor termice și marjele sistemului.",
+    "iaea-pris": "Date globale privind disponibilitatea reactoarelor. Accesat la 16 iulie 2026.",
+    "euratom-market-2025": "Originea uraniului din UE, conversia, îmbogățirea, vulnerabilitățile fabricării combustibilului și stocurile companiilor de utilități. Accesat la 16 iulie 2026.",
+    "iaea-ukraine-2026": "PDF p. 6, paragraful 14, consemnează două pierderi totale ale alimentării externe la centrala nucleară Zaporijjea, la 6 și 13 decembrie 2025.",
+    "iaea-proliferation-resistance": "Secțiunea 2, p. tipărită 7 (PDF p. 17), explică de ce instalațiile sau tehnologiile de îmbogățire și reprocesare civilă sunt sensibile din perspectiva proliferării.",
+    "iaea-safeguards": "Explică modul în care garanțiile internaționale verifică dacă materialele și tehnologiile nucleare rămân utilizate în scopuri pașnice.",
+    "iaea-disposal-roadmap": "Secțiunea 1.1, p. tipărită 2 (PDF p. 12), afirmă că, la publicare, nu funcționa niciun depozit geologic pentru deșeuri de nivel înalt, inclusiv combustibil uzat.",
+    "stuk-onkalo-2026": "Articolul 19, referința 125 (PDF p. 4), arată că instalațiile Posiva de la Olkiluoto erau în curs de evaluare pentru obținerea licenței de exploatare.",
+    "nrc-radioactive-waste": "Definește combustibilul uzat al reactoarelor și deșeurile radioactive de nivel înalt și descrie gestionarea lor actuală.",
+    "iaea-smr-2025": "Prezintă evoluțiile SMR la nivel mondial, inclusiv unitățile aflate în funcțiune în China și Rusia."
+  }
+}

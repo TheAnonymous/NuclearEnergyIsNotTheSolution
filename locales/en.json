@@ -1,0 +1,146 @@
+{
+  "code": "en",
+  "languageTag": "en-GB",
+  "name": "English",
+  "meta": {
+    "title": "Nuclear energy is not the solution",
+    "description": "Seven sourced reasons why new nuclear should not be the default climate investment.",
+    "ogDescription": "A sourced case against making new nuclear power the default climate investment."
+  },
+  "ui": {
+    "skipToContent": "Skip to main content",
+    "siteHomeLabel": "Nuclear energy is not the solution, home",
+    "primaryNavigation": "Primary navigation",
+    "argumentsNav": "Arguments",
+    "methodNav": "Method",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Evidence status",
+    "reviewed": "Evidence reviewed",
+    "howWeCheck": "How we check claims",
+    "javascriptRequired": "JavaScript is required for the interactive card controls.",
+    "factCheckAvailable": "The complete reviewed text and all sources are available in the fact-check document.",
+    "factCheckLink": "Open the fact-check document",
+    "scopeHeading": "Scope",
+    "argumentsHeading": "Seven problems with new nuclear",
+    "argumentsIntroduction": "The facts come first. Each card then gives our conclusion and the caveat that matters most.",
+    "claim": "The claim",
+    "why": "Why it matters for new builds",
+    "context": "What to keep in mind",
+    "sources": "Sources",
+    "cardReviewed": "Reviewed",
+    "reportCardError": "Report an error",
+    "expandSources": "Open all sources",
+    "collapseSources": "Close all sources",
+    "jumpToArgument": "Jump to an argument",
+    "argumentList": "Evidence-based arguments",
+    "methodHeading": "How we work",
+    "reportError": "Report an error",
+    "readEditorialNotes": "Read the editorial notes",
+    "madeBy": "Made by",
+    "sourceCode": "Source code",
+    "corrections": "Corrections",
+    "language": "Language",
+    "chooseLanguage": "Choose language",
+    "contentError": "The reviewed content could not be displayed.",
+    "contentErrorLink": "Open the fact-check document.",
+    "correctionIssueTitle": "Evidence correction",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "What appears incorrect or incomplete?",
+    "correctionSource": "Suggested source or correction:"
+  },
+  "page": {
+    "title": "Nuclear energy is not the solution.",
+    "introduction": "Nuclear power produces low-carbon electricity. In some cases, keeping an existing reactor open makes economic sense. Building a new plant is a different question. We need to know when it will start generating, what it will cost, who will carry the financial risk and how its fuel supply, waste and security needs will be handled. On that test, new nuclear should not be the default climate choice. Here are our seven reasons.",
+    "scope": "We are concerned here with expansion, particularly new reactors in Europe and North America. We are not claiming that nuclear power is high-carbon, or that every existing reactor should shut now. Continued operation and lifetime extensions need their own case-by-case review.",
+    "method": "We argue that Europe should not make new reactors a climate priority. We accept that nuclear power has low life-cycle emissions and that some existing plants are worth keeping open. Each argument links to the underlying evidence, says where and when it applies, and explains our conclusion. We also include facts that count against our case. If a source is wrong or out of date, please tell us."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Cost",
+      "title": "New reactors put taxpayers and investors on the hook",
+      "claim": "Nuclear power is cheap.",
+      "evidence": [
+        "New large reactors need huge sums upfront, then years of financing before they sell any power. The IPCC found that first-of-a-kind projects in North America and Europe took more than 13 years to build and cost three to four times their original budgets."
+      ],
+      "why": "When climate budgets are limited, projects with more reliable costs and completion dates should come first.",
+      "context": "Existing reactors are a separate case and can be cost-competitive. The construction record also varies by region. Standardised projects in East Asia have been faster, so overruns are not inevitable."
+    },
+    "construction-time": {
+      "navTitle": "Time",
+      "title": "Build time matters for the climate",
+      "claim": "New reactors are a quick climate fix.",
+      "evidence": [
+        "A reactor only starts avoiding emissions after it connects to the grid. The IPCC reports five to six years for many recent East Asian builds, but more than 13 years for first-of-a-kind projects in North America and Europe."
+      ],
+      "why": "If proven clean power can be built sooner, new nuclear will do less to cut emissions in the near term.",
+      "context": "A standardised nuclear programme with an established supply chain could still help over the longer term. Our point is about what to build first, not whether a reactor has value over its full life."
+    },
+    "fleet-outages": {
+      "navTitle": "Reliability",
+      "title": "Nuclear fleets can lose several reactors at once",
+      "claim": "Baseload means nuclear power is always reliable.",
+      "evidence": [
+        "Reactors often run at high annual availability. They are not immune to common failures. In 2022, stress-corrosion inspections, repairs and a maintenance backlog cut average availability across France’s fleet to 54%, down from 73% in 2015–2019.",
+        "Heat brought a different shared constraint in June and July 2026. Rules on river warming and thermal discharges caused total or partial unavailability at French riverside reactors. RTE measured an effective availability loss of up to about 8 GW in late June and about 9 GW around mid-July."
+      ],
+      "why": "A grid with many similar large reactors needs enough reserves, interconnection and replacement power to cover rare but large outages.",
+      "context": "France kept the lights on in 2022, and nuclear availability later recovered. RTE says the 2026 heat-related production loss stayed limited relative to total fleet output, and France maintained positive margins. Exposure differs by site and cooling system."
+    },
+    "supply-chain": {
+      "navTitle": "Imports",
+      "title": "Nuclear power does not end import dependence",
+      "claim": "Nuclear power guarantees energy independence.",
+      "evidence": [
+        "A reactor does not need a gas pipeline, but it still needs uranium and services for conversion, enrichment and fuel fabrication. In 2025, Russia supplied about 16% of uranium, 24% of conversion services and 23% of enrichment services delivered to EU utilities."
+      ],
+      "why": "A reactor built at home is not the same as a domestic fuel supply.",
+      "context": "Uranium is compact and easy to stockpile, so this is not the same risk as imported gas. At the end of 2025, EU utilities held enough inventory for more than three reactor reloads on average. Canada was the largest uranium supplier."
+    },
+    "war-and-security": {
+      "navTitle": "Security",
+      "title": "War creates hazards that last for decades",
+      "claim": "Civil nuclear power is insulated from geopolitical conflict.",
+      "evidence": [
+        "War can damage power lines, interrupt access to electricity and cooling, restrict maintenance and put staff under severe pressure. In February 2026, the IAEA reported two more total losses of off-site power at Zaporizhzhia. Enrichment and reprocessing raise a separate concern because both are proliferation-sensitive."
+      ],
+      "why": "A reactor and its spent fuel need protection for decades, including during shutdown, political instability and war.",
+      "context": "A reactor cannot explode like a nuclear bomb, and an attack does not automatically cause a meltdown. Civilian operation is not a weapons programme. International safeguards are designed to verify peaceful use."
+    },
+    "waste-disposal": {
+      "navTitle": "Waste",
+      "title": "A disposal method is not an operating repository",
+      "claim": "The waste problem is already solved.",
+      "evidence": [
+        "The IAEA reported in 2024 that no geological repository for high-level waste or spent fuel was operating. In March 2026, Finland’s Posiva facilities at Olkiluoto were still under operating-licence review."
+      ],
+      "why": "At the dates of those reports, a new reactor would produce more spent fuel before a repository for it was operating.",
+      "context": "The science supports deep geological disposal. The unresolved job is getting repositories licensed, built and operating."
+    },
+    "smr-scale": {
+      "navTitle": "Small reactors",
+      "title": "SMRs have not proved their case at scale",
+      "claim": "Small modular reactors have solved nuclear power’s cost and speed problems.",
+      "evidence": [
+        "SMRs already operate in Russia and China. What is missing is a track record of repeatable, competitively priced deployment. The promised savings depend on standard designs, factory production and a large order book, while smaller reactors lose some economies of scale."
+      ],
+      "why": "Governments should judge SMRs by completed projects, not savings that still depend on mass production and future cost reductions.",
+      "context": "Smaller projects may be easier to finance and could find useful roles. The IEA’s stronger scenarios assume government support, faster regulation, successful delivery and large cost reductions."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Section 6.4.2.4 covers construction times, project overruns, upfront investment and regional counterexamples.",
+    "iea-new-era": "The executive summary covers financing, delivery risk, fuel-cycle concentration and conditional SMR scenarios.",
+    "iea-secure-transitions": "The executive summary assesses the economics of extending existing reactors separately from new construction.",
+    "rte-france-2022": "The nuclear section gives 54% fleet availability, the 2015–2019 comparison, the causes and the system outcome.",
+    "rte-france-h1-2026": "PDF pp. 22–23, following Figure 10, covers the June–July heat-related loss of effective nuclear availability, thermal-discharge limits and system margins.",
+    "iaea-pris": "Global reactor availability data. Accessed 16 July 2026.",
+    "euratom-market-2025": "EU uranium origin, conversion, enrichment, fuel-fabrication vulnerabilities and utility inventories. Accessed 16 July 2026.",
+    "iaea-ukraine-2026": "PDF p. 6, paragraph 14, records two total losses of off-site power at Zaporizhzhia on 6 and 13 December 2025.",
+    "iaea-proliferation-resistance": "Section 2, printed p. 7 (PDF p. 17), explains why enrichment and civilian reprocessing facilities or technologies are proliferation-sensitive.",
+    "iaea-safeguards": "Explains how international safeguards verify that nuclear material and technology remain in peaceful use.",
+    "iaea-disposal-roadmap": "Section 1.1, printed p. 2 (PDF p. 12), states that no geological repository for high-level waste, including spent fuel, was operating at publication.",
+    "stuk-onkalo-2026": "Article 19, reference 125 (PDF p. 4), says Posiva’s facilities at Olkiluoto were under operating-licence review.",
+    "nrc-radioactive-waste": "Defines spent reactor fuel and high-level radioactive waste and describes their current management.",
+    "iaea-smr-2025": "Reports global SMR developments, including operating units in China and Russia."
+  }
+}

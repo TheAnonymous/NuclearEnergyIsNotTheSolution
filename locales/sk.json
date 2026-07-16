@@ -1,0 +1,146 @@
+{
+  "code": "sk",
+  "languageTag": "sk-SK",
+  "name": "Slovenčina",
+  "meta": {
+    "title": "Jadrová energetika nie je riešením",
+    "description": "Sedem dôvodov podložených zdrojmi, prečo by nové jadrové elektrárne nemali byť predvolenou klimatickou investíciou.",
+    "ogDescription": "Argumenty podložené zdrojmi proti tomu, aby sa nové jadrové elektrárne stali predvolenou klimatickou investíciou."
+  },
+  "ui": {
+    "skipToContent": "Prejsť na hlavný obsah",
+    "siteHomeLabel": "Jadrová energetika nie je riešením, domovská stránka",
+    "primaryNavigation": "Hlavná navigácia",
+    "argumentsNav": "Argumenty",
+    "methodNav": "Metóda",
+    "githubNav": "GitHub",
+    "evidenceStatus": "Stav dôkazov",
+    "reviewed": "Dôkazy overené",
+    "howWeCheck": "Ako overujeme tvrdenia",
+    "javascriptRequired": "Interaktívne ovládacie prvky kariet vyžadujú JavaScript.",
+    "factCheckAvailable": "Úplný overený text a všetky zdroje sú k dispozícii v dokumente s kontrolou faktov.",
+    "factCheckLink": "Otvoriť dokument s kontrolou faktov",
+    "scopeHeading": "Rozsah",
+    "argumentsHeading": "Sedem problémov nových jadrových elektrární",
+    "argumentsIntroduction": "Fakty sú na prvom mieste. Každá karta potom uvádza náš záver a najdôležitejšiu výhradu.",
+    "claim": "Tvrdenie",
+    "why": "Význam pre nové projekty",
+    "context": "Čo treba mať na pamäti",
+    "sources": "Zdroje",
+    "cardReviewed": "Overené",
+    "reportCardError": "Nahlásiť chybu",
+    "expandSources": "Otvoriť všetky zdroje",
+    "collapseSources": "Zavrieť všetky zdroje",
+    "jumpToArgument": "Prejsť na argument",
+    "argumentList": "Argumenty podložené dôkazmi",
+    "methodHeading": "Ako pracujeme",
+    "reportError": "Nahlásiť chybu",
+    "readEditorialNotes": "Prečítať redakčné poznámky",
+    "madeBy": "Vytvoril",
+    "sourceCode": "Zdrojový kód",
+    "corrections": "Opravy",
+    "language": "Jazyk",
+    "chooseLanguage": "Vybrať jazyk",
+    "contentError": "Overený obsah sa nepodarilo zobraziť.",
+    "contentErrorLink": "Otvoriť dokument s kontrolou faktov.",
+    "correctionIssueTitle": "Oprava dôkazov",
+    "correctionArgument": "Argument",
+    "correctionQuestion": "Čo sa zdá byť nesprávne alebo neúplné?",
+    "correctionSource": "Navrhovaný zdroj alebo oprava:"
+  },
+  "page": {
+    "title": "Jadrová energetika nie je riešením.",
+    "introduction": "Jadrová energetika vyrába nízkouhlíkovú elektrinu. V niektorých prípadoch má ďalšia prevádzka existujúceho reaktora ekonomický zmysel. Výstavba novej elektrárne je iná otázka. Potrebujeme vedieť, kedy začne vyrábať, koľko bude stáť, kto ponesie finančné riziko a ako sa vyriešia dodávky paliva, odpad a bezpečnostné požiadavky. Podľa týchto kritérií by nové jadrové elektrárne nemali byť predvolenou klimatickou voľbou. Tu je našich sedem dôvodov.",
+    "scope": "Zaoberáme sa tu rozširovaním jadrovej energetiky, najmä novými reaktormi v Európe a Severnej Amerike. Netvrdíme, že jadrová energetika má vysoké emisie uhlíka ani že by sa teraz mal odstaviť každý existujúci reaktor. Pokračovanie prevádzky a predlžovanie životnosti si vyžadujú samostatné posúdenie každého prípadu.",
+    "method": "Tvrdíme, že Európa by nemala z nových reaktorov robiť klimatickú prioritu. Uznávame, že jadrová energetika má nízke emisie počas celého životného cyklu a že niektoré existujúce elektrárne sa oplatí ponechať v prevádzke. Každý argument odkazuje na podkladové dôkazy, uvádza, kde a kedy platí, a vysvetľuje náš záver. Zahŕňame aj fakty, ktoré hovoria proti nášmu stanovisku. Ak je niektorý zdroj chybný alebo zastaraný, dajte nám prosím vedieť."
+  },
+  "cards": {
+    "cost-and-finance": {
+      "navTitle": "Náklady",
+      "title": "Nové reaktory prenášajú bremeno na daňovníkov a investorov",
+      "claim": "Jadrová energetika je lacná.",
+      "evidence": [
+        "Nové veľké reaktory vyžadujú obrovské počiatočné sumy a potom roky financovania, kým predajú akúkoľvek elektrinu. IPCC zistil, že výstavba prvých projektov svojho druhu v Severnej Amerike a Európe trvala viac ako 13 rokov a stála troj- až štvornásobok pôvodných rozpočtov."
+      ],
+      "why": "Keď sú rozpočty na ochranu klímy obmedzené, prednosť by mali dostať projekty s predvídateľnejšími nákladmi a termínmi dokončenia.",
+      "context": "Existujúce reaktory sú samostatným prípadom a môžu byť nákladovo konkurencieschopné. Výsledky výstavby sa líšia aj podľa regiónu. Štandardizované projekty vo východnej Ázii boli rýchlejšie, takže prekračovanie nákladov a termínov nie je nevyhnutné."
+    },
+    "construction-time": {
+      "navTitle": "Čas",
+      "title": "Čas výstavby je pre klímu dôležitý",
+      "claim": "Nové reaktory sú rýchlym riešením klimatickej zmeny.",
+      "evidence": [
+        "Reaktor začne znižovať emisie až po pripojení k sieti. IPCC uvádza päť až šesť rokov pri mnohých nedávnych stavbách vo východnej Ázii, ale viac ako 13 rokov pri prvých projektoch svojho druhu v Severnej Amerike a Európe."
+      ],
+      "why": "Ak sa osvedčené čisté zdroje elektriny dajú postaviť skôr, nové jadrové elektrárne znížia emisie v blízkej budúcnosti menej.",
+      "context": "Štandardizovaný jadrový program so zavedeným dodávateľským reťazcom by napriek tomu mohol pomôcť v dlhšom horizonte. Ide nám o to, čo stavať ako prvé, nie o to, či má reaktor hodnotu počas celej svojej životnosti."
+    },
+    "fleet-outages": {
+      "navTitle": "Spoľahlivosť",
+      "title": "Jadrové flotily môžu prísť o niekoľko reaktorov naraz",
+      "claim": "Prevádzka v základnom zaťažení znamená, že jadrová energetika je vždy spoľahlivá.",
+      "evidence": [
+        "Reaktory často dosahujú vysokú ročnú disponibilitu. Nie sú však imúnne voči spoločným poruchám. V roku 2022 znížili kontroly korózneho praskania pod napätím, opravy a nahromadená údržba priemernú disponibilitu celej francúzskej flotily na 54% zo 73% v rokoch 2015–2019.",
+        "Horúčavy priniesli v júni a júli 2026 iné spoločné obmedzenie. Pravidlá pre otepľovanie riek a vypúšťanie tepla spôsobili úplnú alebo čiastočnú nedostupnosť francúzskych reaktorov pri riekach. RTE namerala efektívnu stratu disponibilného výkonu až približne 8 GW koncom júna a približne 9 GW okolo polovice júla."
+      ],
+      "why": "Sieť s mnohými podobnými veľkými reaktormi potrebuje dostatočné rezervy, prepojenia a náhradné zdroje na pokrytie zriedkavých, ale rozsiahlych výpadkov.",
+      "context": "Francúzsko v roku 2022 udržalo dodávky elektriny a disponibilita jadrových zdrojov sa neskôr obnovila. RTE uvádza, že strata výroby spôsobená horúčavami v roku 2026 zostala v porovnaní s celkovou výrobou flotily obmedzená a Francúzsko si zachovalo kladné rezervy. Miera vystavenia sa líši podľa lokality a chladiaceho systému."
+    },
+    "supply-chain": {
+      "navTitle": "Dovoz",
+      "title": "Jadrová energetika neukončuje závislosť od dovozu",
+      "claim": "Jadrová energetika zaručuje energetickú nezávislosť.",
+      "evidence": [
+        "Reaktor nepotrebuje plynovod, ale stále potrebuje urán a služby pre konverziu, obohacovanie a výrobu paliva. V roku 2025 dodalo Rusko približne 16% uránu, 24% konverzných služieb a 23% obohacovacích služieb dodaných energetickým spoločnostiam v EÚ."
+      ],
+      "why": "Reaktor postavený doma nie je to isté ako domáce dodávky paliva.",
+      "context": "Urán je kompaktný a ľahko sa skladuje, takže nejde o rovnaké riziko ako pri dovážanom plyne. Na konci roka 2025 mali energetické spoločnosti v EÚ zásoby v priemere na viac ako tri výmeny paliva v reaktore. Kanada bola najväčším dodávateľom uránu."
+    },
+    "war-and-security": {
+      "navTitle": "Bezpečnosť",
+      "title": "Vojna vytvára riziká pretrvávajúce desaťročia",
+      "claim": "Civilná jadrová energetika je oddelená od geopolitických konfliktov.",
+      "evidence": [
+        "Vojna môže poškodiť elektrické vedenia, prerušiť prístup k elektrine a chladeniu, obmedziť údržbu a vystaviť personál mimoriadnemu tlaku. Vo februári 2026 IAEA informovala o dvoch ďalších úplných stratách vonkajšieho napájania v Záporožskej jadrovej elektrárni. Obohacovanie a prepracovanie vyvolávajú samostatné obavy, pretože obe činnosti sú citlivé z hľadiska šírenia jadrových zbraní."
+      ],
+      "why": "Reaktor a jeho vyhoreté palivo potrebujú ochranu po celé desaťročia, a to aj počas odstávky, politickej nestability a vojny.",
+      "context": "Reaktor nemôže vybuchnúť ako jadrová bomba a útok automaticky nespôsobí roztavenie aktívnej zóny. Civilná prevádzka nie je zbrojný program. Medzinárodné záruky majú overovať mierové využitie."
+    },
+    "waste-disposal": {
+      "navTitle": "Odpad",
+      "title": "Metóda ukladania nie je to isté ako prevádzkované úložisko",
+      "claim": "Problém s odpadom je už vyriešený.",
+      "evidence": [
+        "IAEA v roku 2024 uviedla, že nebolo v prevádzke žiadne geologické úložisko vysokoaktívneho odpadu ani vyhoretého paliva. V marci 2026 zariadenia spoločnosti Posiva vo fínskom Olkiluoto stále prechádzali posudzovaním prevádzkovej licencie."
+      ],
+      "why": "K dátumom uvedených správ by nový reaktor vyrábal ďalšie vyhoreté palivo ešte pred spustením úložiska, ktoré je preň určené.",
+      "context": "Vedecké poznatky podporujú hlbinné geologické ukladanie. Nevyriešenou úlohou zostáva úložiská povoliť, postaviť a uviesť do prevádzky."
+    },
+    "smr-scale": {
+      "navTitle": "Malé reaktory",
+      "title": "SMR nepreukázali svoju opodstatnenosť vo veľkom meradle",
+      "claim": "Malé modulárne reaktory vyriešili problémy jadrovej energetiky s nákladmi a rýchlosťou výstavby.",
+      "evidence": [
+        "SMR už fungujú v Rusku a Číne. Chýbajú však skúsenosti s opakovateľným nasadzovaním za konkurencieschopnú cenu. Sľubované úspory závisia od štandardných konštrukcií, továrenskej výroby a veľkého objemu objednávok, zatiaľ čo menšie reaktory prichádzajú o časť úspor z rozsahu."
+      ],
+      "why": "Vlády by mali SMR posudzovať podľa dokončených projektov, nie podľa úspor, ktoré stále závisia od hromadnej výroby a budúceho znižovania nákladov.",
+      "context": "Menšie projekty sa môžu ľahšie financovať a mohli by nájsť užitočné uplatnenie. Ambicióznejšie scenáre IEA predpokladajú vládnu podporu, rýchlejšiu reguláciu, úspešnú realizáciu a výrazné zníženie nákladov."
+    }
+  },
+  "sourceLocators": {
+    "ipcc-ar6-nuclear": "Oddiel 6.4.2.4 sa zaoberá časom výstavby, prekračovaním projektových plánov, počiatočnými investíciami a regionálnymi protipríkladmi.",
+    "iea-new-era": "Zhrnutie sa zaoberá financovaním, rizikom realizácie, koncentráciou palivového cyklu a podmienenými scenármi SMR.",
+    "iea-secure-transitions": "Zhrnutie posudzuje ekonomiku predlžovania prevádzky existujúcich reaktorov oddelene od novej výstavby.",
+    "rte-france-2022": "Oddiel o jadrovej energetike uvádza disponibilitu flotily 54%, porovnanie s rokmi 2015–2019, príčiny a výsledok pre sústavu.",
+    "rte-france-h1-2026": "PDF s. 22–23 za obrázkom 10 opisuje júnovú a júlovú stratu efektívnej dostupnosti jadrových zdrojov spôsobenú horúčavami, obmedzenia vypúšťania tepla a rezervy sústavy.",
+    "iaea-pris": "Globálne údaje o disponibilite reaktorov. Prístup 16. júla 2026.",
+    "euratom-market-2025": "Pôvod uránu v EÚ, konverzia, obohacovanie, zraniteľnosť výroby paliva a zásoby energetických spoločností. Prístup 16. júla 2026.",
+    "iaea-ukraine-2026": "PDF s. 6, odsek 14, zaznamenáva dve úplné straty vonkajšieho napájania Záporožskej jadrovej elektrárne 6. a 13. decembra 2025.",
+    "iaea-proliferation-resistance": "Oddiel 2, tlačená s. 7 (PDF s. 17), vysvetľuje, prečo sú zariadenia alebo technológie na obohacovanie a civilné prepracovanie citlivé z hľadiska šírenia jadrových zbraní.",
+    "iaea-safeguards": "Vysvetľuje, ako medzinárodné záruky overujú, že jadrový materiál a technológie zostávajú využívané na mierové účely.",
+    "iaea-disposal-roadmap": "Oddiel 1.1, tlačená s. 2 (PDF s. 12), uvádza, že v čase zverejnenia nebolo v prevádzke žiadne geologické úložisko vysokoaktívneho odpadu vrátane vyhoretého paliva.",
+    "stuk-onkalo-2026": "Článok 19, odkaz 125 (PDF s. 4), uvádza, že zariadenia spoločnosti Posiva v Olkiluoto prechádzali posudzovaním prevádzkovej licencie.",
+    "nrc-radioactive-waste": "Definuje vyhoreté reaktorové palivo a vysokoaktívny rádioaktívny odpad a opisuje súčasné nakladanie s nimi.",
+    "iaea-smr-2025": "Informuje o vývoji SMR vo svete vrátane prevádzkovaných jednotiek v Číne a Rusku."
+  }
+}
