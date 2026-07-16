@@ -4,7 +4,7 @@
   "name": "Svenska",
   "meta": {
     "title": "Kärnkraft är inte lösningen",
-    "description": "Sju källbelagda skäl till att ny kärnkraft inte bör vara förstahandsvalet för klimatinvesteringar.",
+    "description": "Källbelagda skäl till att ny kärnkraft inte bör vara förstahandsvalet för klimatinvesteringar.",
     "ogDescription": "Ett källbelagt argument mot ny kärnkraft som förstahandsval för klimatinvesteringar."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Faktagranskningsdokumentet innehåller den fullständiga granskade texten och alla källor.",
     "factCheckLink": "Öppna faktagranskningsdokumentet",
     "scopeHeading": "Avgränsning",
-    "argumentsHeading": "Sju problem med ny kärnkraft",
+    "argumentsHeading": "Problem med ny kärnkraft",
     "argumentsIntroduction": "Först fakta. Därefter ger varje kort vår slutsats och det viktigaste förbehållet.",
     "claim": "Påståendet",
     "why": "Varför det är viktigt för nybyggen",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Kärnkraft är inte lösningen.",
-    "introduction": "Kärnkraft producerar el med låga koldioxidutsläpp. I vissa fall är det ekonomiskt motiverat att hålla en befintlig reaktor i drift. Att bygga ett nytt kraftverk väcker andra frågor. När börjar det producera? Vad kommer det att kosta? Vem bär den ekonomiska risken? Och hur ska bränsleförsörjningen, avfallet och säkerhetskraven hanteras? Utifrån den bedömningen bör ny kärnkraft inte vara förstahandsvalet för klimatet. Här är våra sju skäl.",
+    "introduction": "Kärnkraft producerar el med låga koldioxidutsläpp. I vissa fall är det ekonomiskt motiverat att hålla en befintlig reaktor i drift. Att bygga ett nytt kraftverk väcker andra frågor. När börjar det producera? Vad kommer det att kosta? Vem bär den ekonomiska risken? Och hur ska bränsleförsörjningen, avfallet och säkerhetskraven hanteras? Utifrån den bedömningen bör ny kärnkraft inte vara förstahandsvalet för klimatet. Här är våra skäl.",
     "scope": "Här behandlar vi utbyggnad, särskilt nya reaktorer i Europa och Nordamerika. Vi hävdar inte att kärnkraft har höga koldioxidutsläpp eller att alla befintliga reaktorer bör stängas nu. Fortsatt drift och livstidsförlängningar behöver prövas från fall till fall.",
     "method": "Vi anser att Europa inte bör göra nya reaktorer till en klimatprioritering. Vi medger att kärnkraft har låga utsläpp under hela livscykeln och att vissa befintliga kraftverk bör hållas i drift. Varje argument länkar till det underliggande underlaget, anger var och när det gäller och förklarar vår slutsats. Vi tar också med fakta som talar emot vår ståndpunkt. Meddela oss om en källa är felaktig eller inaktuell."
   },
@@ -60,17 +60,19 @@
       "title": "Nya reaktorer lägger risken på skattebetalare och investerare",
       "claim": "Kärnkraft är billig.",
       "evidence": [
-        "Nya stora reaktorer kräver enorma investeringar i förskott och sedan flera års finansiering innan de säljer någon el. IPCC konstaterade att de första exemplaren av en ny konstruktion i Nordamerika och Europa tog mer än 13 år att bygga och kostade tre till fyra gånger den ursprungliga budgeten."
+        "Nya stora reaktorer kräver enorma investeringar i förskott och sedan flera års finansiering innan de säljer någon el. IPCC konstaterade att de första exemplaren av en ny konstruktion i Nordamerika och Europa tog mer än 13 år att bygga och kostade tre till fyra gånger den ursprungliga budgeten.",
+        "Moderna reaktorer kan tekniskt anpassa produktionen till förändringar i efterfrågan. OECD/NEA beskriver ändå kontinuerlig baskraftsdrift som det mest ekonomiska driftsättet: Lägre produktion minskar elförsäljningen medan de flesta finansieringskostnader och fasta driftskostnader kvarstår."
       ],
       "why": "När klimatbudgetarna är begränsade bör projekt med mer förutsägbara kostnader och tidsplaner komma först.",
-      "context": "Befintliga reaktorer är ett separat fall och kan vara kostnadsmässigt konkurrenskraftiga. Erfarenheterna av nybyggnation varierar också mellan regioner. Standardiserade projekt i Östasien har gått snabbare, så överskridanden är inte oundvikliga."
+      "context": "Befintliga reaktorer är ett separat fall och kan vara kostnadsmässigt konkurrenskraftiga. Erfarenheterna av nybyggnation varierar också mellan regioner. Standardiserade projekt i Östasien har gått snabbare, så överskridanden är inte oundvikliga. Flexibel drift av kärnkraftverk är tekniskt möjlig och kan stödja elnätet."
     },
     "construction-time": {
       "navTitle": "Byggtid",
       "title": "Byggtiden är viktig för klimatet",
       "claim": "Nya reaktorer är en snabb klimatlösning.",
       "evidence": [
-        "En reaktor börjar undvika utsläpp först när den ansluts till elnätet och producerar el. IPCC anger fem till sex år för många nyare byggen i Östasien, men mer än 13 år för de första exemplaren av en ny konstruktion i Nordamerika och Europa."
+        "En reaktor börjar undvika utsläpp först när den ansluts till elnätet och producerar el. IPCC anger fem till sex år för många nyare byggen i Östasien, men mer än 13 år för de första exemplaren av en ny konstruktion i Nordamerika och Europa.",
+        "Genomförandet är också beroende av specialiserad personal och leverantörer som inte kan skalas upp över en natt. IEA:s undersökning 2025 visade att mer än hälften av energiorganisationerna hade kritiska rekryteringsproblem; i kärnkraftsyrken närmade sig 1,7 arbetstagare pensionsåldern för varje ung person som började."
       ],
       "why": "Om beprövad ren elproduktion kan byggas tidigare kommer ny kärnkraft att göra mindre för att minska utsläppen på kort sikt.",
       "context": "Ett standardiserat kärnkraftsprogram med en etablerad leveranskedja skulle ändå kunna bidra på längre sikt. Vår poäng gäller vad som ska byggas först, inte om en reaktor har ett värde under hela sin livslängd."
@@ -86,6 +88,26 @@
       "why": "Ett elnät med många likartade stora reaktorer behöver tillräckliga reserver, överföringsförbindelser och ersättningskraft för att täcka sällsynta men omfattande bortfall.",
       "context": "Frankrike upprätthöll elförsörjningen 2022 och reaktorparkens tillgänglighet återhämtade sig senare. Enligt RTE förblev den värmerelaterade produktionsförlusten 2026 begränsad i förhållande till parkens totala produktion, och Frankrike hade fortsatt positiva marginaler. Hur utsatt en anläggning är varierar med plats och kylsystem."
     },
+    "grid-reserves": {
+      "navTitle": "Nätreserver",
+      "title": "Bortfall av en stor reaktor blir en händelse för hela elsystemet",
+      "claim": "En stor reaktor är helt enkelt mer effekt på elnätet.",
+      "evidence": [
+        "Elsystem håller snabba reserver för sitt största trovärdiga plötsliga bortfall. I sitt stöddokument från 2013 baserade ENTSO-E referenshändelsen på 3,000 MW i Kontinentaleuropa på två kärnkraftsenheter på 1,500 MW. En brittisk studie från 2025 fann att Hinkley Point C kan skapa en dimensionerande störning på upp till 1,8 GW, jämfört med 1,32 GW för Sizewell B."
+      ],
+      "why": "Ju större ett enskilt block är, desto mer reservkapacitet måste hela systemet hålla redo för ett plötsligt bortfall.",
+      "context": "Detta är inte unikt för kärnkraft. Stora sammanlänkningar och anslutningar från havsbaserad vindkraft kan också bli den största störningen, och batterier kan leverera snabba reserver. Reaktorer i drift bidrar också med rotationsinerti."
+    },
+    "cooling-water": {
+      "navTitle": "Kylvatten",
+      "title": "Kylning av en reaktor belastar floder och vattenliv",
+      "claim": "När ett kärnkraftverk väl är byggt har det liten lokal miljöpåverkan.",
+      "evidence": [
+        "En NREL-översikt fann att kylsystemets utformning kan spela större roll än bränsletypen. Genomströmningssystem tar in 10 till 100 gånger mer vatten per producerad enhet el än cirkulerande system, medan cirkulerande system förbrukar minst dubbelt så mycket. Enligt USA:s EPA kan intagskonstruktioner döda eller skada fiskar, skaldjur och deras ägg."
+      ],
+      "why": "Ett värmekraftverks kylbehov uppstår när kraftverket är i drift och märks lokalt, även när elen har låga koldioxidutsläpp.",
+      "context": "Vattenuttag är inte detsamma som förbrukning: Det mesta genomströmningsvattnet återförs. Havsvatten, cirkulerande kylning och torrkylning kan minska vissa effekter men innebär olika kostnader, vattenförluster och avvägningar i prestanda."
+    },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Kärnkraft gör inte slut på importberoendet",
@@ -95,6 +117,16 @@
       ],
       "why": "En reaktor som byggs i hemlandet är inte detsamma som en inhemsk bränsleförsörjning.",
       "context": "Uran är kompakt och lätt att lagra, så risken är inte densamma som med importerad gas. I slutet av 2025 hade energibolagen i EU i genomsnitt tillräckliga lager för mer än tre omladdningar av reaktorer. Kanada var den största uranleverantören."
+    },
+    "uranium-mining": {
+      "navTitle": "Uranbrytning",
+      "title": "Uranbrytning lämnar efter sig ett långlivat avfallsflöde",
+      "claim": "Kärnkraftens miljöavtryck börjar och slutar vid reaktorn.",
+      "evidence": [
+        "IAEA uppger att uranrester kan behålla upp till 85 % av malmens ursprungliga radioaktivitet och även innehålla tungmetaller och andra potentiellt skadliga föreningar. En samlad studie av uranbrytare i Nordamerika och Europa fann förhöjd dödlighet i lungcancer, med en mindre överdödlighet bland arbetstagare som anställdes 1965 eller senare."
+      ],
+      "why": "Bränslecykeln flyttar en del av kärnkraftens miljöbelastning och belastning på arbetstagarnas hälsa bort från kraftverket.",
+      "context": "Mycket av hälsounderlaget speglar historiska arbetsförhållanden. Modern ventilation, övervakning av exponering, tätade anläggningar och striktare reglering kan minska risken betydligt, men resterna kräver fortfarande långsiktig inneslutning."
     },
     "war-and-security": {
       "navTitle": "Säkerhet",
@@ -106,15 +138,36 @@
       "why": "En reaktor och dess använda bränsle behöver skydd i årtionden, även när reaktorn är avställd, under politisk instabilitet och i krig.",
       "context": "En reaktor kan inte explodera som en atombomb, och en attack orsakar inte automatiskt en härdsmälta. Civil drift är inget vapenprogram. Internationell kärnämneskontroll ska verifiera fredlig användning."
     },
-    "waste-disposal": {
-      "navTitle": "Avfall",
-      "title": "En slutförvarsmetod är inte ett slutförvar i drift",
-      "claim": "Avfallsproblemet är redan löst.",
+    "severe-accidents": {
+      "navTitle": "Olyckor",
+      "title": "Sällsynta olyckor kan störa hela regioner",
+      "claim": "Allvarliga reaktorolyckor är för osannolika för att spela roll i planeringen.",
       "evidence": [
-        "IAEA rapporterade 2024 att inget geologiskt slutförvar för högaktivt avfall eller använt bränsle var i drift. I mars 2026 granskades Posivas anläggningar i Olkiluoto i Finland fortfarande inför ett drifttillstånd."
+        "UNSCEAR registrerade omkring 118 tusen evakuerade efter Fukushima, inklusive personer som evakuerades av andra skäl än kärnkraftsnödläget. WHO rapporterar inga akuta strålskador eller dödsfall till följd av strålningsexponering, medan evakuering och omflyttning orsakade omfattande sociala, ekonomiska och folkhälsomässiga skador."
       ],
-      "why": "Vid tidpunkterna för dessa rapporter skulle en ny reaktor ha producerat mer använt bränsle innan ett slutförvar för det var i drift.",
-      "context": "Djup geologisk slutförvaring har vetenskapligt stöd. Den återstående uppgiften är att få slutförvaren godkända, byggda och tagna i drift."
+      "why": "Även med låg sannolikhet kan evakuering, förlorade hem, sanering och ersättning påverka samhällen långt från kraftverket i åratal.",
+      "context": "Fukushima fastställer inte olyckssannolikheten för en modern reaktor; den beror på konstruktion, plats, drift och beredskap för nödlägen. Underlaget stöder inte påståenden om massdöd till följd av strålning i Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Ansvar",
+      "title": "Försäkringen täcker inte hela olycksrisken",
+      "claim": "Operatören eller dess försäkringsgivare bär alla kostnader för en olycka.",
+      "evidence": [
+        "Den reviderade Pariskonventionen fastställer operatörens ansvar till minst 700 miljoner euro. Inom Brysselsystemet kompletterar offentliga medel den tillgängliga ersättningen till minst 1,5 miljarder euro. Tyskland har strängare regler: Operatörens ansvar är i princip obegränsat, men den obligatoriska finansiella säkerheten är begränsad till 2,5 miljarder euro."
+      ],
+      "why": "Beloppet som säkras i förväg är inte detsamma som den ekonomiska förlust som en allvarlig regional olycka kan skapa; staten och samhället behåller en del av risken.",
+      "context": "Nationella regler varierar, och 700 miljoner euro är ett minimum, inte ett allmänt maximum. Strikt och kanaliserat ansvar ger skadelidande en enda ansvarig operatör, och stater kan kräva större täckning."
+    },
+    "waste-disposal": {
+      "navTitle": "Avfall och avveckling",
+      "title": "Avfall och avveckling varar längre än reaktorn",
+      "claim": "Avfall och avveckling är lösta och fullt finansierade.",
+      "evidence": [
+        "IAEA rapporterade 2024 att inget geologiskt slutförvar för högaktivt avfall eller använt bränsle var i drift. I mars 2026 granskades Posivas anläggningar i Olkiluoto i Finland fortfarande inför ett drifttillstånd.",
+        "För tre avvecklingsprogram i EU med äldre, förtida stängda reaktorer fann Europeiska revisionsrätten att kostnadsberäkningarna steg med 40 %, från 4,1 miljarder euro 2010 till 5,7 miljarder 2015. Det lämnade ett finansieringsunderskott på 1,7 miljarder euro före slutlig slutförvaring."
+      ],
+      "why": "En ny reaktor skapar skyldigheter som fortsätter efter att den upphör att generera intäkter, så medel och institutioner måste vara tillräckliga i årtionden.",
+      "context": "Djup geologisk slutförvaring har vetenskapligt stöd, och väl utformade fonder kan internalisera framtida kostnader. De granskade reaktorerna var ovanliga äldre projekt, inte en prognos för varje modernt kraftverk. Slutförvar behöver fortfarande godkännas, byggas och drivas."
     },
     "smr-scale": {
       "navTitle": "Små reaktorer",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Avsnitt 1.1, tryckt s. 2 (PDF s. 12), anger att inget geologiskt slutförvar för högaktivt avfall, inklusive använt bränsle, var i drift vid publiceringen.",
     "stuk-onkalo-2026": "Artikel 19, referens 125 (PDF s. 4), anger att Posivas anläggningar i Olkiluoto granskades inför ett drifttillstånd.",
     "nrc-radioactive-waste": "Definierar använt reaktorbränsle och högaktivt radioaktivt avfall och beskriver den nuvarande hanteringen.",
-    "iaea-smr-2025": "Redovisar den globala utvecklingen av SMR, inklusive enheter i drift i Kina och Ryssland."
+    "iaea-smr-2025": "Redovisar den globala utvecklingen av SMR, inklusive enheter i drift i Kina och Ryssland.",
+    "nea-load-following-2021": "Sammanfattningen och rapporten förklarar att reaktorer kan följa lasten, medan kontinuerlig baskraftsdrift fortfarande är det enklaste och mest ekonomiska driftsättet.",
+    "iea-employment-2025": "Sammanfattningen rapporterar rekryteringsproblem, brist på kärnkraftsingenjörer och förhållandet 1,7 arbetstagare nära pensionsåldern för varje ung person som börjar i kärnkraftsyrken.",
+    "entsoe-reserves-2013": "PDF s. 57 och 109–110 förklarar referenshändelsen på 3,000 MW och dess grund i två kärnkraftsenheter på 1,500 MW.",
+    "energy-policy-contingency-2025": "Fallstudien för Storbritannien jämför en störning vid Hinkley Point C på upp till 1,8 GW med 1,32 GW för Sizewell B.",
+    "nrel-water-2011": "Sammanfattningen och s. 7–14 skiljer mellan vattenuttag och vattenförbrukning och jämför kylkonfigurationer.",
+    "epa-cooling-intakes": "Förklarar hur fiskar, skaldjur och ägg träffas och dras in vid kylvattenintag.",
+    "iaea-uranium-tailings-2020": "Avsnitt 6.9, s. 101–102, behandlar resternas radioaktivitet, tungmetaller, kemiska risker och långsiktig inneslutning.",
+    "puma-uranium-miners-2021": "Sammanfattningen och tabell 3 redovisar dödlighetsmönster för sammanslagna grupper av uranbrytare, inklusive den lägre överdödligheten i lungcancer bland senare anställda.",
+    "unscear-fukushima-2013": "Vetenskaplig bilaga A, punkt 76, dokumenterar förebyggande och avsiktlig evakuering och förklarar det ungefärliga antalet.",
+    "who-fukushima-health-2016": "Avsnittet om folkhälsa skiljer strålningseffekter från de sociala och hälsomässiga följderna av evakuering och omflyttning.",
+    "nea-liability-2022": "Förklarar operatörens miniminivå på 700 miljoner euro och de offentliga nivåer som höjer den tillgängliga ersättningen till minst 1,5 miljarder euro.",
+    "bundestag-liability-2010": "PDF s. 8–10 förklarar Tysklands obegränsade rättsliga ansvar, den finansiella säkerheten på 2,5 miljarder euro och bristen vid insolvens.",
+    "eca-decommissioning-2016": "Punkterna 72–85 och 113–115 dokumenterar reviderade kostnadsberäkningar och finansieringsunderskottet, exklusive slutlig slutförvaring."
   }
 }

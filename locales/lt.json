@@ -4,7 +4,7 @@
   "name": "Lietuvių",
   "meta": {
     "title": "Branduolinė energetika nėra išeitis",
-    "description": "Septynios šaltiniais pagrįstos priežastys, kodėl naujų branduolinių elektrinių statyba neturėtų būti pagrindinė investavimo į klimato apsaugą kryptis.",
+    "description": "Šaltiniais pagrįstos priežastys, kodėl naujų branduolinių elektrinių statyba neturėtų būti pagrindinė investavimo į klimato apsaugą kryptis.",
     "ogDescription": "Šaltiniais pagrįsti argumentai prieš naujų branduolinių elektrinių statybą kaip pagrindinę investavimo į klimato apsaugą kryptį."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Visas patikrintas tekstas ir visi šaltiniai pateikti faktų patikros dokumente.",
     "factCheckLink": "Atverti faktų patikros dokumentą",
     "scopeHeading": "Apimtis",
-    "argumentsHeading": "Septynios naujų branduolinių elektrinių problemos",
+    "argumentsHeading": "Naujų branduolinių elektrinių problemos",
     "argumentsIntroduction": "Pirmiausia pateikiami faktai. Tada kiekvienoje kortelėje nurodoma mūsų išvada ir svarbiausia išlyga.",
     "claim": "Teiginys",
     "why": "Kodėl tai svarbu naujiems projektams",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Branduolinė energetika nėra išeitis.",
-    "introduction": "Branduolinės elektrinės gamina mažo anglies dioksido pėdsako elektros energiją. Kai kuriais atvejais ekonomiškai pagrįsta palikti esamą reaktorių veikti. Naujos elektrinės statyba yra kitas klausimas. Turime žinoti, kada ji pradės gaminti energiją, kiek kainuos, kas prisiims finansinę riziką ir kaip bus užtikrintas kuro tiekimas bei sprendžiami atliekų ir saugumo klausimai. Pagal šiuos kriterijus nauja branduolinė energetika neturėtų būti pagrindinis klimato politikos pasirinkimas. Štai septynios mūsų priežastys.",
+    "introduction": "Branduolinės elektrinės gamina mažo anglies dioksido pėdsako elektros energiją. Kai kuriais atvejais ekonomiškai pagrįsta palikti esamą reaktorių veikti. Naujos elektrinės statyba yra kitas klausimas. Turime žinoti, kada ji pradės gaminti energiją, kiek kainuos, kas prisiims finansinę riziką ir kaip bus užtikrintas kuro tiekimas bei sprendžiami atliekų ir saugumo klausimai. Pagal šiuos kriterijus nauja branduolinė energetika neturėtų būti pagrindinis klimato politikos pasirinkimas. Štai mūsų priežastys.",
     "scope": "Čia nagrinėjame plėtrą, ypač naujus reaktorius Europoje ir Šiaurės Amerikoje. Neteigiame, kad branduolinė energetika išskiria daug anglies dioksido arba kad dabar reikėtų uždaryti kiekvieną esamą reaktorių. Tolesnę eksploataciją ir eksploatavimo trukmės pratęsimą reikia vertinti kiekvienu konkrečiu atveju.",
     "method": "Teigiame, kad Europa neturėtų naujų reaktorių laikyti klimato politikos prioritetu. Pripažįstame, kad branduolinės energetikos viso gyvavimo ciklo emisijos yra mažos ir kad kai kurias esamas elektrines verta palikti veikti. Prie kiekvieno argumento pateikiami jį pagrindžiantys įrodymai, nurodoma, kur ir kada jis taikytinas, ir paaiškinama mūsų išvada. Taip pat įtraukiame mūsų pozicijai prieštaraujančius faktus. Jei šaltinis yra klaidingas arba pasenęs, praneškite mums."
   },
@@ -60,17 +60,19 @@
       "title": "Nauji reaktoriai užkrauna naštą mokesčių mokėtojams ir investuotojams",
       "claim": "Branduolinė energetika yra pigi.",
       "evidence": [
-        "Naujiems dideliems reaktoriams iš pradžių reikia milžiniškų sumų, o vėliau finansavimo išlaidos patiriamos dar ne vienus metus, kol jie pradeda parduoti elektros energiją. IPCC nustatė, kad pirmieji tokio tipo projektai Šiaurės Amerikoje ir Europoje buvo statomi ilgiau nei 13 metų ir kainavo tris ar keturis kartus daugiau už pradinį biudžetą."
+        "Naujiems dideliems reaktoriams iš pradžių reikia milžiniškų sumų, o vėliau finansavimo išlaidos patiriamos dar ne vienus metus, kol jie pradeda parduoti elektros energiją. IPCC nustatė, kad pirmieji tokio tipo projektai Šiaurės Amerikoje ir Europoje buvo statomi ilgiau nei 13 metų ir kainavo tris ar keturis kartus daugiau už pradinį biudžetą.",
+        "Šiuolaikiniai reaktoriai techniškai gali keisti galią pagal paklausą. Vis dėlto OECD/NEA nuolatinį darbą bazine apkrova vadina ekonomiškiausiu režimu: sumažinus galią parduodama mažiau elektros energijos, o dauguma finansavimo ir pastoviųjų eksploatavimo sąnaudų išlieka."
       ],
       "why": "Kai klimato apsaugai skiriamos lėšos ribotos, pirmenybė turėtų būti teikiama projektams, kurių kaina ir užbaigimo terminai patikimesni.",
-      "context": "Esami reaktoriai yra atskiras atvejis ir gali būti konkurencingi kainos požiūriu. Statybų patirtis taip pat skiriasi pagal regioną. Standartizuoti projektai Rytų Azijoje įgyvendinti greičiau, todėl biudžeto viršijimas nėra neišvengiamas."
+      "context": "Esami reaktoriai yra atskiras atvejis ir gali būti konkurencingi kainos požiūriu. Statybų patirtis taip pat skiriasi pagal regioną. Standartizuoti projektai Rytų Azijoje įgyvendinti greičiau, todėl biudžeto viršijimas nėra neišvengiamas. Lankstus branduolinių reaktorių darbas techniškai įmanomas ir gali padėti elektros tinklui."
     },
     "construction-time": {
       "navTitle": "Laikas",
       "title": "Statybos trukmė svarbi klimatui",
       "claim": "Nauji reaktoriai yra greitas klimato problemos sprendimas.",
       "evidence": [
-        "Reaktorius leidžia išvengti emisijų tik prijungtas prie elektros tinklo. IPCC nurodo, kad daugelio pastarųjų projektų Rytų Azijoje statyba truko penkerius ar šešerius metus, tačiau pirmieji tokio tipo projektai Šiaurės Amerikoje ir Europoje truko ilgiau nei 13 metų."
+        "Reaktorius leidžia išvengti emisijų tik prijungtas prie elektros tinklo. IPCC nurodo, kad daugelio pastarųjų projektų Rytų Azijoje statyba truko penkerius ar šešerius metus, tačiau pirmieji tokio tipo projektai Šiaurės Amerikoje ir Europoje truko ilgiau nei 13 metų.",
+        "Projektų įgyvendinimas taip pat priklauso nuo specialistų ir tiekėjų, kurių pajėgumų neįmanoma padidinti per naktį. 2025 m. IEA apklausoje daugiau nei pusė energetikos organizacijų pranešė apie kritines samdymo kliūtis; branduolinės energetikos srityje kiekvienam jaunam naujokui teko 1,7 prie pensijos artėjančio darbuotojo."
       ],
       "why": "Jei patikrintus švarios elektros gamybos pajėgumus galima įrengti greičiau, nauja branduolinė energetika artimiausiu metu emisijas sumažins mažiau.",
       "context": "Standartizuota branduolinės energetikos programa su išplėtota tiekimo grandine ilgesniu laikotarpiu vis tiek galėtų būti naudinga. Kalbame apie tai, ką statyti pirmiausia, o ne apie tai, ar reaktorius yra vertingas per visą savo eksploatavimo laiką."
@@ -86,6 +88,26 @@
       "why": "Elektros tinklui, kuriame veikia daug panašių didelių reaktorių, reikia pakankamų rezervų, jungčių ir pakaitinių pajėgumų retiems, bet dideliems veiklos sutrikimams kompensuoti.",
       "context": "2022 m. Prancūzijai pavyko išlaikyti elektros tiekimą, o vėliau branduolinių pajėgumų parengtis atsigavo. RTE teigia, kad 2026 m. karščio sukeltas gamybos praradimas buvo ribotas, palyginti su bendra reaktorių parko gamyba, ir Prancūzija išlaikė teigiamą galios rezervą. Poveikis skiriasi pagal vietą ir aušinimo sistemą."
     },
+    "grid-reserves": {
+      "navTitle": "Tinklo rezervai",
+      "title": "Vieno didelio reaktoriaus gedimas tampa visos sistemos įvykiu",
+      "claim": "Didelis reaktorius tiesiog reiškia daugiau galios tinkle.",
+      "evidence": [
+        "Elektros sistemos laiko greitai aktyvuojamus rezervus didžiausiam tikėtinam staigiam galios praradimui. 2013 m. pagrindžiamajame dokumente ENTSO-E žemyninės Europos 3.000 MW atskaitos incidentą grindė dviem 1.500 MW branduoliniais blokais. 2025 m. Jungtinės Karalystės tyrime nustatyta, kad Hinkley Point C gali sukelti iki 1,8 GW avarinį galios praradimą, palyginti su 1,32 GW Sizewell B atveju."
+      ],
+      "why": "Kuo didesnis atskiras blokas, tuo daugiau rezervinių pajėgumų visa sistema turi laikyti pasirengusi jo staigiam praradimui.",
+      "context": "Tai būdinga ne tik branduolinei energetikai. Didelės tarpvalstybinės jungtys ir jūrų vėjo parkų jungtys taip pat gali lemti didžiausią avarinį galios praradimą, o baterijos gali suteikti greitus rezervus. Veikiantys reaktoriai taip pat suteikia sukimosi inerciją."
+    },
+    "cooling-water": {
+      "navTitle": "Aušinimo vanduo",
+      "title": "Reaktoriaus aušinimas slegia upes ir vandens gyvūniją",
+      "claim": "Pastačius branduolinę elektrinę jos vietinis poveikis aplinkai yra nedidelis.",
+      "evidence": [
+        "NREL apžvalgoje nustatyta, kad aušinimo sistema gali būti svarbesnė už kuro rūšį. Vienkartinio pratekėjimo sistemos vienam elektros energijos vienetui paima 10–100 kartų daugiau vandens nei recirkuliacinės sistemos, o recirkuliacinės sistemos sunaudoja bent du kartus daugiau vandens. JAV EPA teigia, kad vandens paėmimo įrenginiai gali pražudyti arba sužeisti žuvis, vėžiagyvius ir jų ikrus."
+      ],
+      "why": "Šiluminės elektrinės aušinimo našta atsiranda kaskart elektrinei veikiant ir yra jaučiama vietoje, net jei jos elektros energija yra mažo anglies dioksido pėdsako.",
+      "context": "Vandens paėmimas nėra tas pats, kas jo sunaudojimas: didžioji dalis vienkartinio pratekėjimo vandens grąžinama. Jūros vanduo, recirkuliacinis ir sausasis aušinimas gali sumažinti tam tikrą poveikį, tačiau skiriasi jų sąnaudos, vandens nuostoliai ir poveikis našumui."
+    },
     "supply-chain": {
       "navTitle": "Importas",
       "title": "Branduolinė energetika nepanaikina priklausomybės nuo importo",
@@ -95,6 +117,16 @@
       ],
       "why": "Šalyje pastatytas reaktorius nėra tas pats, kas vietinis kuro tiekimas.",
       "context": "Uranas užima nedaug vietos ir jį lengva kaupti, todėl ši rizika nėra tokia pati kaip importuojamų dujų. 2025 m. pabaigoje ES energetikos bendrovės turėjo atsargų, kurių vidutiniškai pakaktų daugiau nei trims reaktoriaus kuro perkrovimams. Kanada buvo didžiausia urano tiekėja."
+    },
+    "uranium-mining": {
+      "navTitle": "Urano gavyba",
+      "title": "Urano gavyba palieka ilgaamžių atliekų srautą",
+      "claim": "Branduolinės energetikos poveikis aplinkai prasideda ir baigiasi ties reaktoriumi.",
+      "evidence": [
+        "IAEA teigia, kad urano rūdos perdirbimo atliekose gali likti iki 85% pradinio rūdos radioaktyvumo, taip pat jose yra sunkiųjų metalų ir kitų galimai kenksmingų junginių. Bendrame Šiaurės Amerikos ir Europos urano kasyklų darbuotojų tyrime nustatytas padidėjęs mirtingumas nuo plaučių vėžio; 1965 m. ar vėliau įdarbintų darbuotojų perviršis buvo mažesnis."
+      ],
+      "why": "Kuro ciklas dalį branduolinės energetikos aplinkos ir darbuotojų sveikatos naštos perkelia toliau nuo elektrinės.",
+      "context": "Didelė dalis duomenų apie sveikatą atspindi istorines darbo sąlygas. Šiuolaikinis vėdinimas, apšvitos stebėsena, izoliuotos atliekų aikštelės ir griežtesnis reguliavimas gali gerokai sumažinti riziką, tačiau perdirbimo atliekas vis tiek reikia ilgai izoliuoti."
     },
     "war-and-security": {
       "navTitle": "Saugumas",
@@ -106,15 +138,36 @@
       "why": "Reaktorių ir jo panaudotą branduolinį kurą reikia saugoti dešimtmečius, taip pat reaktoriui neveikiant, politinio nestabilumo ir karo metu.",
       "context": "Reaktorius negali sprogti kaip atominė bomba, o išpuolis savaime nesukelia reaktoriaus aktyviosios zonos išsilydymo. Civilinė branduolinė energetika nėra ginklų programa. Tarptautinių branduolinių garantijų paskirtis yra patikrinti taikų naudojimą."
     },
-    "waste-disposal": {
-      "navTitle": "Atliekos",
-      "title": "Atliekų šalinimo metodas dar nėra veikiantis atliekynas",
-      "claim": "Atliekų problema jau išspręsta.",
+    "severe-accidents": {
+      "navTitle": "Avarijos",
+      "title": "Retos avarijos gali sutrikdyti ištisus regionus",
+      "claim": "Sunkių reaktorių avarijų tikimybė per maža, kad į jas reikėtų atsižvelgti planuojant.",
       "evidence": [
-        "IAEA 2024 m. pranešė, kad neveikė nė vienas didelio aktyvumo radioaktyviųjų atliekų ar panaudoto branduolinio kuro geologinis atliekynas. 2026 m. kovą Posiva objektų Olkiluoto, Suomijoje, eksploatavimo licencija vis dar buvo svarstoma."
+        "UNSCEAR po Fukušimos užregistravo apie 118 tūkstančių evakuotų žmonių, įskaitant evakuotuosius dėl kitų priežasčių nei branduolinė avarija. WHO nepraneša apie ūmius radiacinius sužalojimus ar mirtis dėl apšvitos, tačiau evakuacija ir perkėlimas sukėlė didelę socialinę, ekonominę ir visuomenės sveikatos žalą."
       ],
-      "why": "Tų ataskaitų datomis naujas reaktorius būtų gaminęs daugiau panaudoto kuro dar iki jam skirto atliekyno veiklos pradžios.",
-      "context": "Moksliniai duomenys pagrindžia giluminį geologinį atliekų šalinimą. Neišspręstas uždavinys yra atliekynus licencijuoti, pastatyti ir pradėti eksploatuoti."
+      "why": "Net ir esant mažai tikimybei, evakuacija, prarasti namai, valymo darbai ir kompensacijos daugelį metų gali veikti bendruomenes toli už elektrinės ribų.",
+      "context": "Fukušima nenustato šiuolaikinio reaktoriaus avarijos tikimybės, nes ji priklauso nuo konstrukcijos, vietos, eksploatavimo ir pasirengimo ekstremaliosioms situacijoms. Įrodymai nepatvirtina teiginių apie masines radiacijos sukeltas mirtis Fukušimoje."
+    },
+    "liability-coverage": {
+      "navTitle": "Atsakomybė",
+      "title": "Draudimas neapima visos avarijos rizikos",
+      "claim": "Visas avarijos išlaidas padengia operatorius arba jo draudikas.",
+      "evidence": [
+        "Peržiūrėtoje Paryžiaus konvencijoje nustatyta minimali 700 milijonų eurų operatoriaus atsakomybė. Pagal Briuselio sistemą viešosios lėšos padidina prieinamą kompensaciją bent iki 1,5 milijardo eurų. Vokietijoje taisyklės griežtesnės: operatoriaus atsakomybė iš esmės neribota, tačiau privaloma finansinė garantija ribojama 2,5 milijardo eurų."
+      ],
+      "why": "Iš anksto užtikrinta suma nėra tas pats, kas finansiniai nuostoliai, kuriuos gali sukelti sunki regioninė avarija; dalį rizikos pasilieka valstybė ir visuomenė.",
+      "context": "Nacionalinės taisyklės skiriasi, o 700 milijonų eurų yra minimumas, ne visuotinė aukščiausia riba. Griežta operatoriui priskirta atsakomybė suteikia ieškovams vieną atsakingą operatorių, o valstybės gali reikalauti didesnio draudimo."
+    },
+    "waste-disposal": {
+      "navTitle": "Atliekos ir išmontavimas",
+      "title": "Atliekos ir išmontavimas išlieka ilgiau už reaktorių",
+      "claim": "Atliekų ir išmontavimo klausimai išspręsti ir visiškai finansuoti.",
+      "evidence": [
+        "IAEA 2024 m. pranešė, kad neveikė nė vienas didelio aktyvumo radioaktyviųjų atliekų ar panaudoto branduolinio kuro geologinis atliekynas. 2026 m. kovą Posiva objektų Olkiluoto, Suomijoje, eksploatavimo licencija vis dar buvo svarstoma.",
+        "Europos Audito Rūmai nustatė, kad trijų ES eksploatavimo nutraukimo programų, apėmusių senesnius ir anksčiau uždarytus reaktorius, išlaidų sąmatos padidėjo 40%: nuo 4,1 milijardo eurų 2010 m. iki 5,7 milijardo eurų 2015 m. Dar iki galutinio atliekų šalinimo trūko 1,7 milijardo eurų finansavimo."
+      ],
+      "why": "Naujas reaktorius sukuria prievoles, kurios tęsiasi jam nustojus uždirbti, todėl fondų ir institucijų turi pakakti dešimtmečiams.",
+      "context": "Moksliniai duomenys pagrindžia giluminį geologinį atliekų šalinimą, o tinkamai sukurti fondai gali įtraukti būsimas sąnaudas į projektą. Audituoti reaktoriai buvo neįprasti seni projektai, o ne kiekvienos šiuolaikinės elektrinės prognozė. Atliekynus vis tiek reikia licencijuoti, pastatyti ir eksploatuoti."
     },
     "smr-scale": {
       "navTitle": "Mažieji reaktoriai",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "1.1 skyriuje, spausdinto leidinio 2 p. (PDF 12 p.), nurodoma, kad paskelbimo metu neveikė nė vienas didelio aktyvumo radioaktyviųjų atliekų, įskaitant panaudotą branduolinį kurą, geologinis atliekynas.",
     "stuk-onkalo-2026": "19 straipsnyje, 125 nuorodoje (PDF 4 p.), teigiama, kad Posiva objektų Olkiluoto eksploatavimo licencija buvo svarstoma.",
     "nrc-radioactive-waste": "Apibrėžiamas panaudotas reaktorių kuras ir didelio aktyvumo radioaktyviosios atliekos bei aprašomas dabartinis jų tvarkymas.",
-    "iaea-smr-2025": "Pranešama apie SMR plėtrą pasaulyje, įskaitant veikiančius blokus Kinijoje ir Rusijoje."
+    "iaea-smr-2025": "Pranešama apie SMR plėtrą pasaulyje, įskaitant veikiančius blokus Kinijoje ir Rusijoje.",
+    "nea-load-following-2021": "Santraukoje ir ataskaitoje aiškinama, kad reaktoriai gali sekti apkrovą, tačiau nuolatinis darbas bazine apkrova išlieka paprasčiausias ir ekonomiškiausias režimas.",
+    "iea-employment-2025": "Santraukoje pranešama apie samdymo kliūtis, branduolinės energetikos inžinierių trūkumą ir tai, kad kiekvienam jaunam naujokui tenka 1,7 prie pensijos artėjančio darbuotojo.",
+    "entsoe-reserves-2013": "PDF 57 ir 109–110 p. paaiškinamas 3.000 MW atskaitos incidentas ir jo pagrindas: du 1.500 MW branduoliniai blokai.",
+    "energy-policy-contingency-2025": "Jungtinės Karalystės atvejo tyrime Hinkley Point C iki 1,8 GW avarinis galios praradimas lyginamas su 1,32 GW Sizewell B atveju.",
+    "nrel-water-2011": "Santraukoje ir 7–14 p. vandens paėmimas atskiriamas nuo sunaudojimo ir lyginamos aušinimo sistemos.",
+    "epa-cooling-intakes": "Aiškinamas žuvų, vėžiagyvių ir ikrų prispaudimas prie aušinimo vandens paėmimo įrenginių ir įtraukimas į juos.",
+    "iaea-uranium-tailings-2020": "6.9 skyriuje, 101–102 p., aptariamas perdirbimo atliekų radioaktyvumas, sunkieji metalai, cheminiai pavojai ir ilgalaikis izoliavimas.",
+    "puma-uranium-miners-2021": "Santraukoje ir 3 lentelėje pateikiami sujungtų urano kasyklų darbuotojų kohortų mirtingumo rodikliai, įskaitant mažesnį perteklinį mirtingumą nuo plaučių vėžio tarp vėliau įdarbintų darbuotojų.",
+    "unscear-fukushima-2013": "Mokslinio A priedo 76 pastraipoje fiksuojama atsargumo ir planuota evakuacija bei paaiškinamas apytikslis bendras skaičius.",
+    "who-fukushima-health-2016": "Visuomenės sveikatos skyriuje radiacijos poveikis atskiriamas nuo socialinių ir sveikatos pasekmių dėl evakuacijos ir perkėlimo.",
+    "nea-liability-2022": "Paaiškinama minimali 700 milijonų eurų operatoriaus atsakomybė ir viešojo finansavimo pakopos, kurios padidina prieinamą kompensaciją bent iki 1,5 milijardo eurų.",
+    "bundestag-liability-2010": "PDF 8–10 p. paaiškinama neribota Vokietijos teisinė atsakomybė, 2,5 milijardo eurų finansinė garantija ir nemokumo spraga.",
+    "eca-decommissioning-2016": "72–85 ir 113–115 pastraipose pateikiamos peržiūrėtos išlaidų sąmatos ir finansavimo trūkumas, neįskaitant galutinio atliekų šalinimo."
   }
 }

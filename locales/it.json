@@ -4,7 +4,7 @@
   "name": "Italiano",
   "meta": {
     "title": "L’energia nucleare non è la soluzione",
-    "description": "Sette ragioni documentate per cui il nuovo nucleare non dovrebbe essere la scelta scontata per gli investimenti sul clima.",
+    "description": "Ragioni documentate per cui il nuovo nucleare non dovrebbe essere la scelta scontata per gli investimenti sul clima.",
     "ogDescription": "Un’analisi documentata contro il nuovo nucleare come scelta scontata per gli investimenti sul clima."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Il documento di verifica contiene il testo completo rivisto e tutte le fonti.",
     "factCheckLink": "Apri il documento di verifica",
     "scopeHeading": "Ambito",
-    "argumentsHeading": "Sette problemi del nuovo nucleare",
+    "argumentsHeading": "Problemi del nuovo nucleare",
     "argumentsIntroduction": "Prima i fatti. Ogni scheda presenta poi la nostra conclusione e la riserva più importante.",
     "claim": "L’affermazione",
     "why": "Perché è importante per le nuove centrali",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "L’energia nucleare non è la soluzione.",
-    "introduction": "L’energia nucleare produce elettricità a basse emissioni di carbonio. In alcuni casi, mantenere in funzione un reattore esistente ha senso dal punto di vista economico. Costruire una nuova centrale è un’altra questione. Quando inizierà a produrre? Quanto costerà? Chi sosterrà il rischio finanziario? Come saranno gestiti l’approvvigionamento del combustibile, i rifiuti e le esigenze di sicurezza? Sulla base di questi criteri, il nuovo nucleare non dovrebbe essere la scelta scontata per il clima. Ecco le nostre sette ragioni.",
+    "introduction": "L’energia nucleare produce elettricità a basse emissioni di carbonio. In alcuni casi, mantenere in funzione un reattore esistente ha senso dal punto di vista economico. Costruire una nuova centrale è un’altra questione. Quando inizierà a produrre? Quanto costerà? Chi sosterrà il rischio finanziario? Come saranno gestiti l’approvvigionamento del combustibile, i rifiuti e le esigenze di sicurezza? Sulla base di questi criteri, il nuovo nucleare non dovrebbe essere la scelta scontata per il clima. Ecco le nostre ragioni.",
     "scope": "Qui ci occupiamo dell’espansione, in particolare dei nuovi reattori in Europa e Nord America. Non sosteniamo che l’energia nucleare abbia elevate emissioni di carbonio o che ogni reattore esistente debba chiudere subito. La prosecuzione dell’esercizio e le estensioni della vita utile richiedono una valutazione caso per caso.",
     "method": "Riteniamo che l’Europa non debba fare dei nuovi reattori una priorità climatica. Riconosciamo che l’energia nucleare ha basse emissioni nell’intero ciclo di vita e che vale la pena mantenere in funzione alcune centrali esistenti. Ogni argomento rimanda alle fonti su cui si basa, indica dove e quando si applica e spiega la nostra conclusione. Riportiamo anche fatti contrari alla nostra posizione. Se una fonte è errata o non aggiornata, segnalatecelo."
   },
@@ -60,17 +60,19 @@
       "title": "I nuovi reattori fanno ricadere il rischio su contribuenti e investitori",
       "claim": "L’energia nucleare è economica.",
       "evidence": [
-        "I nuovi reattori di grandi dimensioni richiedono enormi capitali iniziali e poi anni di finanziamento prima di vendere energia. L’IPCC ha rilevato che i primi esemplari di un nuovo progetto in Nord America e in Europa hanno richiesto più di 13 anni per essere costruiti e sono costati da tre a quattro volte il budget originario."
+        "I nuovi reattori di grandi dimensioni richiedono enormi capitali iniziali e poi anni di finanziamento prima di vendere energia. L’IPCC ha rilevato che i primi esemplari di un nuovo progetto in Nord America e in Europa hanno richiesto più di 13 anni per essere costruiti e sono costati da tre a quattro volte il budget originario.",
+        "I reattori moderni possono tecnicamente adeguare la produzione alle variazioni della domanda. L’OCSE/AEN considera tuttavia il funzionamento continuo per la produzione di base la modalità più economica: ridurre la produzione diminuisce le vendite di elettricità, mentre gran parte dei costi di finanziamento e dei costi fissi di esercizio rimane."
       ],
       "why": "Quando i fondi per il clima sono limitati, dovrebbero avere la precedenza i progetti con costi e date di completamento più affidabili.",
-      "context": "I reattori esistenti sono un caso distinto e possono essere competitivi sotto il profilo dei costi. Anche i risultati dei nuovi progetti variano da una regione all’altra. I progetti standardizzati dell’Asia orientale sono stati più rapidi, quindi gli sforamenti non sono inevitabili."
+      "context": "I reattori esistenti sono un caso distinto e possono essere competitivi sotto il profilo dei costi. Anche i risultati dei nuovi progetti variano da una regione all’altra. I progetti standardizzati dell’Asia orientale sono stati più rapidi, quindi gli sforamenti non sono inevitabili. L’esercizio flessibile delle centrali nucleari è tecnicamente possibile e può sostenere la rete."
     },
     "construction-time": {
       "navTitle": "Tempi",
       "title": "I tempi di costruzione contano per il clima",
       "claim": "I nuovi reattori sono una soluzione climatica rapida.",
       "evidence": [
-        "Un reattore inizia a evitare emissioni solo quando si collega alla rete e comincia a produrre. L’IPCC riporta tempi da cinque a sei anni per molte costruzioni recenti nell’Asia orientale, ma più di 13 anni per i primi esemplari di un nuovo progetto in Nord America e in Europa."
+        "Un reattore inizia a evitare emissioni solo quando si collega alla rete e comincia a produrre. L’IPCC riporta tempi da cinque a sei anni per molte costruzioni recenti nell’Asia orientale, ma più di 13 anni per i primi esemplari di un nuovo progetto in Nord America e in Europa.",
+        "La realizzazione dipende anche da lavoratori specializzati e fornitori la cui capacità non può essere ampliata dall’oggi al domani. Nell’indagine 2025 della IEA, oltre la metà delle organizzazioni energetiche ha segnalato gravi difficoltà di assunzione; nei ruoli nucleari, 1,7 lavoratori erano prossimi al pensionamento per ogni giovane in ingresso."
       ],
       "why": "Se è possibile realizzare prima fonti di energia pulita già collaudate, il nuovo nucleare contribuirà meno a ridurre le emissioni nel breve periodo.",
       "context": "Un programma nucleare standardizzato con una catena di approvvigionamento consolidata potrebbe comunque contribuire nel lungo periodo. La nostra tesi riguarda cosa costruire per primo, non l’utilità di un reattore nell’arco della sua intera vita."
@@ -86,6 +88,26 @@
       "why": "Una rete con molti grandi reattori simili ha bisogno di riserve, interconnessioni e capacità di riserva sufficienti a coprire interruzioni rare ma estese.",
       "context": "Nel 2022 la Francia ha mantenuto la fornitura di elettricità e in seguito la disponibilità del parco nucleare si è ripresa. RTE afferma che nel 2026 la perdita di produzione legata al caldo è rimasta limitata rispetto alla produzione totale del parco e che la Francia ha conservato margini positivi. Il grado di esposizione varia a seconda del sito e del sistema di raffreddamento."
     },
+    "grid-reserves": {
+      "navTitle": "Riserve di rete",
+      "title": "Il guasto di un grande reattore diventa un evento per l’intero sistema",
+      "claim": "Un grande reattore aggiunge semplicemente più potenza alla rete.",
+      "evidence": [
+        "I sistemi elettrici mantengono riserve rapide per far fronte alla maggiore perdita improvvisa credibile. Nel documento di supporto del 2013, ENTSO-E ha basato l’incidente di riferimento da 3,000 MW per l’Europa continentale su due unità nucleari da 1,500 MW. Uno studio britannico del 2025 ha rilevato che Hinkley Point C può creare una contingenza fino a 1,8 GW, rispetto a 1,32 GW per Sizewell B."
+      ],
+      "why": "Quanto più grande è un singolo blocco, tanto maggiore è la capacità di riserva che l’intero sistema deve mantenere pronta per la sua perdita improvvisa.",
+      "context": "Questo problema non riguarda solo l’energia nucleare. Anche grandi interconnettori e collegamenti eolici offshore possono determinare la maggiore contingenza, mentre le batterie possono fornire riserve rapide. I reattori in funzione contribuiscono inoltre all’inerzia rotazionale."
+    },
+    "cooling-water": {
+      "navTitle": "Acqua di raffreddamento",
+      "title": "Il raffreddamento di un reattore mette sotto pressione i fiumi e la vita acquatica",
+      "claim": "Una volta costruita, una centrale nucleare ha un impatto ambientale locale limitato.",
+      "evidence": [
+        "Un esame del NREL ha rilevato che la configurazione del raffreddamento può contare più del tipo di combustibile. I sistemi a ciclo aperto prelevano da 10 a 100 volte più acqua per unità di elettricità rispetto ai sistemi a ricircolo, mentre questi ultimi ne consumano almeno il doppio. Secondo l’EPA statunitense, le strutture di presa possono uccidere o ferire pesci, molluschi e le loro uova."
+      ],
+      "why": "Il carico di raffreddamento di una centrale termoelettrica si manifesta ogni volta che la centrale è in funzione e si avverte localmente, anche quando la sua elettricità è a basse emissioni di carbonio.",
+      "context": "Il prelievo non equivale al consumo: la maggior parte dell’acqua a ciclo aperto viene restituita. Acqua di mare, ricircolo e raffreddamento a secco possono ridurre determinati impatti, ma comportano costi, perdite d’acqua e compromessi prestazionali differenti."
+    },
     "supply-chain": {
       "navTitle": "Importazioni",
       "title": "L’energia nucleare non pone fine alla dipendenza dalle importazioni",
@@ -95,6 +117,16 @@
       ],
       "why": "Un reattore costruito nel proprio paese non equivale a una fornitura nazionale di combustibile.",
       "context": "L’uranio è compatto e facile da stoccare, quindi non presenta lo stesso rischio del gas importato. Alla fine del 2025, le aziende energetiche dell’UE detenevano in media scorte sufficienti per più di tre ricariche di un reattore. Il Canada era il principale fornitore di uranio."
+    },
+    "uranium-mining": {
+      "navTitle": "Estrazione dell’uranio",
+      "title": "L’estrazione dell’uranio lascia rifiuti di lunga durata",
+      "claim": "L’impronta ambientale del nucleare inizia e finisce nel reattore.",
+      "evidence": [
+        "Secondo la IAEA, i residui del trattamento dell’uranio possono conservare fino all’85 % della radioattività iniziale del minerale e contenere anche metalli pesanti e altri composti potenzialmente nocivi. Uno studio aggregato sui minatori di uranio in Nord America e in Europa ha rilevato una mortalità elevata per cancro ai polmoni, con un eccesso minore tra i lavoratori assunti nel 1965 o successivamente."
+      ],
+      "why": "Il ciclo del combustibile sposta parte dell’onere ambientale e per la salute dei lavoratori legato al nucleare lontano dalla centrale.",
+      "context": "Gran parte dei dati sanitari riflette condizioni di lavoro storiche. La ventilazione moderna, il monitoraggio dell’esposizione, gli impianti rivestiti e una regolamentazione più rigorosa possono ridurre notevolmente il rischio, ma i residui richiedono comunque un contenimento a lungo termine."
     },
     "war-and-security": {
       "navTitle": "Sicurezza",
@@ -106,15 +138,36 @@
       "why": "Un reattore e il suo combustibile esaurito devono essere protetti per decenni, anche a reattore spento, durante periodi di instabilità politica e in guerra.",
       "context": "Un reattore non può esplodere come una bomba nucleare e un attacco non causa automaticamente la fusione del nocciolo. L’esercizio civile non è un programma di armamento. Le salvaguardie internazionali sono concepite per verificare l’uso pacifico."
     },
-    "waste-disposal": {
-      "navTitle": "Rifiuti",
-      "title": "Un metodo di smaltimento non equivale a un deposito in esercizio",
-      "claim": "Il problema dei rifiuti è già risolto.",
+    "severe-accidents": {
+      "navTitle": "Incidenti",
+      "title": "Incidenti rari possono sconvolgere intere regioni",
+      "claim": "Gli incidenti gravi ai reattori sono troppo improbabili per incidere sulla pianificazione.",
       "evidence": [
-        "Nel 2024 la IAEA ha riferito che non era in esercizio alcun deposito geologico per rifiuti ad alta attività o combustibile esaurito. Nel marzo 2026, gli impianti di Posiva a Olkiluoto, in Finlandia, erano ancora sottoposti all’esame per l’autorizzazione all’esercizio."
+        "L’UNSCEAR ha registrato circa 118 mila sfollati dopo Fukushima, comprese persone evacuate per ragioni diverse dall’emergenza nucleare. L’OMS non segnala lesioni acute da radiazioni né decessi dovuti all’esposizione alle radiazioni, mentre l’evacuazione e il trasferimento hanno causato estesi danni sociali, economici e sanitari."
       ],
-      "why": "Alle date di quei rapporti, un nuovo reattore avrebbe prodotto altro combustibile esaurito prima che fosse in esercizio un deposito destinato ad accoglierlo.",
-      "context": "Le conoscenze scientifiche sostengono lo smaltimento geologico profondo. Resta da ottenere le autorizzazioni, costruire i depositi e metterli in esercizio."
+      "why": "Anche con una probabilità bassa, evacuazione, perdita della casa, bonifica e risarcimenti possono colpire per anni comunità molto lontane dalla centrale.",
+      "context": "Fukushima non determina la probabilità di incidente di un reattore moderno; questa dipende dal progetto, dal sito, dall’esercizio e dalla preparazione alle emergenze. Le prove non sostengono le affermazioni di morti di massa per radiazioni a Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Responsabilità",
+      "title": "La polizza assicurativa non copre l’intero rischio di incidente",
+      "claim": "L’esercente o il suo assicuratore sostiene tutti i costi di un incidente.",
+      "evidence": [
+        "La convenzione di Parigi riveduta fissa la responsabilità dell’esercente ad almeno 700 milioni di euro. Nel sistema di Bruxelles, i fondi pubblici integrano il risarcimento disponibile fino ad almeno 1,5 miliardi di euro. La Germania è più rigorosa: la responsabilità dell’esercente è in linea di principio illimitata, ma la garanzia finanziaria obbligatoria è limitata a 2,5 miliardi di euro."
+      ],
+      "why": "La somma garantita in anticipo non equivale alla perdita finanziaria che potrebbe causare un grave incidente regionale; lo Stato e la società conservano una parte del rischio.",
+      "context": "Le norme nazionali variano e 700 milioni di euro sono un minimo, non un massimo universale. La responsabilità oggettiva e canalizzata offre a chi chiede un risarcimento un unico esercente responsabile, e gli Stati possono richiedere una copertura maggiore."
+    },
+    "waste-disposal": {
+      "navTitle": "Rifiuti e smantellamento",
+      "title": "Rifiuti e smantellamento durano più del reattore",
+      "claim": "Rifiuti e smantellamento sono risolti e interamente finanziati.",
+      "evidence": [
+        "Nel 2024 la IAEA ha riferito che non era in esercizio alcun deposito geologico per rifiuti ad alta attività o combustibile esaurito. Nel marzo 2026, gli impianti di Posiva a Olkiluoto, in Finlandia, erano ancora sottoposti all’esame per l’autorizzazione all’esercizio.",
+        "Per tre programmi di smantellamento dell’UE riguardanti vecchi reattori chiusi in anticipo, la Corte dei conti europea ha rilevato che le stime dei costi sono aumentate del 40 %, passando da 4,1 miliardi di euro nel 2010 a 5,7 miliardi nel 2015, con un deficit di finanziamento di 1,7 miliardi prima dello smaltimento definitivo."
+      ],
+      "why": "Un nuovo reattore crea obblighi che continuano dopo che smette di produrre ricavi, quindi fondi e istituzioni devono rimanere adeguati per decenni.",
+      "context": "Le conoscenze scientifiche sostengono lo smaltimento geologico profondo e fondi ben progettati possono internalizzare i costi futuri. I reattori sottoposti ad audit erano progetti storici insoliti, non una previsione per ogni centrale moderna. I depositi devono ancora essere autorizzati, costruiti e gestiti."
     },
     "smr-scale": {
       "navTitle": "Piccoli reattori",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "La sezione 1.1, p. 2 stampata (p. 12 del PDF), afferma che al momento della pubblicazione non era operativo alcun deposito geologico per rifiuti ad alta attività, compreso il combustibile esaurito.",
     "stuk-onkalo-2026": "L’articolo 19, riferimento 125 (p. 4 del PDF), afferma che gli impianti di Posiva a Olkiluoto erano sottoposti all’esame per l’autorizzazione all’esercizio.",
     "nrc-radioactive-waste": "Definisce il combustibile esaurito dei reattori e i rifiuti radioattivi ad alta attività e ne descrive la gestione attuale.",
-    "iaea-smr-2025": "Riferisce sugli sviluppi globali degli SMR, comprese le unità operative in Cina e in Russia."
+    "iaea-smr-2025": "Riferisce sugli sviluppi globali degli SMR, comprese le unità operative in Cina e in Russia.",
+    "nea-load-following-2021": "La sintesi e il rapporto spiegano che i reattori possono adeguarsi al carico, mentre il funzionamento continuo per la produzione di base resta la modalità più semplice ed economica.",
+    "iea-employment-2025": "La sintesi segnala difficoltà di assunzione, carenze nell’ingegneria nucleare e il rapporto di 1,7 lavoratori prossimi al pensionamento per ogni giovane in ingresso nei ruoli nucleari.",
+    "entsoe-reserves-2013": "Le pp. 57 e 109–110 del PDF spiegano l’incidente di riferimento da 3,000 MW e la sua base in due unità nucleari da 1,500 MW.",
+    "energy-policy-contingency-2025": "Il caso di studio della Gran Bretagna confronta una contingenza di Hinkley Point C fino a 1,8 GW con 1,32 GW per Sizewell B.",
+    "nrel-water-2011": "La sintesi e le pp. 7–14 distinguono il prelievo dal consumo di acqua e confrontano le configurazioni di raffreddamento.",
+    "epa-cooling-intakes": "Spiega l’impatto e il trascinamento di pesci, molluschi e uova nelle prese dell’acqua di raffreddamento.",
+    "iaea-uranium-tailings-2020": "La sezione 6.9, pp. 101–102, tratta la radioattività dei residui, i metalli pesanti, i rischi chimici e il contenimento a lungo termine.",
+    "puma-uranium-miners-2021": "La sintesi e la tabella 3 descrivono i modelli di mortalità delle coorti aggregate di minatori di uranio, compreso il minore eccesso di cancro ai polmoni tra gli assunti più tardi.",
+    "unscear-fukushima-2013": "L’allegato scientifico A, paragrafo 76, registra le evacuazioni precauzionali e deliberate e spiega il totale approssimativo.",
+    "who-fukushima-health-2016": "La sezione sulla sanità pubblica distingue gli effetti delle radiazioni dalle conseguenze sociali e sanitarie dell’evacuazione e del trasferimento.",
+    "nea-liability-2022": "Spiega il minimo di 700 milioni di euro per l’esercente e le quote pubbliche che portano il risarcimento disponibile ad almeno 1,5 miliardi di euro.",
+    "bundestag-liability-2010": "Le pp. 8–10 del PDF spiegano la responsabilità legale illimitata della Germania, la garanzia finanziaria di 2,5 miliardi di euro e il divario in caso di insolvenza.",
+    "eca-decommissioning-2016": "I paragrafi 72–85 e 113–115 documentano le stime dei costi riviste e il deficit di finanziamento, escluso lo smaltimento definitivo."
   }
 }

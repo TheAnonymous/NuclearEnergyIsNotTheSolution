@@ -8,9 +8,7 @@ The argument is about new construction. It accepts nuclear power’s low life-cy
 
 The site has static, crawlable pages for all 24 official EU languages plus Norwegian Bokmål. Each page has localized metadata, a canonical URL, a complete `hreflang` set and pre-rendered card content. `sitemap.xml` lists every language URL.
 
-English is the factual master. Every translation uses the same dated figures, card IDs and source IDs. Language corrections are welcome through the issue tracker.
-
-All 24 non-English pages received a language-by-language editorial pass on 16 July 2026. They are editorial translations, not official translations issued by the cited institutions.
+English is the factual master. Every translation uses the same dated figures, card IDs and source IDs. The non-English pages are editorial working translations, not official translations issued by the cited institutions. Corrections from fluent speakers are welcome through the issue tracker.
 
 ## Editing the site
 

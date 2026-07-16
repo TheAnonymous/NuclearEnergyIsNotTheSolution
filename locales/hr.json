@@ -4,7 +4,7 @@
   "name": "Hrvatski",
   "meta": {
     "title": "Nuklearna energija nije rješenje",
-    "description": "Sedam razloga potkrijepljenih izvorima zbog kojih nove nuklearne elektrane ne bi trebale biti prvi izbor za ulaganja u zaštitu klime.",
+    "description": "Razlozi potkrijepljeni izvorima zbog kojih nove nuklearne elektrane ne bi trebale biti prvi izbor za ulaganja u zaštitu klime.",
     "ogDescription": "Izvorima potkrijepljeni argumenti protiv toga da nove nuklearne elektrane postanu prvi izbor za ulaganja u zaštitu klime."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Cijeli pregledani tekst i svi izvori dostupni su u dokumentu za provjeru činjenica.",
     "factCheckLink": "Otvori dokument za provjeru činjenica",
     "scopeHeading": "Opseg",
-    "argumentsHeading": "Sedam problema novih nuklearnih elektrana",
+    "argumentsHeading": "Problemi novih nuklearnih elektrana",
     "argumentsIntroduction": "Činjenice su na prvome mjestu. Svaka kartica zatim donosi naš zaključak i najvažniju napomenu.",
     "claim": "Tvrdnja",
     "why": "Važnost za nove projekte",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Nuklearna energija nije rješenje.",
-    "introduction": "Nuklearne elektrane proizvode električnu energiju s niskim emisijama ugljika. U nekim slučajevima nastavak rada postojećeg reaktora ima ekonomskog smisla. Izgradnja nove elektrane zasebno je pitanje. Moramo znati kada će početi proizvoditi, koliko će stajati, tko će snositi financijski rizik te kako će biti osigurana opskrba gorivom, zbrinut otpad i ispunjeni sigurnosni zahtjevi. Prema tim mjerilima nove nuklearne elektrane ne bi trebale biti prvi izbor klimatske politike. Ovo je naših sedam razloga.",
+    "introduction": "Nuklearne elektrane proizvode električnu energiju s niskim emisijama ugljika. U nekim slučajevima nastavak rada postojećeg reaktora ima ekonomskog smisla. Izgradnja nove elektrane zasebno je pitanje. Moramo znati kada će početi proizvoditi, koliko će stajati, tko će snositi financijski rizik te kako će biti osigurana opskrba gorivom, zbrinut otpad i ispunjeni sigurnosni zahtjevi. Prema tim mjerilima nove nuklearne elektrane ne bi trebale biti prvi izbor klimatske politike. Ovo su naši razlozi.",
     "scope": "Ovdje se bavimo širenjem nuklearne energetike, osobito novim reaktorima u Europi i Sjevernoj Americi. Ne tvrdimo da nuklearna energija ima visoke emisije ugljika niti da sada treba zatvoriti svaki postojeći reaktor. Nastavak rada i produljenje radnog vijeka zahtijevaju zasebnu procjenu svakog pojedinog slučaja.",
     "method": "Tvrdimo da Europa nove reaktore ne bi trebala odrediti kao prioritet klimatske politike. Prihvaćamo da nuklearna energija ima niske emisije tijekom cijelog životnog ciklusa i da neke postojeće elektrane vrijedi zadržati u pogonu. Svaki argument vodi do izvornih dokaza, navodi gdje i kada vrijedi te objašnjava naš zaključak. Uključujemo i činjenice koje ne idu u prilog našem stajalištu. Ako je neki izvor pogrešan ili zastario, obavijestite nas."
   },
@@ -60,17 +60,19 @@
       "title": "Novi reaktori teret prebacuju na porezne obveznike i ulagače",
       "claim": "Nuklearna energija je jeftina.",
       "evidence": [
-        "Novi veliki reaktori zahtijevaju golema početna ulaganja, a potom godine financiranja prije nego što počnu prodavati električnu energiju. IPCC je utvrdio da je izgradnja prvih projekata takve vrste u Sjevernoj Americi i Europi trajala više od 13 godina te da su stajali tri do četiri puta više od svojih izvornih proračuna."
+        "Novi veliki reaktori zahtijevaju golema početna ulaganja, a potom godine financiranja prije nego što počnu prodavati električnu energiju. IPCC je utvrdio da je izgradnja prvih projekata takve vrste u Sjevernoj Americi i Europi trajala više od 13 godina te da su stajali tri do četiri puta više od svojih izvornih proračuna.",
+        "Suvremeni reaktori tehnički mogu pratiti promjene potražnje. OECD/NEA ipak navodi da je stalni rad u osnovnom opterećenju najekonomičniji: smanjenje proizvodnje umanjuje prodaju električne energije, dok većina troškova financiranja i stalnih operativnih troškova ostaje."
       ],
       "why": "Kada su sredstva za zaštitu klime ograničena, prednost trebaju imati projekti s predvidljivijim troškovima i rokovima dovršetka.",
-      "context": "Postojeći reaktori zaseban su slučaj i mogu biti troškovno konkurentni. Rezultati izgradnje razlikuju se i po regijama. Standardizirani projekti u istočnoj Aziji bili su brži, pa prekoračenja troškova i rokova nisu neizbježna."
+      "context": "Postojeći reaktori zaseban su slučaj i mogu biti troškovno konkurentni. Rezultati izgradnje razlikuju se i po regijama. Standardizirani projekti u istočnoj Aziji bili su brži, pa prekoračenja troškova i rokova nisu neizbježna. Fleksibilan rad reaktora tehnički je moguć i može poduprijeti mrežu."
     },
     "construction-time": {
       "navTitle": "Vrijeme",
       "title": "Vrijeme izgradnje važno je za klimu",
       "claim": "Novi reaktori brzo su rješenje za klimu.",
       "evidence": [
-        "Reaktor počinje smanjivati emisije tek nakon priključenja na mrežu. IPCC navodi pet do šest godina za mnoge nedavne gradnje u istočnoj Aziji, ali više od 13 godina za prve projekte takve vrste u Sjevernoj Americi i Europi."
+        "Reaktor počinje smanjivati emisije tek nakon priključenja na mrežu. IPCC navodi pet do šest godina za mnoge nedavne gradnje u istočnoj Aziji, ali više od 13 godina za prve projekte takve vrste u Sjevernoj Americi i Europi.",
+        "Realizacija ovisi i o specijaliziranim radnicima i dobavljačima čiji se kapaciteti ne mogu povećati preko noći. U istraživanju agencije IEA iz 2025. više od polovice energetskih organizacija prijavilo je kritična uska grla pri zapošljavanju; na svakog mladog novog radnika u nuklearnim zanimanjima dolazilo je 1.7 radnika pred mirovinom."
       ],
       "why": "Ako se provjereni čisti izvori električne energije mogu izgraditi prije, nove nuklearne elektrane manje će pridonijeti smanjenju emisija u kratkom roku.",
       "context": "Standardizirani nuklearni program s uspostavljenim lancem opskrbe ipak bi mogao pomoći u duljem roku. Govorimo o tome što prvo graditi, a ne o tome ima li reaktor vrijednost tijekom cijelog svojeg radnog vijeka."
@@ -86,6 +88,26 @@
       "why": "Mreža s mnogo sličnih velikih reaktora treba dovoljno pričuve, međusustavnih veza i zamjenskih izvora kako bi pokrila rijetke, ali velike ispade.",
       "context": "Francuska je 2022. održala opskrbu električnom energijom, a raspoloživost nuklearnih elektrana poslije se oporavila. RTE navodi da je gubitak proizvodnje zbog vrućine 2026. ostao ograničen u odnosu na ukupnu proizvodnju flote te da je Francuska zadržala pozitivnu rezervu snage. Opseg ograničenja razlikuje se ovisno o lokaciji i sustavu hlađenja."
     },
+    "grid-reserves": {
+      "navTitle": "Mrežna pričuva",
+      "title": "Ispad jednog velikog reaktora postaje događaj za cijeli sustav",
+      "claim": "Veliki reaktor jednostavno znači više snage u mreži.",
+      "evidence": [
+        "Elektroenergetski sustavi održavaju brzo dostupne pričuve za najveći vjerodostojni iznenadni gubitak. U pratećem dokumentu iz 2013. ENTSO-E je referentni incident od 3,000 MW za kontinentalnu Europu temeljio na dvije nuklearne jedinice od po 1,500 MW. Britanska studija iz 2025. utvrdila je da Hinkley Point C može stvoriti ispad do 1.8 GW, u usporedbi s 1.32 GW za Sizewell B."
+      ],
+      "why": "Što je jedan blok veći, cijeli sustav mora držati više pričuvnog kapaciteta spremnog za njegov nagli ispad.",
+      "context": "Ovaj problem nije svojstven samo nuklearnoj energiji. Veliki interkonektori i priključci odobalnih vjetroelektrana također mogu odrediti najveći ispad, a baterije mogu pružiti brzu pričuvu. Reaktori u pogonu doprinose i rotacijskom inercijom."
+    },
+    "cooling-water": {
+      "navTitle": "Rashladna voda",
+      "title": "Hlađenje reaktora opterećuje rijeke i vodeni svijet",
+      "claim": "Nakon izgradnje nuklearna elektrana ima malen lokalni utjecaj na okoliš.",
+      "evidence": [
+        "Pregled NREL-a utvrdio je da izvedba hlađenja može biti važnija od vrste goriva. Protočni sustavi zahvaćaju od 10 do 100 puta više vode po jedinici električne energije od recirkulacijskih sustava, dok recirkulacijski sustavi troše najmanje dvostruko više. Američka EPA navodi da zahvatne građevine mogu ubiti ili ozlijediti ribe, školjkaše, rakove i njihova jaja."
+      ],
+      "why": "Potreba termoelektrane za hlađenjem javlja se kad god elektrana radi i osjeća se lokalno, čak i kada proizvodi električnu energiju s niskim emisijama ugljika.",
+      "context": "Zahvaćanje vode nije isto što i potrošnja: većina vode u protočnom sustavu vraća se u okoliš. Morska voda, recirkulacijsko i suho hlađenje mogu smanjiti pojedine učinke, ali donose različite troškove, gubitke vode i kompromise u radu."
+    },
     "supply-chain": {
       "navTitle": "Uvoz",
       "title": "Nuklearna energija ne ukida ovisnost o uvozu",
@@ -95,6 +117,16 @@
       ],
       "why": "Reaktor izgrađen u zemlji nije isto što i domaća opskrba gorivom.",
       "context": "Uran je kompaktan i lako ga je skladištiti, pa to nije isti rizik kao kod uvezenog plina. Krajem 2025. energetska poduzeća u EU-u u prosjeku su imala dovoljno zaliha za više od tri ponovna punjenja reaktora. Kanada je bila najveći dobavljač urana."
+    },
+    "uranium-mining": {
+      "navTitle": "Rudarenje urana",
+      "title": "Rudarenje urana ostavlja dugovječan tok otpada",
+      "claim": "Okolišni otisak nuklearne energije počinje i završava na reaktoru.",
+      "evidence": [
+        "IAEA navodi da uranska jalovina može zadržati do 85% početne radioaktivnosti rude te sadržavati teške metale i druge potencijalno štetne spojeve. Objedinjeno istraživanje rudara urana u Sjevernoj Americi i Europi utvrdilo je povišenu smrtnost od raka pluća, uz manji višak među radnicima zaposlenima 1965. ili kasnije."
+      ],
+      "why": "Gorivni ciklus premješta dio okolišnog tereta nuklearne energije i tereta za zdravlje radnika dalje od elektrane.",
+      "context": "Velik dio zdravstvenih dokaza odražava povijesne radne uvjete. Suvremena ventilacija, praćenje izloženosti, obložena postrojenja i stroži propisi mogu znatno smanjiti rizik, ali jalovina i dalje zahtijeva dugoročnu izolaciju."
     },
     "war-and-security": {
       "navTitle": "Sigurnost",
@@ -106,15 +138,36 @@
       "why": "Reaktor i njegovo istrošeno gorivo trebaju zaštitu desetljećima, uključujući tijekom obustave rada, političke nestabilnosti i rata.",
       "context": "Reaktor ne može eksplodirati poput nuklearne bombe, a napad ne uzrokuje automatski taljenje jezgre. Civilni rad nije program nuklearnog naoružanja. Međunarodni sustav zaštitnih mjera služi za provjeru uporabe u miroljubive svrhe."
     },
-    "waste-disposal": {
-      "navTitle": "Otpad",
-      "title": "Metoda odlaganja nije isto što i odlagalište u pogonu",
-      "claim": "Problem otpada već je riješen.",
+    "severe-accidents": {
+      "navTitle": "Nesreće",
+      "title": "Rijetke nesreće mogu poremetiti cijele regije",
+      "claim": "Teške reaktorske nesreće toliko su malo vjerojatne da ih nije potrebno uzeti u obzir pri planiranju.",
       "evidence": [
-        "IAEA je 2024. izvijestila da ne radi nijedno geološko odlagalište visokoaktivnog otpada ili istrošenog goriva. U ožujku 2026. zahtjev za pogonsku dozvolu za objekte tvrtke Posiva na lokaciji Olkiluoto u Finskoj još se razmatrao."
+        "UNSCEAR je zabilježio približno 118 tisuća evakuiranih osoba nakon Fukushime, uključujući ljude evakuirane iz razloga koji nisu bili povezani s nuklearnom opasnošću. WHO ne navodi akutne ozljede od zračenja ni smrti od izloženosti zračenju, dok su evakuacija i preseljenje prouzročili velike društvene, gospodarske i javnozdravstvene štete."
       ],
-      "why": "U vrijeme objave tih izvješća novi bi reaktor proizvodio dodatno istrošeno gorivo prije nego što bi odlagalište za njega počelo raditi.",
-      "context": "Znanost podupire duboko geološko odlaganje. Neriješeni je zadatak ishoditi dozvole za odlagališta, izgraditi ih i pustiti u rad."
+      "why": "Čak i uz malu vjerojatnost, evakuacija, gubitak domova, sanacija i naknade mogu godinama pogađati zajednice daleko izvan elektrane.",
+      "context": "Fukushima ne određuje vjerojatnost nesreće suvremenog reaktora; ona ovisi o projektu, lokaciji, radu i pripravnosti za izvanredne situacije. Dokazi ne podupiru tvrdnje o masovnim smrtima od zračenja u Fukushimi."
+    },
+    "liability-coverage": {
+      "navTitle": "Odgovornost",
+      "title": "Cjelokupan rizik nesreće nije obuhvaćen policom osiguranja",
+      "claim": "Operator ili njegov osiguravatelj snosi svaki trošak nesreće.",
+      "evidence": [
+        "Izmijenjena Pariška konvencija utvrđuje odgovornost operatora na najmanje €700 milijuna. Prema Bruxelleskom sustavu, javna sredstva dopunjuju raspoloživu naknadu do najmanje €1.5 milijardi. Njemačka je stroža: odgovornost operatora načelno je neograničena, ali obvezno financijsko jamstvo ograničeno je na €2.5 milijardi."
+      ],
+      "why": "Iznos osiguran unaprijed nije jednak financijskom gubitku koji bi mogla prouzročiti teška regionalna nesreća; država i društvo zadržavaju dio rizika.",
+      "context": "Nacionalna pravila razlikuju se, a €700 milijuna minimum je, a ne opći maksimum. Stroga odgovornost usmjerena na operatora daje podnositeljima zahtjeva jednog odgovornog operatora, a države mogu zahtijevati veće pokriće."
+    },
+    "waste-disposal": {
+      "navTitle": "Otpad i razgradnja",
+      "title": "Otpad i razgradnja traju dulje od reaktora",
+      "claim": "Zbrinjavanje otpada i razgradnja riješeni su i potpuno financirani.",
+      "evidence": [
+        "IAEA je 2024. izvijestila da ne radi nijedno geološko odlagalište visokoaktivnog otpada ili istrošenog goriva. U ožujku 2026. objekti tvrtke Posiva na lokaciji Olkiluoto još su bili u postupku razmatranja pogonske dozvole.",
+        "Za tri programa razgradnje u EU-u koji su uključivali starije, prijevremeno zatvorene reaktore Europski revizorski sud utvrdio je da su procjene troškova porasle 40%, s €4.1 milijarde u 2010. na €5.7 milijardi u 2015., uz manjak financiranja od €1.7 milijardi prije konačnog odlaganja."
+      ],
+      "why": "Novi reaktor stvara obveze koje traju i nakon što prestane ostvarivati prihod, pa sredstva i ustanove moraju ostati dostatni desetljećima.",
+      "context": "Znanost podupire duboko geološko odlaganje, a dobro osmišljeni fondovi mogu uključiti buduće troškove. Revidirani reaktori bili su neuobičajeni naslijeđeni projekti, a ne prognoza za svaku suvremenu elektranu. Odlagališta još treba odobriti, izgraditi i pustiti u rad."
     },
     "smr-scale": {
       "navTitle": "Mali reaktori",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Odjeljak 1.1, tiskana str. 2 (PDF str. 12), navodi da u trenutku objave nije radilo nijedno geološko odlagalište visokoaktivnog otpada, uključujući istrošeno gorivo.",
     "stuk-onkalo-2026": "Članak 19, upućivanje 125 (PDF str. 4), navodi da se zahtjev za pogonsku dozvolu za objekte tvrtke Posiva na lokaciji Olkiluoto još razmatrao.",
     "nrc-radioactive-waste": "Definira istrošeno reaktorsko gorivo i visokoaktivni radioaktivni otpad te opisuje sadašnje postupanje s njima.",
-    "iaea-smr-2025": "Izvješćuje o razvoju SMR-ova u svijetu, uključujući jedinice u pogonu u Kini i Rusiji."
+    "iaea-smr-2025": "Izvješćuje o razvoju SMR-ova u svijetu, uključujući jedinice u pogonu u Kini i Rusiji.",
+    "nea-load-following-2021": "Sažetak i izvješće objašnjavaju da reaktori mogu pratiti opterećenje, dok stalni rad u osnovnom opterećenju ostaje najjednostavniji i najekonomičniji način rada.",
+    "iea-employment-2025": "Izvršni sažetak navodi uska grla pri zapošljavanju, manjak stručnjaka za nuklearno inženjerstvo i omjer odlazaka u mirovinu od 1.7 prema jedan u nuklearnim zanimanjima.",
+    "entsoe-reserves-2013": "PDF str. 57 i 109–110 objašnjava referentni incident od 3,000 MW i njegovu osnovu u dvjema nuklearnim jedinicama od po 1,500 MW.",
+    "energy-policy-contingency-2025": "Studija slučaja za Veliku Britaniju uspoređuje ispad elektrane Hinkley Point C do 1.8 GW s 1.32 GW za Sizewell B.",
+    "nrel-water-2011": "Izvršni sažetak i str. 7–14 razlikuju zahvaćanje vode od potrošnje i uspoređuju izvedbe hlađenja.",
+    "epa-cooling-intakes": "Objašnjava zadržavanje i uvlačenje riba, školjkaša, rakova i jaja na zahvatima rashladne vode.",
+    "iaea-uranium-tailings-2020": "Odjeljak 6.9, str. 101–102, obuhvaća radioaktivnost jalovine, teške metale, kemijske opasnosti i dugoročnu izolaciju.",
+    "puma-uranium-miners-2021": "Sažetak i tablica 3 prikazuju obrasce smrtnosti objedinjenih skupina rudara urana, uključujući manji višak raka pluća među kasnije zaposlenima.",
+    "unscear-fukushima-2013": "Znanstveni prilog A, odlomak 76, bilježi preventivnu i namjernu evakuaciju te objašnjava približan ukupan broj.",
+    "who-fukushima-health-2016": "Odjeljak o javnom zdravlju razlikuje učinke zračenja od društvenih i zdravstvenih posljedica evakuacije i preseljenja.",
+    "nea-liability-2022": "Objašnjava minimum odgovornosti operatora od €700 milijuna i javne razine koje raspoloživu naknadu povećavaju na najmanje €1.5 milijardi.",
+    "bundestag-liability-2010": "PDF str. 8–10 objašnjava neograničenu pravnu odgovornost Njemačke, financijsko jamstvo od €2.5 milijardi i manjak u slučaju nesolventnosti.",
+    "eca-decommissioning-2016": "Odlomci 72–85 i 113–115 dokumentiraju revidirane procjene troškova i manjak financiranja, bez konačnog odlaganja."
   }
 }

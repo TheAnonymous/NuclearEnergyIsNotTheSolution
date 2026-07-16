@@ -4,7 +4,7 @@
   "name": "Dansk",
   "meta": {
     "title": "Atomkraft er ikke løsningen",
-    "description": "Syv dokumenterede grunde til, at ny atomkraft ikke bør være førstevalget for klimainvesteringer.",
+    "description": "Dokumenterede grunde til, at ny atomkraft ikke bør være førstevalget for klimainvesteringer.",
     "ogDescription": "En dokumenteret argumentation imod ny atomkraft som førstevalg for klimainvesteringer."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Faktatjekdokumentet indeholder den fulde gennemgåede tekst og alle kilder.",
     "factCheckLink": "Åbn faktatjekdokumentet",
     "scopeHeading": "Afgrænsning",
-    "argumentsHeading": "Syv problemer ved ny atomkraft",
+    "argumentsHeading": "Problemer ved ny atomkraft",
     "argumentsIntroduction": "Først fakta. Derefter giver hvert kort vores konklusion og det vigtigste forbehold.",
     "claim": "Påstanden",
     "why": "Hvorfor det er vigtigt for nybyggeri",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Atomkraft er ikke løsningen.",
-    "introduction": "Atomkraft producerer elektricitet med lave CO₂-udledninger. I nogle tilfælde giver det økonomisk mening at holde en eksisterende reaktor i drift. At bygge et nyt værk rejser andre spørgsmål. Hvornår begynder det at producere? Hvad kommer det til at koste? Hvem bærer den økonomiske risiko? Og hvordan håndteres brændselsforsyning, affald og sikkerhedskrav? Ud fra den vurdering bør ny atomkraft ikke være førstevalget på klimaområdet. Her er vores syv grunde.",
+    "introduction": "Atomkraft producerer elektricitet med lave CO₂-udledninger. I nogle tilfælde giver det økonomisk mening at holde en eksisterende reaktor i drift. At bygge et nyt værk rejser andre spørgsmål. Hvornår begynder det at producere? Hvad kommer det til at koste? Hvem bærer den økonomiske risiko? Og hvordan håndteres brændselsforsyning, affald og sikkerhedskrav? Ud fra den vurdering bør ny atomkraft ikke være førstevalget på klimaområdet. Her er vores grunde.",
     "scope": "Her beskæftiger vi os med udbygning, især nye reaktorer i Europa og Nordamerika. Vi hævder ikke, at atomkraft har høje CO₂-udledninger, eller at alle eksisterende reaktorer skal lukke nu. Fortsat drift og levetidsforlængelser kræver en konkret vurdering i hvert enkelt tilfælde.",
     "method": "Vi mener ikke, at Europa bør gøre nye reaktorer til en klimaprioritet. Vi anerkender, at atomkraft har lave udledninger over hele livscyklussen, og at nogle eksisterende værker med fordel kan holdes i drift. Hvert argument henviser til den underliggende dokumentation, angiver, hvor og hvornår det gælder, og forklarer vores konklusion. Vi medtager også fakta, der taler imod vores synspunkt. Giv os besked, hvis en kilde er forkert eller forældet."
   },
@@ -60,17 +60,19 @@
       "title": "Nye reaktorer lægger risikoen hos skatteydere og investorer",
       "claim": "Atomkraft er billig.",
       "evidence": [
-        "Nye store reaktorer kræver enorme investeringer på forhånd og derefter flere års finansiering, før de sælger strøm. IPCC konstaterede, at de første projekter af en ny type i Nordamerika og Europa tog mere end 13 år at bygge og kostede tre til fire gange deres oprindelige budget."
+        "Nye store reaktorer kræver enorme investeringer på forhånd og derefter flere års finansiering, før de sælger strøm. IPCC konstaterede, at de første projekter af en ny type i Nordamerika og Europa tog mere end 13 år at bygge og kostede tre til fire gange deres oprindelige budget.",
+        "Moderne reaktorer kan teknisk tilpasse produktionen til ændringer i efterspørgslen. OECD/NEA kalder ikke desto mindre kontinuerlig grundlastdrift den mest økonomiske driftsform: Lavere produktion reducerer elsalget, mens de fleste finansieringsomkostninger og faste driftsomkostninger fortsætter."
       ],
       "why": "Når klimabudgetterne er begrænsede, bør projekter med mere pålidelige omkostninger og færdiggørelsesdatoer komme først.",
-      "context": "Eksisterende reaktorer er et særskilt tilfælde og kan være konkurrencedygtige på prisen. Byggeerfaringerne varierer også fra region til region. Standardiserede projekter i Østasien er blevet bygget hurtigere, så overskridelser er ikke uundgåelige."
+      "context": "Eksisterende reaktorer er et særskilt tilfælde og kan være konkurrencedygtige på prisen. Byggeerfaringerne varierer også fra region til region. Standardiserede projekter i Østasien er blevet bygget hurtigere, så overskridelser er ikke uundgåelige. Fleksibel drift af atomkraftværker er teknisk mulig og kan understøtte elnettet."
     },
     "construction-time": {
       "navTitle": "Byggetid",
       "title": "Byggetiden er vigtig for klimaet",
       "claim": "Nye reaktorer er en hurtig klimaløsning.",
       "evidence": [
-        "En reaktor begynder først at undgå udledninger, når den er tilsluttet elnettet og producerer strøm. IPCC oplyser fem til seks år for mange nyere byggerier i Østasien, men mere end 13 år for de første projekter af en ny type i Nordamerika og Europa."
+        "En reaktor begynder først at undgå udledninger, når den er tilsluttet elnettet og producerer strøm. IPCC oplyser fem til seks år for mange nyere byggerier i Østasien, men mere end 13 år for de første projekter af en ny type i Nordamerika og Europa.",
+        "Gennemførelsen afhænger også af specialiserede medarbejdere og leverandører, som ikke kan opskaleres fra den ene dag til den anden. I IEA’s undersøgelse fra 2025 rapporterede mere end halvdelen af energiaktørerne om alvorlige flaskehalse i rekrutteringen; i nukleare job nærmede 1,7 medarbejdere sig pensionsalderen for hver ung nyansat."
       ],
       "why": "Hvis velafprøvet ren energi kan bygges hurtigere, vil ny atomkraft gøre mindre for at reducere udledningerne på kort sigt.",
       "context": "Et standardiseret atomkraftprogram med en etableret forsyningskæde kan stadig bidrage på længere sigt. Vores pointe handler om, hvad der skal bygges først, ikke om hvorvidt en reaktor har værdi i hele sin levetid."
@@ -86,6 +88,26 @@
       "why": "Et elnet med mange ens store reaktorer har brug for tilstrækkelige reserver, netforbindelser og reservekapacitet til at dække sjældne, men omfattende udfald.",
       "context": "Frankrig opretholdt elforsyningen i 2022, og reaktorparkens tilgængelighed blev senere genoprettet. RTE oplyser, at det varmerelaterede produktionstab i 2026 forblev begrænset i forhold til parkens samlede produktion, og at Frankrig fastholdt positive marginer. Hvor udsat et anlæg er, afhænger af placeringen og kølesystemet."
     },
+    "grid-reserves": {
+      "navTitle": "Netreserver",
+      "title": "Et udfald af én stor reaktor bliver en hændelse for hele elsystemet",
+      "claim": "En stor reaktor er blot mere effekt på elnettet.",
+      "evidence": [
+        "Elsystemer holder hurtige reserver klar til deres største troværdige pludselige tab. I sit støttedokument fra 2013 baserede ENTSO-E referencehændelsen på 3,000 MW i Kontinentaleuropa på to atomkraftenheder på 1,500 MW. En britisk undersøgelse fra 2025 konkluderede, at Hinkley Point C kan skabe et dimensionerende udfald på op til 1,8 GW mod 1,32 GW for Sizewell B."
+      ],
+      "why": "Jo større en enkelt blok er, desto mere reservekapacitet skal hele systemet holde klar til dens pludselige udfald.",
+      "context": "Det er ikke særligt for atomkraft. Store elforbindelser og tilslutninger fra havvind kan også bestemme det største udfald, og batterier kan levere hurtige reserver. Reaktorer i drift bidrager også med rotationsinerti."
+    },
+    "cooling-water": {
+      "navTitle": "Kølevand",
+      "title": "Køling af en reaktor belaster floder og vandmiljø",
+      "claim": "Når et atomkraftværk er bygget, har det kun lille lokal miljøpåvirkning.",
+      "evidence": [
+        "En gennemgang fra NREL konkluderede, at kølesystemets udformning kan betyde mere end brændselstypen. Gennemstrømningssystemer indtager 10 til 100 gange mere vand pr. produceret enhed elektricitet end recirkulerende systemer, mens recirkulerende systemer forbruger mindst dobbelt så meget. Den amerikanske EPA oplyser, at indtagsanlæg kan dræbe eller skade fisk, skaldyr og deres æg."
+      ],
+      "why": "Et termisk kraftværks kølebelastning opstår, når værket er i drift, og mærkes lokalt, selv når dets elektricitet har lave CO₂-udledninger.",
+      "context": "Vandindtag er ikke det samme som forbrug: Det meste gennemstrømningsvand ledes tilbage. Havvand, recirkulation og tørkøling kan reducere bestemte påvirkninger, men indebærer forskellige omkostninger, vandtab og kompromiser med ydeevnen."
+    },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Atomkraft gør ikke ende på importafhængigheden",
@@ -95,6 +117,16 @@
       ],
       "why": "En reaktor bygget i hjemlandet er ikke det samme som en indenlandsk brændselsforsyning.",
       "context": "Uran er kompakt og let at lagre, så risikoen er ikke den samme som ved importeret gas. Ved udgangen af 2025 havde forsyningsselskaber i EU i gennemsnit lagre nok til mere end tre reaktorgenladninger. Canada var den største uranleverandør."
+    },
+    "uranium-mining": {
+      "navTitle": "Uranudvinding",
+      "title": "Uranudvinding efterlader en langvarig affaldsstrøm",
+      "claim": "Atomkraftens miljøaftryk begynder og slutter ved reaktoren.",
+      "evidence": [
+        "IAEA oplyser, at uranaffald kan bevare op til 85 % af malmens oprindelige radioaktivitet og også indeholde tungmetaller og andre potentielt skadelige forbindelser. En samlet undersøgelse af uranminearbejdere i Nordamerika og Europa fandt forhøjet dødelighed af lungekræft med en mindre overdødelighed blandt medarbejdere ansat i 1965 eller senere."
+      ],
+      "why": "Brændselskredsløbet flytter en del af atomkraftens miljøbelastning og sundhedsbelastning for arbejdstagerne væk fra kraftværket.",
+      "context": "En stor del af sundhedsdokumentationen afspejler historiske arbejdsforhold. Moderne ventilation, eksponeringsovervågning, forede anlæg og strengere regulering kan reducere risikoen betydeligt, men affaldet kræver stadig langsigtet inddæmning."
     },
     "war-and-security": {
       "navTitle": "Sikkerhed",
@@ -106,15 +138,36 @@
       "why": "En reaktor og dens brugte brændsel har brug for beskyttelse i årtier, også når reaktoren er lukket ned, under politisk ustabilitet og i krig.",
       "context": "En reaktor kan ikke eksplodere som en atombombe, og et angreb medfører ikke automatisk en kernenedsmeltning. Civil drift er ikke et våbenprogram. Internationale sikkerhedskontroller skal verificere fredelig anvendelse."
     },
-    "waste-disposal": {
-      "navTitle": "Affald",
-      "title": "En slutdeponeringsmetode er ikke et slutdepot i drift",
-      "claim": "Affaldsproblemet er allerede løst.",
+    "severe-accidents": {
+      "navTitle": "Ulykker",
+      "title": "Sjældne ulykker kan forstyrre hele regioner",
+      "claim": "Alvorlige reaktorulykker er for usandsynlige til at have betydning for planlægningen.",
       "evidence": [
-        "IAEA rapporterede i 2024, at intet geologisk slutdepot til højradioaktivt affald eller brugt brændsel var i drift. I marts 2026 var Posivas anlæg i Olkiluoto i Finland stadig under behandling med henblik på en driftstilladelse."
+        "UNSCEAR registrerede omkring 118 tusind evakuerede efter Fukushima, herunder personer, der blev evakueret af andre grunde end den nukleare nødsituation. WHO oplyser, at der ikke var akutte strålingsskader eller dødsfald som følge af strålingseksponering, mens evakuering og flytning forårsagede omfattende sociale, økonomiske og sundhedsmæssige skader."
       ],
-      "why": "På datoerne for disse rapporter ville en ny reaktor have produceret mere brugt brændsel, før et slutdepot til det var i drift.",
-      "context": "Den videnskabelige viden støtter dyb geologisk deponering. Den uløste opgave er at få slutdepoter godkendt, bygget og sat i drift."
+      "why": "Selv med en lav sandsynlighed kan evakuering, tab af hjem, oprydning og erstatning påvirke samfund langt fra værket i årevis.",
+      "context": "Fukushima fastlægger ikke ulykkessandsynligheden for en moderne reaktor; den afhænger af design, placering, drift og nødberedskab. Dokumentationen understøtter ikke påstande om massedødsfald som følge af stråling ved Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Erstatningsansvar",
+      "title": "Forsikringen dækker ikke den fulde ulykkesrisiko",
+      "claim": "Operatøren eller dennes forsikringsselskab bærer alle omkostninger ved en ulykke.",
+      "evidence": [
+        "Den reviderede Pariskonvention fastsætter operatørens ansvar til mindst 700 millioner euro. Under Bruxelles-systemet supplerer offentlige midler den tilgængelige erstatning til mindst 1,5 milliarder euro. Tyskland er strengere: Operatørens ansvar er principielt ubegrænset, men den obligatoriske finansielle sikkerhed er begrænset til 2,5 milliarder euro."
+      ],
+      "why": "Det beløb, der er sikret på forhånd, er ikke det samme som det økonomiske tab, en alvorlig regional ulykke kan skabe; staten og samfundet beholder en del af risikoen.",
+      "context": "De nationale regler varierer, og 700 millioner euro er et minimum, ikke et universelt maksimum. Objektivt og kanaliseret ansvar giver skadelidte én ansvarlig operatør, og stater kan kræve større dækning."
+    },
+    "waste-disposal": {
+      "navTitle": "Affald og afvikling",
+      "title": "Affald og afvikling varer længere end reaktoren",
+      "claim": "Affald og afvikling er løst og fuldt finansieret.",
+      "evidence": [
+        "IAEA rapporterede i 2024, at intet geologisk slutdepot til højradioaktivt affald eller brugt brændsel var i drift. I marts 2026 var Posivas anlæg i Olkiluoto i Finland stadig under behandling med henblik på en driftstilladelse.",
+        "For tre afviklingsprogrammer i EU med ældre reaktorer, der blev lukket tidligt, konstaterede Den Europæiske Revisionsret, at omkostningsoverslagene steg 40 % fra 4,1 milliarder euro i 2010 til 5,7 milliarder i 2015. Det efterlod et finansieringsgab på 1,7 milliarder euro før den endelige deponering."
+      ],
+      "why": "En ny reaktor skaber forpligtelser, der fortsætter, efter at den holder op med at tjene penge, så midler og institutioner skal være tilstrækkelige i årtier.",
+      "context": "Den videnskabelige viden støtter dyb geologisk deponering, og veludformede fonde kan indregne fremtidige omkostninger. De reviderede reaktorer var usædvanlige historiske projekter, ikke en prognose for alle moderne værker. Slutdepoter skal stadig godkendes, bygges og drives."
     },
     "smr-scale": {
       "navTitle": "Små reaktorer",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Afsnit 1.1, trykt s. 2 (PDF s. 12), angiver, at intet geologisk slutdepot til højradioaktivt affald, herunder brugt brændsel, var i drift på udgivelsestidspunktet.",
     "stuk-onkalo-2026": "Artikel 19, reference 125 (PDF s. 4), oplyser, at Posivas anlæg i Olkiluoto var under behandling med henblik på en driftstilladelse.",
     "nrc-radioactive-waste": "Definerer brugt reaktorbrændsel og højradioaktivt affald og beskriver den nuværende håndtering.",
-    "iaea-smr-2025": "Rapporterer om den globale udvikling af SMR’er, herunder enheder i drift i Kina og Rusland."
+    "iaea-smr-2025": "Rapporterer om den globale udvikling af SMR’er, herunder enheder i drift i Kina og Rusland.",
+    "nea-load-following-2021": "Resuméet og rapporten forklarer, at reaktorer kan følge belastningen, mens kontinuerlig grundlastdrift fortsat er den enkleste og mest økonomiske driftsform.",
+    "iea-employment-2025": "Resuméet rapporterer om flaskehalse i rekrutteringen, mangel på nukleare ingeniører og forholdet på 1,7 medarbejdere tæt på pensionsalderen for hver ung nyansat i nukleare job.",
+    "entsoe-reserves-2013": "PDF s. 57 og 109–110 forklarer referencehændelsen på 3,000 MW og dens grundlag i to atomkraftenheder på 1,500 MW.",
+    "energy-policy-contingency-2025": "Casestudiet for Storbritannien sammenligner en hændelse ved Hinkley Point C på op til 1,8 GW med 1,32 GW for Sizewell B.",
+    "nrel-water-2011": "Resuméet og s. 7–14 skelner mellem vandindtag og vandforbrug og sammenligner kølekonfigurationer.",
+    "epa-cooling-intakes": "Forklarer, hvordan fisk, skaldyr og æg rammes og trækkes ind ved kølevandsindtag.",
+    "iaea-uranium-tailings-2020": "Afsnit 6.9, s. 101–102, omhandler affaldets radioaktivitet, tungmetaller, kemiske farer og langsigtet inddæmning.",
+    "puma-uranium-miners-2021": "Resuméet og tabel 3 viser dødelighedsmønstre for samlede grupper af uranminearbejdere, herunder den lavere overdødelighed af lungekræft blandt senere ansatte.",
+    "unscear-fukushima-2013": "Videnskabeligt bilag A, afsnit 76, registrerer forebyggende og planlagt evakuering og forklarer det omtrentlige antal.",
+    "who-fukushima-health-2016": "Afsnittet om folkesundhed skelner mellem strålingseffekter og de sociale og sundhedsmæssige følger af evakuering og flytning.",
+    "nea-liability-2022": "Forklarer operatørens minimum på 700 millioner euro og de offentlige niveauer, der bringer den tilgængelige erstatning op på mindst 1,5 milliarder euro.",
+    "bundestag-liability-2010": "PDF s. 8–10 forklarer Tysklands ubegrænsede juridiske ansvar, den finansielle sikkerhed på 2,5 milliarder euro og hullet ved insolvens.",
+    "eca-decommissioning-2016": "Afsnit 72–85 og 113–115 dokumenterer reviderede omkostningsoverslag og finansieringsgabet, eksklusive endelig deponering."
   }
 }

@@ -15,6 +15,8 @@ const oldNamePattern = new RegExp(`${["Jakob", "Oesterling"].join(" ")}|${["Jako
 const englishLocale = JSON.parse(await readFile(path.join(root, "locales", "en.json"), "utf8"));
 const technicalTokens = ["IPCC", "RTE", "IAEA", "IEA", "SMR", "GW", "PDF"];
 
+expect(content.cards.length === 12, "the evidence set must contain 12 cards");
+
 for (const language of languages) {
   const locale = JSON.parse(await readFile(path.join(root, "locales", `${language.code}.json`), "utf8"));
   const filename = language.path === "/"
@@ -34,6 +36,9 @@ for (const language of languages) {
   expect(count(html, "<h1>") === 1, `${language.code}: page must have one h1`);
   expect(html.includes(escapeHtml(locale.meta.description)), `${language.code}: localized metadata missing`);
   expect(html.includes(escapeHtml(locale.cards["fleet-outages"].title)), `${language.code}: localized France card missing`);
+  for (const card of content.cards) {
+    expect(html.includes(escapeHtml(locale.cards[card.id].title)), `${language.code}: localized card '${card.id}' missing`);
+  }
   expect(!html.includes("\u2014"), `${language.code}: em dash found in generated page`);
   expect(!oldNamePattern.test(html), `${language.code}: old name found`);
   compareLocale(englishLocale, locale, language.code);
@@ -61,6 +66,15 @@ for (const card of content.cards) {
     try {
       const info = await stat(filename);
       expect(info.size > 1000, `image is unexpectedly small: ${imagePath}`);
+      const data = await readFile(filename);
+      if (path.extname(filename) === ".avif") {
+        expect(data.subarray(4, 12).toString("ascii").startsWith("ftypavi"), `invalid AVIF image: ${imagePath}`);
+      } else if (path.extname(filename) === ".webp") {
+        expect(
+          data.subarray(0, 4).toString("ascii") === "RIFF" && data.subarray(8, 12).toString("ascii") === "WEBP",
+          `invalid WebP image: ${imagePath}`
+        );
+      }
     } catch {
       failures.push(`missing image: ${imagePath}`);
     }
@@ -114,7 +128,22 @@ function escapeHtml(value) {
 }
 
 function numericTokens(value) {
-  return Array.from(JSON.stringify(value).matchAll(/\d+(?:[.,]\d+)?/g), (match) => match[0].replace(",", ".")).sort();
+  return Array.from(
+    JSON.stringify(value).matchAll(/\d{1,3}(?:[\u00a0\u202f ]\d{3})+(?:[.,]\d+)?|\d+(?:[.,]\d+)*/g),
+    (match) => normalizeNumberToken(match[0])
+  ).sort();
+}
+
+function normalizeNumberToken(token) {
+  const compact = token.replace(/[\u00a0\u202f ]/g, "");
+  const groups = compact.split(/[.,]/);
+  if (groups.length === 1) {
+    return compact;
+  }
+  if (groups.slice(1).every((group) => group.length === 3)) {
+    return groups.join("");
+  }
+  return `${groups.slice(0, -1).join("")}.${groups.at(-1)}`;
 }
 
 function compareLocale(master, translation, languageCode, pathLabel = "locale") {

@@ -4,7 +4,7 @@
   "name": "Suomi",
   "meta": {
     "title": "Ydinvoima ei ole ratkaisu",
-    "description": "Seitsemän lähteisiin perustuvaa syytä sille, miksi uutta ydinvoimaa ei pitäisi pitää ensisijaisena ilmastoinvestointina.",
+    "description": "Lähteisiin perustuvia syitä sille, miksi uutta ydinvoimaa ei pitäisi pitää ensisijaisena ilmastoinvestointina.",
     "ogDescription": "Lähteisiin perustuvat perustelut sitä vastaan, että uudesta ydinvoimasta tehdään ensisijainen ilmastoinvestointi."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Tarkistettu teksti kokonaisuudessaan ja kaikki lähteet ovat saatavilla faktantarkistusasiakirjassa.",
     "factCheckLink": "Avaa faktantarkistusasiakirja",
     "scopeHeading": "Rajaus",
-    "argumentsHeading": "Uuden ydinvoiman seitsemän ongelmaa",
+    "argumentsHeading": "Uuden ydinvoiman ongelmat",
     "argumentsIntroduction": "Faktat tulevat ensin. Sen jälkeen jokaisessa kortissa esitetään johtopäätöksemme ja olennaisin varaus.",
     "claim": "Väite",
     "why": "Miksi tällä on merkitystä uusissa hankkeissa",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Ydinvoima ei ole ratkaisu.",
-    "introduction": "Ydinvoima tuottaa vähähiilistä sähköä. Joissakin tapauksissa olemassa olevan reaktorin pitäminen toiminnassa on taloudellisesti järkevää. Uuden laitoksen rakentaminen on eri kysymys. Meidän on tiedettävä, milloin se alkaa tuottaa sähköä, mitä se maksaa, kuka kantaa taloudellisen riskin ja miten polttoainehuoltoon, jätteisiin ja turvallisuuteen liittyvät kysymykset ratkaistaan. Näillä perusteilla uutta ydinvoimaa ei pitäisi pitää ilmastopolitiikan ensisijaisena valintana. Tässä ovat seitsemän syytämme.",
+    "introduction": "Ydinvoima tuottaa vähähiilistä sähköä. Joissakin tapauksissa olemassa olevan reaktorin pitäminen toiminnassa on taloudellisesti järkevää. Uuden laitoksen rakentaminen on eri kysymys. Meidän on tiedettävä, milloin se alkaa tuottaa sähköä, mitä se maksaa, kuka kantaa taloudellisen riskin ja miten polttoainehuoltoon, jätteisiin ja turvallisuuteen liittyvät kysymykset ratkaistaan. Näillä perusteilla uutta ydinvoimaa ei pitäisi pitää ilmastopolitiikan ensisijaisena valintana. Tässä ovat perustelumme.",
     "scope": "Tarkastelemme tässä laajentamista, erityisesti uusia reaktoreita Euroopassa ja Pohjois-Amerikassa. Emme väitä ydinvoimaa runsashiiliseksi emmekä sitä, että jokainen nykyinen reaktori pitäisi sulkea nyt. Käytön jatkaminen ja käyttöiän pidentäminen on arvioitava tapauskohtaisesti.",
     "method": "Katsomme, ettei Euroopan pitäisi nostaa uusia reaktoreita ilmastopolitiikan painopisteeksi. Hyväksymme sen, että ydinvoiman elinkaaripäästöt ovat vähäiset ja että osa nykyisistä laitoksista kannattaa pitää toiminnassa. Jokainen perustelu viittaa taustalla olevaan näyttöön, kertoo, missä ja milloin se pätee, ja selittää johtopäätöksemme. Mukana on myös kantaamme vastaan puhuvia tosiseikkoja. Jos jonkin lähteen tiedot ovat virheellisiä tai vanhentuneita, kerro siitä meille."
   },
@@ -60,17 +60,19 @@
       "title": "Uusien reaktorien taloudellinen riski jää veronmaksajille ja sijoittajille",
       "claim": "Ydinvoima on halpaa.",
       "evidence": [
-        "Uudet suuret reaktorit vaativat aluksi valtavia summia. Niitä on sen jälkeen rahoitettava vuosien ajan ennen kuin sähköä voidaan myydä. IPCC totesi, että ensimmäiset laatuaan olevat hankkeet Pohjois-Amerikassa ja Euroopassa kestivät rakentaa yli 13 vuotta ja maksoivat kolmesta neljään kertaa alkuperäisen budjettinsa verran."
+        "Uudet suuret reaktorit vaativat aluksi valtavia summia. Niitä on sen jälkeen rahoitettava vuosien ajan ennen kuin sähköä voidaan myydä. IPCC totesi, että ensimmäiset laatuaan olevat hankkeet Pohjois-Amerikassa ja Euroopassa kestivät rakentaa yli 13 vuotta ja maksoivat kolmesta neljään kertaa alkuperäisen budjettinsa verran.",
+        "Nykyaikaiset reaktorit voivat teknisesti mukauttaa tehoaan kysynnän muutoksiin. OECD/NEA pitää silti tasaista perusvoimakäyttöä taloudellisimpana toimintatapana: tehon alentaminen vähentää sähkön myyntiä, vaikka suurin osa rahoitus- ja kiinteistä käyttökustannuksista jatkuu."
       ],
       "why": "Kun ilmastobudjetit ovat rajallisia, etusijalle pitäisi asettaa hankkeet, joiden kustannukset ja valmistumisajat ovat ennakoitavampia.",
-      "context": "Nykyiset reaktorit ovat eri asia ja voivat olla kustannuksiltaan kilpailukykyisiä. Rakentamisen tulokset vaihtelevat myös alueittain. Standardoidut hankkeet Itä-Aasiassa ovat valmistuneet nopeammin, joten kustannusylitykset eivät ole väistämättömiä."
+      "context": "Nykyiset reaktorit ovat eri asia ja voivat olla kustannuksiltaan kilpailukykyisiä. Rakentamisen tulokset vaihtelevat myös alueittain. Standardoidut hankkeet Itä-Aasiassa ovat valmistuneet nopeammin, joten kustannusylitykset eivät ole väistämättömiä. Ydinvoiman joustava käyttö on teknisesti mahdollista ja voi tukea sähköverkkoa."
     },
     "construction-time": {
       "navTitle": "Aika",
       "title": "Rakentamisaika on ilmaston kannalta olennainen",
       "claim": "Uudet reaktorit ovat nopea ilmastoratkaisu.",
       "evidence": [
-        "Reaktorin tuottama sähkö alkaa vähentää päästöjä vasta sen jälkeen, kun reaktori on kytketty sähköverkkoon. IPCC ilmoittaa monien viimeaikaisten Itä-Aasian hankkeiden rakentamisajaksi viidestä kuuteen vuotta, mutta ensimmäiset laatuaan olevat hankkeet Pohjois-Amerikassa ja Euroopassa veivät yli 13 vuotta."
+        "Reaktorin tuottama sähkö alkaa vähentää päästöjä vasta sen jälkeen, kun reaktori on kytketty sähköverkkoon. IPCC ilmoittaa monien viimeaikaisten Itä-Aasian hankkeiden rakentamisajaksi viidestä kuuteen vuotta, mutta ensimmäiset laatuaan olevat hankkeet Pohjois-Amerikassa ja Euroopassa veivät yli 13 vuotta.",
+        "Hankkeiden toteutus riippuu myös erikoistuneista työntekijöistä ja toimittajista, joiden määrää ei voi kasvattaa yhdessä yössä. IEA:n vuoden 2025 kyselyssä yli puolet energia-alan organisaatioista ilmoitti kriittisistä rekrytointipullonkauloista; ydinenergia-alalla 1,7 työntekijää oli lähestymässä eläkeikää jokaista nuorta alalle tulijaa kohden."
       ],
       "why": "Jos toimivaksi osoitettua puhdasta sähköntuotantoa voidaan rakentaa nopeammin, uusi ydinvoima vähentää lähivuosien päästöjä vähemmän.",
       "context": "Standardoitu ydinvoimaohjelma ja vakiintunut toimitusketju voisivat silti auttaa pidemmällä aikavälillä. Tarkoitamme sitä, mitä pitäisi rakentaa ensin, emme sitä, onko reaktorista hyötyä koko sen käyttöiän aikana."
@@ -86,6 +88,26 @@
       "why": "Sähköverkko, jossa on paljon samankaltaisia suuria reaktoreita, tarvitsee riittävät reservit, siirtoyhteydet ja korvaavan tuotannon harvinaisten mutta suurten käyttökatkosten varalle.",
       "context": "Ranskan sähköjärjestelmän toimitusvarmuus säilyi vuonna 2022, ja ydinvoiman käytettävyys palautui myöhemmin. RTE:n mukaan kuumuudesta johtunut tuotannon menetys vuonna 2026 jäi pieneksi suhteessa koko reaktorikannan tuotantoon, ja Ranskan tehoreservit pysyivät positiivisina. Vaikutus vaihtelee sijainnin ja jäähdytysjärjestelmän mukaan."
     },
+    "grid-reserves": {
+      "navTitle": "Verkkoreservit",
+      "title": "Yhden suuren reaktorin vika koskee koko sähköjärjestelmää",
+      "claim": "Suuri reaktori merkitsee vain enemmän tehoa sähköverkossa.",
+      "evidence": [
+        "Sähköjärjestelmät ylläpitävät nopeasti aktivoituvia reservejä suurimman uskottavan äkillisen tehovajeensa varalle. Vuoden 2013 tausta-asiakirjassaan ENTSO-E perusti Manner-Euroopan 3.000 MW:n viitehäiriön kahteen 1.500 MW:n ydinvoimalayksikköön. Vuoden 2025 brittiläistutkimuksen mukaan Hinkley Point C voi aiheuttaa enimmillään 1,8 GW:n mitoitushäiriön, kun Sizewell B:n vastaava luku on 1,32 GW."
+      ],
+      "why": "Mitä suurempi yksittäinen laitosyksikkö on, sitä enemmän reservikapasiteettia koko järjestelmän on pidettävä valmiina sen äkillisen menetyksen varalle.",
+      "context": "Tämä ei koske vain ydinvoimaa. Suuret siirtoyhteydet ja merituulivoiman verkkoliitynnät voivat myös määrittää suurimman mitoitushäiriön, ja akut voivat tarjota nopeita reservejä. Käynnissä olevat reaktorit tuottavat myös pyörimisenergiaa."
+    },
+    "cooling-water": {
+      "navTitle": "Jäähdytysvesi",
+      "title": "Reaktorin jäähdytys kuormittaa jokia ja vesiluontoa",
+      "claim": "Rakentamisen jälkeen ydinvoimalan paikalliset ympäristövaikutukset ovat vähäiset.",
+      "evidence": [
+        "NREL:n katsauksen mukaan jäähdytysratkaisulla voi olla suurempi merkitys kuin polttoainetyypillä. Läpivirtausjäähdytys ottaa sähköyksikköä kohden vettä 10–100 kertaa enemmän kuin kiertojärjestelmät, kun taas kiertojärjestelmät kuluttavat vettä vähintään kaksi kertaa enemmän. Yhdysvaltain EPA:n mukaan vedenottorakenteet voivat tappaa tai vahingoittaa kaloja, äyriäisiä ja niiden munia."
+      ],
+      "why": "Lämpövoimalan jäähdytyskuormitus syntyy aina laitoksen käydessä ja kohdistuu paikallisesti, vaikka sen sähkö olisi vähähiilistä.",
+      "context": "Vedenotto ei ole sama asia kuin veden kulutus: suurin osa läpivirtausjäähdytyksen vedestä palautetaan. Meriveden käyttö, kiertojäähdytys ja kuivajäähdytys voivat vähentää tiettyjä vaikutuksia, mutta niiden kustannukset, vesihäviöt ja vaikutukset suorituskykyyn eroavat toisistaan."
+    },
     "supply-chain": {
       "navTitle": "Tuonti",
       "title": "Ydinvoima ei poista tuontiriippuvuutta",
@@ -95,6 +117,16 @@
       ],
       "why": "Kotimaahan rakennettu reaktori ei merkitse kotimaista polttoainehuoltoa.",
       "context": "Uraani vie vähän tilaa ja sitä on helppo varastoida, joten riski ei ole sama kuin tuontikaasun kohdalla. Vuoden 2025 lopussa EU:n energiayhtiöillä oli varastossa keskimäärin yli kolmeen reaktorin polttoaineenvaihtoon riittävä määrä. Kanada oli suurin uraanintoimittaja."
+    },
+    "uranium-mining": {
+      "navTitle": "Uraanin louhinta",
+      "title": "Uraanin louhinta tuottaa pitkäikäistä jätettä",
+      "claim": "Ydinvoiman ympäristöjalanjälki alkaa ja päättyy reaktoriin.",
+      "evidence": [
+        "IAEA:n mukaan uraanin käsittelyjätteeseen voi jäädä jopa 85% malmin alkuperäisestä radioaktiivisuudesta, ja se sisältää myös raskasmetalleja ja muita mahdollisesti haitallisia yhdisteitä. Pohjois-Amerikan ja Euroopan uraanikaivostyöntekijöitä yhdistäneessä tutkimuksessa havaittiin kohonnut keuhkosyöpäkuolleisuus; vuonna 1965 tai myöhemmin palkatuilla ylimääräinen riski oli pienempi."
+      ],
+      "why": "Polttoainekierto siirtää osan ydinvoiman ympäristö- ja työterveyskuormasta pois voimalaitokselta.",
+      "context": "Suuri osa terveysnäytöstä kuvastaa aiempia työoloja. Nykyaikainen ilmanvaihto, altistumisen seuranta, tiivispohjaiset jätealueet ja tiukempi sääntely voivat vähentää riskiä olennaisesti, mutta käsittelyjätteet vaativat silti pitkäaikaista eristämistä."
     },
     "war-and-security": {
       "navTitle": "Turvallisuus",
@@ -106,15 +138,36 @@
       "why": "Reaktoria ja sen käytettyä polttoainetta on suojattava vuosikymmeniä, myös reaktorin ollessa pysäytettynä sekä poliittisen epävakauden ja sodan aikana.",
       "context": "Reaktori ei voi räjähtää ydinpommin tavoin, eikä hyökkäys johda automaattisesti reaktorisydämen sulamiseen. Siviilikäyttö ei ole aseohjelma. Kansainvälisten ydinmateriaalivalvontajärjestelyjen tarkoitus on varmistaa rauhanomainen käyttö."
     },
-    "waste-disposal": {
-      "navTitle": "Jätteet",
-      "title": "Loppusijoitusmenetelmä ei vielä tarkoita toiminnassa olevaa loppusijoituslaitosta",
-      "claim": "Jäteongelma on jo ratkaistu.",
+    "severe-accidents": {
+      "navTitle": "Onnettomuudet",
+      "title": "Harvinaiset onnettomuudet voivat lamauttaa kokonaisia alueita",
+      "claim": "Vakavat reaktorionnettomuudet ovat liian epätodennäköisiä, jotta ne pitäisi huomioida suunnittelussa.",
       "evidence": [
-        "IAEA raportoi vuonna 2024, ettei yksikään korkea-aktiivisen jätteen tai käytetyn polttoaineen geologinen loppusijoituslaitos ollut toiminnassa. Maaliskuussa 2026 Posivan Olkiluodon laitosten käyttölupahakemuksen käsittely oli Suomessa edelleen kesken."
+        "UNSCEAR kirjasi Fukushiman jälkeen noin 118 tuhatta evakuoitua, mukaan lukien muista kuin ydinonnettomuuteen liittyneistä syistä evakuoidut. WHO ei raportoi säteilyaltistuksesta johtuneita akuutteja säteilyvammoja tai kuolemia, mutta evakuointi ja uudelleensijoittaminen aiheuttivat laajoja sosiaalisia, taloudellisia ja kansanterveydellisiä haittoja."
       ],
-      "why": "Näiden raporttien ajankohtina uusi reaktori olisi tuottanut lisää käytettyä polttoainetta ennen kuin sille tarkoitettu loppusijoituslaitos olisi ollut toiminnassa.",
-      "context": "Tutkimustieto tukee syvää geologista loppusijoitusta. Ratkaisematon tehtävä on saada loppusijoituslaitoksille luvat, rakentaa ne ja ottaa ne käyttöön."
+      "why": "Vaikka todennäköisyys on pieni, evakuointi, kotien menettäminen, puhdistustyöt ja korvaukset voivat vaikuttaa vuosien ajan yhteisöihin kaukana voimalasta.",
+      "context": "Fukushima ei määritä nykyaikaisen reaktorin onnettomuustodennäköisyyttä, sillä se riippuu suunnittelusta, sijainnista, käytöstä ja hätätilanteisiin varautumisesta. Näyttö ei tue väitteitä Fukushiman säteilyn aiheuttamista joukkokuolemista."
+    },
+    "liability-coverage": {
+      "navTitle": "Vastuu",
+      "title": "Vakuutus ei kata onnettomuuden koko riskiä",
+      "claim": "Voimayhtiö tai sen vakuuttaja maksaa kaikki onnettomuuden kustannukset.",
+      "evidence": [
+        "Uudistettu Pariisin yleissopimus asettaa toiminnanharjoittajan vastuun vähimmäismääräksi 700 miljoonaa euroa. Brysselin järjestelmässä julkinen rahoitus täydentää saatavilla olevat korvaukset vähintään 1,5 miljardiin euroon. Saksassa säännöt ovat tiukemmat: toiminnanharjoittajan vastuu on periaatteessa rajaton, mutta pakollinen taloudellinen vakuus on rajattu 2,5 miljardiin euroon."
+      ],
+      "why": "Ennalta turvattu määrä ei ole sama kuin vakavan alueellisen onnettomuuden mahdollinen taloudellinen vahinko; valtio ja yhteiskunta kantavat osan riskistä.",
+      "context": "Kansalliset säännöt vaihtelevat, ja 700 miljoonaa euroa on vähimmäismäärä, ei yleinen enimmäismäärä. Ankara ja toiminnanharjoittajalle kanavoitu vastuu osoittaa korvausvaatimukset yhdelle vastuulliselle toiminnanharjoittajalle, ja valtiot voivat vaatia suurempaa vakuutusturvaa."
+    },
+    "waste-disposal": {
+      "navTitle": "Jätteet ja purku",
+      "title": "Jätteet ja laitoksen purkaminen jatkuvat reaktoria pidempään",
+      "claim": "Jätteet ja purkaminen on ratkaistu ja rahoitettu kokonaan.",
+      "evidence": [
+        "IAEA raportoi vuonna 2024, ettei yksikään korkea-aktiivisen jätteen tai käytetyn polttoaineen geologinen loppusijoituslaitos ollut toiminnassa. Maaliskuussa 2026 Posivan Olkiluodon laitosten käyttölupahakemuksen käsittely oli Suomessa edelleen kesken.",
+        "Euroopan tilintarkastustuomioistuin totesi kolmen EU:n käytöstäpoisto-ohjelman osalta, jotka koskivat vanhoja ja ennenaikaisesti suljettuja reaktoreita, että kustannusarviot nousivat 40% eli vuoden 2010 4,1 miljardista eurosta vuoden 2015 5,7 miljardiin euroon. Ennen loppusijoitusta rahoitusvaje oli 1,7 miljardia euroa."
+      ],
+      "why": "Uusi reaktori synnyttää velvoitteita, jotka jatkuvat sen jälkeen, kun se lakkaa tuottamasta tuloja. Siksi rahastojen ja instituutioiden on riitettävä vuosikymmeniksi.",
+      "context": "Tutkimustieto tukee syvää geologista loppusijoitusta, ja hyvin suunnitellut rahastot voivat sisällyttää tulevat kustannukset hankkeeseen. Tarkastetut reaktorit olivat poikkeuksellisia vanhoja hankkeita eivätkä ennuste jokaiselle uudelle laitokselle. Loppusijoituslaitokset on silti luvitettava, rakennettava ja otettava käyttöön."
     },
     "smr-scale": {
       "navTitle": "Pienreaktorit",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Luvussa 1.1, painetun version sivulla 2 (PDF:n sivulla 12), todetaan, ettei julkaisuaikana toiminnassa ollut yhtään korkea-aktiivisen jätteen, käytetty polttoaine mukaan lukien, geologista loppusijoituslaitosta.",
     "stuk-onkalo-2026": "Artiklan 19 viitteessä 125 (PDF:n sivulla 4) todetaan, että Posivan Olkiluodon laitokset olivat käyttölupakäsittelyssä.",
     "nrc-radioactive-waste": "Määrittelee käytetyn reaktoripolttoaineen ja korkea-aktiivisen radioaktiivisen jätteen sekä kuvaa niiden nykyistä käsittelyä.",
-    "iaea-smr-2025": "Raportoi SMR-kehityksestä maailmanlaajuisesti, mukaan lukien toiminnassa olevat yksiköt Kiinassa ja Venäjällä."
+    "iaea-smr-2025": "Raportoi SMR-kehityksestä maailmanlaajuisesti, mukaan lukien toiminnassa olevat yksiköt Kiinassa ja Venäjällä.",
+    "nea-load-following-2021": "Tiivistelmässä ja raportissa selitetään, että reaktorit voivat säätää tehoaan kuormituksen mukaan, mutta tasainen perusvoimakäyttö on edelleen yksinkertaisin ja taloudellisin toimintatapa.",
+    "iea-employment-2025": "Tiivistelmässä raportoidaan rekrytointipullonkauloista, ydinenergia-alan insinööripulasta ja siitä, että 1,7 työntekijää lähestyy eläkeikää jokaista nuorta alalle tulijaa kohden.",
+    "entsoe-reserves-2013": "PDF:n sivuilla 57 ja 109–110 selitetään 3.000 MW:n viitehäiriö ja sen perustana olevat kaksi 1.500 MW:n ydinvoimalayksikköä.",
+    "energy-policy-contingency-2025": "Ison-Britannian tapaustutkimuksessa Hinkley Point C:n mitoitushäiriötä, joka on enintään 1,8 GW, verrataan Sizewell B:n 1,32 GW:iin.",
+    "nrel-water-2011": "Tiivistelmä ja sivut 7–14 erottavat vedenoton veden kulutuksesta ja vertailevat jäähdytysratkaisuja.",
+    "epa-cooling-intakes": "Selittää kalojen, äyriäisten ja mätimunien törmäys- ja kulkeutumisriskit jäähdytysveden ottorakenteissa.",
+    "iaea-uranium-tailings-2020": "Luvussa 6.9 sivuilla 101–102 käsitellään käsittelyjätteen radioaktiivisuutta, raskasmetalleja, kemiallisia vaaroja ja pitkäaikaista eristämistä.",
+    "puma-uranium-miners-2021": "Tiivistelmässä ja taulukossa 3 esitetään yhdistettyjen uraanikaivostyöntekijäkohorttien kuolleisuusmalleja, mukaan lukien myöhemmin palkattujen pienempi ylimääräinen keuhkosyöpäkuolleisuus.",
+    "unscear-fukushima-2013": "Tieteellisen liitteen A kohdassa 76 kirjataan varotoimena ja suunnitellusti tehdyt evakuoinnit ja selitetään likimääräinen kokonaismäärä.",
+    "who-fukushima-health-2016": "Kansanterveyttä käsittelevässä osassa erotetaan säteilyvaikutukset evakuoinnin ja uudelleensijoittamisen sosiaalisista ja terveydellisistä seurauksista.",
+    "nea-liability-2022": "Selittää toiminnanharjoittajan 700 miljoonan euron vähimmäisvastuun ja julkiset korvaustasot, joiden ansiosta saatavilla oleva korvaus on vähintään 1,5 miljardia euroa.",
+    "bundestag-liability-2010": "PDF:n sivuilla 8–10 selitetään Saksan rajaton lakisääteinen vastuu, 2,5 miljardin euron taloudellinen vakuus ja maksukyvyttömyystilanteen aukko.",
+    "eca-decommissioning-2016": "Kohdissa 72–85 ja 113–115 dokumentoidaan tarkistetut kustannusarviot ja rahoitusvaje ilman loppusijoitusta."
   }
 }

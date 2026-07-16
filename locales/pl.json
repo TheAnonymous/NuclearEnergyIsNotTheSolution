@@ -4,7 +4,7 @@
   "name": "Polski",
   "meta": {
     "title": "Energia jądrowa nie jest rozwiązaniem",
-    "description": "Siedem popartych źródłami powodów, dla których nowe elektrownie jądrowe nie powinny być pierwszym wyborem wśród inwestycji na rzecz klimatu.",
+    "description": "Poparte źródłami powody, dla których nowe elektrownie jądrowe nie powinny być pierwszym wyborem wśród inwestycji na rzecz klimatu.",
     "ogDescription": "Poparte źródłami argumenty przeciwko traktowaniu nowych elektrowni jądrowych jako pierwszego wyboru wśród inwestycji na rzecz klimatu."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Pełny zweryfikowany tekst i wszystkie źródła są dostępne w dokumencie z weryfikacją faktów.",
     "factCheckLink": "Otwórz dokument z weryfikacją faktów",
     "scopeHeading": "Zakres",
-    "argumentsHeading": "Siedem problemów związanych z nowymi elektrowniami jądrowymi",
+    "argumentsHeading": "Problemy związane z nowymi elektrowniami jądrowymi",
     "argumentsIntroduction": "Najpierw fakty. Każda karta przedstawia następnie nasz wniosek oraz najważniejsze zastrzeżenie.",
     "claim": "Twierdzenie",
     "why": "Znaczenie dla nowych inwestycji",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Energia jądrowa nie jest rozwiązaniem.",
-    "introduction": "Energia jądrowa wytwarza niskoemisyjną energię elektryczną. W niektórych przypadkach dalsza eksploatacja istniejącego reaktora ma uzasadnienie ekonomiczne. Budowa nowej elektrowni to odrębna kwestia. Musimy wiedzieć, kiedy zacznie wytwarzać energię, ile będzie kosztować, kto poniesie ryzyko finansowe oraz jak zostaną zapewnione dostawy paliwa, zagospodarowane odpady i spełnione wymogi bezpieczeństwa. Według tych kryteriów nowe elektrownie jądrowe nie powinny być pierwszym wyborem w polityce klimatycznej. Oto siedem powodów.",
+    "introduction": "Energia jądrowa wytwarza niskoemisyjną energię elektryczną. W niektórych przypadkach dalsza eksploatacja istniejącego reaktora ma uzasadnienie ekonomiczne. Budowa nowej elektrowni to odrębna kwestia. Musimy wiedzieć, kiedy zacznie wytwarzać energię, ile będzie kosztować, kto poniesie ryzyko finansowe oraz jak zostaną zapewnione dostawy paliwa, zagospodarowane odpady i spełnione wymogi bezpieczeństwa. Według tych kryteriów nowe elektrownie jądrowe nie powinny być pierwszym wyborem w polityce klimatycznej. Oto nasze powody.",
     "scope": "Zajmujemy się tutaj rozbudową energetyki jądrowej, zwłaszcza nowymi reaktorami w Europie i Ameryce Północnej. Nie twierdzimy, że energia jądrowa jest wysokoemisyjna ani że każdy istniejący reaktor należy teraz wyłączyć. Dalsza eksploatacja i wydłużanie okresu eksploatacji wymagają osobnej oceny każdego przypadku.",
     "method": "Uważamy, że Europa nie powinna traktować nowych reaktorów jako priorytetu polityki klimatycznej. Przyjmujemy, że energia jądrowa ma niskie emisje w całym cyklu życia i że część istniejących elektrowni warto pozostawić w eksploatacji. Każdy argument odsyła do materiału źródłowego, wskazuje, gdzie i kiedy ma zastosowanie, oraz wyjaśnia nasz wniosek. Uwzględniamy także fakty przemawiające przeciwko naszemu stanowisku. Jeśli źródło jest błędne lub nieaktualne, prosimy o informację."
   },
@@ -60,17 +60,19 @@
       "title": "Nowe reaktory obciążają podatników i inwestorów",
       "claim": "Energia jądrowa jest tania.",
       "evidence": [
-        "Nowe duże reaktory wymagają ogromnych nakładów początkowych, a następnie wieloletniego finansowania, zanim zaczną sprzedawać energię elektryczną. IPCC stwierdził, że budowa pierwszych tego rodzaju projektów w Ameryce Północnej i Europie trwała ponad 13 lat, a ich koszt był od trzech do czterech razy wyższy od pierwotnych budżetów."
+        "Nowe duże reaktory wymagają ogromnych nakładów początkowych, a następnie wieloletniego finansowania, zanim zaczną sprzedawać energię elektryczną. IPCC stwierdził, że budowa pierwszych tego rodzaju projektów w Ameryce Północnej i Europie trwała ponad 13 lat, a ich koszt był od trzech do czterech razy wyższy od pierwotnych budżetów.",
+        "Współczesne reaktory mogą technicznie dostosowywać moc do zmian zapotrzebowania. OECD/NEA uznaje jednak stałą pracę w podstawie obciążenia za najbardziej ekonomiczny tryb: zmniejszenie mocy ogranicza sprzedaż energii elektrycznej, podczas gdy większość kosztów finansowania i stałych kosztów operacyjnych nadal jest ponoszona."
       ],
       "why": "Gdy budżety na ochronę klimatu są ograniczone, pierwszeństwo powinny mieć projekty o bardziej przewidywalnych kosztach i terminach ukończenia.",
-      "context": "Istniejące reaktory są odrębnym przypadkiem i mogą być konkurencyjne kosztowo. Wyniki budowy różnią się też w zależności od regionu. Standaryzowane projekty w Azji Wschodniej realizowano szybciej, więc przekroczenia kosztów i terminów nie są nieuniknione."
+      "context": "Istniejące reaktory są odrębnym przypadkiem i mogą być konkurencyjne kosztowo. Wyniki budowy różnią się też w zależności od regionu. Standaryzowane projekty w Azji Wschodniej realizowano szybciej, więc przekroczenia kosztów i terminów nie są nieuniknione. Elastyczna praca reaktorów jest technicznie możliwa i może wspierać sieć."
     },
     "construction-time": {
       "navTitle": "Czas",
       "title": "Czas budowy ma znaczenie dla klimatu",
       "claim": "Nowe reaktory są szybkim rozwiązaniem problemu klimatycznego.",
       "evidence": [
-        "Reaktor zaczyna ograniczać emisje dopiero po podłączeniu do sieci. IPCC podaje okres od pięciu do sześciu lat dla wielu niedawnych inwestycji w Azji Wschodniej, lecz ponad 13 lat dla pierwszych tego rodzaju projektów w Ameryce Północnej i Europie."
+        "Reaktor zaczyna ograniczać emisje dopiero po podłączeniu do sieci. IPCC podaje okres od pięciu do sześciu lat dla wielu niedawnych inwestycji w Azji Wschodniej, lecz ponad 13 lat dla pierwszych tego rodzaju projektów w Ameryce Północnej i Europie.",
+        "Realizacja zależy również od wyspecjalizowanych pracowników i dostawców, których liczby nie da się zwiększyć z dnia na dzień. W badaniu IEA z 2025 r. ponad połowa organizacji energetycznych zgłosiła krytyczne trudności rekrutacyjne; w zawodach jądrowych na każdą młodą osobę rozpoczynającą pracę przypadało 1,7 pracownika zbliżającego się do emerytury."
       ],
       "why": "Jeśli sprawdzone źródła czystej energii można uruchomić wcześniej, nowe elektrownie jądrowe w mniejszym stopniu ograniczą emisje w najbliższych latach.",
       "context": "Standaryzowany program jądrowy z ugruntowanym łańcuchem dostaw może mimo to pomóc w dłuższej perspektywie. Chodzi nam o to, co budować w pierwszej kolejności, a nie o to, czy reaktor ma wartość w całym okresie eksploatacji."
@@ -86,6 +88,26 @@
       "why": "Sieć z wieloma podobnymi dużymi reaktorami potrzebuje wystarczających rezerw, połączeń międzysystemowych i mocy zastępczych, aby pokryć rzadkie, lecz rozległe przestoje.",
       "context": "W 2022 r. Francja utrzymała ciągłość dostaw energii, a dyspozycyjność elektrowni jądrowych później wzrosła. Według RTE spadek produkcji spowodowany upałami w 2026 r. pozostał ograniczony w stosunku do całkowitej produkcji floty, a Francja zachowała dodatnie rezerwy mocy. Skala ograniczeń zależy od lokalizacji i systemu chłodzenia."
     },
+    "grid-reserves": {
+      "navTitle": "Rezerwy sieci",
+      "title": "Awaria jednego dużego reaktora dotyczy całego systemu",
+      "claim": "Duży reaktor oznacza po prostu więcej mocy w sieci.",
+      "evidence": [
+        "Systemy elektroenergetyczne utrzymują szybko dostępne rezerwy na wypadek największej wiarygodnej nagłej utraty mocy. W dokumencie pomocniczym z 2013 r. ENTSO-E oparło incydent referencyjny dla Europy kontynentalnej wynoszący 3.000 MW na dwóch blokach jądrowych po 1.500 MW. Brytyjskie badanie z 2025 r. wykazało, że Hinkley Point C może powodować ubytek do 1,8 GW, w porównaniu z 1,32 GW w przypadku Sizewell B."
+      ],
+      "why": "Im większy jest pojedynczy blok, tym więcej mocy rezerwowej cały system musi utrzymywać w gotowości na wypadek jego nagłej utraty.",
+      "context": "Nie dotyczy to wyłącznie energii jądrowej. Duże połączenia międzysystemowe i przyłącza morskich farm wiatrowych również mogą wyznaczać największy ubytek, a baterie mogą zapewniać szybkie rezerwy. Pracujące reaktory zapewniają również inercję wirującą."
+    },
+    "cooling-water": {
+      "navTitle": "Woda chłodząca",
+      "title": "Chłodzenie reaktora obciąża rzeki i organizmy wodne",
+      "claim": "Po wybudowaniu elektrownia jądrowa ma niewielki lokalny wpływ na środowisko.",
+      "evidence": [
+        "Przegląd NREL wykazał, że konstrukcja układu chłodzenia może mieć większe znaczenie niż rodzaj paliwa. Układy z przepływem otwartym pobierają 10–100 razy więcej wody na jednostkę energii elektrycznej niż układy recyrkulacyjne, natomiast układy recyrkulacyjne zużywają co najmniej dwa razy więcej wody. Według amerykańskiej EPA instalacje poboru wody mogą zabijać lub ranić ryby, skorupiaki i ich jaja."
+      ],
+      "why": "Obciążenie związane z chłodzeniem elektrowni cieplnej powstaje zawsze podczas jej pracy i jest odczuwalne lokalnie, nawet jeśli wytwarzana energia elektryczna jest niskoemisyjna.",
+      "context": "Pobór wody to nie to samo co jej zużycie: większość wody w układzie z przepływem otwartym wraca do środowiska. Woda morska, recyrkulacja i chłodzenie suche mogą ograniczać określone oddziaływania, ale wiążą się z różnymi kosztami, stratami wody i wpływem na wydajność."
+    },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Energia jądrowa nie eliminuje zależności od importu",
@@ -95,6 +117,16 @@
       ],
       "why": "Reaktor zbudowany w kraju nie oznacza krajowych dostaw paliwa.",
       "context": "Uran jest zwarty i łatwy do magazynowania, więc nie jest to takie samo ryzyko jak w przypadku importowanego gazu. Pod koniec 2025 r. przedsiębiorstwa energetyczne w UE posiadały zapasy wystarczające średnio na ponad trzy przeładunki paliwa w reaktorach. Kanada była największym dostawcą uranu."
+    },
+    "uranium-mining": {
+      "navTitle": "Wydobycie uranu",
+      "title": "Wydobycie uranu pozostawia długowieczny strumień odpadów",
+      "claim": "Ślad środowiskowy energii jądrowej zaczyna się i kończy przy reaktorze.",
+      "evidence": [
+        "Według IAEA odpady przeróbcze rud uranu mogą zachowywać do 85% początkowej promieniotwórczości rudy, a ponadto zawierają metale ciężkie i inne potencjalnie szkodliwe związki. Łączne badanie górników uranu w Ameryce Północnej i Europie wykazało podwyższoną umieralność na raka płuca, przy mniejszej nadwyżce wśród osób zatrudnionych w 1965 r. lub później."
+      ],
+      "why": "Cykl paliwowy przenosi część środowiskowych obciążeń i obciążeń dla zdrowia pracowników poza teren elektrowni.",
+      "context": "Duża część danych dotyczących zdrowia odzwierciedla historyczne warunki pracy. Nowoczesna wentylacja, monitorowanie narażenia, uszczelnione obiekty i surowsze przepisy mogą znacznie ograniczyć ryzyko, ale odpady przeróbcze nadal wymagają długoterminowego odizolowania."
     },
     "war-and-security": {
       "navTitle": "Bezpieczeństwo",
@@ -106,15 +138,36 @@
       "why": "Reaktor i jego wypalone paliwo wymagają ochrony przez dziesięciolecia, także podczas wyłączenia, niestabilności politycznej i wojny.",
       "context": "Reaktor nie może wybuchnąć jak bomba atomowa, a atak nie prowadzi automatycznie do stopienia rdzenia. Cywilna eksploatacja nie jest programem zbrojeniowym. Międzynarodowe zabezpieczenia służą weryfikacji pokojowego wykorzystania."
     },
-    "waste-disposal": {
-      "navTitle": "Odpady",
-      "title": "Sama metoda składowania nie oznacza działającego składowiska",
-      "claim": "Problem odpadów został już rozwiązany.",
+    "severe-accidents": {
+      "navTitle": "Awarie",
+      "title": "Rzadkie awarie mogą zakłócić życie całych regionów",
+      "claim": "Poważne awarie reaktorów są zbyt mało prawdopodobne, by uwzględniać je w planowaniu.",
       "evidence": [
-        "IAEA podała w 2024 r., że nie działało żadne składowisko geologiczne odpadów wysokoaktywnych ani wypalonego paliwa. W marcu 2026 r. obiekty Posiva w Olkiluoto w Finlandii nadal przechodziły procedurę oceny wniosku o zezwolenie na eksploatację."
+        "UNSCEAR odnotował po Fukushimie około 118 tysięcy ewakuowanych osób, w tym osoby ewakuowane z powodów innych niż zagrożenie jądrowe. WHO nie odnotowuje ostrych obrażeń radiacyjnych ani zgonów spowodowanych narażeniem na promieniowanie, natomiast ewakuacja i przesiedlenia wywołały rozległe szkody społeczne, gospodarcze i zdrowotne."
       ],
-      "why": "Według stanu na daty tych raportów nowy reaktor wytwarzałby kolejne wypalone paliwo, zanim przeznaczone dla niego składowisko rozpoczęłoby działalność.",
-      "context": "Wiedza naukowa przemawia za głębokim składowaniem geologicznym. Nierozwiązanym zadaniem pozostaje uzyskanie zezwoleń, budowa i uruchomienie składowisk."
+      "why": "Nawet przy małym prawdopodobieństwie ewakuacja, utrata domów, oczyszczanie terenu i odszkodowania mogą przez lata oddziaływać na społeczności daleko poza elektrownią.",
+      "context": "Fukushima nie wyznacza prawdopodobieństwa awarii współczesnego reaktora; zależy ono od konstrukcji, lokalizacji, eksploatacji i przygotowania awaryjnego. Dowody nie potwierdzają twierdzeń o masowych zgonach wskutek promieniowania w Fukushimie."
+    },
+    "liability-coverage": {
+      "navTitle": "Odpowiedzialność",
+      "title": "Polisa nie obejmuje pełnego ryzyka awarii",
+      "claim": "Każdy koszt awarii ponosi operator lub jego ubezpieczyciel.",
+      "evidence": [
+        "Zmieniona konwencja paryska ustala minimalną odpowiedzialność operatora na 700 milionów euro. W systemie brukselskim środki publiczne uzupełniają dostępne odszkodowania do co najmniej 1,5 miliarda euro. Niemcy stosują surowsze zasady: odpowiedzialność operatora jest co do zasady nieograniczona, ale obowiązkowe zabezpieczenie finansowe jest ograniczone do 2,5 miliarda euro."
+      ],
+      "why": "Kwota zabezpieczona z góry nie jest tym samym co straty finansowe, które może spowodować poważna awaria regionalna; część ryzyka pozostaje po stronie państwa i społeczeństwa.",
+      "context": "Przepisy krajowe są różne, a 700 milionów euro to minimum, nie powszechny pułap maksymalny. Ścisła odpowiedzialność przypisana operatorowi daje poszkodowanym jednego odpowiedzialnego operatora, a państwa mogą wymagać większego pokrycia."
+    },
+    "waste-disposal": {
+      "navTitle": "Odpady i demontaż",
+      "title": "Odpady i demontaż pozostają dłużej niż reaktor",
+      "claim": "Problem odpadów i demontażu jest rozwiązany i w pełni sfinansowany.",
+      "evidence": [
+        "IAEA podała w 2024 r., że nie działało żadne składowisko geologiczne odpadów wysokoaktywnych ani wypalonego paliwa. W marcu 2026 r. obiekty Posiva w Olkiluoto w Finlandii nadal przechodziły procedurę oceny wniosku o zezwolenie na eksploatację.",
+        "W przypadku trzech unijnych programów likwidacji dotyczących starszych, przedwcześnie zamkniętych reaktorów Europejski Trybunał Obrachunkowy stwierdził, że szacunki kosztów wzrosły o 40% z 4,1 miliarda euro w 2010 r. do 5,7 miliarda euro w 2015 r., pozostawiając lukę finansową w wysokości 1,7 miliarda euro jeszcze przed ostatecznym składowaniem."
+      ],
+      "why": "Nowy reaktor tworzy zobowiązania trwające po zakończeniu uzyskiwania przychodów, dlatego fundusze i instytucje muszą pozostać wystarczające przez dziesięciolecia.",
+      "context": "Wiedza naukowa przemawia za głębokim składowaniem geologicznym, a dobrze zaprojektowane fundusze mogą uwzględniać przyszłe koszty w projekcie. Skontrolowane reaktory były nietypowymi obiektami historycznymi, a nie prognozą dla każdej nowoczesnej elektrowni. Składowiska nadal trzeba zatwierdzić, zbudować i eksploatować."
     },
     "smr-scale": {
       "navTitle": "Małe reaktory",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Sekcja 1.1, s. 2 w druku (s. 12 pliku PDF), stwierdza, że w chwili publikacji nie działało żadne składowisko geologiczne odpadów wysokoaktywnych, w tym wypalonego paliwa.",
     "stuk-onkalo-2026": "Artykuł 19, przypis 125 (s. 4 pliku PDF), podaje, że obiekty Posiva w Olkiluoto przechodziły procedurę oceny wniosku o zezwolenie na eksploatację.",
     "nrc-radioactive-waste": "Definiuje wypalone paliwo reaktorowe i wysokoaktywne odpady promieniotwórcze oraz opisuje obecne sposoby postępowania z nimi.",
-    "iaea-smr-2025": "Przedstawia rozwój SMR na świecie, w tym działające jednostki w Chinach i Rosji."
+    "iaea-smr-2025": "Przedstawia rozwój SMR na świecie, w tym działające jednostki w Chinach i Rosji.",
+    "nea-load-following-2021": "Streszczenie i raport wyjaśniają, że reaktory mogą dostosowywać moc do obciążenia, ale stała praca w podstawie obciążenia pozostaje najprostszym i najbardziej ekonomicznym trybem.",
+    "iea-employment-2025": "Streszczenie opisuje trudności rekrutacyjne, niedobór inżynierów jądrowych oraz wskaźnik 1,7 pracownika zbliżającego się do emerytury na każdą młodą osobę rozpoczynającą pracę w sektorze jądrowym.",
+    "entsoe-reserves-2013": "Na stronach 57 i 109–110 pliku PDF wyjaśniono incydent referencyjny 3.000 MW oraz oparcie go na dwóch blokach jądrowych po 1.500 MW.",
+    "energy-policy-contingency-2025": "Brytyjskie studium przypadku porównuje ubytek do 1,8 GW dla Hinkley Point C z 1,32 GW dla Sizewell B.",
+    "nrel-water-2011": "Streszczenie i strony 7–14 rozróżniają pobór i zużycie wody oraz porównują układy chłodzenia.",
+    "epa-cooling-intakes": "Wyjaśnia przygniatanie ryb, skorupiaków i jaj do instalacji poboru wody chłodzącej oraz wciąganie ich do instalacji.",
+    "iaea-uranium-tailings-2020": "Sekcja 6.9, strony 101–102, omawia promieniotwórczość odpadów przeróbczych, metale ciężkie, zagrożenia chemiczne i długoterminowe odizolowanie.",
+    "puma-uranium-miners-2021": "Streszczenie i tabela 3 przedstawiają wzorce umieralności w połączonych kohortach górników uranu, w tym mniejszą nadwyżkę umieralności na raka płuca wśród osób zatrudnionych później.",
+    "unscear-fukushima-2013": "Aneks naukowy A, akapit 76, odnotowuje ewakuację zapobiegawczą i planową oraz wyjaśnia przybliżoną liczbę ogółem.",
+    "who-fukushima-health-2016": "Sekcja zdrowia publicznego rozróżnia skutki promieniowania od społecznych i zdrowotnych następstw ewakuacji oraz przesiedlenia.",
+    "nea-liability-2022": "Wyjaśnia minimalną odpowiedzialność operatora wynoszącą 700 milionów euro oraz publiczne poziomy finansowania zwiększające dostępne odszkodowanie do co najmniej 1,5 miliarda euro.",
+    "bundestag-liability-2010": "Strony 8–10 pliku PDF wyjaśniają nieograniczoną odpowiedzialność prawną w Niemczech, zabezpieczenie finansowe w wysokości 2,5 miliarda euro oraz lukę w razie niewypłacalności.",
+    "eca-decommissioning-2016": "Akapity 72–85 i 113–115 dokumentują zmienione szacunki kosztów i lukę finansową, bez uwzględnienia ostatecznego składowania."
   }
 }

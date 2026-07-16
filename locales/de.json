@@ -4,7 +4,7 @@
   "name": "Deutsch",
   "meta": {
     "title": "Kernenergie ist nicht die Lösung",
-    "description": "Sieben quellenbasierte Gründe, warum neue Kernkraftwerke bei Klimainvestitionen nicht automatisch Vorrang haben sollten.",
+    "description": "Quellenbasierte Gründe, warum neue Kernkraftwerke bei Klimainvestitionen nicht automatisch Vorrang haben sollten.",
     "ogDescription": "Warum neue Kernkraftwerke bei Klimainvestitionen nicht automatisch Vorrang haben sollten. Mit Quellen belegt."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Die vollständige geprüfte Fassung und alle Quellen stehen im Faktencheck-Dokument.",
     "factCheckLink": "Faktencheck-Dokument öffnen",
     "scopeHeading": "Geltungsbereich",
-    "argumentsHeading": "Sieben Probleme neuer Kernkraftwerke",
+    "argumentsHeading": "Probleme neuer Kernkraftwerke",
     "argumentsIntroduction": "Zuerst die Fakten. Danach folgen auf jeder Karte unsere Schlussfolgerung und der wichtigste Vorbehalt.",
     "claim": "Die Behauptung",
     "why": "Warum dies für Neubauten relevant ist",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Kernenergie ist nicht die Lösung.",
-    "introduction": "Kernenergie erzeugt CO₂-armen Strom. In manchen Fällen ist es wirtschaftlich sinnvoll, einen bestehenden Reaktor weiterzubetreiben. Bei einem Neubau stellen sich andere Fragen: Wann liefert er Strom? Was kostet er? Wer trägt das finanzielle Risiko? Und wie werden Brennstoffversorgung, Abfall und Sicherheitsanforderungen geregelt? Nach diesen Kriterien sollten neue Kernkraftwerke beim Klimaschutz nicht automatisch an erster Stelle stehen. Dafür nennen wir sieben Gründe.",
+    "introduction": "Kernenergie erzeugt CO₂-armen Strom. In manchen Fällen ist es wirtschaftlich sinnvoll, einen bestehenden Reaktor weiterzubetreiben. Bei einem Neubau stellen sich andere Fragen: Wann liefert er Strom? Was kostet er? Wer trägt das finanzielle Risiko? Und wie werden Brennstoffversorgung, Abfall und Sicherheitsanforderungen geregelt? Nach diesen Kriterien sollten neue Kernkraftwerke beim Klimaschutz nicht automatisch an erster Stelle stehen. Dafür nennen wir unsere Gründe.",
     "scope": "Hier geht es uns um den Ausbau, insbesondere um neue Reaktoren in Europa und Nordamerika. Wir behaupten weder, dass Kernenergie CO₂-intensiv ist, noch, dass jeder bestehende Reaktor jetzt abgeschaltet werden sollte. Weiterbetrieb und Laufzeitverlängerungen müssen jeweils im Einzelfall geprüft werden.",
     "method": "Wir halten es für falsch, neue Reaktoren in Europa zu einer Priorität des Klimaschutzes zu machen. Dabei erkennen wir an, dass Kernenergie über ihren gesamten Lebenszyklus geringe Emissionen verursacht und dass sich der Weiterbetrieb mancher Anlagen lohnt. Jedes Argument verweist auf die zugrunde liegenden Belege, nennt Ort und Zeitraum und erklärt unsere Schlussfolgerung. Wir führen auch Fakten an, die gegen unsere Position sprechen. Bitte sagen Sie uns Bescheid, wenn eine Quelle falsch oder veraltet ist."
   },
@@ -60,17 +60,19 @@
       "title": "Bei neuen Reaktoren tragen Steuerzahler und Investoren das Risiko",
       "claim": "Kernenergie ist günstig.",
       "evidence": [
-        "Neue große Reaktoren erfordern enorme Anfangsinvestitionen. Danach fallen jahrelang Finanzierungskosten an, bevor erstmals Strom verkauft wird. Laut IPCC dauerten Erstprojekte neuer Bauarten in Nordamerika und Europa mehr als 13 Jahre und kosteten das Drei- bis Vierfache ihres ursprünglichen Budgets."
+        "Neue große Reaktoren erfordern enorme Anfangsinvestitionen. Danach fallen jahrelang Finanzierungskosten an, bevor erstmals Strom verkauft wird. Laut IPCC dauerten Erstprojekte neuer Bauarten in Nordamerika und Europa mehr als 13 Jahre und kosteten das Drei- bis Vierfache ihres ursprünglichen Budgets.",
+        "Moderne Reaktoren können technisch Laständerungen folgen. Die OECD/NEA bezeichnet einen gleichmäßigen Grundlastbetrieb dennoch als wirtschaftlichsten Betriebsmodus: Bei gedrosselter Leistung sinken die Stromerlöse, während Finanzierung und die meisten Fixkosten weiterlaufen."
       ],
       "why": "Wenn die Mittel für den Klimaschutz begrenzt sind, sollten Projekte mit verlässlicheren Kosten und Fertigstellungsterminen Vorrang haben.",
-      "context": "Bestehende Reaktoren sind gesondert zu betrachten und können wirtschaftlich wettbewerbsfähig sein. Auch die Bilanz bei Neubauten unterscheidet sich je nach Region. Standardisierte Projekte in Ostasien wurden schneller fertiggestellt. Kostenüberschreitungen sind also nicht unvermeidlich."
+      "context": "Bestehende Reaktoren sind gesondert zu betrachten und können wirtschaftlich wettbewerbsfähig sein. Auch die Bilanz bei Neubauten unterscheidet sich je nach Region. Standardisierte Projekte in Ostasien wurden schneller fertiggestellt. Kostenüberschreitungen sind also nicht unvermeidlich. Ein flexibler Reaktorbetrieb ist technisch möglich und kann das Netz unterstützen."
     },
     "construction-time": {
       "navTitle": "Bauzeit",
       "title": "Die Bauzeit ist für den Klimaschutz entscheidend",
       "claim": "Neue Reaktoren sind eine schnelle Lösung für den Klimaschutz.",
       "evidence": [
-        "Ein Reaktor vermeidet erst dann Emissionen, wenn er Strom ins Netz einspeist. Der IPCC nennt für viele neuere Bauprojekte in Ostasien fünf bis sechs Jahre, für Erstprojekte neuer Bauarten in Nordamerika und Europa dagegen mehr als 13 Jahre."
+        "Ein Reaktor vermeidet erst dann Emissionen, wenn er Strom ins Netz einspeist. Der IPCC nennt für viele neuere Bauprojekte in Ostasien fünf bis sechs Jahre, für Erstprojekte neuer Bauarten in Nordamerika und Europa dagegen mehr als 13 Jahre.",
+        "Die Umsetzung hängt außerdem von spezialisierten Fachkräften und Lieferanten ab, die sich nicht über Nacht vermehren lassen. In der IEA-Umfrage von 2025 meldete mehr als die Hälfte der Energieorganisationen kritische Engpässe bei der Personalsuche. In der Kerntechnik kamen auf jeden jungen Berufseinsteiger 1,7 Beschäftigte kurz vor dem Ruhestand."
       ],
       "why": "Wenn sich bewährte saubere Stromerzeugung schneller errichten lässt, tragen neue Kernkraftwerke kurzfristig weniger zur Emissionssenkung bei.",
       "context": "Ein standardisiertes Kernenergieprogramm mit etablierter Lieferkette könnte langfristig dennoch einen Beitrag leisten. Es geht uns darum, was zuerst gebaut werden sollte, nicht darum, ob ein Reaktor über seine gesamte Lebensdauer einen Nutzen hat."
@@ -86,6 +88,26 @@
       "why": "Ein Stromnetz mit vielen ähnlichen Großreaktoren benötigt ausreichende Reserven, Verbindungsleitungen und Ersatzkapazitäten, um seltene, aber umfangreiche Ausfälle aufzufangen.",
       "context": "Frankreich hielt die Stromversorgung 2022 aufrecht, und die Verfügbarkeit der Kernkraftwerke erholte sich später. Laut RTE blieb der hitzebedingte Produktionsverlust 2026 im Verhältnis zur Gesamtproduktion des Reaktorparks begrenzt. Frankreich verfügte weiterhin über positive Leistungsreserven. Wie stark ein Standort betroffen ist, hängt auch vom Kühlsystem ab."
     },
+    "grid-reserves": {
+      "navTitle": "Netzreserve",
+      "title": "Der Ausfall eines Großreaktors betrifft das ganze Stromsystem",
+      "claim": "Ein großer Reaktor ist einfach nur mehr Leistung im Netz.",
+      "evidence": [
+        "Stromsysteme halten schnelle Reserven für den größten glaubhaften plötzlichen Ausfall vor. In einem Begleitdokument von 2013 leitete ENTSO-E den Referenzstörfall von 3.000 MW für Kontinentaleuropa aus zwei Kernkraftblöcken mit je 1.500 MW ab. Eine britische Studie von 2025 ermittelte für Hinkley Point C einen möglichen Ausfall von bis zu 1,8 GW, gegenüber 1,32 GW bei Sizewell B."
+      ],
+      "why": "Je größer ein einzelner Block ist, desto mehr Reserve muss das gesamte Stromsystem für seinen abrupten Ausfall bereithalten.",
+      "context": "Das Problem betrifft nicht nur Kernkraft. Auch große Interkonnektoren und Offshore-Windanschlüsse können den größten Störfall bestimmen, und Batterien können schnelle Reserve liefern. Laufende Reaktoren tragen zudem rotierende Masse bei."
+    },
+    "cooling-water": {
+      "navTitle": "Kühlwasser",
+      "title": "Reaktorkühlung belastet Flüsse und Wasserlebewesen",
+      "claim": "Nach dem Bau hat ein Kernkraftwerk vor Ort kaum Umweltauswirkungen.",
+      "evidence": [
+        "Eine NREL-Auswertung zeigt, dass das Kühlsystem wichtiger sein kann als der Brennstoff. Durchlaufkühlungen entnehmen je Stromeinheit 10- bis 100-mal mehr Wasser als Kreislaufsysteme, während Kreislaufsysteme mindestens doppelt so viel verbrauchen. Laut U.S. EPA können Einlaufbauwerke Fische, Muscheln und deren Eier verletzen oder töten."
+      ],
+      "why": "Die Kühlbelastung eines Wärmekraftwerks entsteht während des Betriebs und wirkt vor Ort, auch wenn sein Strom CO₂-arm ist.",
+      "context": "Entnahme ist nicht dasselbe wie Verbrauch: Das meiste Wasser einer Durchlaufkühlung fließt zurück. Meerwasser sowie Kreislauf- und Trockenkühlung können einzelne Folgen mindern, bringen aber andere Kosten, Wasserverluste und Leistungseinbußen mit sich."
+    },
     "supply-chain": {
       "navTitle": "Importe",
       "title": "Kernenergie beendet die Importabhängigkeit nicht",
@@ -95,6 +117,16 @@
       ],
       "why": "Ein im Inland gebauter Reaktor ist nicht mit einer inländischen Brennstoffversorgung gleichzusetzen.",
       "context": "Uran ist kompakt und lässt sich leicht bevorraten, das Risiko ist daher nicht mit dem von importiertem Gas gleichzusetzen. Ende 2025 verfügten die Versorgungsunternehmen in der EU im Durchschnitt über Bestände für mehr als drei Neubeladungen von Reaktoren. Kanada war der größte Uranlieferant."
+    },
+    "uranium-mining": {
+      "navTitle": "Uranbergbau",
+      "title": "Uranabbau hinterlässt langlebige Rückstände",
+      "claim": "Die Umweltwirkungen der Kernenergie beginnen und enden am Reaktor.",
+      "evidence": [
+        "Laut IAEA können Uran-Tailings bis zu 85 % der ursprünglichen Radioaktivität des Erzes sowie Schwermetalle und weitere potenziell schädliche Stoffe enthalten. Eine gemeinsame Studie zu Uranbergleuten in Nordamerika und Europa fand eine erhöhte Lungenkrebssterblichkeit. Bei ab 1965 eingestellten Beschäftigten war der Überschuss geringer."
+      ],
+      "why": "Der Brennstoffkreislauf verlagert einen Teil der Umwelt- und beruflichen Gesundheitsbelastung weg vom Kraftwerksstandort.",
+      "context": "Ein großer Teil der Gesundheitsdaten spiegelt historische Arbeitsbedingungen wider. Moderne Belüftung, Expositionsmessung, abgedichtete Anlagen und strengere Aufsicht können das Risiko deutlich senken. Die Rückstände müssen dennoch langfristig eingeschlossen werden."
     },
     "war-and-security": {
       "navTitle": "Sicherheit",
@@ -106,15 +138,36 @@
       "why": "Ein Reaktor und seine abgebrannten Brennelemente müssen jahrzehntelang geschützt werden, auch bei abgeschaltetem Reaktor, politischer Instabilität und Krieg.",
       "context": "Ein Reaktor kann nicht wie eine Atombombe explodieren, und ein Angriff führt nicht automatisch zu einer Kernschmelze. Der zivile Betrieb ist kein Waffenprogramm. Internationale Sicherungsmaßnahmen sollen die friedliche Nutzung verifizieren."
     },
-    "waste-disposal": {
-      "navTitle": "Abfall",
-      "title": "Eine Entsorgungsmethode ist noch kein Endlager in Betrieb",
-      "claim": "Das Abfallproblem ist bereits gelöst.",
+    "severe-accidents": {
+      "navTitle": "Unfälle",
+      "title": "Seltene Unfälle können ganze Regionen treffen",
+      "claim": "Schwere Reaktorunfälle sind zu unwahrscheinlich, um sie einzuplanen.",
       "evidence": [
-        "Die IAEA berichtete 2024, dass weltweit kein geologisches Endlager für hochradioaktive Abfälle oder abgebrannte Brennelemente in Betrieb war. Im März 2026 wurde die Betriebsgenehmigung für die Anlagen von Posiva in Olkiluoto, Finnland, weiterhin geprüft."
+        "UNSCEAR dokumentierte nach Fukushima etwa 118 Tausend Evakuierte. Darin sind auch Menschen enthalten, die aus anderen Gründen als dem nuklearen Notfall flohen. Laut WHO gab es durch Strahlenexposition keine akuten Strahlenschäden oder Todesfälle. Evakuierung und Umsiedlung hatten jedoch weitreichende soziale, wirtschaftliche und gesundheitliche Folgen."
       ],
-      "why": "Zum Zeitpunkt dieser Berichte hätte ein neuer Reaktor weitere abgebrannte Brennelemente erzeugt, bevor ein dafür vorgesehenes Endlager in Betrieb war.",
-      "context": "Die geologische Tiefenlagerung ist wissenschaftlich gut begründet. Offen bleibt die praktische Aufgabe, Endlager zu genehmigen, zu bauen und in Betrieb zu nehmen."
+      "why": "Auch bei geringer Wahrscheinlichkeit können Evakuierung, verlorene Heimat, Sanierung und Entschädigung Menschen weit über den Standort hinaus jahrelang betreffen.",
+      "context": "Aus Fukushima lässt sich die Unfallwahrscheinlichkeit eines modernen Reaktors nicht ableiten. Sie hängt von Bauart, Standort, Betrieb und Notfallvorsorge ab. Die Belege stützen keine Behauptung massenhafter Strahlentoter in Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Haftung",
+      "title": "Das volle Unfallrisiko steht nicht in der Versicherungspolice",
+      "claim": "Betreiber oder Versicherer tragen sämtliche Unfallkosten.",
+      "evidence": [
+        "Das revidierte Pariser Übereinkommen setzt die Mindesthaftung des Betreibers auf 700 Millionen Euro. Im Brüsseler System ergänzen öffentliche Mittel die verfügbare Entschädigung auf mindestens 1,5 Milliarden Euro. Deutschland ist strenger: Die Betreiberhaftung ist grundsätzlich unbegrenzt, die vorgeschriebene Deckungsvorsorge aber auf 2,5 Milliarden Euro begrenzt."
+      ],
+      "why": "Die vorab abgesicherte Summe ist nicht dasselbe wie der mögliche finanzielle Schaden eines schweren regionalen Unfalls. Staat und Gesellschaft behalten einen Teil des Risikos.",
+      "context": "Die Regeln unterscheiden sich je nach Staat, und 700 Millionen Euro sind ein Mindestwert statt einer allgemeinen Obergrenze. Die gebündelte verschuldensunabhängige Haftung gibt Geschädigten einen klar bestimmten haftenden Betreiber. Staaten dürfen eine höhere Deckung verlangen."
+    },
+    "waste-disposal": {
+      "navTitle": "Abfall und Rückbau",
+      "title": "Abfall und Rückbau überdauern den Reaktor",
+      "claim": "Abfall und Rückbau sind gelöst und vollständig finanziert.",
+      "evidence": [
+        "Die IAEA berichtete 2024, dass weltweit kein geologisches Endlager für hochradioaktive Abfälle oder abgebrannte Brennelemente in Betrieb war. Im März 2026 wurde die Betriebsgenehmigung für die Anlagen von Posiva in Olkiluoto, Finnland, weiterhin geprüft.",
+        "Bei drei EU-Rückbauprogrammen für ältere, vorzeitig stillgelegte Reaktoren stiegen die Kostenschätzungen laut Europäischem Rechnungshof um 40 %, von 4,1 Milliarden Euro im Jahr 2010 auf 5,7 Milliarden Euro im Jahr 2015. Vor der Endlagerung blieb eine Finanzierungslücke von 1,7 Milliarden Euro."
+      ],
+      "why": "Ein Neubau schafft Pflichten, die weiterbestehen, wenn der Reaktor kein Geld mehr verdient. Fonds und Institutionen müssen deshalb über Jahrzehnte ausreichen.",
+      "context": "Die geologische Tiefenlagerung ist wissenschaftlich gut begründet, und gut gestaltete Fonds können spätere Kosten einpreisen. Die geprüften Reaktoren waren ungewöhnliche Altprojekte und keine Prognose für jede moderne Anlage. Endlager müssen dennoch genehmigt, gebaut und betrieben werden."
     },
     "smr-scale": {
       "navTitle": "Kleine Reaktoren",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Abschnitt 1.1, gedruckte S. 2 (PDF-S. 12), stellt fest, dass zum Zeitpunkt der Veröffentlichung kein geologisches Endlager für hochradioaktive Abfälle einschließlich abgebrannter Brennelemente in Betrieb war.",
     "stuk-onkalo-2026": "Artikel 19, Fundstelle 125 (PDF-S. 4), besagt, dass die Betriebsgenehmigung für die Anlagen von Posiva in Olkiluoto geprüft wurde.",
     "nrc-radioactive-waste": "Definiert abgebrannte Brennelemente aus Reaktoren und hochradioaktive Abfälle und beschreibt deren derzeitigen Umgang.",
-    "iaea-smr-2025": "Berichtet über die weltweite Entwicklung von SMR, einschließlich in Betrieb befindlicher Anlagen in China und Russland."
+    "iaea-smr-2025": "Berichtet über die weltweite Entwicklung von SMR, einschließlich in Betrieb befindlicher Anlagen in China und Russland.",
+    "nea-load-following-2021": "Zusammenfassung und Bericht erläutern den Lastfolgebetrieb und warum gleichmäßiger Grundlastbetrieb am einfachsten und wirtschaftlichsten bleibt.",
+    "iea-employment-2025": "Die Zusammenfassung nennt Einstellungsengpässe, fehlende Fachkräfte in der Kerntechnik und das Verhältnis von 1,7 Beschäftigten kurz vor dem Ruhestand zu einem jungen Berufseinsteiger.",
+    "entsoe-reserves-2013": "PDF-S. 57 und 109–110 erläutern den Referenzstörfall von 3.000 MW und seine Herleitung aus zwei Kernkraftblöcken mit je 1.500 MW.",
+    "energy-policy-contingency-2025": "Die britische Fallstudie vergleicht einen möglichen Ausfall von bis zu 1,8 GW bei Hinkley Point C mit 1,32 GW bei Sizewell B.",
+    "nrel-water-2011": "Zusammenfassung und S. 7–14 unterscheiden Wasserentnahme und -verbrauch und vergleichen Kühlsysteme.",
+    "epa-cooling-intakes": "Erläutert, wie Fische, Muscheln und Eier an Kühlwassereinläufen eingezogen oder gegen Rechen gedrückt werden.",
+    "iaea-uranium-tailings-2020": "Abschnitt 6.9, S. 101–102, behandelt Radioaktivität, Schwermetalle, chemische Gefahren und den langfristigen Einschluss von Tailings.",
+    "puma-uranium-miners-2021": "Zusammenfassung und Tabelle 3 berichten Sterblichkeitsmuster gemeinsamer Bergarbeiterkohorten, darunter den geringeren Lungenkrebsüberschuss bei später Eingestellten.",
+    "unscear-fukushima-2013": "Wissenschaftlicher Anhang A, Absatz 76, dokumentiert vorsorgliche und gezielte Evakuierungen und erläutert die ungefähre Gesamtzahl.",
+    "who-fukushima-health-2016": "Der Abschnitt zur öffentlichen Gesundheit unterscheidet Strahlenfolgen von den sozialen und gesundheitlichen Folgen der Evakuierung und Umsiedlung.",
+    "nea-liability-2022": "Erläutert die Betreiber-Mindesthaftung von 700 Millionen Euro und die öffentlichen Stufen bis zu mindestens 1,5 Milliarden Euro verfügbarer Entschädigung.",
+    "bundestag-liability-2010": "PDF-S. 8–10 erläutern die unbegrenzte rechtliche Haftung in Deutschland, 2,5 Milliarden Euro Deckungsvorsorge und die Lücke bei Insolvenz.",
+    "eca-decommissioning-2016": "Absätze 72–85 und 113–115 dokumentieren geänderte Kostenschätzungen und die Finanzierungslücke ohne Endlagerung."
   }
 }

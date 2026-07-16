@@ -4,7 +4,7 @@
   "name": "Gaeilge",
   "meta": {
     "title": "Ní hé an fuinneamh núicléach an réiteach",
-    "description": "Seacht gcúis, agus foinsí mar bhonn leo, nár cheart tús áite a thabhairt d'infheistíocht i gcumhacht núicléach nua ar son na haeráide.",
+    "description": "Cúiseanna, agus foinsí mar bhonn leo, nár cheart tús áite a thabhairt d'infheistíocht i gcumhacht núicléach nua ar son na haeráide.",
     "ogDescription": "Argóint bunaithe ar fhoinsí i gcoinne tús áite a thabhairt d'infheistíocht i gcumhacht núicléach nua ar son na haeráide."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Tá an téacs athbhreithnithe iomlán agus na foinsí uile ar fáil sa doiciméad seiceála fíricí.",
     "factCheckLink": "Oscail an doiciméad seiceála fíricí",
     "scopeHeading": "Raon feidhme",
-    "argumentsHeading": "Seacht bhfadhb a bhaineann le cumhacht núicléach nua",
+    "argumentsHeading": "Fadhbanna a bhaineann le cumhacht núicléach nua",
     "argumentsIntroduction": "Tagann na fíricí ar dtús. Ansin tugann gach cárta ár gconclúid agus an rud is tábhachtaí atá le cur san áireamh.",
     "claim": "An maíomh",
     "why": "An fáth a bhfuil tábhacht leis do thionscadail nua",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Ní hé an fuinneamh núicléach an réiteach.",
-    "introduction": "Táirgeann cumhacht núicléach leictreachas ísealcharbóin. I gcásanna áirithe, bíonn ciall eacnamaíoch le himoibreoir atá ann cheana a choinneáil ag feidhmiú. Ceist eile is ea stáisiún nua a thógáil. Ní mór dúinn fios a bheith againn cathain a thosóidh sé ag giniúint, cén costas a bheidh air, cé a iompróidh an riosca airgeadais agus conas a láimhseálfar soláthar an bhreosla agus ceisteanna dramhaíola agus slándála. De réir na gcritéar sin, níor cheart cumhacht núicléach nua a bheith ina rogha thosaíochta don aeráid. Seo iad na seacht gcúis atá againn.",
+    "introduction": "Táirgeann cumhacht núicléach leictreachas ísealcharbóin. I gcásanna áirithe, bíonn ciall eacnamaíoch le himoibreoir atá ann cheana a choinneáil ag feidhmiú. Ceist eile is ea stáisiún nua a thógáil. Ní mór dúinn fios a bheith againn cathain a thosóidh sé ag giniúint, cén costas a bheidh air, cé a iompróidh an riosca airgeadais agus conas a láimhseálfar soláthar an bhreosla agus ceisteanna dramhaíola agus slándála. De réir na gcritéar sin, níor cheart cumhacht núicléach nua a bheith ina rogha thosaíochta don aeráid. Seo iad na cúiseanna atá againn.",
     "scope": "Táimid ag díriú anseo ar leathnú na cumhachta núicléiche, go háirithe ar imoibreoirí nua san Eoraip agus i Meiriceá Thuaidh. Nílimid ag maíomh go mbaineann astaíochtaí arda carbóin le cumhacht núicléach ná gur cheart gach imoibreoir atá ann a dhúnadh anois. Ní mór oibriú leanúnach agus síneadh saoil a mheas ar bhonn cás ar chás.",
     "method": "Áitímid nár cheart don Eoraip tús áite a thabhairt d'imoibreoirí nua mar bheart aeráide. Glacaimid leis go mbíonn astaíochtaí ísle ag cumhacht núicléach ar feadh a saolré agus gur fiú roinnt stáisiún atá ann cheana a choinneáil ag feidhmiú. Tugann gach argóint nasc chuig an bhfianaise ar a bhfuil sí bunaithe, deir sí cén áit agus cén uair a bhfuil feidhm aici, agus míníonn sí ár gconclúid. Cuirimid san áireamh freisin fíricí a théann in aghaidh ár gcáis. Má tá earráid i bhfoinse nó má tá sí as dáta, inis dúinn le do thoil."
   },
@@ -60,17 +60,19 @@
       "title": "Fágann imoibreoirí nua cáiníocóirí agus infheisteoirí freagrach as an gcostas",
       "claim": "Tá cumhacht núicléach saor.",
       "evidence": [
-        "Teastaíonn suimeanna ollmhóra roimh ré chun imoibreoirí móra nua a thógáil, agus caithfear iad a mhaoiniú ar feadh na mblianta sula ndíolfaidh siad aon leictreachas. Chinn an IPCC gur thóg sé breis agus 13 bliana na chéad tionscadail dá leithéid i Meiriceá Thuaidh agus san Eoraip a thógáil agus gur chosain siad trí nó ceithre oiread a mbuiséad bunaidh."
+        "Teastaíonn suimeanna ollmhóra roimh ré chun imoibreoirí móra nua a thógáil, agus caithfear iad a mhaoiniú ar feadh na mblianta sula ndíolfaidh siad aon leictreachas. Chinn an IPCC gur thóg sé breis agus 13 bliana na chéad tionscadail dá leithéid i Meiriceá Thuaidh agus san Eoraip a thógáil agus gur chosain siad trí nó ceithre oiread a mbuiséad bunaidh.",
+        "Is féidir le himoibreoirí nua-aimseartha athruithe san éileamh a leanúint go teicniúil. Deir OECD/NEA, mar sin féin, gurb é oibriú seasta bonnualaigh an modh is eacnamaíche: laghdaítear díolacháin leictreachais nuair a laghdaítear an t-aschur, ach leanann formhór na gcostas maoinithe agus na gcostas seasta oibriúcháin ar aghaidh."
       ],
       "why": "Nuair a bhíonn buiséid aeráide teoranta, ba cheart tús áite a thabhairt do thionscadail a bhfuil costais agus dátaí críochnaithe níos iontaofa acu.",
-      "context": "Is cás ar leith iad imoibreoirí atá ann cheana agus féadfaidh siad a bheith iomaíoch ó thaobh costais de. Athraíonn an taifead tógála de réir réigiúin freisin. Bhí tionscadail chaighdeánaithe in Oirthear na hÁise níos tapúla, mar sin níl róchaiteachas dosheachanta."
+      "context": "Is cás ar leith iad imoibreoirí atá ann cheana agus féadfaidh siad a bheith iomaíoch ó thaobh costais de. Athraíonn an taifead tógála de réir réigiúin freisin. Bhí tionscadail chaighdeánaithe in Oirthear na hÁise níos tapúla, mar sin níl róchaiteachas dosheachanta. Tá oibriú solúbtha núicléach indéanta go teicniúil agus is féidir leis tacú leis an eangach."
     },
     "construction-time": {
       "navTitle": "Am",
       "title": "Tá an t-am tógála tábhachtach don aeráid",
       "claim": "Is réiteach tapa aeráide iad imoibreoirí nua.",
       "evidence": [
-        "Ní thosaíonn imoibreoir ag seachaint astaíochtaí go dtí go nasctar leis an eangach é. Tuairiscíonn an IPCC cúig go sé bliana do go leor tionscadal in Oirthear na hÁise le déanaí, ach breis agus 13 bliana do na chéad tionscadail dá leithéid i Meiriceá Thuaidh agus san Eoraip."
+        "Ní thosaíonn imoibreoir ag seachaint astaíochtaí go dtí go nasctar leis an eangach é. Tuairiscíonn an IPCC cúig go sé bliana do go leor tionscadal in Oirthear na hÁise le déanaí, ach breis agus 13 bliana do na chéad tionscadail dá leithéid i Meiriceá Thuaidh agus san Eoraip.",
+        "Braitheann cur i gcrích freisin ar oibrithe speisialaithe agus ar sholáthraithe nach féidir a gcumas a mhéadú thar oíche. I suirbhé IEA 2025, thuairiscigh níos mó ná leath na n-eagraíochtaí fuinnimh scrogaill chriticiúla earcaíochta; i róil núicléacha, bhí 1.7 oibrí ag druidim le scor do gach iontrálaí óg."
       ],
       "why": "Más féidir cumhacht ghlan a bhfuil a héifeacht cruthaithe a thógáil níos luaithe, is lú a dhéanfaidh núicléach nua chun astaíochtaí a laghdú sa ghearrthéarma.",
       "context": "D'fhéadfadh clár caighdeánaithe núicléach le slabhra soláthair bunaithe cabhrú fós san fhadtéarma. Baineann ár bpointe leis an rud ba cheart a thógáil ar dtús, ní le cibé acu a bhíonn luach ag imoibreoir thar a shaolré iomlán."
@@ -86,6 +88,26 @@
       "why": "Teastaíonn cúlchistí leordhóthanacha, idirnaisc agus cumhacht athsholáthair ó eangach ina bhfuil go leor imoibreoirí móra comhchosúla chun tréimhsí neamh-infhaighteachta neamhchoitianta ach móra a chumhdach.",
       "context": "Choinnigh an Fhrainc an soláthar leictreachais ar bun in 2022, agus théarnaigh infhaighteacht núicléach ina dhiaidh sin. Deir RTE gur fhan an caillteanas táirgeachta de bharr teasa in 2026 teoranta i gcomparáid le haschur iomlán an fhlít, agus gur choinnigh an Fhrainc corrlaigh dhearfacha sa chóras. Athraíonn an riosca de réir an tsuímh agus an chórais fuaraithe."
     },
+    "grid-reserves": {
+      "navTitle": "Cúlchistí eangaí",
+      "title": "Nuair a theipeann ar imoibreoir mór, bíonn tionchar ar an gcóras ar fad",
+      "claim": "Níl in imoibreoir mór ach tuilleadh cumhachta ar an eangach.",
+      "evidence": [
+        "Coinníonn córais chumhachta cúlchistí meara don chaillteanas tobann inchreidte is mó. Ina dhoiciméad tacaíochta in 2013, bhunaigh ENTSO-E teagmhas tagartha 3,000 MW Mhór-roinn na hEorpa ar dhá aonad núicléacha 1,500 MW. Fuair staidéar Briotanach in 2025 amach gur féidir le Hinkley Point C teagmhas suas le 1.8 GW a chruthú, i gcomparáid le 1.32 GW do Sizewell B."
+      ],
+      "why": "Dá mhéad aon bhloc amháin, is ea is mó toilleadh cúltaca a chaithfidh an córas iomlán a choinneáil réidh dá chaillteanas tobann.",
+      "context": "Ní bhaineann an fhadhb seo le cumhacht núicléach amháin. Is féidir le hidirnascairí móra agus naisc ghaoithe amach ón gcósta an teagmhas is mó a shocrú freisin, agus is féidir le cadhnraí cúlchistí meara a sholáthar. Cuireann imoibreoirí atá ag feidhmiú táimhe rothlach leis an gcóras freisin."
+    },
+    "cooling-water": {
+      "navTitle": "Uisce fuaraithe",
+      "title": "Cuireann fuarú imoibreora brú ar aibhneacha agus ar an mbeatha uisceach",
+      "claim": "Nuair atá sé tógtha, is beag tionchar áitiúil comhshaoil a bhíonn ag stáisiún núicléach.",
+      "evidence": [
+        "Fuair athbhreithniú NREL amach go bhféadfadh dearadh an fhuaraithe a bheith níos tábhachtaí ná an cineál breosla. Tarraingíonn córais sreafa aon uaire 10 go 100 uair níos mó uisce in aghaidh an aonaid leictreachais ná córais athchúrsála, ach ídíonn córais athchúrsála ar a laghad dhá oiread. Deir EPA na Stát Aontaithe gur féidir le struchtúir iontógála iasc, sliogéisc agus a gcuid uibheacha a mharú nó a ghortú."
+      ],
+      "why": "Tagann ualach fuaraithe stáisiúin chumhachta theirmigh chun cinn gach uair a bhíonn an stáisiún ag feidhmiú agus braitear go háitiúil é, fiú nuair is leictreachas ísealcharbóin a tháirgeann sé.",
+      "context": "Ní hionann uisce a aistarraingt agus é a ídiú: cuirtear an chuid is mó den uisce sreafa aon uaire ar ais. Is féidir le huisce farraige, athchúrsáil agus fuarú tirim tionchair áirithe a laghdú, ach bíonn costais, caillteanais uisce agus comhréitigh feidhmíochta éagsúla ag baint leo."
+    },
     "supply-chain": {
       "navTitle": "Allmhairí",
       "title": "Ní chuireann cumhacht núicléach deireadh le spleáchas ar allmhairí",
@@ -95,6 +117,16 @@
       ],
       "why": "Ní hionann imoibreoir a thógtar sa tír féin agus soláthar breosla intíre.",
       "context": "Ní ghlacann úráiniam mórán spáis agus is furasta stoc-charn a dhéanamh de, mar sin ní hionann an riosca agus riosca an gháis allmhairithe. Ag deireadh 2025, bhí dóthain stoic ag cuideachtaí fóntais an AE do níos mó ná trí athluchtú imoibreora ar an meán. Ba é Ceanada an soláthraí úráiniam ba mhó."
+    },
+    "uranium-mining": {
+      "navTitle": "Mianadóireacht úráiniam",
+      "title": "Fágann mianadóireacht úráiniam sruth dramhaíola fadsaolach ina diaidh",
+      "claim": "Tosaíonn agus críochnaíonn lorg comhshaoil na cumhachta núicléiche ag an imoibreoir.",
+      "evidence": [
+        "Deir an IAEA gur féidir le fuíollábhar úráiniam suas le 85% de radaighníomhaíocht bhunaidh na méine a choinneáil agus miotail throma agus comhdhúile eile a d'fhéadfadh a bheith díobhálach a bheith ann freisin. Fuair staidéar comhthiomsaithe ar mhianadóirí úráiniam i Meiriceá Thuaidh agus san Eoraip ráta ardaithe báis de bharr ailse scamhóg, agus bhí an barrachas níos lú i measc oibrithe a fostaíodh in 1965 nó ina dhiaidh sin."
+      ],
+      "why": "Bogann timthriall an bhreosla cuid d'ualach comhshaoil agus sláinte ceirde na cumhachta núicléiche amach ón stáisiún cumhachta.",
+      "context": "Léiríonn cuid mhór den fhianaise sláinte dálaí oibre stairiúla. Is féidir le haeráil nua-aimseartha, monatóireacht nochta, saoráidí líneáilte agus rialáil níos láidre riosca a laghdú go mór, ach teastaíonn srianadh fadtéarmach ón bhfuíollábhar fós."
     },
     "war-and-security": {
       "navTitle": "Slándáil",
@@ -106,15 +138,36 @@
       "why": "Teastaíonn cosaint ó imoibreoir agus óna bhreosla caite ar feadh na mblianta, lena n-áirítear nuair a bhíonn an t-imoibreoir múchta agus le linn éagobhsaíochta polaitiúla agus cogaidh.",
       "context": "Ní féidir le himoibreoir pléascadh mar bhuama núicléach, agus ní leánn croí an imoibreora go huathoibríoch de bharr ionsaí. Ní hionann úsáid shibhialta agus clár arm. Ceaptar coimircí idirnáisiúnta chun úsáid shíochánta a fhíorú."
     },
-    "waste-disposal": {
-      "navTitle": "Dramhaíl",
-      "title": "Ní hionann modh diúscartha agus stór atá ag feidhmiú",
-      "claim": "Tá fadhb na dramhaíola réitithe cheana féin.",
+    "severe-accidents": {
+      "navTitle": "Tionóiscí",
+      "title": "Is féidir le tionóiscí neamhchoitianta cur isteach ar réigiúin iomlána",
+      "claim": "Tá tionóiscí tromchúiseacha imoibreora ró-neamhdhóchúla le bheith tábhachtach sa phleanáil.",
       "evidence": [
-        "Thuairiscigh an IAEA in 2024 nach raibh aon stór geolaíoch do dhramhaíl ardleibhéil ná do bhreosla caite ag feidhmiú. I mí an Mhárta 2026, bhí an t-iarratas ar cheadúnas oibriúcháin do shaoráidí Posiva in Olkiluoto, san Fhionlainn, fós á athbhreithniú."
+        "Thaifead UNSCEAR thart ar 118 míle duine a aslonnaíodh tar éis Fukushima, lena n-áirítear daoine a aslonnaíodh ar chúiseanna seachas an éigeandáil núicléach. Ní thuairiscíonn WHO aon ghortú géar radaíochta ná bás de bharr nochta radaíochta, ach rinne an aslonnú agus an t-athlonnú díobháil fhorleathan don tsochaí, don gheilleagar agus don tsláinte phoiblí."
       ],
-      "why": "Ar dhátaí na dtuarascálacha sin, tháirgfeadh imoibreoir nua tuilleadh breosla chaite sula mbeadh stór dó ag feidhmiú.",
-      "context": "Tacaíonn an fhianaise eolaíoch le diúscairt dhomhain gheolaíoch. Is é atá fós le déanamh ná stórtha a cheadúnú, iad a thógáil agus iad a chur i mbun oibríochta."
+      "why": "Fiú agus dóchúlacht íseal ann, is féidir le haslonnú, tithe caillte, glantachán agus cúiteamh dul i bhfeidhm ar phobail i bhfad ón stáisiún ar feadh na mblianta.",
+      "context": "Ní shocraíonn Fukushima dóchúlacht tionóisce imoibreora nua-aimseartha; braitheann sí ar dhearadh, suíomh, oibriú agus ullmhacht éigeandála. Ní thacaíonn an fhianaise le maímh faoi bhásanna ollmhóra radaíochta ag Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Dliteanas",
+      "title": "Níl riosca iomlán na tionóisce sa pholasaí árachais",
+      "claim": "Íocann an t-oibreoir nó a árachóir gach costas a bhaineann le tionóisc.",
+      "evidence": [
+        "Leagann Coinbhinsiún athbhreithnithe Pháras dliteanas an oibreora ag íosmhéid €700 milliún. Faoi chóras na Bruiséile, cuireann cistí poiblí leis an gcúiteamh atá ar fáil go dtí €1.5 billiún ar a laghad. Tá an Ghearmáin níos déine: tá dliteanas an oibreora gan teorainn i bprionsabal, ach tá teorainn €2.5 billiún ar an urrús airgeadais éigeantach."
+      ],
+      "why": "Ní hionann an tsuim a dhaingnítear roimh ré agus an caillteanas airgeadais a d'fhéadfadh tionóisc thromchúiseach réigiúnach a chruthú; coinníonn an rialtas agus an tsochaí cuid den riosca.",
+      "context": "Athraíonn rialacha náisiúnta, agus is íosmhéid é €700 milliún seachas uasmhéid uilíoch. Tugann dliteanas docht a dhírítear ar an oibreoir aon oibreoir amháin atá faoi dhliteanas d'éilitheoirí, agus is féidir le stáit clúdach níos mó a éileamh."
+    },
+    "waste-disposal": {
+      "navTitle": "Dramhaíl agus díchoimisiúnú",
+      "title": "Maireann dramhaíl agus díchoimisiúnú níos faide ná an t-imoibreoir",
+      "claim": "Tá dramhaíl agus díchoimisiúnú réitithe agus maoinithe go hiomlán.",
+      "evidence": [
+        "Thuairiscigh an IAEA in 2024 nach raibh aon stór geolaíoch do dhramhaíl ardleibhéil ná do bhreosla caite ag feidhmiú. I mí an Mhárta 2026, bhí saoráidí Posiva in Olkiluoto fós faoi athbhreithniú ar cheadúnas oibriúcháin.",
+        "Maidir le trí chlár díchoimisiúnaithe AE a bhain le himoibreoirí níos sine a dúnadh go luath, chinn Cúirt Iniúchóirí na hEorpa gur ardaigh meastacháin chostais 40%, ó €4.1 billiún in 2010 go €5.7 billiún in 2015, rud a d'fhág bearna mhaoinithe €1.7 billiún roimh dhiúscairt deiridh."
+      ],
+      "why": "Cruthaíonn imoibreoir nua oibleagáidí a leanann ar aghaidh tar éis dó stopadh ag tuilleamh airgid, mar sin caithfidh cistí agus institiúidí fanacht leordhóthanach ar feadh na mblianta.",
+      "context": "Tacaíonn an fhianaise eolaíoch le diúscairt dhomhain gheolaíoch, agus is féidir le cistí dea-dheartha costais amach anseo a inmheánú. Ba thionscadail oidhreachta neamhghnácha iad na himoibreoirí a ndearnadh iniúchadh orthu, ní réamhaisnéis do gach stáisiún nua-aimseartha. Ní mór stórtha a cheadúnú, a thógáil agus a oibriú fós."
     },
     "smr-scale": {
       "navTitle": "Imoibreoirí beaga",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Deir Roinn 1.1, lch. chlóite 2 (lch. 12 den PDF), nach raibh aon stór geolaíoch do dhramhaíl ardleibhéil, lena n-áirítear breosla caite, ag feidhmiú tráth a fhoilsithe.",
     "stuk-onkalo-2026": "Deir Airteagal 19, tagairt 125 (lch. 4 den PDF), go raibh saoráidí Posiva ag Olkiluoto faoi athbhreithniú ar cheadúnas oibriúcháin.",
     "nrc-radioactive-waste": "Sainmhíníonn sé breosla caite ó imoibreoir agus dramhaíl radaighníomhach ardleibhéil agus déanann sé cur síos ar an mbainistíocht atá orthu faoi láthair.",
-    "iaea-smr-2025": "Tuairiscíonn sé forbairtí domhanda SMR, lena n-áirítear aonaid atá ag feidhmiú sa tSín agus sa Rúis."
+    "iaea-smr-2025": "Tuairiscíonn sé forbairtí domhanda SMR, lena n-áirítear aonaid atá ag feidhmiú sa tSín agus sa Rúis.",
+    "nea-load-following-2021": "Míníonn an achoimre agus an tuarascáil gur féidir le himoibreoirí ualach a leanúint, ach gurb é oibriú seasta bonnualaigh an modh is simplí agus is eacnamaíche fós.",
+    "iea-employment-2025": "Tuairiscíonn an achoimre feidhmiúcháin scrogaill earcaíochta, ganntanais san innealtóireacht núicléach agus an cóimheas scoir 1.7 le haon i róil núicléacha.",
+    "entsoe-reserves-2013": "Míníonn lgh. 57 agus 109–110 den PDF an teagmhas tagartha 3,000 MW agus an bunús atá leis in dhá aonad núicléacha 1,500 MW.",
+    "energy-policy-contingency-2025": "Déanann cás-staidéar na Breataine Móire comparáid idir teagmhas Hinkley Point C suas le 1.8 GW agus 1.32 GW do Sizewell B.",
+    "nrel-water-2011": "Déanann an achoimre feidhmiúcháin agus lgh. 7–14 idirdhealú idir aistarraingt agus ídiú uisce agus comparáid idir cumraíochtaí fuaraithe.",
+    "epa-cooling-intakes": "Míníonn sé greamú agus tarraingt isteach éisc, sliogéisc agus uibheacha ag iontógálacha uisce fuaraithe.",
+    "iaea-uranium-tailings-2020": "Clúdaíonn Roinn 6.9, lgh. 101–102, radaighníomhaíocht fuíollábhair, miotail throma, guaiseacha ceimiceacha agus srianadh fadtéarmach.",
+    "puma-uranium-miners-2021": "Tuairiscíonn an achoimre agus Tábla 3 patrúin bhásmhaireachta do chohóirt chomhthiomsaithe mianadóirí úráiniam, lena n-áirítear an barrachas níos ísle d'ailse scamhóg i measc daoine a fostaíodh níos déanaí.",
+    "unscear-fukushima-2013": "Taifeadann Iarscríbhinn Eolaíoch A, mír 76, aslonnú réamhchúraim agus d'aon ghnó agus míníonn sí an t-iomlán garbh.",
+    "who-fukushima-health-2016": "Déanann an chuid sláinte poiblí idirdhealú idir éifeachtaí radaíochta agus iarmhairtí sóisialta agus sláinte an aslonnaithe agus an athlonnaithe.",
+    "nea-liability-2022": "Míníonn sé íosmhéid €700 milliún an oibreora agus na sraitheanna poiblí a thugann an cúiteamh atá ar fáil go €1.5 billiún ar a laghad.",
+    "bundestag-liability-2010": "Míníonn lgh. 8–10 den PDF dliteanas dlíthiúil gan teorainn na Gearmáine, urrús airgeadais €2.5 billiún agus an bhearna dócmhainneachta.",
+    "eca-decommissioning-2016": "Déanann míreanna 72–85 agus 113–115 na meastacháin chostais athbhreithnithe agus an bhearna mhaoinithe a dhoiciméadú, gan diúscairt deiridh a áireamh."
   }
 }

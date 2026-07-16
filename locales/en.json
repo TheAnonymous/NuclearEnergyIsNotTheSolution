@@ -4,7 +4,7 @@
   "name": "English",
   "meta": {
     "title": "Nuclear energy is not the solution",
-    "description": "Seven sourced reasons why new nuclear should not be the default climate investment.",
+    "description": "Sourced reasons why new nuclear should not be the default climate investment.",
     "ogDescription": "A sourced case against making new nuclear power the default climate investment."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "The complete reviewed text and all sources are available in the fact-check document.",
     "factCheckLink": "Open the fact-check document",
     "scopeHeading": "Scope",
-    "argumentsHeading": "Seven problems with new nuclear",
+    "argumentsHeading": "Problems with new nuclear",
     "argumentsIntroduction": "The facts come first. Each card then gives our conclusion and the caveat that matters most.",
     "claim": "The claim",
     "why": "Why it matters for new builds",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Nuclear energy is not the solution.",
-    "introduction": "Nuclear power produces low-carbon electricity. In some cases, keeping an existing reactor open makes economic sense. Building a new plant is a different question. We need to know when it will start generating, what it will cost, who will carry the financial risk and how its fuel supply, waste and security needs will be handled. On that test, new nuclear should not be the default climate choice. Here are our seven reasons.",
+    "introduction": "Nuclear power produces low-carbon electricity. In some cases, keeping an existing reactor open makes economic sense. Building a new plant is a different question. We need to know when it will start generating, what it will cost, who will carry the financial risk and how its fuel supply, waste and security needs will be handled. On that test, new nuclear should not be the default climate choice. Here are our reasons.",
     "scope": "We are concerned here with expansion, particularly new reactors in Europe and North America. We are not claiming that nuclear power is high-carbon, or that every existing reactor should shut now. Continued operation and lifetime extensions need their own case-by-case review.",
     "method": "We argue that Europe should not make new reactors a climate priority. We accept that nuclear power has low life-cycle emissions and that some existing plants are worth keeping open. Each argument links to the underlying evidence, says where and when it applies, and explains our conclusion. We also include facts that count against our case. If a source is wrong or out of date, please tell us."
   },
@@ -60,17 +60,19 @@
       "title": "New reactors put taxpayers and investors on the hook",
       "claim": "Nuclear power is cheap.",
       "evidence": [
-        "New large reactors need huge sums upfront, then years of financing before they sell any power. The IPCC found that first-of-a-kind projects in North America and Europe took more than 13 years to build and cost three to four times their original budgets."
+        "New large reactors need huge sums upfront, then years of financing before they sell any power. The IPCC found that first-of-a-kind projects in North America and Europe took more than 13 years to build and cost three to four times their original budgets.",
+        "Modern reactors can technically follow changes in demand. The OECD/NEA nevertheless calls steady baseload operation the most economical mode: reducing output cuts electricity sales while most financing and fixed operating costs continue."
       ],
       "why": "When climate budgets are limited, projects with more reliable costs and completion dates should come first.",
-      "context": "Existing reactors are a separate case and can be cost-competitive. The construction record also varies by region. Standardised projects in East Asia have been faster, so overruns are not inevitable."
+      "context": "Existing reactors are a separate case and can be cost-competitive. The construction record also varies by region. Standardised projects in East Asia have been faster, so overruns are not inevitable. Flexible nuclear operation is technically possible and can support the grid."
     },
     "construction-time": {
       "navTitle": "Time",
       "title": "Build time matters for the climate",
       "claim": "New reactors are a quick climate fix.",
       "evidence": [
-        "A reactor only starts avoiding emissions after it connects to the grid. The IPCC reports five to six years for many recent East Asian builds, but more than 13 years for first-of-a-kind projects in North America and Europe."
+        "A reactor only starts avoiding emissions after it connects to the grid. The IPCC reports five to six years for many recent East Asian builds, but more than 13 years for first-of-a-kind projects in North America and Europe.",
+        "Delivery also depends on specialist workers and suppliers that cannot be expanded overnight. In the IEA’s 2025 survey, more than half of energy organisations reported critical hiring bottlenecks; in nuclear roles, 1.7 workers were nearing retirement for every young entrant."
       ],
       "why": "If proven clean power can be built sooner, new nuclear will do less to cut emissions in the near term.",
       "context": "A standardised nuclear programme with an established supply chain could still help over the longer term. Our point is about what to build first, not whether a reactor has value over its full life."
@@ -86,6 +88,26 @@
       "why": "A grid with many similar large reactors needs enough reserves, interconnection and replacement power to cover rare but large outages.",
       "context": "France kept the lights on in 2022, and nuclear availability later recovered. RTE says the 2026 heat-related production loss stayed limited relative to total fleet output, and France maintained positive margins. Exposure differs by site and cooling system."
     },
+    "grid-reserves": {
+      "navTitle": "Grid reserves",
+      "title": "One large reactor failure becomes a system-wide event",
+      "claim": "A large reactor is simply more power on the grid.",
+      "evidence": [
+        "Power systems keep fast reserves for their largest credible sudden loss. In its 2013 supporting document, ENTSO-E based Continental Europe’s 3,000 MW reference incident on two 1,500 MW nuclear units. A 2025 British study found that Hinkley Point C can create a contingency of up to 1.8 GW, compared with 1.32 GW for Sizewell B."
+      ],
+      "why": "The larger a single block becomes, the more reserve capacity the whole system must keep ready for its abrupt loss.",
+      "context": "This is not unique to nuclear power. Large interconnectors and offshore wind connections can also set the largest contingency, and batteries can provide fast reserves. Running reactors also contribute rotational inertia."
+    },
+    "cooling-water": {
+      "navTitle": "Cooling water",
+      "title": "Cooling a reactor puts pressure on rivers and aquatic life",
+      "claim": "Once built, a nuclear plant has little local environmental impact.",
+      "evidence": [
+        "An NREL review found that cooling design can matter more than fuel type. Once-through systems withdraw 10 to 100 times more water per unit of electricity than recirculating systems, while recirculating systems consume at least twice as much. The U.S. EPA says intake structures can kill or injure fish, shellfish and their eggs."
+      ],
+      "why": "A thermal power station’s cooling burden arises whenever the plant operates and is felt locally, even when its electricity is low-carbon.",
+      "context": "Withdrawal is not the same as consumption: most once-through water is returned. Seawater, recirculating and dry cooling can reduce particular impacts, but involve different costs, water losses and performance trade-offs."
+    },
     "supply-chain": {
       "navTitle": "Imports",
       "title": "Nuclear power does not end import dependence",
@@ -95,6 +117,16 @@
       ],
       "why": "A reactor built at home is not the same as a domestic fuel supply.",
       "context": "Uranium is compact and easy to stockpile, so this is not the same risk as imported gas. At the end of 2025, EU utilities held enough inventory for more than three reactor reloads on average. Canada was the largest uranium supplier."
+    },
+    "uranium-mining": {
+      "navTitle": "Uranium mining",
+      "title": "Uranium mining leaves a long-lived waste stream",
+      "claim": "Nuclear power’s environmental footprint starts and ends at the reactor.",
+      "evidence": [
+        "The IAEA says uranium tailings can retain up to 85% of the ore’s initial radioactivity and also contain heavy metals and other potentially harmful compounds. A pooled study of uranium miners in North America and Europe found elevated lung-cancer mortality, with a smaller excess among workers hired in 1965 or later."
+      ],
+      "why": "The fuel cycle moves part of nuclear power’s environmental and occupational-health burden away from the power station.",
+      "context": "Much of the health evidence reflects historical working conditions. Modern ventilation, exposure monitoring, lined facilities and stronger regulation can substantially reduce risk, but tailings still require long-term containment."
     },
     "war-and-security": {
       "navTitle": "Security",
@@ -106,15 +138,36 @@
       "why": "A reactor and its spent fuel need protection for decades, including during shutdown, political instability and war.",
       "context": "A reactor cannot explode like a nuclear bomb, and an attack does not automatically cause a meltdown. Civilian operation is not a weapons programme. International safeguards are designed to verify peaceful use."
     },
-    "waste-disposal": {
-      "navTitle": "Waste",
-      "title": "A disposal method is not an operating repository",
-      "claim": "The waste problem is already solved.",
+    "severe-accidents": {
+      "navTitle": "Accidents",
+      "title": "Rare accidents can disrupt whole regions",
+      "claim": "Severe reactor accidents are too unlikely to matter in planning.",
       "evidence": [
-        "The IAEA reported in 2024 that no geological repository for high-level waste or spent fuel was operating. In March 2026, Finland’s Posiva facilities at Olkiluoto were still under operating-licence review."
+        "UNSCEAR recorded about 118 thousand evacuees after Fukushima, including people evacuated for reasons other than the nuclear emergency. The WHO reports no acute radiation injuries or deaths from radiation exposure, while evacuation and relocation caused broad social, economic and public-health harm."
       ],
-      "why": "At the dates of those reports, a new reactor would produce more spent fuel before a repository for it was operating.",
-      "context": "The science supports deep geological disposal. The unresolved job is getting repositories licensed, built and operating."
+      "why": "Even with a low probability, evacuation, lost homes, clean-up and compensation can affect communities far beyond the plant for years.",
+      "context": "Fukushima does not establish the accident probability of a modern reactor; that depends on design, site, operation and emergency preparedness. The evidence does not support claims of mass radiation deaths at Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Liability",
+      "title": "The full accident risk is not in the insurance policy",
+      "claim": "The operator or its insurer bears every accident cost.",
+      "evidence": [
+        "The revised Paris Convention sets operator liability at a minimum of €700 million. Under the Brussels system, public funds complement the available compensation to at least €1.5 billion. Germany is stricter: operator liability is unlimited in principle, but mandatory financial security is capped at €2.5 billion."
+      ],
+      "why": "The amount secured in advance is not the same as the financial loss a severe regional accident could create; government and society retain part of the risk.",
+      "context": "National rules vary, and €700 million is a minimum rather than a universal maximum. Strict, channelled liability gives claimants a single liable operator, and states can require more cover."
+    },
+    "waste-disposal": {
+      "navTitle": "Waste and dismantling",
+      "title": "Waste and dismantling outlast the reactor",
+      "claim": "Waste and dismantling are solved and fully funded.",
+      "evidence": [
+        "The IAEA reported in 2024 that no geological repository for high-level waste or spent fuel was operating. In March 2026, Finland’s Posiva facilities at Olkiluoto were still under operating-licence review.",
+        "For three EU decommissioning programmes involving older, early-closed reactors, the European Court of Auditors found that cost estimates rose 40% from €4.1 billion in 2010 to €5.7 billion in 2015, leaving a €1.7 billion funding gap before final disposal."
+      ],
+      "why": "A new reactor creates obligations that continue after it stops earning money, so funds and institutions must remain adequate for decades.",
+      "context": "The science supports deep geological disposal, and well-designed funds can internalise future costs. The audited reactors were unusual legacy projects, not a forecast for every modern plant. Repositories still have to be licensed, built and operated."
     },
     "smr-scale": {
       "navTitle": "Small reactors",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Section 1.1, printed p. 2 (PDF p. 12), states that no geological repository for high-level waste, including spent fuel, was operating at publication.",
     "stuk-onkalo-2026": "Article 19, reference 125 (PDF p. 4), says Posiva’s facilities at Olkiluoto were under operating-licence review.",
     "nrc-radioactive-waste": "Defines spent reactor fuel and high-level radioactive waste and describes their current management.",
-    "iaea-smr-2025": "Reports global SMR developments, including operating units in China and Russia."
+    "iaea-smr-2025": "Reports global SMR developments, including operating units in China and Russia.",
+    "nea-load-following-2021": "The abstract and report explain that reactors can follow load, while steady baseload operation remains the simplest and most economical mode.",
+    "iea-employment-2025": "The executive summary reports hiring bottlenecks, shortages in nuclear engineering and the 1.7-to-one retirement ratio in nuclear roles.",
+    "entsoe-reserves-2013": "PDF pp. 57 and 109–110 explain the 3,000 MW reference incident and its basis in two 1,500 MW nuclear units.",
+    "energy-policy-contingency-2025": "The Great Britain case study compares a Hinkley Point C contingency of up to 1.8 GW with 1.32 GW for Sizewell B.",
+    "nrel-water-2011": "Executive summary and pp. 7–14 distinguish water withdrawal from consumption and compare cooling configurations.",
+    "epa-cooling-intakes": "Explains impingement and entrainment of fish, shellfish and eggs at cooling-water intakes.",
+    "iaea-uranium-tailings-2020": "Section 6.9, pp. 101–102, covers tailings radioactivity, heavy metals, chemical hazards and long-term containment.",
+    "puma-uranium-miners-2021": "The abstract and Table 3 report mortality patterns for pooled uranium-miner cohorts, including the lower lung-cancer excess among later hires.",
+    "unscear-fukushima-2013": "Scientific Annex A, paragraph 76, records precautionary and deliberate evacuation and explains the approximate total.",
+    "who-fukushima-health-2016": "The public-health section distinguishes radiation effects from the social and health consequences of evacuation and relocation.",
+    "nea-liability-2022": "Explains the €700 million operator minimum and the public tiers that bring available compensation to at least €1.5 billion.",
+    "bundestag-liability-2010": "PDF pp. 8–10 explains Germany’s unlimited legal liability, €2.5 billion financial security and insolvency gap.",
+    "eca-decommissioning-2016": "Paragraphs 72–85 and 113–115 document revised cost estimates and the funding gap, excluding final disposal."
   }
 }

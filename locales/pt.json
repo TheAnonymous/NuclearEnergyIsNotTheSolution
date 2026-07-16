@@ -4,7 +4,7 @@
   "name": "Português",
   "meta": {
     "title": "A energia nuclear não é a solução",
-    "description": "Sete razões documentadas para não fazer das novas centrais nucleares a opção de investimento climático por defeito.",
+    "description": "Razões documentadas para não fazer das novas centrais nucleares a opção de investimento climático por defeito.",
     "ogDescription": "Uma análise documentada contra as novas centrais nucleares como opção de investimento climático por defeito."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "O documento de verificação dos factos contém o texto completo revisto e todas as fontes.",
     "factCheckLink": "Abrir o documento de verificação",
     "scopeHeading": "Âmbito",
-    "argumentsHeading": "Sete problemas do novo nuclear",
+    "argumentsHeading": "Problemas do novo nuclear",
     "argumentsIntroduction": "Primeiro, os factos. Depois, cada ficha apresenta a nossa conclusão e a ressalva mais importante.",
     "claim": "A afirmação",
     "why": "Porque é importante para novas construções",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "A energia nuclear não é a solução.",
-    "introduction": "A energia nuclear produz eletricidade com baixas emissões de carbono. Em alguns casos, manter um reator existente em funcionamento faz sentido do ponto de vista económico. Construir uma nova central é outra questão. Quando começará a produzir? Quanto custará? Quem suportará o risco financeiro? Como serão tratados o abastecimento de combustível, os resíduos e as necessidades de segurança? Segundo estes critérios, as novas centrais nucleares não devem ser a opção climática por defeito. Estas são as nossas sete razões.",
+    "introduction": "A energia nuclear produz eletricidade com baixas emissões de carbono. Em alguns casos, manter um reator existente em funcionamento faz sentido do ponto de vista económico. Construir uma nova central é outra questão. Quando começará a produzir? Quanto custará? Quem suportará o risco financeiro? Como serão tratados o abastecimento de combustível, os resíduos e as necessidades de segurança? Segundo estes critérios, as novas centrais nucleares não devem ser a opção climática por defeito. Estas são as nossas razões.",
     "scope": "Centramo-nos na expansão, sobretudo nos novos reatores na Europa e na América do Norte. Não afirmamos que a energia nuclear tenha elevadas emissões de carbono nem que todos os reatores existentes devam encerrar agora. A continuação da exploração e as extensões da vida útil exigem uma análise caso a caso.",
     "method": "Defendemos que a Europa não deve fazer dos novos reatores uma prioridade climática. Reconhecemos que a energia nuclear tem baixas emissões ao longo do ciclo de vida e que vale a pena manter algumas centrais existentes em funcionamento. Cada argumento remete para a documentação em que se baseia, indica onde e quando se aplica e explica a nossa conclusão. Incluímos também factos contrários à nossa posição. Se uma fonte estiver errada ou desatualizada, diga-nos."
   },
@@ -60,17 +60,19 @@
       "title": "Os novos reatores deixam contribuintes e investidores expostos ao risco",
       "claim": "A energia nuclear é barata.",
       "evidence": [
-        "Os novos reatores de grande dimensão exigem avultados investimentos iniciais e, depois, anos de financiamento antes de venderem energia. O IPCC concluiu que os primeiros projetos de um novo modelo na América do Norte e na Europa demoraram mais de 13 anos a construir e custaram três a quatro vezes o orçamento inicial."
+        "Os novos reatores de grande dimensão exigem avultados investimentos iniciais e, depois, anos de financiamento antes de venderem energia. O IPCC concluiu que os primeiros projetos de um novo modelo na América do Norte e na Europa demoraram mais de 13 anos a construir e custaram três a quatro vezes o orçamento inicial.",
+        "Os reatores modernos podem adaptar tecnicamente a produção às variações da procura. Ainda assim, a OCDE/AEN considera que o funcionamento contínuo em produção de base é o modo mais económico: reduzir a produção diminui as vendas de eletricidade, enquanto se mantêm a maior parte dos custos de financiamento e dos custos fixos de exploração."
       ],
       "why": "Quando os orçamentos para o clima são limitados, devem ter prioridade os projetos com custos e datas de conclusão mais fiáveis.",
-      "context": "Os reatores existentes são um caso distinto e podem ser competitivos em termos de custos. O desempenho dos projetos também varia consoante a região. Os projetos normalizados na Ásia Oriental foram mais rápidos, pelo que as derrapagens não são inevitáveis."
+      "context": "Os reatores existentes são um caso distinto e podem ser competitivos em termos de custos. O desempenho dos projetos também varia consoante a região. Os projetos normalizados na Ásia Oriental foram mais rápidos, pelo que as derrapagens não são inevitáveis. A exploração flexível de centrais nucleares é tecnicamente possível e pode apoiar a rede."
     },
     "construction-time": {
       "navTitle": "Prazo",
       "title": "O tempo de construção é importante para o clima",
       "claim": "Os novos reatores são uma solução climática rápida.",
       "evidence": [
-        "Um reator só começa a evitar emissões quando se liga à rede e começa a produzir. O IPCC indica cinco a seis anos para muitas construções recentes na Ásia Oriental, mas mais de 13 anos para os primeiros projetos de um novo modelo na América do Norte e na Europa."
+        "Um reator só começa a evitar emissões quando se liga à rede e começa a produzir. O IPCC indica cinco a seis anos para muitas construções recentes na Ásia Oriental, mas mais de 13 anos para os primeiros projetos de um novo modelo na América do Norte e na Europa.",
+        "A execução também depende de trabalhadores especializados e fornecedores cuja capacidade não pode ser ampliada de um dia para o outro. No inquérito de 2025 da IEA, mais de metade das organizações do setor da energia comunicou graves dificuldades de contratação; nas funções nucleares, 1,7 trabalhadores aproximavam-se da reforma por cada jovem que entrava."
       ],
       "why": "Se for possível construir mais cedo fontes comprovadas de energia limpa, o novo nuclear contribuirá menos para reduzir as emissões a curto prazo.",
       "context": "Um programa nuclear normalizado com uma cadeia de abastecimento estabelecida ainda poderá contribuir a longo prazo. O nosso argumento diz respeito ao que deve ser construído primeiro, não ao valor que um reator pode ter ao longo de toda a sua vida útil."
@@ -86,6 +88,26 @@
       "why": "Uma rede com muitos reatores grandes semelhantes precisa de reservas, interligações e capacidade de reserva suficientes para cobrir interrupções raras, mas de grande dimensão.",
       "context": "A França manteve o fornecimento de eletricidade em 2022 e a disponibilidade do parque nuclear recuperou mais tarde. A RTE afirma que a perda de produção relacionada com o calor em 2026 se manteve limitada face à produção total do parque e que a França conservou margens positivas. O grau de exposição varia consoante o local e o sistema de arrefecimento."
     },
+    "grid-reserves": {
+      "navTitle": "Reservas da rede",
+      "title": "A falha de um grande reator torna-se um evento para todo o sistema",
+      "claim": "Um grande reator é apenas mais potência na rede.",
+      "evidence": [
+        "Os sistemas elétricos mantêm reservas rápidas para a sua maior perda súbita credível. No seu documento de apoio de 2013, a ENTSO-E baseou o incidente de referência de 3,000 MW para a Europa continental em duas unidades nucleares de 1,500 MW. Um estudo britânico de 2025 concluiu que Hinkley Point C pode criar uma contingência de até 1,8 GW, face a 1,32 GW para Sizewell B."
+      ],
+      "why": "Quanto maior for um único bloco, maior será a capacidade de reserva que todo o sistema tem de manter pronta para a sua perda súbita.",
+      "context": "Isto não é exclusivo da energia nuclear. Grandes interligações e ligações de energia eólica marítima também podem definir a maior contingência, e as baterias podem fornecer reservas rápidas. Os reatores em funcionamento também contribuem com inércia rotacional."
+    },
+    "cooling-water": {
+      "navTitle": "Água de arrefecimento",
+      "title": "Arrefecer um reator pressiona os rios e a vida aquática",
+      "claim": "Depois de construída, uma central nuclear tem pouco impacto ambiental local.",
+      "evidence": [
+        "Uma análise do NREL concluiu que o projeto do sistema de arrefecimento pode ser mais importante do que o tipo de combustível. Os sistemas de passagem única captam entre 10 e 100 vezes mais água por unidade de eletricidade do que os sistemas de recirculação, enquanto estes últimos consomem pelo menos o dobro. Segundo a EPA dos Estados Unidos, as estruturas de captação podem matar ou ferir peixes, moluscos e os seus ovos."
+      ],
+      "why": "A exigência de arrefecimento de uma central térmica surge sempre que a central funciona e faz-se sentir localmente, mesmo quando a eletricidade tem baixas emissões de carbono.",
+      "context": "A captação não é o mesmo que o consumo: a maior parte da água de passagem única é devolvida. A água do mar, a recirculação e o arrefecimento a seco podem reduzir determinados impactos, mas envolvem custos, perdas de água e compromissos de desempenho diferentes."
+    },
     "supply-chain": {
       "navTitle": "Importações",
       "title": "A energia nuclear não acaba com a dependência das importações",
@@ -95,6 +117,16 @@
       ],
       "why": "Um reator construído no país não equivale a um abastecimento nacional de combustível.",
       "context": "O urânio é compacto e fácil de armazenar, pelo que o risco não é o mesmo do gás importado. No final de 2025, as empresas de eletricidade da UE detinham, em média, existências suficientes para mais de três recargas de reatores. O Canadá era o maior fornecedor de urânio."
+    },
+    "uranium-mining": {
+      "navTitle": "Extração de urânio",
+      "title": "A extração de urânio deixa resíduos de longa duração",
+      "claim": "A pegada ambiental da energia nuclear começa e termina no reator.",
+      "evidence": [
+        "A IAEA afirma que os resíduos do tratamento do urânio podem conservar até 85 % da radioatividade inicial do minério e conter também metais pesados e outros compostos potencialmente nocivos. Um estudo conjunto de mineiros de urânio na América do Norte e na Europa encontrou uma mortalidade elevada por cancro do pulmão, com um excesso menor entre os trabalhadores contratados em 1965 ou posteriormente."
+      ],
+      "why": "O ciclo do combustível transfere parte do impacto ambiental e sobre a saúde dos trabalhadores da energia nuclear para longe da central.",
+      "context": "Grande parte dos dados de saúde reflete condições de trabalho históricas. A ventilação moderna, a monitorização da exposição, as instalações revestidas e uma regulamentação mais rigorosa podem reduzir substancialmente o risco, mas os resíduos continuam a exigir contenção a longo prazo."
     },
     "war-and-security": {
       "navTitle": "Segurança",
@@ -106,15 +138,36 @@
       "why": "Um reator e o seu combustível irradiado precisam de proteção durante décadas, mesmo com o reator parado, em períodos de instabilidade política e em caso de guerra.",
       "context": "Um reator não pode explodir como uma bomba nuclear e um ataque não causa automaticamente uma fusão do núcleo. A exploração civil não é um programa de armamento. As salvaguardas internacionais destinam-se a verificar o uso pacífico."
     },
-    "waste-disposal": {
-      "navTitle": "Resíduos",
-      "title": "Um método de armazenamento definitivo não equivale a um repositório em funcionamento",
-      "claim": "O problema dos resíduos já está resolvido.",
+    "severe-accidents": {
+      "navTitle": "Acidentes",
+      "title": "Acidentes raros podem perturbar regiões inteiras",
+      "claim": "Os acidentes graves em reatores são demasiado improváveis para contar no planeamento.",
       "evidence": [
-        "A IAEA comunicou em 2024 que nenhum repositório geológico para resíduos de alta atividade ou combustível irradiado estava em funcionamento. Em março de 2026, as instalações da Posiva em Olkiluoto, na Finlândia, continuavam sob análise para obtenção da licença de exploração."
+        "O UNSCEAR registou cerca de 118 mil pessoas evacuadas após Fukushima, incluindo pessoas retiradas por motivos distintos da emergência nuclear. A OMS não comunica lesões agudas por radiação nem mortes por exposição à radiação, enquanto a evacuação e a deslocação causaram amplos danos sociais, económicos e de saúde pública."
       ],
-      "why": "Nas datas desses relatórios, um novo reator teria produzido mais combustível irradiado antes de existir um repositório em funcionamento para o receber.",
-      "context": "Os conhecimentos científicos apoiam a eliminação geológica profunda. Falta obter as licenças, construir os repositórios e colocá-los em funcionamento."
+      "why": "Mesmo com uma probabilidade baixa, a evacuação, a perda de habitação, a descontaminação e as indemnizações podem afetar durante anos comunidades muito para além da central.",
+      "context": "Fukushima não determina a probabilidade de acidente de um reator moderno; esta depende do projeto, do local, da exploração e da preparação para emergências. Os dados não sustentam alegações de mortes em massa por radiação em Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Responsabilidade",
+      "title": "A apólice de seguro não cobre todo o risco de acidente",
+      "claim": "O operador ou a sua seguradora suporta todos os custos de um acidente.",
+      "evidence": [
+        "A Convenção de Paris revista fixa a responsabilidade do operador num mínimo de 700 milhões de euros. No sistema de Bruxelas, os fundos públicos complementam a indemnização disponível até, pelo menos, 1,5 mil milhões de euros. A Alemanha é mais rigorosa: a responsabilidade do operador é, em princípio, ilimitada, mas a garantia financeira obrigatória está limitada a 2,5 mil milhões de euros."
+      ],
+      "why": "O montante garantido antecipadamente não equivale à perda financeira que um acidente regional grave poderia causar; o Estado e a sociedade conservam parte do risco.",
+      "context": "As regras nacionais variam, e 700 milhões de euros são um mínimo, não um máximo universal. A responsabilidade objetiva e canalizada dá aos lesados um único operador responsável, e os Estados podem exigir uma cobertura maior."
+    },
+    "waste-disposal": {
+      "navTitle": "Resíduos e desmantelamento",
+      "title": "Os resíduos e o desmantelamento duram mais do que o reator",
+      "claim": "Os resíduos e o desmantelamento estão resolvidos e totalmente financiados.",
+      "evidence": [
+        "A IAEA comunicou em 2024 que nenhum repositório geológico para resíduos de alta atividade ou combustível irradiado estava em funcionamento. Em março de 2026, as instalações da Posiva em Olkiluoto, na Finlândia, continuavam sob análise para obtenção da licença de exploração.",
+        "Em três programas de desmantelamento da UE relativos a reatores antigos encerrados antecipadamente, o Tribunal de Contas Europeu concluiu que as estimativas de custos aumentaram 40 %, de 4,1 mil milhões de euros em 2010 para 5,7 mil milhões em 2015, deixando um défice de financiamento de 1,7 mil milhões antes da eliminação definitiva."
+      ],
+      "why": "Um novo reator cria obrigações que continuam depois de deixar de gerar receitas, pelo que os fundos e as instituições devem permanecer adequados durante décadas.",
+      "context": "Os conhecimentos científicos apoiam a eliminação geológica profunda, e fundos bem concebidos podem internalizar os custos futuros. Os reatores auditados eram projetos antigos pouco habituais, não uma previsão para todas as centrais modernas. Os repositórios ainda têm de ser licenciados, construídos e explorados."
     },
     "smr-scale": {
       "navTitle": "Reatores pequenos",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "A secção 1.1, p. 2 impressa (p. 12 do PDF), declara que, à data da publicação, não estava em funcionamento nenhum repositório geológico para resíduos de alta atividade, incluindo combustível irradiado.",
     "stuk-onkalo-2026": "O artigo 19, referência 125 (p. 4 do PDF), afirma que as instalações da Posiva em Olkiluoto estavam sob análise para obtenção da licença de exploração.",
     "nrc-radioactive-waste": "Define combustível irradiado de reatores e resíduos radioativos de alta atividade e descreve a sua gestão atual.",
-    "iaea-smr-2025": "Relata a evolução mundial dos SMR, incluindo unidades em funcionamento na China e na Rússia."
+    "iaea-smr-2025": "Relata a evolução mundial dos SMR, incluindo unidades em funcionamento na China e na Rússia.",
+    "nea-load-following-2021": "O resumo e o relatório explicam que os reatores podem acompanhar a carga, enquanto o funcionamento contínuo em produção de base continua a ser o modo mais simples e económico.",
+    "iea-employment-2025": "O resumo executivo comunica dificuldades de contratação, escassez na engenharia nuclear e a proporção de 1,7 trabalhadores próximos da reforma por cada jovem que entra em funções nucleares.",
+    "entsoe-reserves-2013": "As pp. 57 e 109–110 do PDF explicam o incidente de referência de 3,000 MW e a sua base em duas unidades nucleares de 1,500 MW.",
+    "energy-policy-contingency-2025": "O estudo de caso da Grã-Bretanha compara uma contingência de Hinkley Point C de até 1,8 GW com 1,32 GW para Sizewell B.",
+    "nrel-water-2011": "O resumo executivo e as pp. 7–14 distinguem a captação do consumo de água e comparam as configurações de arrefecimento.",
+    "epa-cooling-intakes": "Explica o impacto e o arrastamento de peixes, moluscos e ovos nas captações de água de arrefecimento.",
+    "iaea-uranium-tailings-2020": "A secção 6.9, pp. 101–102, aborda a radioatividade dos resíduos, os metais pesados, os perigos químicos e a contenção a longo prazo.",
+    "puma-uranium-miners-2021": "O resumo e o quadro 3 apresentam os padrões de mortalidade de grupos conjuntos de mineiros de urânio, incluindo o menor excesso de cancro do pulmão entre os contratados mais tarde.",
+    "unscear-fukushima-2013": "O anexo científico A, parágrafo 76, regista a evacuação preventiva e deliberada e explica o total aproximado.",
+    "who-fukushima-health-2016": "A secção de saúde pública distingue os efeitos da radiação das consequências sociais e sanitárias da evacuação e da deslocação.",
+    "nea-liability-2022": "Explica o mínimo de 700 milhões de euros para o operador e os níveis públicos que elevam a indemnização disponível para, pelo menos, 1,5 mil milhões de euros.",
+    "bundestag-liability-2010": "As pp. 8–10 do PDF explicam a responsabilidade legal ilimitada da Alemanha, a garantia financeira de 2,5 mil milhões de euros e a insuficiência em caso de insolvência.",
+    "eca-decommissioning-2016": "Os parágrafos 72–85 e 113–115 documentam as estimativas de custos revistas e o défice de financiamento, excluindo a eliminação definitiva."
   }
 }

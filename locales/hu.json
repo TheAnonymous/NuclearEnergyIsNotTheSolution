@@ -4,7 +4,7 @@
   "name": "Magyar",
   "meta": {
     "title": "Az atomenergia nem a megoldás",
-    "description": "Hét, forrásokkal alátámasztott ok arra, hogy az új atomerőművek miért ne jelentsenek magától értetődő éghajlatvédelmi beruházást.",
+    "description": "Forrásokkal alátámasztott okok arra, hogy az új atomerőművek miért ne jelentsenek magától értetődő éghajlatvédelmi beruházást.",
     "ogDescription": "Forrásokkal alátámasztott érvek az ellen, hogy az új atomerőművek magától értetődő éghajlatvédelmi beruházássá váljanak."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "A teljes ellenőrzött szöveg és minden forrás elérhető a tényellenőrzési dokumentumban.",
     "factCheckLink": "A tényellenőrzési dokumentum megnyitása",
     "scopeHeading": "Hatókör",
-    "argumentsHeading": "Hét probléma az új atomerőművekkel",
+    "argumentsHeading": "Az új atomerőművek problémái",
     "argumentsIntroduction": "A tényekkel kezdünk. Ezután minden kártya bemutatja a következtetésünket és a legfontosabb fenntartást.",
     "claim": "Az állítás",
     "why": "Miért számít az új beruházásoknál",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Az atomenergia nem a megoldás.",
-    "introduction": "Az atomerőművek alacsony szén-dioxid-kibocsátású villamos energiát termelnek. Bizonyos esetekben gazdaságilag indokolt egy meglévő reaktor további üzemeltetése. Egy új erőmű építése más kérdés. Tudnunk kell, mikor kezd termelni, mennyibe kerül majd, ki viseli a pénzügyi kockázatot, valamint hogyan kezelik az üzemanyag-ellátást, a hulladékot és a biztonsági követelményeket. E szempontok alapján az új atomerőművek ne legyenek magától értetődő éghajlatvédelmi választás. Íme a hét okunk.",
+    "introduction": "Az atomerőművek alacsony szén-dioxid-kibocsátású villamos energiát termelnek. Bizonyos esetekben gazdaságilag indokolt egy meglévő reaktor további üzemeltetése. Egy új erőmű építése más kérdés. Tudnunk kell, mikor kezd termelni, mennyibe kerül majd, ki viseli a pénzügyi kockázatot, valamint hogyan kezelik az üzemanyag-ellátást, a hulladékot és a biztonsági követelményeket. E szempontok alapján az új atomerőművek ne legyenek magától értetődő éghajlatvédelmi választás. Íme az okaink.",
     "scope": "Itt az atomenergia bővítésével, különösen az európai és észak-amerikai új reaktorokkal foglalkozunk. Nem állítjuk, hogy az atomenergia nagy szén-dioxid-kibocsátással jár, vagy hogy most minden meglévő reaktort le kell állítani. A további üzemeltetést és az üzemidő-hosszabbítást minden esetben külön kell megvizsgálni.",
     "method": "Amellett érvelünk, hogy Európa ne tegye éghajlatvédelmi prioritássá az új reaktorokat. Elfogadjuk, hogy az atomenergia életciklusra vetített kibocsátása alacsony, és hogy egyes meglévő erőműveket érdemes üzemben tartani. Minden érv a mögöttes bizonyítékokra hivatkozik, megjelöli, hogy hol és mikor érvényes, és ismerteti a következtetésünket. Az álláspontunknak ellentmondó tényeket is közöljük. Ha egy forrás hibás vagy elavult, kérjük, jelezze."
   },
@@ -60,17 +60,19 @@
       "title": "Az új reaktorok az adófizetőkre és a befektetőkre hárítják a terhet",
       "claim": "Az atomenergia olcsó.",
       "evidence": [
-        "Az új nagy reaktorok hatalmas kezdeti tőkét, majd több évnyi finanszírozást igényelnek, mielőtt egyáltalán villamos energiát értékesítenének. Az IPCC megállapította, hogy Észak-Amerikában és Európában az első ilyen projektek építése több mint 13 évig tartott, költségük pedig az eredeti költségvetés három-négyszerese volt."
+        "Az új nagy reaktorok hatalmas kezdeti tőkét, majd több évnyi finanszírozást igényelnek, mielőtt egyáltalán villamos energiát értékesítenének. Az IPCC megállapította, hogy Észak-Amerikában és Európában az első ilyen projektek építése több mint 13 évig tartott, költségük pedig az eredeti költségvetés három-négyszerese volt.",
+        "A modern reaktorok műszakilag képesek követni a kereslet változásait. Az OECD/NEA szerint ennek ellenére az állandó alapterhelésű üzem a leggazdaságosabb: a teljesítmény csökkentése visszaveti a villamosenergia-értékesítést, miközben a finanszírozási és állandó üzemeltetési költségek többsége továbbra is fennáll."
       ],
       "why": "Ha az éghajlatvédelmi költségvetés korlátozott, a kiszámíthatóbb költségű és határidejű projekteknek kell elsőbbséget kapniuk.",
-      "context": "A meglévő reaktorok külön esetet jelentenek, és költségük versenyképes lehet. Az építési eredmények régiónként is eltérnek. A szabványosított kelet-ázsiai projektek gyorsabbak voltak, így a költség- és határidő-túllépések nem elkerülhetetlenek."
+      "context": "A meglévő reaktorok külön esetet jelentenek, és költségük versenyképes lehet. Az építési eredmények régiónként is eltérnek. A szabványosított kelet-ázsiai projektek gyorsabbak voltak, így a költség- és határidő-túllépések nem elkerülhetetlenek. A reaktorok rugalmas üzemeltetése műszakilag lehetséges, és segítheti a hálózatot."
     },
     "construction-time": {
       "navTitle": "Idő",
       "title": "Az építési idő számít az éghajlat szempontjából",
       "claim": "Az új reaktorok gyors megoldást jelentenek az éghajlatváltozásra.",
       "evidence": [
-        "Egy reaktor csak a hálózatra kapcsolása után kezdi el csökkenteni a kibocsátást. Az IPCC számos közelmúltbeli kelet-ázsiai építkezésnél öt-hat évről, az Észak-Amerikában és Európában megvalósult első ilyen projekteknél viszont több mint 13 évről számol be."
+        "Egy reaktor csak a hálózatra kapcsolása után kezdi el csökkenteni a kibocsátást. Az IPCC számos közelmúltbeli kelet-ázsiai építkezésnél öt-hat évről, az Észak-Amerikában és Európában megvalósult első ilyen projekteknél viszont több mint 13 évről számol be.",
+        "A megvalósításhoz szakemberekre és olyan beszállítókra is szükség van, akiknek a kapacitása nem bővíthető egyik napról a másikra. Az IEA 2025-ös felmérésében az energetikai szervezetek több mint fele kritikus munkaerő-felvételi akadályokról számolt be; a nukleáris munkakörökben minden fiatal belépőre 1.7 nyugdíjhoz közeledő dolgozó jutott."
       ],
       "why": "Ha bevált tisztaenergia-források hamarabb megépíthetők, az új atomerőművek rövid távon kevésbé csökkentik a kibocsátást.",
       "context": "Egy szabványosított, kiépült ellátási láncra támaszkodó atomenergia-program hosszabb távon továbbra is segíthet. Arról beszélünk, hogy mit kell először megépíteni, nem pedig arról, hogy egy reaktor értékes-e a teljes élettartama alatt."
@@ -86,6 +88,26 @@
       "why": "A sok hasonló nagy reaktorral működő hálózatnak elegendő tartalékra, rendszerösszeköttetésre és helyettesítő kapacitásra van szüksége a ritka, de nagy kiesések fedezésére.",
       "context": "Franciaországban 2022-ben nem szakadt meg a villamosenergia-ellátás, az atomerőművek rendelkezésre állása pedig később helyreállt. Az RTE szerint a hőség miatti 2026-os termeléskiesés a flotta teljes termeléséhez képest korlátozott maradt, és Franciaország megőrizte pozitív tartalékait. A kitettség telephelyenként és hűtőrendszerenként eltér."
     },
+    "grid-reserves": {
+      "navTitle": "Hálózati tartalék",
+      "title": "Egyetlen nagy reaktor kiesése az egész rendszert érintő esemény",
+      "claim": "Egy nagy reaktor egyszerűen több teljesítményt ad a hálózatnak.",
+      "evidence": [
+        "A villamosenergia-rendszerek gyorsan mozgósítható tartalékokat tartanak fenn a legnagyobb hihető hirtelen kiesésre. Az ENTSO-E a 2013-as háttérdokumentumában a kontinentális Európa 3,000 MW-os referenciaeseményét két, egyenként 1,500 MW-os nukleáris blokkra alapozta. Egy 2025-ös brit tanulmány szerint a Hinkley Point C akár 1.8 GW-os kiesést is okozhat, szemben a Sizewell B 1.32 GW-jával."
+      ],
+      "why": "Minél nagyobb egyetlen blokk, annál több tartalékkapacitást kell az egész rendszernek készenlétben tartania a hirtelen kiesésére.",
+      "context": "Ez a kérdés nem csak az atomenergiát érinti. A nagy rendszerösszekötők és a tengeri szélerőművek csatlakozásai is meghatározhatják a legnagyobb kiesést, az akkumulátorok pedig gyors tartalékot adhatnak. Az üzemelő reaktorok forgási tehetetlenséggel is hozzájárulnak a rendszerhez."
+    },
+    "cooling-water": {
+      "navTitle": "Hűtővíz",
+      "title": "A reaktor hűtése terheli a folyókat és a vízi élővilágot",
+      "claim": "Megépítése után egy atomerőműnek csekély a helyi környezeti hatása.",
+      "evidence": [
+        "Az NREL áttekintése szerint a hűtési rendszer kialakítása fontosabb lehet az üzemanyag típusánál. Az átfolyó rendszerek villamosenergia-egységenként 10-szer és 100-szor több vizet vesznek ki, mint a visszakeringetéses rendszerek, utóbbiak viszont legalább kétszer annyi vizet fogyasztanak. Az amerikai EPA szerint a vízkivételi műtárgyak halakat, kagylókat, rákféléket és azok ikráit pusztíthatják el vagy sebesíthetik meg."
+      ],
+      "why": "Egy hőerőmű hűtési terhe mindig jelentkezik, amikor az erőmű működik, és helyben érezhető, még akkor is, ha alacsony szén-dioxid-kibocsátású villamos energiát termel.",
+      "context": "A vízkivétel nem azonos a vízfogyasztással: az átfolyó rendszerek vizének nagy része visszakerül. A tengervíz, a visszakeringetéses és a száraz hűtés mérsékelhet bizonyos hatásokat, de eltérő költségekkel, vízveszteséggel és teljesítménybeli kompromisszumokkal jár."
+    },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Az atomenergia nem szünteti meg az importfüggőséget",
@@ -95,6 +117,16 @@
       ],
       "why": "Egy belföldön épített reaktor nem jelent belföldi üzemanyag-ellátást.",
       "context": "Az urán kis helyen elfér és könnyen készletezhető, ezért ez nem ugyanolyan kockázat, mint az importált gáz. 2025 végén az uniós energetikai vállalatoknak átlagosan a reaktorok több mint háromszori újratöltéséhez elegendő készletük volt. Kanada volt a legnagyobb uránszállító."
+    },
+    "uranium-mining": {
+      "navTitle": "Uránbányászat",
+      "title": "Az uránbányászat hosszú életű hulladékáramot hagy maga után",
+      "claim": "Az atomenergia környezeti lábnyoma a reaktornál kezdődik és ott is ér véget.",
+      "evidence": [
+        "Az IAEA szerint az uránbányászati meddő az érc kezdeti radioaktivitásának akár 85%-át is megőrizheti, továbbá nehézfémeket és más, potenciálisan káros vegyületeket tartalmazhat. Egy észak-amerikai és európai uránbányászokra kiterjedő összevont tanulmány emelkedett tüdőrákos halálozást talált; az 1965-ben vagy később felvett dolgozóknál a többlet kisebb volt."
+      ],
+      "why": "Az üzemanyagciklus az atomenergia környezeti és munkaegészségügyi terheinek egy részét az erőműtől távolra helyezi.",
+      "context": "Az egészségügyi bizonyítékok nagy része történelmi munkakörülményeket tükröz. A modern szellőztetés, az expozíció figyelése, a szigetelt létesítmények és a szigorúbb szabályozás jelentősen csökkentheti a kockázatot, de a meddőt továbbra is hosszú távon el kell szigetelni."
     },
     "war-and-security": {
       "navTitle": "Biztonság",
@@ -106,15 +138,36 @@
       "why": "A reaktort és kiégett fűtőelemeit évtizedeken át védeni kell, a leállás, a politikai instabilitás és a háború idején is.",
       "context": "Egy reaktor nem robbanhat fel úgy, mint egy atombomba, és egy támadás nem okoz automatikusan zónaolvadást. A polgári üzemeltetés nem fegyverprogram. A nemzetközi biztosítéki rendszer célja a békés célú felhasználás ellenőrzése."
     },
-    "waste-disposal": {
-      "navTitle": "Hulladék",
-      "title": "Az elhelyezés módszere még nem jelent működő tárolót",
-      "claim": "A hulladék problémája már megoldódott.",
+    "severe-accidents": {
+      "navTitle": "Balesetek",
+      "title": "A ritka balesetek egész régiókat zavarhatnak meg",
+      "claim": "A súlyos reaktorbalesetek túl valószínűtlenek ahhoz, hogy a tervezésben számítsanak.",
       "evidence": [
-        "Az IAEA 2024-ben arról számolt be, hogy nem működött nagy aktivitású hulladék vagy kiégett fűtőelem elhelyezésére szolgáló geológiai tároló. 2026 márciusában még tartott a finnországi Olkiluotóban található Posiva-létesítmények üzemeltetési engedélyének elbírálása."
+        "Az UNSCEAR körülbelül 118 ezer kitelepített embert tartott nyilván Fukushima után, köztük olyanokat is, akiket nem a nukleáris veszélyhelyzet miatt telepítettek ki. A WHO nem számolt be akut sugársérülésről vagy sugárterhelés okozta halálesetről, miközben a kitelepítés és az áttelepítés széles körű társadalmi, gazdasági és közegészségügyi károkat okozott."
       ],
-      "why": "E jelentések időpontjában egy új reaktor úgy termelt volna további kiégett fűtőelemeket, hogy a befogadásukra szolgáló tároló még nem működött.",
-      "context": "A tudományos eredmények alátámasztják a mélygeológiai elhelyezést. A megoldatlan feladat a tárolók engedélyezése, megépítése és üzembe helyezése."
+      "why": "A kis valószínűség ellenére a kitelepítés, az otthonok elvesztése, a kárelhárítás és a kártérítés éveken át érintheti az erőműtől távol élő közösségeket is.",
+      "context": "Fukushima nem határozza meg egy modern reaktor baleseti valószínűségét; az a kialakítástól, a telephelytől, az üzemeltetéstől és a veszélyhelyzeti felkészültségtől függ. A bizonyítékok nem támasztják alá a fukushimai tömeges sugárhalálról szóló állításokat."
+    },
+    "liability-coverage": {
+      "navTitle": "Felelősség",
+      "title": "A teljes baleseti kockázat nem szerepel a biztosításban",
+      "claim": "A baleset minden költségét az üzemeltető vagy a biztosítója viseli.",
+      "evidence": [
+        "A módosított Párizsi Egyezmény legalább €700 millióban határozza meg az üzemeltető felelősségét. A brüsszeli rendszerben közpénzek egészítik ki az elérhető kártérítést legalább €1.5 milliárdra. Németország szigorúbb: az üzemeltető felelőssége elvben korlátlan, de a kötelező pénzügyi fedezet felső határa €2.5 milliárd."
+      ],
+      "why": "Az előre biztosított összeg nem azonos egy súlyos regionális baleset lehetséges pénzügyi veszteségével; a kockázat egy részét az állam és a társadalom viseli.",
+      "context": "A nemzeti szabályok eltérnek, és a €700 millió minimum, nem általános maximum. A szigorú, az üzemeltetőre összpontosított felelősségi rendszer egyetlen felelős üzemeltetőt jelöl ki az igénylők számára, az államok pedig nagyobb fedezetet is előírhatnak."
+    },
+    "waste-disposal": {
+      "navTitle": "Hulladék és leszerelés",
+      "title": "A hulladék és a leszerelés a reaktornál tovább fennmarad",
+      "claim": "A hulladék és a leszerelés megoldott és teljesen finanszírozott.",
+      "evidence": [
+        "Az IAEA 2024-ben arról számolt be, hogy nem működött nagy aktivitású hulladék vagy kiégett fűtőelem elhelyezésére szolgáló geológiai tároló. 2026 márciusában még tartott az olkiluotói Posiva-létesítmények üzemeltetési engedélyének elbírálása.",
+        "Három, régebbi és idő előtt leállított reaktorokat érintő uniós leszerelési programnál az Európai Számvevőszék megállapította, hogy a költségbecslések 40%-kal, a 2010-es €4.1 milliárdról 2015-re €5.7 milliárdra emelkedtek, így a végleges elhelyezés előtt €1.7 milliárdos finanszírozási hiány maradt."
+      ],
+      "why": "Egy új reaktor olyan kötelezettségeket teremt, amelyek a bevételszerzés megszűnése után is fennmaradnak, ezért az alapoknak és intézményeknek évtizedekig elegendőnek kell maradniuk.",
+      "context": "A tudományos eredmények alátámasztják a mélygeológiai elhelyezést, a jól kialakított alapok pedig beépíthetik a jövőbeli költségeket. Az ellenőrzött reaktorok szokatlan örökölt projektek voltak, nem pedig minden modern erőműre érvényes előrejelzés. A tárolókat továbbra is engedélyezni, megépíteni és üzemeltetni kell."
     },
     "smr-scale": {
       "navTitle": "Kis reaktorok",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Az 1.1. szakasz, a nyomtatott változat 2. oldala (a PDF 12. oldala) megállapítja, hogy a közzététel idején nem működött nagy aktivitású hulladék, köztük kiégett fűtőelem elhelyezésére szolgáló geológiai tároló.",
     "stuk-onkalo-2026": "A 19. cikk 125. hivatkozása (a PDF 4. oldala) szerint az olkiluotói Posiva-létesítmények üzemeltetési engedélye felülvizsgálat alatt állt.",
     "nrc-radioactive-waste": "Meghatározza a kiégett reaktor-üzemanyagot és a nagy aktivitású radioaktív hulladékot, valamint leírja jelenlegi kezelésüket.",
-    "iaea-smr-2025": "Beszámol az SMR-ek globális fejlődéséről, beleértve a Kínában és Oroszországban működő egységeket."
+    "iaea-smr-2025": "Beszámol az SMR-ek globális fejlődéséről, beleértve a Kínában és Oroszországban működő egységeket.",
+    "nea-load-following-2021": "A kivonat és a jelentés ismerteti, hogy a reaktorok képesek követni a terhelést, miközben az állandó alapterhelésű üzem marad a legegyszerűbb és leggazdaságosabb mód.",
+    "iea-employment-2025": "A vezetői összefoglaló ismerteti a munkaerő-felvételi akadályokat, a nukleáris mérnökök hiányát és a nukleáris munkakörök 1.7 az egyhez nyugdíjazási arányát.",
+    "entsoe-reserves-2013": "A PDF 57. és 109–110. oldala ismerteti a 3,000 MW-os referenciaeseményt és annak két, egyenként 1,500 MW-os nukleáris blokkon alapuló meghatározását.",
+    "energy-policy-contingency-2025": "A nagy-britanniai esettanulmány a Hinkley Point C akár 1.8 GW-os kiesését hasonlítja össze a Sizewell B 1.32 GW-os kiesésével.",
+    "nrel-water-2011": "A vezetői összefoglaló és a 7–14. oldal megkülönbözteti a vízkivételt a vízfogyasztástól, és összehasonlítja a hűtési kialakításokat.",
+    "epa-cooling-intakes": "Ismerteti a halak, kagylók, rákfélék és ikrák fennakadását és beszívását a hűtővíz-beömlőknél.",
+    "iaea-uranium-tailings-2020": "A 6.9. szakasz 101–102. oldala a meddő radioaktivitását, a nehézfémeket, a kémiai veszélyeket és a hosszú távú elszigetelést tárgyalja.",
+    "puma-uranium-miners-2021": "A kivonat és a 3. táblázat az összevont uránbányász-kohorszok halálozási mintáiról számol be, köztük a később felvettek alacsonyabb tüdőráktöbbletéről.",
+    "unscear-fukushima-2013": "Az A tudományos melléklet 76. bekezdése rögzíti az elővigyázatossági és szándékos kitelepítést, és megmagyarázza a hozzávetőleges teljes számot.",
+    "who-fukushima-health-2016": "A közegészségügyi szakasz elkülöníti a sugárzás hatásait a kitelepítés és áttelepítés társadalmi és egészségügyi következményeitől.",
+    "nea-liability-2022": "Ismerteti az üzemeltető €700 milliós minimumát és az elérhető kártérítést legalább €1.5 milliárdra emelő közfinanszírozási szinteket.",
+    "bundestag-liability-2010": "A PDF 8–10. oldala ismerteti Németország korlátlan jogi felelősségét, a €2.5 milliárdos pénzügyi fedezetet és a fizetésképtelenségi hiányt.",
+    "eca-decommissioning-2016": "A 72–85. és 113–115. bekezdés dokumentálja a felülvizsgált költségbecsléseket és a finanszírozási hiányt, a végleges elhelyezés nélkül."
   }
 }

@@ -4,7 +4,7 @@
   "name": "Latviešu",
   "meta": {
     "title": "Kodolenerģija nav risinājums",
-    "description": "Septiņi avotos balstīti iemesli, kāpēc jaunu kodolstaciju būvniecībai nevajadzētu būt klimata investīciju pamatizvēlei.",
+    "description": "Avotos balstīti iemesli, kāpēc jaunu kodolstaciju būvniecībai nevajadzētu būt klimata investīciju pamatizvēlei.",
     "ogDescription": "Avotos balstīti argumenti pret jaunu kodolstaciju būvniecību kā klimata investīciju pamatizvēli."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Pilns pārbaudītais teksts un visi avoti ir pieejami faktu pārbaudes dokumentā.",
     "factCheckLink": "Atvērt faktu pārbaudes dokumentu",
     "scopeHeading": "Tvērums",
-    "argumentsHeading": "Septiņas problēmas ar jaunu kodolstaciju būvniecību",
+    "argumentsHeading": "Problēmas ar jaunu kodolstaciju būvniecību",
     "argumentsIntroduction": "Vispirms fakti. Pēc tam katrā kartītē sniegts mūsu secinājums un būtiskākā atruna.",
     "claim": "Apgalvojums",
     "why": "Kāpēc tas ir svarīgi jaunu staciju būvniecībai",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Kodolenerģija nav risinājums.",
-    "introduction": "Kodolenerģija ļauj ražot mazoglekļa elektroenerģiju. Dažos gadījumos esoša reaktora ekspluatācijas turpināšana ir ekonomiski pamatota. Jaunas stacijas būvniecība ir cits jautājums. Mums jāzina, kad tā sāks ražot elektroenerģiju, cik tā maksās, kurš uzņemsies finansiālo risku un kā tiks nodrošināta degvielas piegāde un risināti atkritumu un drošības jautājumi. Pēc šiem kritērijiem jaunu kodolstaciju būvniecībai nevajadzētu būt klimata politikas pamatizvēlei. Lūk, mūsu septiņi iemesli.",
+    "introduction": "Kodolenerģija ļauj ražot mazoglekļa elektroenerģiju. Dažos gadījumos esoša reaktora ekspluatācijas turpināšana ir ekonomiski pamatota. Jaunas stacijas būvniecība ir cits jautājums. Mums jāzina, kad tā sāks ražot elektroenerģiju, cik tā maksās, kurš uzņemsies finansiālo risku un kā tiks nodrošināta degvielas piegāde un risināti atkritumu un drošības jautājumi. Pēc šiem kritērijiem jaunu kodolstaciju būvniecībai nevajadzētu būt klimata politikas pamatizvēlei. Lūk, mūsu iemesli.",
     "scope": "Šeit pievēršamies kodolenerģijas paplašināšanai, īpaši jauniem reaktoriem Eiropā un Ziemeļamerikā. Mēs neapgalvojam, ka kodolenerģija rada lielas oglekļa emisijas vai ka ikviens esošais reaktors būtu jāslēdz tagad. Darbības turpināšana un ekspluatācijas laika pagarināšana jāizvērtē katrā gadījumā atsevišķi.",
     "method": "Mēs uzskatām, ka Eiropai nevajadzētu noteikt jaunus reaktorus par klimata politikas prioritāti. Atzīstam, ka kodolenerģijas dzīves cikla emisijas ir zemas un ka dažu esošo staciju darbību ir vērts turpināt. Katrs arguments norāda uz tā pamatā esošajiem pierādījumiem, precizē, kur un kad tas ir piemērojams, un izskaidro mūsu secinājumu. Iekļaujam arī faktus, kas runā pret mūsu nostāju. Ja kāds avots ir kļūdains vai novecojis, lūdzu, informējiet mūs."
   },
@@ -60,17 +60,19 @@
       "title": "Jauni reaktori uzliek slogu nodokļu maksātājiem un investoriem",
       "claim": "Kodolenerģija ir lēta.",
       "evidence": [
-        "Jauniem lieliem reaktoriem sākumā vajadzīgi milzīgi līdzekļi un pēc tam finansējums gadiem ilgi, pirms tie sāk pārdot elektroenerģiju. IPCC konstatēja, ka pirmie šāda veida projekti Ziemeļamerikā un Eiropā tika būvēti vairāk nekā 13 gadus un izmaksāja trīs līdz četras reizes vairāk par sākotnējo budžetu."
+        "Jauniem lieliem reaktoriem sākumā vajadzīgi milzīgi līdzekļi un pēc tam finansējums gadiem ilgi, pirms tie sāk pārdot elektroenerģiju. IPCC konstatēja, ka pirmie šāda veida projekti Ziemeļamerikā un Eiropā tika būvēti vairāk nekā 13 gadus un izmaksāja trīs līdz četras reizes vairāk par sākotnējo budžetu.",
+        "Mūsdienu reaktori tehniski var pielāgot jaudu pieprasījuma izmaiņām. OECD/NEA tomēr uzskata vienmērīgu darbību bāzes slodzes režīmā par ekonomiskāko: samazinot jaudu, sarūk elektroenerģijas pārdošanas apjoms, bet lielākā daļa finansēšanas un fiksēto ekspluatācijas izmaksu saglabājas."
       ],
       "why": "Ja klimata finansējums ir ierobežots, priekšroka jādod projektiem ar prognozējamākām izmaksām un pabeigšanas termiņiem.",
-      "context": "Esošie reaktori ir atsevišķs gadījums un var būt izmaksu ziņā konkurētspējīgi. Būvniecības pieredze atšķiras arī starp reģioniem. Standartizēti projekti Austrumāzijā ir īstenoti ātrāk, tāpēc izmaksu pārsniegumi nav neizbēgami."
+      "context": "Esošie reaktori ir atsevišķs gadījums un var būt izmaksu ziņā konkurētspējīgi. Būvniecības pieredze atšķiras arī starp reģioniem. Standartizēti projekti Austrumāzijā ir īstenoti ātrāk, tāpēc izmaksu pārsniegumi nav neizbēgami. Elastīga kodolreaktoru darbība ir tehniski iespējama un var atbalstīt elektrotīklu."
     },
     "construction-time": {
       "navTitle": "Laiks",
       "title": "Būvniecības ilgums ir svarīgs klimatam",
       "claim": "Jauni reaktori ir ātrs klimata problēmas risinājums.",
       "evidence": [
-        "Reaktors sāk novērst emisijas tikai pēc pieslēgšanas elektrotīklam. IPCC ziņo, ka daudzi nesenie projekti Austrumāzijā tika uzbūvēti piecos līdz sešos gados, bet pirmie šāda veida projekti Ziemeļamerikā un Eiropā prasīja vairāk nekā 13 gadus."
+        "Reaktors sāk novērst emisijas tikai pēc pieslēgšanas elektrotīklam. IPCC ziņo, ka daudzi nesenie projekti Austrumāzijā tika uzbūvēti piecos līdz sešos gados, bet pirmie šāda veida projekti Ziemeļamerikā un Eiropā prasīja vairāk nekā 13 gadus.",
+        "Projektu īstenošana ir atkarīga arī no specializētiem darbiniekiem un piegādātājiem, kuru skaitu nevar palielināt vienas nakts laikā. IEA 2025. gada aptaujā vairāk nekā puse enerģētikas organizāciju ziņoja par kritiskiem darbaspēka piesaistes šķēršļiem; kodolenerģijas profesijās uz katru jauno darbinieku 1,7 darbinieki tuvojās pensionēšanās vecumam."
       ],
       "why": "Ja pārbaudītus tīras elektroenerģijas avotus var uzbūvēt ātrāk, jauna kodolenerģija īstermiņā emisijas samazinās mazāk.",
       "context": "Standartizēta kodolenerģijas programma ar izveidotu piegādes ķēdi ilgākā termiņā tomēr varētu dot labumu. Mūsu arguments ir par to, ko būvēt vispirms, nevis par to, vai reaktors ir vērtīgs visā tā ekspluatācijas laikā."
@@ -86,6 +88,26 @@
       "why": "Elektrotīklam ar daudziem līdzīgiem lieliem reaktoriem vajag pietiekamas rezerves, starpsavienojumus un aizvietojošu jaudu, lai segtu retus, bet lielus darbības pārtraukumus.",
       "context": "Francija 2022. gadā nodrošināja nepārtrauktu elektroapgādi, un kodolenerģijas pieejamība vēlāk atjaunojās. RTE norāda, ka 2026. gada karstuma izraisītais ražošanas zudums bija ierobežots salīdzinājumā ar visa reaktoru parka izlaidi un Francija saglabāja pozitīvas sistēmas rezerves. Ietekme atšķiras atkarībā no objekta un dzesēšanas sistēmas."
     },
+    "grid-reserves": {
+      "navTitle": "Tīkla rezerves",
+      "title": "Viena liela reaktora atteice kļūst par visas sistēmas notikumu",
+      "claim": "Liels reaktors vienkārši nozīmē vairāk jaudas tīklā.",
+      "evidence": [
+        "Elektroenerģijas sistēmas uztur ātri iedarbināmas rezerves lielākajam ticamajam pēkšņajam jaudas zudumam. ENTSO-E savā 2013. gada pamatojuma dokumentā Kontinentālās Eiropas 3.000 MW atsauces incidentu balstīja uz divām 1.500 MW kodolenerģijas vienībām. 2025. gada Lielbritānijas pētījumā konstatēts, ka Hinkley Point C var radīt līdz 1,8 GW lielu avārijas atslēgumu, salīdzinot ar 1,32 GW Sizewell B gadījumā."
+      ],
+      "why": "Jo lielāks ir viens energobloks, jo vairāk rezerves jaudas visai sistēmai jātur gatavībā tā pēkšņa zuduma gadījumam.",
+      "context": "Tas neattiecas tikai uz kodolenerģiju. Arī lieli starpsavienojumi un atkrastes vēja parku pieslēgumi var noteikt lielāko avārijas atslēgumu, un baterijas var nodrošināt ātras rezerves. Darbojošies reaktori nodrošina arī rotācijas inerci."
+    },
+    "cooling-water": {
+      "navTitle": "Dzesēšanas ūdens",
+      "title": "Reaktora dzesēšana noslogo upes un ūdens ekosistēmas",
+      "claim": "Pēc uzbūvēšanas kodolstacijas vietējā ietekme uz vidi ir neliela.",
+      "evidence": [
+        "NREL pārskatā konstatēts, ka dzesēšanas sistēma var būt svarīgāka par degvielas veidu. Caurplūdes sistēmas uz elektroenerģijas vienību ņem 10–100 reižu vairāk ūdens nekā recirkulācijas sistēmas, savukārt recirkulācijas sistēmas patērē vismaz divreiz vairāk ūdens. ASV EPA norāda, ka ūdens ņemšanas būves var nogalināt vai savainot zivis, gliemjus un to ikrus."
+      ],
+      "why": "Termoelektrostacijas dzesēšanas slodze rodas ikreiz, kad stacija darbojas, un ir jūtama vietējā mērogā, pat ja tās elektroenerģija ir mazoglekļa.",
+      "context": "Ūdens ņemšana nav tas pats, kas ūdens patēriņš: lielākā daļa caurplūdes ūdens tiek atgriezta. Jūras ūdens, recirkulācijas un sausā dzesēšana var mazināt konkrētu ietekmi, taču tām ir atšķirīgas izmaksas, ūdens zudumi un ietekme uz veiktspēju."
+    },
     "supply-chain": {
       "navTitle": "Imports",
       "title": "Kodolenerģija neizbeidz atkarību no importa",
@@ -95,6 +117,16 @@
       ],
       "why": "Pašu valstī uzbūvēts reaktors nav tas pats, kas vietējā degvielas piegāde.",
       "context": "Urāns aizņem maz vietas un ir viegli uzkrājams, tāpēc šis risks nav tāds pats kā importētai gāzei. 2025. gada beigās ES enerģētikas uzņēmumu krājumi vidēji bija pietiekami vairāk nekā trim reaktora degvielas pārlādēm. Kanāda bija lielākā urāna piegādātāja."
+    },
+    "uranium-mining": {
+      "navTitle": "Urāna ieguve",
+      "title": "Urāna ieguve atstāj ilglaicīgu atkritumu plūsmu",
+      "claim": "Kodolenerģijas vides pēda sākas un beidzas pie reaktora.",
+      "evidence": [
+        "IAEA norāda, ka urāna rūdas pārstrādes atlikumos var saglabāties līdz 85% rūdas sākotnējās radioaktivitātes un tie satur arī smagos metālus un citus potenciāli kaitīgus savienojumus. Apvienotā Ziemeļamerikas un Eiropas urāna raktuvju darbinieku pētījumā konstatēja paaugstinātu mirstību no plaušu vēža; darbiniekiem, kuri pieņemti darbā 1965. gadā vai vēlāk, pārsniegums bija mazāks."
+      ],
+      "why": "Degvielas cikls daļu kodolenerģijas vides un arodveselības sloga pārvieto prom no elektrostacijas.",
+      "context": "Liela daļa pierādījumu par ietekmi uz veselību atspoguļo vēsturiskos darba apstākļus. Mūsdienīga ventilācija, iedarbības uzraudzība, izolētas atkritumu novietnes un stingrāks regulējums var būtiski samazināt risku, taču pārstrādes atlikumiem joprojām vajadzīga ilgtermiņa izolācija."
     },
     "war-and-security": {
       "navTitle": "Drošība",
@@ -106,15 +138,36 @@
       "why": "Reaktors un tā nostrādātā kodoldegviela jāaizsargā gadu desmitiem, arī reaktora darbības apturēšanas, politiskas nestabilitātes un kara laikā.",
       "context": "Reaktors nevar eksplodēt kā atombumba, un uzbrukums automātiski neizraisa aktīvās zonas kušanu. Civilā ekspluatācija nav ieroču programma. Starptautisko drošības garantiju mērķis ir pārbaudīt izmantošanu miermīlīgiem nolūkiem."
     },
-    "waste-disposal": {
-      "navTitle": "Atkritumi",
-      "title": "Apglabāšanas metode vēl nav ekspluatācijā esoša glabātava",
-      "claim": "Atkritumu problēma jau ir atrisināta.",
+    "severe-accidents": {
+      "navTitle": "Avārijas",
+      "title": "Retas avārijas var satricināt veselus reģionus",
+      "claim": "Smagas reaktoru avārijas ir pārāk maz ticamas, lai tās ņemtu vērā plānošanā.",
       "evidence": [
-        "IAEA 2024. gadā ziņoja, ka nedarbojās neviena augsta radioaktivitātes līmeņa atkritumu vai nostrādātās kodoldegvielas ģeoloģiskā glabātava. 2026. gada martā Posiva objektiem Olkiluoto Somijā joprojām tika vērtēts ekspluatācijas licences pieteikums."
+        "UNSCEAR pēc Fukušimas reģistrēja aptuveni 118 tūkstošus evakuētu cilvēku, tostarp cilvēkus, kuri tika evakuēti citu iemeslu, nevis kodolavārijas dēļ. WHO neziņo par akūtiem radiācijas bojājumiem vai nāves gadījumiem radiācijas iedarbības dēļ, savukārt evakuācija un pārvietošana radīja plašu sociālu, ekonomisku un sabiedrības veselības kaitējumu."
       ],
-      "why": "Šo ziņojumu datumos jauns reaktors radītu papildu nostrādāto kodoldegvielu, pirms sāktu darboties tai paredzēta glabātava.",
-      "context": "Zinātniskie pierādījumi atbalsta dziļu ģeoloģisko apglabāšanu. Neatrisinātais uzdevums ir glabātavas licencēt, uzbūvēt un sākt ekspluatēt."
+      "why": "Pat ar zemu varbūtību evakuācija, mājokļu zaudēšana, teritorijas attīrīšana un kompensācijas gadiem var ietekmēt kopienas tālu aiz stacijas robežām.",
+      "context": "Fukušima nenosaka mūsdienu reaktora avārijas varbūtību, jo tā ir atkarīga no konstrukcijas, vietas, ekspluatācijas un gatavības ārkārtas situācijām. Pierādījumi neatbalsta apgalvojumus par masveida radiācijas izraisītiem nāves gadījumiem Fukušimā."
+    },
+    "liability-coverage": {
+      "navTitle": "Atbildība",
+      "title": "Apdrošināšana nesedz visu avārijas risku",
+      "claim": "Operators vai tā apdrošinātājs sedz visas avārijas izmaksas.",
+      "evidence": [
+        "Pārskatītā Parīzes konvencija nosaka operatora atbildības minimumu 700 miljonu eiro apmērā. Briseles sistēmā publiskie līdzekļi papildina pieejamo kompensāciju vismaz līdz 1,5 miljardiem eiro. Vācijā noteikumi ir stingrāki: operatora atbildība principā ir neierobežota, bet obligātais finansiālais nodrošinājums ir ierobežots līdz 2,5 miljardiem eiro."
+      ],
+      "why": "Iepriekš nodrošinātā summa nav tas pats, kas finansiālie zaudējumi, ko var radīt smaga reģionāla avārija; daļu riska joprojām uzņemas valsts un sabiedrība.",
+      "context": "Valstu noteikumi atšķiras, un 700 miljoni eiro ir minimums, nevis vispārējs maksimums. Stingra un operatoram novirzīta atbildība prasītājiem nosaka vienu atbildīgo operatoru, un valstis var prasīt lielāku segumu."
+    },
+    "waste-disposal": {
+      "navTitle": "Atkritumi un demontāža",
+      "title": "Atkritumi un demontāža pastāv ilgāk par reaktoru",
+      "claim": "Atkritumu un demontāžas jautājumi ir atrisināti un pilnībā finansēti.",
+      "evidence": [
+        "IAEA 2024. gadā ziņoja, ka nedarbojās neviena augsta radioaktivitātes līmeņa atkritumu vai nostrādātās kodoldegvielas ģeoloģiskā glabātava. 2026. gada martā Posiva objektiem Olkiluoto Somijā joprojām tika vērtēts ekspluatācijas licences pieteikums.",
+        "Eiropas Revīzijas palāta attiecībā uz trim ES ekspluatācijas pārtraukšanas programmām, kurās bija iesaistīti vecāki, priekšlaicīgi slēgti reaktori, konstatēja, ka izmaksu aplēses pieauga par 40% no 4,1 miljarda eiro 2010. gadā līdz 5,7 miljardiem eiro 2015. gadā, pirms galīgās apglabāšanas atstājot 1,7 miljardu eiro finansējuma iztrūkumu."
+      ],
+      "why": "Jauns reaktors rada saistības, kas turpinās pēc tam, kad tas vairs nepelna naudu, tāpēc fondiem un iestādēm jābūt pietiekamiem gadu desmitiem.",
+      "context": "Zinātniskie pierādījumi atbalsta dziļu ģeoloģisko apglabāšanu, un labi izveidoti fondi var iekļaut nākotnes izmaksas projektā. Revidētie reaktori bija neparasti vēsturiskie projekti, nevis prognoze katrai mūsdienu stacijai. Glabātavas joprojām ir jālicencē, jāuzbūvē un jāekspluatē."
     },
     "smr-scale": {
       "navTitle": "Mazie reaktori",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "1.1. sadaļā, drukātās versijas 2. lpp. (PDF 12. lpp.), norādīts, ka publicēšanas laikā nedarbojās neviena augsta radioaktivitātes līmeņa atkritumu, tostarp nostrādātās kodoldegvielas, ģeoloģiskā glabātava.",
     "stuk-onkalo-2026": "19. pantā, 125. atsaucē (PDF 4. lpp.), teikts, ka Posiva objektiem Olkiluoto tika vērtēts ekspluatācijas licences pieteikums.",
     "nrc-radioactive-waste": "Definē nostrādāto kodoldegvielu un augsta radioaktivitātes līmeņa radioaktīvos atkritumus un apraksta to pašreizējo apsaimniekošanu.",
-    "iaea-smr-2025": "Ziņo par SMR attīstību pasaulē, tostarp par ekspluatācijā esošām vienībām Ķīnā un Krievijā."
+    "iaea-smr-2025": "Ziņo par SMR attīstību pasaulē, tostarp par ekspluatācijā esošām vienībām Ķīnā un Krievijā.",
+    "nea-load-following-2021": "Kopsavilkumā un ziņojumā paskaidrots, ka reaktori var pielāgoties slodzei, bet vienmērīga darbība bāzes slodzes režīmā joprojām ir vienkāršākais un ekonomiskākais risinājums.",
+    "iea-employment-2025": "Kopsavilkumā ziņots par darbaspēka piesaistes šķēršļiem, kodolenerģijas inženieru trūkumu un to, ka kodolenerģijas profesijās uz katru jauno darbinieku 1,7 darbinieki tuvojas pensionēšanās vecumam.",
+    "entsoe-reserves-2013": "PDF 57. un 109.–110. lpp. izskaidrots 3.000 MW atsauces incidents un tā pamatojums ar divām 1.500 MW kodolenerģijas vienībām.",
+    "energy-policy-contingency-2025": "Lielbritānijas gadījuma izpētē Hinkley Point C avārijas atslēgums līdz 1,8 GW salīdzināts ar 1,32 GW Sizewell B gadījumā.",
+    "nrel-water-2011": "Kopsavilkumā un 7.–14. lpp. ūdens ņemšana nošķirta no patēriņa un salīdzinātas dzesēšanas sistēmas.",
+    "epa-cooling-intakes": "Paskaidro zivju, gliemju un ikru piespiešanu pie dzesēšanas ūdens ņemšanas būvēm un ievilkšanu tajās.",
+    "iaea-uranium-tailings-2020": "6.9. sadaļā, 101.–102. lpp., aplūkota pārstrādes atlikumu radioaktivitāte, smagie metāli, ķīmiskie apdraudējumi un ilgtermiņa izolācija.",
+    "puma-uranium-miners-2021": "Kopsavilkumā un 3. tabulā aprakstīti apvienoto urāna raktuvju darbinieku kohortu mirstības rādītāji, tostarp mazāks papildu plaušu vēža risks vēlāk darbā pieņemtajiem.",
+    "unscear-fukushima-2013": "Zinātniskā pielikuma A 76. punktā reģistrēta piesardzības un plānotā evakuācija un izskaidrots aptuvenais kopskaits.",
+    "who-fukushima-health-2016": "Sabiedrības veselības sadaļā radiācijas ietekme nošķirta no evakuācijas un pārvietošanas sociālajām un veselības sekām.",
+    "nea-liability-2022": "Paskaidro 700 miljonu eiro operatora atbildības minimumu un publiskā finansējuma līmeņus, kas palielina pieejamo kompensāciju vismaz līdz 1,5 miljardiem eiro.",
+    "bundestag-liability-2010": "PDF 8.–10. lpp. paskaidrota Vācijas neierobežotā juridiskā atbildība, 2,5 miljardu eiro finansiālais nodrošinājums un maksātnespējas radītais iztrūkums.",
+    "eca-decommissioning-2016": "72.–85. un 113.–115. punktā dokumentētas pārskatītas izmaksu aplēses un finansējuma iztrūkums, neiekļaujot galīgo apglabāšanu."
   }
 }

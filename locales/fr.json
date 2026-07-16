@@ -4,7 +4,7 @@
   "name": "Français",
   "meta": {
     "title": "L’énergie nucléaire n’est pas la solution",
-    "description": "Sept raisons, sources à l’appui, de ne pas faire du nouveau nucléaire l’investissement climatique par défaut.",
+    "description": "Des raisons étayées par des sources pour ne pas faire du nouveau nucléaire l’investissement climatique par défaut.",
     "ogDescription": "Un dossier étayé contre le choix du nouveau nucléaire comme investissement climatique par défaut."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Le texte intégral vérifié et toutes les sources figurent dans le dossier de vérification.",
     "factCheckLink": "Ouvrir le document de vérification",
     "scopeHeading": "Périmètre",
-    "argumentsHeading": "Sept problèmes posés par le nouveau nucléaire",
+    "argumentsHeading": "Problèmes posés par le nouveau nucléaire",
     "argumentsIntroduction": "D’abord les faits. Chaque fiche présente ensuite notre conclusion et la principale réserve à garder en tête.",
     "claim": "L’affirmation",
     "why": "Pourquoi cela compte pour les nouvelles constructions",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "L’énergie nucléaire n’est pas la solution.",
-    "introduction": "L’énergie nucléaire produit une électricité bas-carbone. Dans certains cas, maintenir un réacteur existant en service se justifie économiquement. Construire une nouvelle centrale soulève d’autres questions. Quand commencera-t-elle à produire ? Combien coûtera-t-elle ? Qui assumera le risque financier ? Comment seront gérés l’approvisionnement en combustible, les déchets et les impératifs de sécurité ? Au vu de ces critères, le nouveau nucléaire ne devrait pas être le choix climatique par défaut. Voici nos sept raisons.",
+    "introduction": "L’énergie nucléaire produit une électricité bas-carbone. Dans certains cas, maintenir un réacteur existant en service se justifie économiquement. Construire une nouvelle centrale soulève d’autres questions. Quand commencera-t-elle à produire ? Combien coûtera-t-elle ? Qui assumera le risque financier ? Comment seront gérés l’approvisionnement en combustible, les déchets et les impératifs de sécurité ? Au vu de ces critères, le nouveau nucléaire ne devrait pas être le choix climatique par défaut. Voici nos raisons.",
     "scope": "Nous nous intéressons ici à l’expansion du parc, en particulier aux nouveaux réacteurs en Europe et en Amérique du Nord. Nous ne prétendons ni que l’énergie nucléaire est fortement carbonée, ni que tous les réacteurs existants doivent fermer maintenant. La poursuite de l’exploitation et les prolongations de durée de vie doivent être évaluées au cas par cas.",
     "method": "Nous estimons que l’Europe ne devrait pas faire des nouveaux réacteurs une priorité climatique. Nous reconnaissons que l’énergie nucléaire émet peu de carbone sur l’ensemble de son cycle de vie et qu’il peut être pertinent de maintenir certaines centrales existantes en service. Chaque argument renvoie à ses sources, précise où et quand il s’applique et expose notre conclusion. Nous présentons aussi les faits qui vont à l’encontre de notre position. Si une source est erronée ou obsolète, merci de nous le signaler."
   },
@@ -60,17 +60,19 @@
       "title": "Les nouveaux réacteurs font peser le risque sur les contribuables et les investisseurs",
       "claim": "L’énergie nucléaire est peu coûteuse.",
       "evidence": [
-        "Les nouveaux réacteurs de grande taille mobilisent des sommes énormes dès le départ, puis accumulent des frais de financement pendant des années avant de vendre le moindre kilowattheure. L’IPCC a constaté que les projets de tête de série en Amérique du Nord et en Europe avaient demandé plus de 13 ans de construction et coûté trois à quatre fois leur budget initial."
+        "Les nouveaux réacteurs de grande taille mobilisent des sommes énormes dès le départ, puis accumulent des frais de financement pendant des années avant de vendre le moindre kilowattheure. L’IPCC a constaté que les projets de tête de série en Amérique du Nord et en Europe avaient demandé plus de 13 ans de construction et coûté trois à quatre fois leur budget initial.",
+        "Les réacteurs modernes peuvent techniquement adapter leur production aux variations de la demande. L’OCDE/AEN considère néanmoins que le fonctionnement continu en base reste le mode le plus économique : réduire la production diminue les ventes d’électricité, tandis que l’essentiel des coûts de financement et des coûts fixes d’exploitation demeure."
       ],
       "why": "Lorsque les budgets climatiques sont limités, la priorité devrait aller aux projets dont les coûts et les dates d’achèvement sont plus fiables.",
-      "context": "Les réacteurs existants constituent un cas distinct et peuvent être compétitifs. Le bilan des constructions varie aussi selon les régions. Les projets standardisés d’Asie de l’Est ont été plus rapides. Les dépassements ne sont donc pas inévitables."
+      "context": "Les réacteurs existants constituent un cas distinct et peuvent être compétitifs. Le bilan des constructions varie aussi selon les régions. Les projets standardisés d’Asie de l’Est ont été plus rapides. Les dépassements ne sont donc pas inévitables. Une exploitation nucléaire flexible est techniquement possible et peut contribuer à l’équilibre du réseau."
     },
     "construction-time": {
       "navTitle": "Délais",
       "title": "La durée de construction compte pour le climat",
       "claim": "Les nouveaux réacteurs apportent une réponse climatique rapide.",
       "evidence": [
-        "Un réacteur ne commence à éviter des émissions qu’une fois raccordé au réseau et en production. L’IPCC fait état de cinq à six ans pour de nombreuses constructions récentes en Asie de l’Est, mais de plus de 13 ans pour les projets de tête de série en Amérique du Nord et en Europe."
+        "Un réacteur ne commence à éviter des émissions qu’une fois raccordé au réseau et en production. L’IPCC fait état de cinq à six ans pour de nombreuses constructions récentes en Asie de l’Est, mais de plus de 13 ans pour les projets de tête de série en Amérique du Nord et en Europe.",
+        "La réalisation dépend aussi de travailleurs spécialisés et de fournisseurs dont les capacités ne peuvent pas être accrues du jour au lendemain. Dans l’enquête 2025 de l’IEA, plus de la moitié des organisations du secteur de l’énergie ont signalé de graves difficultés de recrutement ; dans les métiers du nucléaire, 1,7 travailleur approchait de la retraite pour chaque jeune entrant."
       ],
       "why": "Si des moyens éprouvés de produire une électricité propre peuvent être construits plus tôt, le nouveau nucléaire contribuera moins à réduire les émissions à court terme.",
       "context": "Un programme nucléaire standardisé disposant d’une chaîne d’approvisionnement bien établie pourrait néanmoins être utile à plus long terme. Notre propos porte sur ce qu’il faut construire en premier, et non sur la valeur d’un réacteur pendant toute sa durée de vie."
@@ -86,6 +88,26 @@
       "why": "Un réseau comptant de nombreux grands réacteurs similaires doit disposer de réserves, d’interconnexions et de moyens de remplacement suffisants pour faire face à des indisponibilités rares mais importantes.",
       "context": "La France a assuré l’alimentation électrique en 2022, puis la disponibilité du parc nucléaire s’est rétablie. Selon RTE, la perte de production liée à la chaleur en 2026 est restée limitée par rapport à la production totale du parc, et la France a conservé des marges positives. Le degré d’exposition varie selon le site et le système de refroidissement."
     },
+    "grid-reserves": {
+      "navTitle": "Réserves réseau",
+      "title": "La défaillance d’un grand réacteur devient un événement pour tout le réseau",
+      "claim": "Un grand réacteur apporte simplement plus de puissance au réseau.",
+      "evidence": [
+        "Les réseaux électriques maintiennent des réserves rapides pour faire face à leur plus grande perte soudaine crédible. Dans son document d’appui de 2013, ENTSO-E a fondé l’incident de référence de 3,000 MW pour l’Europe continentale sur deux unités nucléaires de 1,500 MW. Une étude britannique de 2025 a conclu que Hinkley Point C pouvait créer une défaillance allant jusqu’à 1,8 GW, contre 1,32 GW pour Sizewell B."
+      ],
+      "why": "Plus un bloc de production est grand, plus le système entier doit garder de réserves prêtes à compenser sa perte soudaine.",
+      "context": "Ce problème n’est pas propre au nucléaire. De grandes interconnexions et des raccordements éoliens en mer peuvent aussi déterminer la plus grande défaillance, et les batteries peuvent fournir des réserves rapides. Les réacteurs en fonctionnement contribuent également à l’inertie rotationnelle."
+    },
+    "cooling-water": {
+      "navTitle": "Eau de refroidissement",
+      "title": "Le refroidissement d’un réacteur exerce une pression sur les cours d’eau et la vie aquatique",
+      "claim": "Une fois construite, une centrale nucléaire a peu d’effets locaux sur l’environnement.",
+      "evidence": [
+        "Une étude du NREL a conclu que la conception du refroidissement pouvait compter davantage que le type de combustible. Les systèmes à circuit ouvert prélèvent 10 à 100 fois plus d’eau par unité d’électricité que les systèmes à recirculation, tandis que ces derniers en consomment au moins deux fois plus. Selon l’EPA des États-Unis, les prises d’eau peuvent tuer ou blesser des poissons, des crustacés et leurs œufs."
+      ],
+      "why": "La charge de refroidissement d’une centrale thermique se manifeste chaque fois que la centrale fonctionne et reste locale, même lorsque son électricité est bas-carbone.",
+      "context": "Le prélèvement n’est pas la consommation : la majeure partie de l’eau d’un circuit ouvert est restituée. L’eau de mer, la recirculation et le refroidissement à sec peuvent réduire certains effets, mais impliquent des coûts, des pertes d’eau et des compromis de performance différents."
+    },
     "supply-chain": {
       "navTitle": "Importations",
       "title": "L’énergie nucléaire ne met pas fin à la dépendance aux importations",
@@ -95,6 +117,16 @@
       ],
       "why": "Un réacteur construit dans le pays n’équivaut pas à un approvisionnement national en combustible.",
       "context": "L’uranium est compact et facile à stocker, le risque n’est donc pas le même que pour le gaz importé. Fin 2025, les énergéticiens de l’UE détenaient en moyenne des stocks suffisants pour plus de trois rechargements de réacteur. Le Canada était le premier fournisseur d’uranium."
+    },
+    "uranium-mining": {
+      "navTitle": "Extraction d’uranium",
+      "title": "L’extraction de l’uranium laisse des déchets à longue durée de vie",
+      "claim": "L’empreinte environnementale du nucléaire commence et se termine au réacteur.",
+      "evidence": [
+        "Selon l’IAEA, les résidus de traitement de l’uranium peuvent conserver jusqu’à 85 % de la radioactivité initiale du minerai et contenir aussi des métaux lourds ainsi que d’autres composés potentiellement nocifs. Une étude groupée de mineurs d’uranium en Amérique du Nord et en Europe a constaté une mortalité accrue par cancer du poumon, avec un excès plus faible parmi les travailleurs embauchés en 1965 ou après."
+      ],
+      "why": "Le cycle du combustible déplace une partie de la charge environnementale et des risques professionnels pour la santé du nucléaire loin de la centrale.",
+      "context": "Une grande partie des données sanitaires reflète des conditions de travail historiques. La ventilation moderne, le suivi des expositions, les installations étanchéifiées et une réglementation plus stricte peuvent réduire sensiblement les risques, mais les résidus exigent toujours un confinement à long terme."
     },
     "war-and-security": {
       "navTitle": "Sécurité",
@@ -106,15 +138,36 @@
       "why": "Un réacteur et son combustible usé doivent être protégés pendant des décennies, y compris lors de l’arrêt, en période d’instabilité politique et en temps de guerre.",
       "context": "Un réacteur ne peut pas exploser comme une bombe nucléaire, et une attaque ne provoque pas automatiquement une fusion du cœur. L’exploitation civile n’est pas un programme d’armement. Les garanties internationales visent à vérifier l’usage pacifique."
     },
-    "waste-disposal": {
-      "navTitle": "Déchets",
-      "title": "Une méthode de stockage n’est pas un centre de stockage en exploitation",
-      "claim": "Le problème des déchets est déjà résolu.",
+    "severe-accidents": {
+      "navTitle": "Accidents",
+      "title": "Des accidents rares peuvent perturber des régions entières",
+      "claim": "Les accidents graves de réacteur sont trop improbables pour compter dans la planification.",
       "evidence": [
-        "En 2024, l’IAEA indiquait qu’aucun centre de stockage géologique pour déchets de haute activité ou combustible usé n’était en exploitation. En mars 2026, les installations de Posiva à Olkiluoto, en Finlande, faisaient toujours l’objet d’un examen en vue de l’autorisation d’exploitation."
+        "L’UNSCEAR a recensé environ 118 mille personnes évacuées après Fukushima, y compris des personnes évacuées pour des raisons autres que l’urgence nucléaire. L’OMS ne signale ni lésion aiguë due aux rayonnements ni décès attribuable à l’exposition aux rayonnements, tandis que l’évacuation et le déplacement ont entraîné de vastes conséquences sociales, économiques et sanitaires."
       ],
-      "why": "Aux dates de ces rapports, un nouveau réacteur aurait produit davantage de combustible usé avant qu’un centre destiné à le stocker ne soit en exploitation.",
-      "context": "Les connaissances scientifiques étayent le stockage géologique profond. Reste à faire autoriser et construire les centres de stockage, puis à les mettre en exploitation."
+      "why": "Même avec une faible probabilité, l’évacuation, la perte de logements, l’assainissement et les indemnisations peuvent toucher pendant des années des populations bien au-delà de la centrale.",
+      "context": "Fukushima ne permet pas d’établir la probabilité d’un accident dans un réacteur moderne ; celle-ci dépend de la conception, du site, de l’exploitation et de la préparation aux situations d’urgence. Les données ne permettent pas d’affirmer qu’il y a eu des décès massifs dus aux rayonnements à Fukushima."
+    },
+    "liability-coverage": {
+      "navTitle": "Responsabilité",
+      "title": "La police d’assurance ne couvre pas la totalité du risque d’accident",
+      "claim": "L’exploitant ou son assureur supporte tous les coûts d’un accident.",
+      "evidence": [
+        "La convention de Paris révisée fixe la responsabilité de l’exploitant à un minimum de 700 millions d’euros. Dans le système de Bruxelles, des fonds publics complètent les indemnisations disponibles pour atteindre au moins 1,5 milliard d’euros. L’Allemagne applique des règles plus strictes : la responsabilité de l’exploitant y est en principe illimitée, mais la garantie financière obligatoire est plafonnée à 2,5 milliards d’euros."
+      ],
+      "why": "Le montant garanti à l’avance n’est pas égal aux pertes financières que pourrait provoquer un accident régional grave ; l’État et la société conservent une partie du risque.",
+      "context": "Les règles nationales varient, et 700 millions d’euros constituent un minimum, non un maximum universel. La responsabilité objective et canalisée permet aux demandeurs de se tourner vers un seul exploitant responsable, et les États peuvent exiger une couverture supérieure."
+    },
+    "waste-disposal": {
+      "navTitle": "Déchets et démantèlement",
+      "title": "Les déchets et le démantèlement survivent au réacteur",
+      "claim": "Les déchets et le démantèlement sont réglés et entièrement financés.",
+      "evidence": [
+        "En 2024, l’IAEA indiquait qu’aucun centre de stockage géologique pour déchets de haute activité ou combustible usé n’était en exploitation. En mars 2026, les installations de Posiva à Olkiluoto, en Finlande, faisaient toujours l’objet d’un examen en vue de l’autorisation d’exploitation.",
+        "Pour trois programmes de démantèlement de l’UE portant sur d’anciens réacteurs arrêtés prématurément, la Cour des comptes européenne a constaté que les estimations de coûts avaient augmenté de 40 %, passant de 4,1 milliards d’euros en 2010 à 5,7 milliards en 2015, ce qui laissait un déficit de financement de 1,7 milliard avant même le stockage définitif."
+      ],
+      "why": "Un nouveau réacteur crée des obligations qui persistent après qu’il cesse de rapporter, de sorte que les fonds et les institutions doivent rester suffisants pendant des décennies.",
+      "context": "Les connaissances scientifiques étayent le stockage géologique profond, et des fonds bien conçus peuvent internaliser les coûts futurs. Les réacteurs audités étaient des projets hérités atypiques, et non une prévision pour toutes les centrales modernes. Les centres de stockage doivent encore être autorisés, construits et exploités."
     },
     "smr-scale": {
       "navTitle": "Petits réacteurs",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "La section 1.1, p. 2 de la version imprimée (p. 12 du PDF), indique qu’aucun centre de stockage géologique pour déchets de haute activité, y compris le combustible usé, n’était en exploitation lors de la publication.",
     "stuk-onkalo-2026": "L’article 19, référence 125 (p. 4 du PDF), indique que les installations de Posiva à Olkiluoto faisaient l’objet d’un examen en vue de l’autorisation d’exploitation.",
     "nrc-radioactive-waste": "Définit le combustible usé des réacteurs et les déchets radioactifs de haute activité, et décrit leur gestion actuelle.",
-    "iaea-smr-2025": "Rend compte des évolutions mondiales concernant les SMR, notamment des unités en exploitation en Chine et en Russie."
+    "iaea-smr-2025": "Rend compte des évolutions mondiales concernant les SMR, notamment des unités en exploitation en Chine et en Russie.",
+    "nea-load-following-2021": "Le résumé et le rapport expliquent que les réacteurs peuvent adapter leur charge, tandis que le fonctionnement continu en base reste le mode le plus simple et le plus économique.",
+    "iea-employment-2025": "Le résumé analytique fait état de difficultés de recrutement, de pénuries en ingénierie nucléaire et du ratio de 1,7 travailleur proche de la retraite pour un jeune entrant dans les métiers du nucléaire.",
+    "entsoe-reserves-2013": "Les p. 57 et 109–110 du PDF expliquent l’incident de référence de 3,000 MW et son fondement sur deux unités nucléaires de 1,500 MW.",
+    "energy-policy-contingency-2025": "L’étude de cas sur la Grande-Bretagne compare une défaillance de Hinkley Point C allant jusqu’à 1,8 GW à 1,32 GW pour Sizewell B.",
+    "nrel-water-2011": "Le résumé analytique et les p. 7–14 distinguent le prélèvement d’eau de la consommation et comparent les systèmes de refroidissement.",
+    "epa-cooling-intakes": "Explique l’impact et l’entraînement des poissons, des crustacés et des œufs dans les prises d’eau de refroidissement.",
+    "iaea-uranium-tailings-2020": "La section 6.9, p. 101–102, traite de la radioactivité des résidus, des métaux lourds, des risques chimiques et du confinement à long terme.",
+    "puma-uranium-miners-2021": "Le résumé et le tableau 3 présentent les profils de mortalité de cohortes regroupées de mineurs d’uranium, notamment l’excès plus faible de cancers du poumon parmi les personnes embauchées plus tard.",
+    "unscear-fukushima-2013": "L’annexe scientifique A, paragraphe 76, rend compte des évacuations préventives et organisées et explique le total approximatif.",
+    "who-fukushima-health-2016": "La section sur la santé publique distingue les effets des rayonnements des conséquences sociales et sanitaires de l’évacuation et du déplacement.",
+    "nea-liability-2022": "Explique le minimum de 700 millions d’euros à la charge de l’exploitant et les tranches publiques qui portent l’indemnisation disponible à au moins 1,5 milliard d’euros.",
+    "bundestag-liability-2010": "Les p. 8–10 du PDF expliquent la responsabilité juridique illimitée de l’Allemagne, la garantie financière de 2,5 milliards d’euros et l’écart en cas d’insolvabilité.",
+    "eca-decommissioning-2016": "Les paragraphes 72–85 et 113–115 consignent les estimations de coûts révisées et le déficit de financement, hors stockage définitif."
   }
 }

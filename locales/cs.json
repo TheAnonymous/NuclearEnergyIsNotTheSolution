@@ -4,7 +4,7 @@
   "name": "Čeština",
   "meta": {
     "title": "Jaderná energetika není řešením",
-    "description": "Sedm důvodů podložených zdroji, proč by nové jaderné elektrárny neměly být první volbou pro investice do ochrany klimatu.",
+    "description": "Důvody podložené zdroji, proč by nové jaderné elektrárny neměly být první volbou pro investice do ochrany klimatu.",
     "ogDescription": "Argumenty podložené zdroji proti tomu, aby se nové jaderné elektrárny staly první volbou pro investice do ochrany klimatu."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Úplný ověřený text a všechny zdroje jsou k dispozici v dokumentu s kontrolou faktů.",
     "factCheckLink": "Otevřít dokument s kontrolou faktů",
     "scopeHeading": "Rozsah",
-    "argumentsHeading": "Sedm problémů nových jaderných elektráren",
+    "argumentsHeading": "Problémy nových jaderných elektráren",
     "argumentsIntroduction": "Fakta jsou na prvním místě. Každá karta poté uvádí náš závěr a nejdůležitější výhradu.",
     "claim": "Tvrzení",
     "why": "Význam pro nové projekty",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Jaderná energetika není řešením.",
-    "introduction": "Jaderná energetika vyrábí nízkouhlíkovou elektřinu. V některých případech dává ekonomický smysl ponechat stávající reaktor v provozu. Výstavba nové elektrárny je jiná otázka. Potřebujeme vědět, kdy začne vyrábět, kolik bude stát, kdo ponese finanční riziko a jak se zajistí dodávky paliva, nakládání s odpadem a bezpečnost. Podle těchto kritérií by nové jaderné elektrárny neměly být první volbou pro ochranu klimatu. Zde je našich sedm důvodů.",
+    "introduction": "Jaderná energetika vyrábí nízkouhlíkovou elektřinu. V některých případech dává ekonomický smysl ponechat stávající reaktor v provozu. Výstavba nové elektrárny je jiná otázka. Potřebujeme vědět, kdy začne vyrábět, kolik bude stát, kdo ponese finanční riziko a jak se zajistí dodávky paliva, nakládání s odpadem a bezpečnost. Podle těchto kritérií by nové jaderné elektrárny neměly být první volbou pro ochranu klimatu. Zde jsou naše důvody.",
     "scope": "Zabýváme se zde rozšiřováním jaderné energetiky, zejména novými reaktory v Evropě a Severní Americe. Netvrdíme, že jaderná energetika má vysoké emise uhlíku ani že by se nyní měl odstavit každý stávající reaktor. Pokračování provozu a prodlužování životnosti vyžadují samostatné posouzení každého případu.",
     "method": "Tvrdíme, že Evropa by z nových reaktorů neměla dělat klimatickou prioritu. Uznáváme, že jaderná energetika má nízké emise během celého životního cyklu a že některé stávající elektrárny stojí za to ponechat v provozu. Každý argument odkazuje na podkladové důkazy, uvádí, kde a kdy platí, a vysvětluje náš závěr. Zahrnujeme také fakta, která hovoří proti našemu stanovisku. Pokud je některý zdroj chybný nebo zastaralý, dejte nám prosím vědět."
   },
@@ -60,17 +60,19 @@
       "title": "Nové reaktory přenášejí riziko na daňové poplatníky a investory",
       "claim": "Jaderná energetika je levná.",
       "evidence": [
-        "Nové velké reaktory vyžadují obrovské počáteční investice a poté roky financování, než začnou prodávat elektřinu. IPCC zjistil, že výstavba prvních projektů svého druhu v Severní Americe a Evropě trvala déle než 13 let a stála trojnásobek až čtyřnásobek původních rozpočtů."
+        "Nové velké reaktory vyžadují obrovské počáteční investice a poté roky financování, než začnou prodávat elektřinu. IPCC zjistil, že výstavba prvních projektů svého druhu v Severní Americe a Evropě trvala déle než 13 let a stála trojnásobek až čtyřnásobek původních rozpočtů.",
+        "Moderní reaktory mohou technicky přizpůsobovat výkon změnám poptávky. OECD/NEA přesto označuje stálý provoz v základním zatížení za nejekonomičtější režim: snížení výkonu omezuje prodej elektřiny, zatímco většina nákladů na financování a fixních provozních nákladů trvá."
       ],
       "why": "Jsou-li rozpočty na ochranu klimatu omezené, měly by mít přednost projekty s předvídatelnějšími náklady a termíny dokončení.",
-      "context": "Stávající reaktory jsou samostatným případem a mohou být nákladově konkurenceschopné. Výsledky výstavby se také liší podle regionu. Standardizované projekty ve východní Asii byly rychlejší, takže překročení nákladů a termínů není nevyhnutelné."
+      "context": "Stávající reaktory jsou samostatným případem a mohou být nákladově konkurenceschopné. Výsledky výstavby se také liší podle regionu. Standardizované projekty ve východní Asii byly rychlejší, takže překročení nákladů a termínů není nevyhnutelné. Flexibilní provoz reaktorů je technicky možný a může podporovat síť."
     },
     "construction-time": {
       "navTitle": "Čas",
       "title": "Doba výstavby je pro klima podstatná",
       "claim": "Nové reaktory jsou rychlým řešením klimatické změny.",
       "evidence": [
-        "Reaktor začíná snižovat emise až po připojení k síti. IPCC uvádí pět až šest let u mnoha nedávných staveb ve východní Asii, ale více než 13 let u prvních projektů svého druhu v Severní Americe a Evropě."
+        "Reaktor začíná snižovat emise až po připojení k síti. IPCC uvádí pět až šest let u mnoha nedávných staveb ve východní Asii, ale více než 13 let u prvních projektů svého druhu v Severní Americe a Evropě.",
+        "Realizace závisí také na specializovaných pracovnících a dodavatelích, jejichž kapacitu nelze rozšířit přes noc. V průzkumu IEA z roku 2025 uvedla více než polovina energetických organizací kritická omezení náboru; v jaderných profesích připadalo na každého mladého nováčka 1,7 pracovníka blížícího se důchodu."
       ],
       "why": "Pokud lze osvědčené čisté zdroje elektřiny zprovoznit dříve, nové jaderné elektrárny přispějí v blízké budoucnosti ke snížení emisí méně.",
       "context": "Standardizovaný jaderný program se zavedeným dodavatelským řetězcem by přesto mohl pomoci v delším časovém horizontu. Jde nám o to, co stavět nejdříve, nikoli o to, zda má reaktor hodnotu za celou dobu své životnosti."
@@ -86,6 +88,26 @@
       "why": "Síť s mnoha podobnými velkými reaktory potřebuje dostatečné rezervy, přeshraniční propojení a náhradní zdroje, aby zvládla vzácné, ale rozsáhlé výpadky.",
       "context": "Francie v roce 2022 udržela dodávky elektřiny a disponibilnost jaderných zdrojů se později zotavila. RTE uvádí, že ztráta výroby způsobená vedry v roce 2026 zůstala v porovnání s celkovou výrobou flotily omezená a Francie si zachovala kladnou výkonovou rezervu. Rozsah omezení se liší podle lokality a chladicího systému."
     },
+    "grid-reserves": {
+      "navTitle": "Síťové rezervy",
+      "title": "Výpadek jednoho velkého reaktoru se týká celé soustavy",
+      "claim": "Velký reaktor znamená pouze více výkonu v síti.",
+      "evidence": [
+        "Elektrizační soustavy udržují rychlé rezervy pro největší věrohodný náhlý výpadek. Ve svém podpůrném dokumentu z roku 2013 ENTSO-E založila referenční událost kontinentální Evropy o výkonu 3.000 MW na dvou jaderných blocích po 1.500 MW. Britská studie z roku 2025 zjistila, že Hinkley Point C může způsobit výpadek až 1,8 GW, oproti 1,32 GW u Sizewell B."
+      ],
+      "why": "Čím větší je jeden blok, tím větší rezervní výkon musí celá soustava držet připravený pro jeho náhlý výpadek.",
+      "context": "Netýká se to jen jaderné energetiky. Největší výpadek mohou určovat také velká přeshraniční vedení a přípojky větrných elektráren na moři a rychlé rezervy mohou poskytovat baterie. Provozované reaktory také přispívají rotační setrvačností."
+    },
+    "cooling-water": {
+      "navTitle": "Chladicí voda",
+      "title": "Chlazení reaktoru zatěžuje řeky a vodní organismy",
+      "claim": "Po výstavbě má jaderná elektrárna malý místní dopad na životní prostředí.",
+      "evidence": [
+        "Přehled NREL zjistil, že konstrukce chlazení může být důležitější než druh paliva. Průtočné systémy odebírají na jednotku elektřiny 10–100krát více vody než recirkulační systémy, zatímco recirkulační systémy spotřebují nejméně dvakrát více vody. Americká EPA uvádí, že odběrné konstrukce mohou zabíjet nebo zraňovat ryby, korýše a jejich jikry."
+      ],
+      "why": "Zátěž spojená s chlazením tepelné elektrárny vzniká při každém jejím provozu a působí místně, i když je její elektřina nízkouhlíková.",
+      "context": "Odběr vody není totéž co její spotřeba: většina vody v průtočném systému se vrací. Mořská voda, recirkulační a suché chlazení mohou omezit konkrétní dopady, ale liší se náklady, ztrátami vody a vlivem na výkon."
+    },
     "supply-chain": {
       "navTitle": "Dovoz",
       "title": "Jaderná energetika neukončuje závislost na dovozu",
@@ -95,6 +117,16 @@
       ],
       "why": "Reaktor postavený doma není totéž co domácí dodávky paliva.",
       "context": "Uran je kompaktní a snadno se skladuje, takže nejde o stejné riziko jako u dováženého plynu. Na konci roku 2025 měly energetické společnosti v EU zásoby v průměru na více než tři výměny paliva v reaktoru. Kanada byla největším dodavatelem uranu."
+    },
+    "uranium-mining": {
+      "navTitle": "Těžba uranu",
+      "title": "Těžba uranu zanechává dlouhodobý proud odpadu",
+      "claim": "Ekologická stopa jaderné energetiky začíná a končí u reaktoru.",
+      "evidence": [
+        "Podle IAEA mohou zbytky po zpracování uranové rudy zachovat až 85% původní radioaktivity rudy a obsahují také těžké kovy a další potenciálně škodlivé sloučeniny. Společná studie horníků uranu v Severní Americe a Evropě zjistila zvýšenou úmrtnost na rakovinu plic, přičemž u pracovníků přijatých v roce 1965 nebo později byl přebytek menší."
+      ],
+      "why": "Palivový cyklus přesouvá část environmentální zátěže a zátěže pro zdraví pracovníků mimo elektrárnu.",
+      "context": "Velká část zdravotních důkazů odráží historické pracovní podmínky. Moderní ventilace, sledování expozice, izolovaná zařízení a přísnější regulace mohou riziko podstatně snížit, zbytky po zpracování však stále vyžadují dlouhodobou izolaci."
     },
     "war-and-security": {
       "navTitle": "Bezpečnost",
@@ -106,15 +138,36 @@
       "why": "Reaktor a jeho vyhořelé palivo potřebují ochranu po desítky let, a to i během odstávky, politické nestability a války.",
       "context": "Reaktor nemůže vybuchnout jako jaderná bomba a útok automaticky nezpůsobí roztavení aktivní zóny. Civilní provoz není zbrojní program. Mezinárodní záruky mají ověřovat mírové využití."
     },
-    "waste-disposal": {
-      "navTitle": "Odpad",
-      "title": "Metoda ukládání ještě neznamená úložiště v provozu",
-      "claim": "Problém s odpadem je již vyřešen.",
+    "severe-accidents": {
+      "navTitle": "Havárie",
+      "title": "Vzácné havárie mohou narušit celé regiony",
+      "claim": "Těžké havárie reaktorů jsou příliš nepravděpodobné, aby je plánování muselo zohlednit.",
       "evidence": [
-        "IAEA v roce 2024 uvedla, že nebylo v provozu žádné geologické úložiště vysoce radioaktivního odpadu ani vyhořelého paliva. V březnu 2026 zařízení společnosti Posiva ve finském Olkiluotu stále procházela posuzováním provozní licence."
+        "UNSCEAR zaznamenal po Fukušimě přibližně 118 tisíc evakuovaných osob, včetně lidí evakuovaných z jiných důvodů než kvůli jaderné mimořádné události. WHO neuvádí akutní radiační zranění ani úmrtí způsobená ozářením, zatímco evakuace a přesídlení způsobily rozsáhlé sociální, ekonomické a zdravotní škody."
       ],
-      "why": "Podle stavu k datu těchto zpráv by nový reaktor vyráběl další vyhořelé palivo ještě před zprovozněním úložiště, které je pro něj určeno.",
-      "context": "Vědecké poznatky podporují hlubinné geologické ukládání. Nevyřešeným úkolem zůstává úložiště povolit, postavit a uvést do provozu."
+      "why": "I při nízké pravděpodobnosti mohou evakuace, ztráta domovů, sanace a odškodnění po léta ovlivňovat komunity daleko za elektrárnou.",
+      "context": "Fukušima neurčuje pravděpodobnost havárie moderního reaktoru; ta závisí na konstrukci, lokalitě, provozu a havarijní připravenosti. Důkazy nepodporují tvrzení o masových úmrtích způsobených radiací ve Fukušimě."
+    },
+    "liability-coverage": {
+      "navTitle": "Odpovědnost",
+      "title": "Pojistka nekryje celé riziko havárie",
+      "claim": "Veškeré náklady havárie nese provozovatel nebo jeho pojišťovna.",
+      "evidence": [
+        "Revidovaná Pařížská úmluva stanoví minimální odpovědnost provozovatele na 700 milionů eur. V bruselském systému doplňují veřejné prostředky dostupné odškodnění nejméně na 1,5 miliardy eur. Německo má přísnější pravidla: odpovědnost provozovatele je v zásadě neomezená, ale povinné finanční zajištění je omezeno na 2,5 miliardy eur."
+      ],
+      "why": "Předem zajištěná částka není totéž co finanční ztráta, kterou může způsobit závažná regionální havárie; část rizika zůstává státu a společnosti.",
+      "context": "Vnitrostátní pravidla se liší a 700 milionů eur je minimum, nikoli univerzální maximum. Přísná odpovědnost soustředěná na provozovatele dává poškozeným jediného odpovědného provozovatele a státy mohou požadovat vyšší krytí."
+    },
+    "waste-disposal": {
+      "navTitle": "Odpad a demontáž",
+      "title": "Odpad a demontáž přetrvají reaktor",
+      "claim": "Odpad i demontáž jsou vyřešeny a plně financovány.",
+      "evidence": [
+        "IAEA v roce 2024 uvedla, že nebylo v provozu žádné geologické úložiště vysoce radioaktivního odpadu ani vyhořelého paliva. V březnu 2026 zařízení společnosti Posiva ve finském Olkiluotu stále procházela posuzováním provozní licence.",
+        "U tří programů EU pro vyřazování starších, předčasně odstavených reaktorů z provozu Evropský účetní dvůr zjistil, že odhady nákladů vzrostly o 40% z 4,1 miliardy eur v roce 2010 na 5,7 miliardy eur v roce 2015. Ještě před konečným uložením tak chybělo 1,7 miliardy eur."
+      ],
+      "why": "Nový reaktor vytváří závazky, které pokračují i poté, co přestane vydělávat, proto musí fondy a instituce zůstat dostatečné po celá desetiletí.",
+      "context": "Vědecké poznatky podporují hlubinné geologické ukládání a dobře navržené fondy mohou zahrnout budoucí náklady do projektu. Kontrolované reaktory byly neobvyklými staršími projekty, nikoli předpovědí pro každou moderní elektrárnu. Úložiště je stále nutné povolit, postavit a provozovat."
     },
     "smr-scale": {
       "navTitle": "Malé reaktory",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Oddíl 1.1, tištěná s. 2 (PDF s. 12), uvádí, že v době zveřejnění nebylo v provozu žádné geologické úložiště vysoce radioaktivního odpadu včetně vyhořelého paliva.",
     "stuk-onkalo-2026": "Článek 19, odkaz 125 (PDF s. 4), uvádí, že zařízení společnosti Posiva v Olkiluotu procházela posuzováním provozní licence.",
     "nrc-radioactive-waste": "Definuje vyhořelé reaktorové palivo a vysoce radioaktivní odpad a popisuje současné nakládání s nimi.",
-    "iaea-smr-2025": "Informuje o vývoji SMR ve světě, včetně provozovaných jednotek v Číně a Rusku."
+    "iaea-smr-2025": "Informuje o vývoji SMR ve světě, včetně provozovaných jednotek v Číně a Rusku.",
+    "nea-load-following-2021": "Abstrakt a zpráva vysvětlují, že reaktory mohou sledovat zatížení, ale stálý provoz v základním zatížení zůstává nejjednodušším a nejekonomičtějším režimem.",
+    "iea-employment-2025": "Shrnutí popisuje omezení náboru, nedostatek jaderných inženýrů a poměr 1,7 pracovníka blížícího se důchodu na každého mladého nováčka v jaderných profesích.",
+    "entsoe-reserves-2013": "Strany 57 a 109–110 souboru PDF vysvětlují referenční událost o výkonu 3.000 MW a její základ ve dvou jaderných blocích po 1.500 MW.",
+    "energy-policy-contingency-2025": "Britská případová studie porovnává výpadek až 1,8 GW u Hinkley Point C s 1,32 GW u Sizewell B.",
+    "nrel-water-2011": "Shrnutí a strany 7–14 rozlišují odběr vody od spotřeby a porovnávají systémy chlazení.",
+    "epa-cooling-intakes": "Vysvětluje zachycení ryb, korýšů a jiker na konstrukcích odběru chladicí vody a jejich vtažení do systému.",
+    "iaea-uranium-tailings-2020": "Oddíl 6.9, strany 101–102, se zabývá radioaktivitou zbytků po zpracování, těžkými kovy, chemickými riziky a dlouhodobou izolací.",
+    "puma-uranium-miners-2021": "Abstrakt a tabulka 3 uvádějí vzorce úmrtnosti spojených kohort horníků uranu, včetně menšího přebytku úmrtí na rakovinu plic u později přijatých pracovníků.",
+    "unscear-fukushima-2013": "Vědecká příloha A, odstavec 76, zaznamenává preventivní a plánovanou evakuaci a vysvětluje přibližný celkový počet.",
+    "who-fukushima-health-2016": "Oddíl o veřejném zdraví rozlišuje účinky záření od sociálních a zdravotních následků evakuace a přesídlení.",
+    "nea-liability-2022": "Vysvětluje minimální odpovědnost provozovatele ve výši 700 milionů eur a veřejné úrovně financování, které zvyšují dostupnou náhradu nejméně na 1,5 miliardy eur.",
+    "bundestag-liability-2010": "Strany 8–10 souboru PDF vysvětlují neomezenou právní odpovědnost v Německu, finanční zajištění ve výši 2,5 miliardy eur a mezeru při platební neschopnosti.",
+    "eca-decommissioning-2016": "Odstavce 72–85 a 113–115 dokumentují revidované odhady nákladů a mezeru ve financování bez konečného uložení."
   }
 }

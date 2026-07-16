@@ -4,7 +4,7 @@
   "name": "Eesti",
   "meta": {
     "title": "Tuumaenergia ei ole lahendus",
-    "description": "Seitse allikatele tuginevat põhjust, miks uue tuumaenergia rajamine ei peaks olema kliimainvesteeringute põhivalik.",
+    "description": "Allikatele tuginevad põhjused, miks uue tuumaenergia rajamine ei peaks olema kliimainvesteeringute põhivalik.",
     "ogDescription": "Allikatele tuginev seisukoht selle vastu, et uue tuumaenergia rajamine oleks kliimainvesteeringute põhivalik."
   },
   "ui": {
@@ -21,7 +21,7 @@
     "factCheckAvailable": "Kogu kontrollitud tekst ja kõik allikad on esitatud faktikontrolli dokumendis.",
     "factCheckLink": "Ava faktikontrolli dokument",
     "scopeHeading": "Käsitlusala",
-    "argumentsHeading": "Seitse probleemi uute tuumajaamadega",
+    "argumentsHeading": "Uute tuumajaamade probleemid",
     "argumentsIntroduction": "Kõigepealt faktid. Seejärel esitab iga kaart meie järelduse ja kõige olulisema möönduse.",
     "claim": "Väide",
     "why": "Miks see on uute jaamade puhul oluline",
@@ -50,7 +50,7 @@
   },
   "page": {
     "title": "Tuumaenergia ei ole lahendus.",
-    "introduction": "Tuumaenergia toodab väikese süsinikuheitega elektrit. Mõnel juhul on olemasoleva reaktori töös hoidmine majanduslikult mõistlik. Uue jaama ehitamist tuleb aga hinnata teisiti. Peame teadma, millal see elektrit tootma hakkab, kui palju see maksab, kes võtab finantsriski enda kanda ning kuidas tagatakse kütusevarustus ja lahendatakse jäätmete ning julgeolekuga seotud küsimused. Selle mõõdupuu järgi ei peaks uue tuumaenergia rajamine olema kliimapoliitika põhivalik. Siin on meie seitse põhjust.",
+    "introduction": "Tuumaenergia toodab väikese süsinikuheitega elektrit. Mõnel juhul on olemasoleva reaktori töös hoidmine majanduslikult mõistlik. Uue jaama ehitamist tuleb aga hinnata teisiti. Peame teadma, millal see elektrit tootma hakkab, kui palju see maksab, kes võtab finantsriski enda kanda ning kuidas tagatakse kütusevarustus ja lahendatakse jäätmete ning julgeolekuga seotud küsimused. Selle mõõdupuu järgi ei peaks uue tuumaenergia rajamine olema kliimapoliitika põhivalik. Siin on meie põhjendused.",
     "scope": "Keskendume siin tuumaenergia laiendamisele, eelkõige uutele reaktoritele Euroopas ja Põhja-Ameerikas. Me ei väida, et tuumaenergia oleks suure süsinikuheitega või et kõik olemasolevad reaktorid tuleks kohe sulgeda. Töö jätkamist ja kasutusea pikendamist tuleb hinnata juhtumipõhiselt.",
     "method": "Leiame, et Euroopa ei peaks seadma uusi reaktoreid kliimapoliitika prioriteediks. Mööname, et tuumaenergia olelusringi heitkogused on väikesed ja et mõne olemasoleva jaama töös hoidmine on põhjendatud. Iga argument viitab selle aluseks olevatele tõenditele, täpsustab, kus ja millal see kehtib, ning selgitab meie järeldust. Esitame ka meie seisukoha vastu rääkivad faktid. Kui mõni allikas on ekslik või aegunud, andke meile teada."
   },
@@ -60,17 +60,19 @@
       "title": "Uute reaktorite kulud jäävad maksumaksjate ja investorite kanda",
       "claim": "Tuumaenergia on odav.",
       "evidence": [
-        "Uued suured reaktorid nõuavad alguses tohutuid summasid ja seejärel aastaid rahastamist, enne kui nad elektrit müüma hakkavad. IPCC leidis, et esimeste omataoliste projektide ehitamine võttis Põhja-Ameerikas ja Euroopas üle 13 aasta ning need läksid maksma kolm kuni neli korda rohkem kui algselt eelarvestatud."
+        "Uued suured reaktorid nõuavad alguses tohutuid summasid ja seejärel aastaid rahastamist, enne kui nad elektrit müüma hakkavad. IPCC leidis, et esimeste omataoliste projektide ehitamine võttis Põhja-Ameerikas ja Euroopas üle 13 aasta ning need läksid maksma kolm kuni neli korda rohkem kui algselt eelarvestatud.",
+        "Tänapäevased reaktorid suudavad tehniliselt kohandada võimsust nõudluse muutustega. OECD/NEA peab siiski ühtlast baasvõimsusel töötamist kõige ökonoomsemaks: võimsuse vähendamine kahandab elektrimüüki, samal ajal kui enamik rahastus- ja püsivatest tegevuskuludest jätkub."
       ],
       "why": "Kui kliimaeelarved on piiratud, tuleks eelistada projekte, mille kulud ja valmimistähtajad on kindlamad.",
-      "context": "Olemasolevad reaktorid on eraldi juhtum ja võivad olla kulukonkurentsivõimelised. Ehituskogemus erineb ka piirkonniti. Ida-Aasia standarditud projektid on valminud kiiremini, seega ei ole eelarve ületamine vältimatu."
+      "context": "Olemasolevad reaktorid on eraldi juhtum ja võivad olla kulukonkurentsivõimelised. Ehituskogemus erineb ka piirkonniti. Ida-Aasia standarditud projektid on valminud kiiremini, seega ei ole eelarve ületamine vältimatu. Tuumajaama paindlik käitamine on tehniliselt võimalik ja võib elektrivõrku toetada."
     },
     "construction-time": {
       "navTitle": "Aeg",
       "title": "Ehitusaeg on kliima jaoks oluline",
       "claim": "Uued reaktorid on kiire kliimalahendus.",
       "evidence": [
-        "Reaktor hakkab heitkoguseid vältima alles pärast elektrivõrguga ühendamist. IPCC andmetel võttis paljude hiljutiste Ida-Aasia projektide ehitamine viis kuni kuus aastat, ent esimestel omataolistel projektidel Põhja-Ameerikas ja Euroopas üle 13 aasta."
+        "Reaktor hakkab heitkoguseid vältima alles pärast elektrivõrguga ühendamist. IPCC andmetel võttis paljude hiljutiste Ida-Aasia projektide ehitamine viis kuni kuus aastat, ent esimestel omataolistel projektidel Põhja-Ameerikas ja Euroopas üle 13 aasta.",
+        "Projektide teostamine sõltub ka erioskustega töötajatest ja tarnijatest, kelle hulka ei saa üleöö suurendada. IEA 2025. aasta küsitluses teatas üle poole energiaorganisatsioonidest kriitilistest värbamistakistustest; tuumaenergeetikas lähenes iga noore siseneja kohta pensionieale 1,7 töötajat."
       ],
       "why": "Kui end tõestanud puhast energiat saab rajada varem, vähendab uus tuumaenergia lähiajal heitkoguseid vähem.",
       "context": "Standarditud tuumaenergiaprogramm koos väljakujunenud tarneahelaga võiks pikemas perspektiivis siiski kasulik olla. Meie küsimus on selles, mida ehitada esimesena, mitte selles, kas reaktoril on kogu kasutusea jooksul väärtus."
@@ -86,6 +88,26 @@
       "why": "Elektrivõrk, kus on palju sarnaseid suuri reaktoreid, vajab harvade, kuid ulatuslike seisakute katmiseks piisavalt reserve, võrguühendusi ja asendusvõimsust.",
       "context": "Prantsusmaa elektrivarustus toimis 2022. aastal ja tuumaenergia käideldavus hiljem taastus. RTE sõnul jäi kuumusest tingitud tootmiskadu 2026. aastal kogu reaktoripargi toodanguga võrreldes piiratuks ning Prantsusmaa võimsusvarud jäid positiivseks. Mõju ulatus sõltub asukohast ja jahutussüsteemist."
     },
+    "grid-reserves": {
+      "navTitle": "Võrgureservid",
+      "title": "Ühe suure reaktori rike mõjutab kogu elektrisüsteemi",
+      "claim": "Suur reaktor tähendab lihtsalt rohkem võimsust võrgus.",
+      "evidence": [
+        "Elektrisüsteemid hoiavad kiireid reserve suurima usutava äkilise võimsuskao jaoks. ENTSO-E võttis oma 2013. aasta tugidokumendis Mandri-Euroopa 3.000 MW suuruse võrdlushäire aluseks kaks 1.500 MW tuumaplokki. 2025. aasta Briti uuringus leiti, et Hinkley Point C võib tekitada kuni 1,8 GW suuruse häire, võrreldes Sizewell B 1,32 GW-ga."
+      ],
+      "why": "Mida suurem on üksik energiaplokk, seda rohkem reservvõimsust peab kogu süsteem selle äkilise kadumise puhuks valmis hoidma.",
+      "context": "See ei puuduta ainult tuumaenergiat. Ka suured võrguühendused ja meretuuleparkide ühendused võivad määrata suurima häire ning akud võivad pakkuda kiireid reserve. Töötavad reaktorid annavad süsteemile ka pöörlevat inertsi."
+    },
+    "cooling-water": {
+      "navTitle": "Jahutusvesi",
+      "title": "Reaktori jahutamine koormab jõgesid ja vee-elustikku",
+      "claim": "Pärast valmimist on tuumajaama kohalik keskkonnamõju väike.",
+      "evidence": [
+        "NRELi ülevaates leiti, et jahutuslahendus võib olla tähtsam kui kütuseliik. Läbivoolusüsteemid võtavad elektrienergia ühiku kohta 10–100 korda rohkem vett kui ringlussüsteemid, samal ajal kui ringlussüsteemid tarbivad vähemalt kaks korda rohkem vett. USA EPA sõnul võivad veevõturajatised tappa või vigastada kalu, karploomi ja nende marja."
+      ],
+      "why": "Soojuselektrijaama jahutuskoormus tekib alati, kui jaam töötab, ning selle mõju on kohalik isegi siis, kui toodetud elekter on väikese süsinikuheitega.",
+      "context": "Veevõtt ei ole sama mis veekulu: suurem osa läbivoolusüsteemi veest suunatakse tagasi. Merevesi, ringlusjahutus ja kuivjahutus võivad vähendada teatavaid mõjusid, kuid nende kulud, veekaod ja mõju jõudlusele on erinevad."
+    },
     "supply-chain": {
       "navTitle": "Import",
       "title": "Tuumaenergia ei lõpeta impordisõltuvust",
@@ -95,6 +117,16 @@
       ],
       "why": "Kodumaal ehitatud reaktor ei tähenda kodumaist kütusevarustust.",
       "context": "Uraan võtab vähe ruumi ja seda on lihtne varuda, mistõttu ei ole risk sama mis imporditud gaasi puhul. 2025. aasta lõpus oli ELi energiaettevõtetel keskmiselt piisavalt varusid enam kui kolmeks reaktori kütuse ümberlaadimiseks. Kanada oli suurim uraanitarnija."
+    },
+    "uranium-mining": {
+      "navTitle": "Uraani kaevandamine",
+      "title": "Uraani kaevandamine jätab pikaealise jäätmevoo",
+      "claim": "Tuumaenergia keskkonnajalajälg algab ja lõpeb reaktoris.",
+      "evidence": [
+        "IAEA sõnul võib uraanimaagi töötlemisjääkidesse jääda kuni 85% maagi algsest radioaktiivsusest ning need sisaldavad ka raskmetalle ja muid potentsiaalselt kahjulikke ühendeid. Põhja-Ameerika ja Euroopa uraanikaevurite koonduuringus leiti suurem suremus kopsuvähki; 1965. aastal või hiljem tööle võetud töötajate seas oli lisarisk väiksem."
+      ],
+      "why": "Kütusetsükkel viib osa tuumaenergia keskkonna- ja töötervishoiukoormusest elektrijaamast mujale.",
+      "context": "Suur osa tervisemõjusid käsitlevatest tõenditest peegeldab varasemaid töötingimusi. Tänapäevane ventilatsioon, kokkupuute seire, vooderdatud jäätmehoidlad ja rangemad eeskirjad võivad riski märgatavalt vähendada, kuid töötlemisjääke tuleb siiski pikaajaliselt isoleerida."
     },
     "war-and-security": {
       "navTitle": "Julgeolek",
@@ -106,15 +138,36 @@
       "why": "Reaktorit ja selle kasutatud tuumkütust tuleb kaitsta aastakümneid, ka siis, kui reaktor on seisatud, ning poliitilise ebastabiilsuse ja sõja ajal.",
       "context": "Reaktor ei saa plahvatada nagu tuumapomm ja rünnak ei põhjusta automaatselt reaktorisüdamiku sulamist. Tsiviilotstarbeline tuumaenergeetika ei ole relvaprogramm. Rahvusvaheliste kaitsemeetmete eesmärk on kontrollida rahumeelset kasutust."
     },
-    "waste-disposal": {
-      "navTitle": "Jäätmed",
-      "title": "Lõppladustusmeetodi olemasolu ei tähenda, et lõppladustuspaik juba töötab",
-      "claim": "Jäätmeprobleem on juba lahendatud.",
+    "severe-accidents": {
+      "navTitle": "Õnnetused",
+      "title": "Harvad õnnetused võivad häirida tervete piirkondade elu",
+      "claim": "Rasked reaktoriõnnetused on planeerimisel arvestamiseks liiga ebatõenäolised.",
       "evidence": [
-        "IAEA teatas 2024. aastal, et ükski kõrgaktiivsete radioaktiivsete jäätmete või kasutatud tuumkütuse geoloogiline lõppladustuspaik ei olnud töös. 2026. aasta märtsis oli Posiva Olkiluoto rajatiste tegevusloa menetlus Soomes endiselt pooleli."
+        "UNSCEAR registreeris Fukushima järel umbes 118 tuhat evakueeritut, sealhulgas inimesi, kes evakueeriti muudel põhjustel kui tuumaavarii. WHO ei ole teatanud kiirgusega kokkupuutest tingitud ägedatest kiirguskahjustustest ega surmadest, kuid evakueerimine ja ümberasustamine põhjustasid ulatuslikku sotsiaalset, majanduslikku ja rahvatervise kahju."
       ],
-      "why": "Nende aruannete kuupäevade seisuga toodaks uus reaktor kasutatud tuumkütust juurde enne, kui selle lõppladustuspaik tööle hakkaks.",
-      "context": "Sügav geoloogiline lõppladustamine on teaduslikult põhjendatud. Lahendamata ülesanne on lõppladustuspaigad litsentsida, valmis ehitada ja käiku anda."
+      "why": "Isegi väikese tõenäosuse korral võivad evakueerimine, kodude kaotus, saaste kõrvaldamine ja hüvitised mõjutada elektrijaamast kaugel asuvaid kogukondi aastaid.",
+      "context": "Fukushima ei määra tänapäevase reaktori õnnetuse tõenäosust, sest see sõltub konstruktsioonist, asukohast, käitamisest ja hädaolukorraks valmisolekust. Tõendid ei toeta väiteid massilistest kiirgussurmadest Fukushimas."
+    },
+    "liability-coverage": {
+      "navTitle": "Vastutus",
+      "title": "Kindlustuspoliis ei kata õnnetuse kogu riski",
+      "claim": "Kõik õnnetuse kulud kannab käitaja või tema kindlustusandja.",
+      "evidence": [
+        "Muudetud Pariisi konventsioon kehtestab käitaja vastutuse alampiiriks 700 miljonit eurot. Brüsseli süsteemi alusel täiendavad avalikud vahendid saadaolevat hüvitist vähemalt 1,5 miljardi euroni. Saksamaal on kord rangem: käitaja vastutus on põhimõtteliselt piiramatu, kuid kohustuslik finantstagatis on piiratud 2,5 miljardi euroga."
+      ],
+      "why": "Ette tagatud summa ei ole sama mis raske piirkondliku õnnetuse võimalik rahaline kahju; osa riskist jääb riigi ja ühiskonna kanda.",
+      "context": "Riikide reeglid erinevad ning 700 miljonit eurot on alampiir, mitte üldine ülempiir. Range ja käitajale suunatud vastutus annab nõude esitajatele ühe vastutava käitaja ning riigid võivad nõuda suuremat katet."
+    },
+    "waste-disposal": {
+      "navTitle": "Jäätmed ja lammutus",
+      "title": "Jäätmed ja lammutamine kestavad reaktorist kauem",
+      "claim": "Jäätmete ja lammutamise küsimus on lahendatud ning täielikult rahastatud.",
+      "evidence": [
+        "IAEA teatas 2024. aastal, et ükski kõrgaktiivsete radioaktiivsete jäätmete või kasutatud tuumkütuse geoloogiline lõppladustuspaik ei olnud töös. 2026. aasta märtsis oli Posiva Olkiluoto rajatiste tegevusloa menetlus Soomes endiselt pooleli.",
+        "Euroopa Kontrollikoda leidis kolme ELi dekomisjoneerimisprogrammi puhul, mis hõlmasid vanemaid ja ennetähtaegselt suletud reaktoreid, et kuluhinnangud kasvasid 40%: 4,1 miljardilt eurolt 2010. aastal 5,7 miljardi euroni 2015. aastal. Enne lõppladustamist jäi rahastamispuudujäägiks 1,7 miljardit eurot."
+      ],
+      "why": "Uus reaktor loob kohustusi, mis jätkuvad ka pärast seda, kui see enam tulu ei teeni, mistõttu peavad fondid ja asutused aastakümneid piisavad olema.",
+      "context": "Sügav geoloogiline lõppladustamine on teaduslikult põhjendatud ning hästi kavandatud fondid võivad tulevased kulud projekti kanda jätta. Auditeeritud reaktorid olid ebatavalised pärandprojektid, mitte prognoos iga nüüdisaegse jaama kohta. Lõppladustuspaigad tuleb siiski litsentsida, ehitada ja käitada."
     },
     "smr-scale": {
       "navTitle": "Väikesed reaktorid",
@@ -141,6 +194,19 @@
     "iaea-disposal-roadmap": "Jaotis 1.1, trükiversiooni lk 2 (PDFi lk 12), märgib, et avaldamise ajal ei töötanud ükski kõrgaktiivsete jäätmete, sealhulgas kasutatud tuumkütuse geoloogiline lõppladustuspaik.",
     "stuk-onkalo-2026": "Artiklis 19, viide 125 (PDFi lk 4), öeldakse, et Posiva rajatised Olkiluotos olid tegevusloa menetluses.",
     "nrc-radioactive-waste": "Määratleb kasutatud reaktorikütuse ja kõrgaktiivsed radioaktiivsed jäätmed ning kirjeldab nende praegust käitlemist.",
-    "iaea-smr-2025": "Kirjeldab SMRide üleilmset arengut, sealhulgas töötavaid üksusi Hiinas ja Venemaal."
+    "iaea-smr-2025": "Kirjeldab SMRide üleilmset arengut, sealhulgas töötavaid üksusi Hiinas ja Venemaal.",
+    "nea-load-following-2021": "Kokkuvõttes ja aruandes selgitatakse, et reaktorid võivad koormust järgida, kuid ühtlane baasvõimsusel töötamine on endiselt lihtsaim ja ökonoomseim viis.",
+    "iea-employment-2025": "Kokkuvõttes käsitletakse värbamistakistusi, tuumainseneride puudust ja seda, et tuumaenergeetikas läheneb iga noore siseneja kohta pensionieale 1,7 töötajat.",
+    "entsoe-reserves-2013": "PDFi lk 57 ja 109–110 selgitavad 3.000 MW suurust võrdlushäiret ja selle aluseks olevat kahte 1.500 MW tuumaplokki.",
+    "energy-policy-contingency-2025": "Suurbritannia juhtumiuuringus võrreldakse Hinkley Point C kuni 1,8 GW suurust häiret Sizewell B 1,32 GW-ga.",
+    "nrel-water-2011": "Kokkuvõte ja lk 7–14 eristavad veevõttu veekulust ning võrdlevad jahutuslahendusi.",
+    "epa-cooling-intakes": "Selgitab kalade, karploomade ja marja sattumist vastu jahutusvee võturajatisi või koos veega süsteemi.",
+    "iaea-uranium-tailings-2020": "Jaotis 6.9, lk 101–102, käsitleb töötlemisjääkide radioaktiivsust, raskmetalle, keemilisi ohte ja pikaajalist isoleerimist.",
+    "puma-uranium-miners-2021": "Kokkuvõte ja tabel 3 esitavad uraanikaevurite ühendatud kohortide suremusmustrid, sealhulgas hiljem tööle võetute väiksema lisasuremuse kopsuvähki.",
+    "unscear-fukushima-2013": "Teadusliku lisa A lõigus 76 registreeritakse ettevaatusabinõuna ja kavakohaselt tehtud evakueerimised ning selgitatakse ligikaudset koguarvu.",
+    "who-fukushima-health-2016": "Rahvatervise jaotises eristatakse kiirgusmõjusid evakueerimise ja ümberasustamise sotsiaalsetest ning tervisemõjudest.",
+    "nea-liability-2022": "Selgitab käitaja vastutuse 700 miljoni euro suurust alampiiri ja avaliku rahastamise tasandeid, mis suurendavad saadaoleva hüvitise vähemalt 1,5 miljardi euroni.",
+    "bundestag-liability-2010": "PDFi lk 8–10 selgitavad Saksamaa piiramatut õiguslikku vastutust, 2,5 miljardi euro suurust finantstagatist ja maksejõuetusest tekkivat puudujääki.",
+    "eca-decommissioning-2016": "Lõigud 72–85 ja 113–115 dokumenteerivad muudetud kuluhinnangud ja rahastamispuudujäägi, arvestamata lõppladustamist."
   }
 }

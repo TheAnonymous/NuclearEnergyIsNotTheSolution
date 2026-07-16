@@ -62,6 +62,58 @@ globalThis.SITE_CONTENT = {
     "iaea-smr-2025": {
       title: "IAEA Expands Global Initiative to Boost Knowledge of Small Modular Reactors (4 August 2025)",
       url: "https://www.iaea.org/newscenter/news/iaea-expands-global-initiative-to-boost-knowledge-of-small-modular-reactors"
+    },
+    "nea-load-following-2021": {
+      title: "OECD/NEA, Technical and Economic Aspects of Load Following with Nuclear Power Plants (2021)",
+      url: "https://www.oecd.org/en/publications/technical-and-economic-aspects-of-load-following-with-nuclear-power-plants_29e7df00-en.html"
+    },
+    "iea-employment-2025": {
+      title: "IEA, World Energy Employment 2025, Executive Summary",
+      url: "https://www.iea.org/reports/world-energy-employment-2025/executive-summary"
+    },
+    "entsoe-reserves-2013": {
+      title: "ENTSO-E, Supporting Document for the Network Code on Load-Frequency Control and Reserves (2013)",
+      url: "https://www.entsoe.eu/fileadmin/user_upload/_library/resources/LCFR/130628-NC_LFCR-Supporting_Document-Issue1.pdf"
+    },
+    "energy-policy-contingency-2025": {
+      title: "Badesa, Matamala and Strbac, Energy Policy 196 (2025), 114379",
+      url: "https://doi.org/10.1016/j.enpol.2024.114379"
+    },
+    "nrel-water-2011": {
+      title: "NREL, A Review of Operational Water Consumption and Withdrawal Factors for Electricity Generating Technologies (2011)",
+      url: "https://www.osti.gov/servlets/purl/1219149"
+    },
+    "epa-cooling-intakes": {
+      title: "U.S. EPA, Cooling Water Intakes",
+      url: "https://www.epa.gov/cooling-water-intakes"
+    },
+    "iaea-uranium-tailings-2020": {
+      title: "IAEA, Occupational Radiation Protection in the Uranium Mining and Processing Industry (2020)",
+      url: "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1890_web.pdf"
+    },
+    "puma-uranium-miners-2021": {
+      title: "Richardson et al., Mortality among uranium miners in North America and Europe, International Journal of Epidemiology (2021)",
+      url: "https://stacks.cdc.gov/view/cdc/225095/cdc_225095_DS1.pdf"
+    },
+    "unscear-fukushima-2013": {
+      title: "UNSCEAR 2013 Report, Volume I, Scientific Annex A",
+      url: "https://www.unscear.org/unscear/uploads/documents/unscear-reports/UNSCEAR_2013_Report_Vol.I.pdf"
+    },
+    "who-fukushima-health-2016": {
+      title: "WHO, Health consequences of the Fukushima nuclear accident (2016)",
+      url: "https://www.who.int/news-room/questions-and-answers/item/health-consequences-of-fukushima-nuclear-accident"
+    },
+    "nea-liability-2022": {
+      title: "OECD/NEA, New treaties to strengthen rights of people affected by nuclear accidents (2022)",
+      url: "https://www.oecd-nea.org/jcms/pl_63006/new-treaties-to-strengthen-rights-of-people-affected-by-nuclear-accidents"
+    },
+    "bundestag-liability-2010": {
+      title: "German Bundestag Research Services, Nuclear liability and financial security (2010)",
+      url: "https://www.bundestag.de/resource/blob/412752/5782d652a8e25945c65d84744d314b88/WD-3-330-10-pdf.pdf"
+    },
+    "eca-decommissioning-2016": {
+      title: "European Court of Auditors, EU nuclear decommissioning assistance programmes (2016)",
+      url: "https://www.eca.europa.eu/lists/ecadocuments/sr16_22/sr_nuclear_decommissioning_en.pdf"
     }
   },
   cards: [
@@ -73,7 +125,7 @@ globalThis.SITE_CONTENT = {
         width: 1600,
         height: 900
       },
-      sources: ["ipcc-ar6-nuclear", "iea-new-era", "iea-secure-transitions"]
+      sources: ["ipcc-ar6-nuclear", "iea-new-era", "iea-secure-transitions", "nea-load-following-2021"]
     },
     {
       id: "construction-time",
@@ -83,7 +135,7 @@ globalThis.SITE_CONTENT = {
         width: 1600,
         height: 900
       },
-      sources: ["ipcc-ar6-nuclear", "iea-new-era"]
+      sources: ["ipcc-ar6-nuclear", "iea-new-era", "iea-employment-2025"]
     },
     {
       id: "fleet-outages",
@@ -96,6 +148,26 @@ globalThis.SITE_CONTENT = {
       sources: ["rte-france-2022", "rte-france-h1-2026", "iaea-pris"]
     },
     {
+      id: "grid-reserves",
+      image: {
+        src: "/assets/images/editorial/grid-reserves.avif",
+        fallback: "/assets/images/editorial/grid-reserves.webp",
+        width: 1600,
+        height: 900
+      },
+      sources: ["entsoe-reserves-2013", "energy-policy-contingency-2025"]
+    },
+    {
+      id: "cooling-water",
+      image: {
+        src: "/assets/images/editorial/cooling-water.avif",
+        fallback: "/assets/images/editorial/cooling-water.webp",
+        width: 1600,
+        height: 900
+      },
+      sources: ["nrel-water-2011", "epa-cooling-intakes"]
+    },
+    {
       id: "supply-chain",
       image: {
         src: "/assets/images/editorial/imports.avif",
@@ -104,6 +176,16 @@ globalThis.SITE_CONTENT = {
         height: 900
       },
       sources: ["euratom-market-2025", "iea-new-era"]
+    },
+    {
+      id: "uranium-mining",
+      image: {
+        src: "/assets/images/editorial/uranium-mining.avif",
+        fallback: "/assets/images/editorial/uranium-mining.webp",
+        width: 1600,
+        height: 900
+      },
+      sources: ["iaea-uranium-tailings-2020", "puma-uranium-miners-2021"]
     },
     {
       id: "war-and-security",
@@ -116,6 +198,26 @@ globalThis.SITE_CONTENT = {
       sources: ["iaea-ukraine-2026", "iaea-proliferation-resistance", "iaea-safeguards"]
     },
     {
+      id: "severe-accidents",
+      image: {
+        src: "/assets/images/editorial/severe-accidents.avif",
+        fallback: "/assets/images/editorial/severe-accidents.webp",
+        width: 1600,
+        height: 900
+      },
+      sources: ["unscear-fukushima-2013", "who-fukushima-health-2016"]
+    },
+    {
+      id: "liability-coverage",
+      image: {
+        src: "/assets/images/editorial/liability-coverage.avif",
+        fallback: "/assets/images/editorial/liability-coverage.webp",
+        width: 1600,
+        height: 900
+      },
+      sources: ["nea-liability-2022", "bundestag-liability-2010"]
+    },
+    {
       id: "waste-disposal",
       image: {
         src: "/assets/images/editorial/waste.avif",
@@ -123,7 +225,7 @@ globalThis.SITE_CONTENT = {
         width: 1600,
         height: 900
       },
-      sources: ["iaea-disposal-roadmap", "stuk-onkalo-2026", "nrc-radioactive-waste"]
+      sources: ["iaea-disposal-roadmap", "stuk-onkalo-2026", "nrc-radioactive-waste", "eca-decommissioning-2016"]
     },
     {
       id: "smr-scale",
