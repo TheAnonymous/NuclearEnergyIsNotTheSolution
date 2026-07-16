@@ -41,7 +41,7 @@ A reactor avoids emissions only after it starts generating. Licensing, financing
 
 **Claim often made:** “Baseload means nuclear power is always reliable.”
 
-Reactors often achieve high annual availability. But “always on” is not guaranteed: one defect can remove several large units at once. In 2022, stress-corrosion inspections, repairs and maintenance backlogs cut the French fleet’s average availability to 54%, versus 73% in 2015–2019. Heat and cooling-water limits add site-specific risks. A resilient grid must be designed to replace these large, potentially correlated outages.
+Reactors often achieve high annual availability. But “always on” is not guaranteed: one defect can remove several large units at once. In 2022, stress-corrosion inspections, repairs and maintenance backlogs cut the French fleet’s average availability to 54%, versus 73% in 2015–2019. Cooling-water exposure varies by plant location and source. A resilient grid must be designed to replace these large, potentially correlated outages.
 
 **Why this argues against new builds:** A system dominated by similar large units must retain enough reserve, interconnection and replacement capacity for uncommon but consequential fleet events.
 
@@ -51,7 +51,7 @@ Reactors often achieve high annual availability. But “always on” is not guar
 
 - [RTE, *French Annual Electricity Review 2022*](https://analysesetdonnees.rte-france.com/en/electricity-review-keyfindings) — causes of the nuclear shortfall, 54% availability, the 2015–2019 comparison and the power system outcome.
 - [IAEA PRIS, world trend in energy availability factor](https://pris.iaea.org/pris/worldstatistics/worldtrendinenergyavailabilityfactor.aspx) — the high availability of the global fleet, which the card explicitly acknowledges.
-- [IAEA, climate resilience report](https://www-pub.iaea.org/MTCD/Publications/PDF/PAT-003_web.pdf) — site-specific exposure of thermal generation to heat and cooling-water constraints.
+- [IAEA, climate resilience report](https://www-pub.iaea.org/MTCD/Publications/PDF/PAT-003_web.pdf), PDF pp. 6 and 9 — reported weather-related losses averaged 0.3% in 2022; exposure varies by plant location and cooling-water source. Figure 1 excludes Ukrainian units and depends on Member-State reporting.
 
 ### 4. Nuclear changes import dependence; it does not eliminate it
 
@@ -72,42 +72,42 @@ Uranium is compact and can be stockpiled, so its supply risk is not the same as 
 
 **Claim often made:** “Civil nuclear power is insulated from geopolitical conflict.”
 
-Reactors are not nuclear bombs, and an attack does not automatically cause a meltdown. But war creates nuclear-specific hazards: damaged power lines, loss of cooling and electricity, restricted maintenance and pressure on staff. In its February 2026 report, the IAEA recorded two further total losses of off-site power at Zaporizhzhia. Enrichment and plutonium separation also require strict safeguards because they are proliferation-sensitive technologies.
+Reactors are not nuclear bombs, and an attack does not automatically cause a meltdown. But war creates nuclear-specific hazards: damaged power lines, loss of cooling and electricity, restricted maintenance and pressure on staff. In its February 2026 report, the IAEA recorded two further total losses of off-site power at Zaporizhzhia. Enrichment and reprocessing also require strict safeguards because they are proliferation-sensitive technologies.
 
 **Why this argues against new builds:** Nuclear infrastructure creates long-lived security responsibilities that continue during shutdown, political instability and armed conflict.
 
 **Sources**
 
-- [IAEA, *Nuclear Safety, Security and Safeguards in Ukraine*, GOV/2026/7](https://www.iaea.org/sites/default/files/documents/gov2026-7.pdf) — verified safety conditions, military activity and off-site power losses at Ukrainian nuclear sites.
-- [IAEA, *Nuclear Fuel Cycle Information System*](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1464_web.pdf) — fuel-cycle stages and the distinction between ordinary reactor operation and sensitive enrichment or reprocessing technologies.
+- [IAEA, *Nuclear Safety, Security and Safeguards in Ukraine*, GOV/2026/7](https://www.iaea.org/sites/default/files/documents/gov2026-7.pdf), PDF p. 6, para. 14 — two total losses of off-site power at Zaporizhzhia on 6 and 13 December 2025.
+- [IAEA, *Technical Features to Enhance Proliferation Resistance of Nuclear Energy Systems* (2010)](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1464_web.pdf), section 2, printed p. 7 (PDF p. 17) — proliferation sensitivity of enrichment and civilian reprocessing facilities or technologies.
 - [IAEA, Safeguards and verification](https://www.iaea.org/topics/safeguards-and-verification) — how international safeguards verify that nuclear material remains in peaceful use.
 
 ### 6. A technical disposal concept is not an operating disposal system
 
 **Claim often made:** “The waste problem is already solved.”
 
-Deep geological disposal is the internationally recognised method for spent fuel and high-level waste. Saying there is no technical solution goes too far. The unresolved part is implementation: the IAEA’s 2024 roadmap recorded no operating repository for these wastes. Finland’s first-of-a-kind Onkalo project was still under operating-licence review in 2026. Most nuclear countries therefore remain dependent on interim storage that must be protected across generations.
+Deep geological disposal is the internationally recognised method for spent fuel and high-level waste. Saying there is no technical solution goes too far. The unresolved part is implementation: the IAEA’s 2024 roadmap recorded no operating repository for these wastes. In March 2026, Finland’s Posiva disposal facilities at Olkiluoto were still under operating-licence review.
 
-**Why this argues against new builds:** Every new reactor adds waste before most countries have completed the institutions and facilities for permanent disposal.
+**Why this argues against new builds:** As of the cited 2024–2026 reports, new reactors would add waste before geological disposal for this waste category was operating.
 
 **Sources**
 
-- [IAEA, *Roadmap for Implementing a Geological Disposal Programme* (2024)](https://www-pub.iaea.org/MTCD/Publications/PDF/p15403-PUB2088_web.pdf) — confidence in geological disposal, implementation requirements and the absence of an operating repository for high-level waste or spent fuel at publication.
-- [Finnish Radiation and Nuclear Safety Authority (STUK), 2026 national-report Q&A](https://stuk.fi/documents/150192312/154500381/Suomelle_esitetyt_kysymykset_ja_niiden_vastaukset_10_CNS.pdf) — Posiva’s facilities remained under operating-licence review in 2026.
+- [IAEA, *Roadmap for Implementing a Geological Disposal Programme* (2024)](https://www-pub.iaea.org/MTCD/Publications/PDF/p15403-PUB2088_web.pdf), section 1.1, printed p. 2 (PDF p. 12) — confidence in geological disposal and the absence of an operating repository for high-level waste, including spent nuclear fuel, at publication.
+- [Finnish Radiation and Nuclear Safety Authority (STUK), 2026 national-report Q&A](https://stuk.fi/documents/150192312/154500381/Suomelle_esitetyt_kysymykset_ja_niiden_vastaukset_10_CNS.pdf), Article 19, ref. 125 (PDF p. 4) — Posiva’s facilities at Olkiluoto remained under operating-licence review in March 2026.
 - [U.S. NRC, *Backgrounder on Radioactive Waste*](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/radwaste) — definitions and current management of spent reactor fuel and high-level waste.
 
 ### 7. SMRs are not yet a proven shortcut
 
-**Claim often made:** “Small modular reactors have solved nuclear power’s cost, speed and waste problems.”
+**Claim often made:** “Small modular reactors have solved nuclear power’s cost and speed problems.”
 
-Small modular reactors may lower the total investment per project, and units already operate in Russia and China. What is not yet proven is competitive, repeatable mass deployment. The economic case depends on standardised designs, factory production and many orders; smaller units can lose economies of scale. SMRs do not automatically recycle existing waste. They may become useful, but they are not a proven shortcut for near-term decarbonisation.
+Small modular reactors may lower the total investment per project, and units already operate in Russia and China. What is not yet proven is competitive, repeatable mass deployment. The economic case depends on standardised designs, factory production and many orders; smaller units can lose economies of scale. They may become useful, but they are not a proven shortcut for near-term decarbonisation.
 
 **Why this argues against new builds:** Policy should distinguish demonstrated performance from benefits that still depend on future scale, standardisation and cost reductions.
 
 **Sources**
 
 - [IPCC AR6 WGIII, Chapter 6, section 6.4.2.4](https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-6/) — lower total investment but potentially higher cost per unit of generation.
-- [IAEA, global SMR developments (2025)](https://www.iaea.org/newscenter/news/iaea-expands-global-initiative-to-boost-knowledge-of-small-modular-reactors) — units already operating in China and Russia.
+- [*IAEA Expands Global Initiative to Boost Knowledge of Small Modular Reactors* (4 August 2025)](https://www.iaea.org/newscenter/news/iaea-expands-global-initiative-to-boost-knowledge-of-small-modular-reactors) — units already operating in China and Russia.
 - [IEA, *The Path to a New Era for Nuclear Energy* (2025), Executive Summary](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary) — the conditions and assumed cost reductions behind projected SMR deployment.
 
 ## Proposed transparency note
