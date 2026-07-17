@@ -584,6 +584,7 @@ function formatProjectCost(cost, languageCode, unknown) {
     style: "currency",
     currency: cost.currency,
     notation: "compact",
+    minimumFractionDigits: 0,
     maximumFractionDigits: 3
   }).format(cost.amount * multiplier);
 }
