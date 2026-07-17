@@ -14,6 +14,7 @@ const content = sandbox.SITE_CONTENT;
 const languages = JSON.parse(await readFile(path.join(root, "languages.json"), "utf8"));
 const projectData = JSON.parse(await readFile(path.join(root, "data", "projects.json"), "utf8"));
 const sourceData = JSON.parse(await readFile(path.join(root, "data", "detail-sources.json"), "utf8"));
+const interfaceCopy = JSON.parse(await readFile(path.join(root, "data", "interface-copy.json"), "utf8"));
 const baseLocales = new Map();
 const detailLocales = new Map();
 const projectDisplay = {
@@ -30,6 +31,9 @@ if (!content || content.schemaVersion !== 4) {
 }
 
 for (const language of languages) {
+  if (!interfaceCopy[language.code]) {
+    throw new Error(`Interface copy is missing for '${language.code}'.`);
+  }
   const baseLocale = JSON.parse(await readFile(path.join(root, "locales", `${language.code}.json`), "utf8"));
   const detailLocale = JSON.parse(await readFile(path.join(root, "detail-locales", `${language.code}.json`), "utf8"));
   baseLocales.set(language.code, baseLocale);
@@ -204,7 +208,20 @@ ${items}
           </details>`;
 }
 
-function navigation(language, locale, pageId) {
+function shareIcon() {
+  return `<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3v12m0-12 4 4m-4-4L8 7M5 11v8h14v-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg>`;
+}
+
+function tableIcon() {
+  return `<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M3 5h18v14H3zM3 10h18M3 15h18M9 5v14M15 5v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>`;
+}
+
+function shareButton(ui, title, url, compact = false) {
+  return `<button class="share-action${compact ? " share-action-compact" : ""}" type="button" data-share-url="current" data-share-title="${escapeHtml(title)}" data-share-success="${escapeHtml(ui.linkCopied)}" aria-label="${escapeHtml(ui.sharePage)}">${shareIcon()}<span>${escapeHtml(ui.share)}</span></button>`;
+}
+
+function navigation(language, locale, pageId, copy) {
+  const ui = interfaceCopy[language.code];
   const links = [
     ["home", locale.nav.home],
     ["projects", locale.nav.projects],
@@ -216,10 +233,18 @@ function navigation(language, locale, pageId) {
   )).join("\n            ");
 
   return `<div class="site-tools">
-          <nav aria-label="${escapeHtml(locale.common.primaryNavigation)}">
+          <nav class="primary-nav" aria-label="${escapeHtml(locale.common.primaryNavigation)}">
             ${links}
           </nav>
-${languageMenu(language, locale, pageId)}
+          <div class="desktop-language">${languageMenu(language, locale, pageId)}</div>
+          <details class="mobile-menu">
+            <summary>${escapeHtml(ui.menu)}</summary>
+            <div class="mobile-menu-panel">
+              <nav aria-label="${escapeHtml(locale.common.primaryNavigation)}">${links}</nav>
+              ${languageMenu(language, locale, pageId)}
+            </div>
+          </details>
+          ${shareButton(ui, copy.metaTitle, absoluteUrl(routeFor(language, pageId)), true)}
         </div>`;
 }
 
@@ -261,7 +286,12 @@ function structuredData(language, locale, pageId, copy, canonical) {
       dateModified: page.modifiedAt,
       author: { "@id": `${absoluteUrl(routeFor(language, "about"))}#author` },
       isPartOf: { "@id": `${content.siteUrl}/#website` },
-      breadcrumb: { "@id": `${canonical}#breadcrumb` }
+      breadcrumb: { "@id": `${canonical}#breadcrumb` },
+      mainEntityOfPage: canonical,
+      image: `${content.siteUrl}${socialImage(pageId).fallback}`,
+      about: pageId === "projects"
+        ? ["nuclear construction schedules", "nuclear construction costs", "infrastructure finance"]
+        : ["nuclear energy", "electricity systems", "climate policy"]
     },
     {
       "@type": "BreadcrumbList",
@@ -319,7 +349,16 @@ function structuredData(language, locale, pageId, copy, canonical) {
           encodingFormat: "text/csv",
           contentUrl: `${content.siteUrl}/data/projects.csv`
         }
-      ]
+      ],
+      variableMeasured: [
+        "construction start",
+        "initial operation target",
+        "actual or forecast operation date",
+        "schedule delay",
+        "published cost evidence",
+        "financing structure"
+      ],
+      measurementTechnique: projectData.methodology.costs
     });
   }
 
@@ -329,6 +368,7 @@ function structuredData(language, locale, pageId, copy, canonical) {
 function renderPage(language, locale, pageId) {
   const copy = pageCopy(locale, pageId);
   const base = baseLocales.get(language.code);
+  const ui = interfaceCopy[language.code];
   const canonical = absoluteUrl(routeFor(language, pageId));
   const image = socialImage(pageId);
   const status = translationLabel(locale);
@@ -346,6 +386,7 @@ function renderPage(language, locale, pageId) {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#171d21">
     <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Jodie O.">
     <meta name="description" content="${escapeHtml(copy.metaDescription)}">
     <meta property="og:type" content="${pageId === "about" ? "website" : "article"}">
     <meta property="og:title" content="${escapeHtml(copy.metaTitle)}">
@@ -354,26 +395,33 @@ function renderPage(language, locale, pageId) {
     <meta property="og:site_name" content="Nuclear energy is not the solution">
 ${openGraphLocales(language)}
     <meta property="og:image" content="${content.siteUrl}${image.fallback}">
+    <meta property="og:image:secure_url" content="${content.siteUrl}${image.fallback}">
+    <meta property="og:image:type" content="image/webp">
     <meta property="og:image:width" content="${image.width}">
     <meta property="og:image:height" content="${image.height}">
+    <meta property="og:image:alt" content="${escapeHtml(copy.title)}">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escapeHtml(copy.metaTitle)}">
     <meta name="twitter:description" content="${escapeHtml(copy.metaDescription)}">
     <meta name="twitter:image" content="${content.siteUrl}${image.fallback}">
+    <meta name="twitter:image:alt" content="${escapeHtml(copy.title)}">
     <link rel="canonical" href="${canonical}">
 ${alternateLinks(pageId)}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/styles.css">
     <title>${escapeHtml(copy.metaTitle)}</title>
     <script type="application/ld+json">${structuredData(language, locale, pageId, copy, canonical)}</script>
+    <script src="/app.js" defer></script>
   </head>
   <body class="detail-page">
     <a class="skip-link" href="#main-content">${escapeHtml(locale.common.skipToContent)}</a>
     <header class="site-header detail-header" id="top">
       <div class="site-nav container">
         <a class="site-name" href="${routeFor(language, "home")}">${escapeHtml(base.meta.title)}</a>
-        ${navigation(language, locale, pageId)}
+        ${navigation(language, locale, pageId, copy)}
       </div>
+    </header>
+    <div class="detail-hero-shell">
       <div class="detail-hero container">
         <nav class="breadcrumbs" aria-label="Breadcrumb">
           <a href="${routeFor(language, "home")}">${escapeHtml(locale.nav.home)}</a>
@@ -392,7 +440,8 @@ ${alternateLinks(pageId)}
           </dl>
         </div>
       </div>
-    </header>
+    </div>
+    <div class="share-status" role="status" aria-live="polite" aria-atomic="true" hidden></div>
     <main id="main-content" tabindex="-1">
 ${body}
     </main>
@@ -415,23 +464,88 @@ ${body}
 
 function renderProjects(language, locale) {
   const copy = locale.projects;
+  const ui = interfaceCopy[language.code];
   const method = copy.methodText.map((item) => `<li>${escapeHtml(item)}</li>`).join("\n");
-  const scheduleRows = [
-    ["Flamanville 3", "2012", "2024*", 12],
-    ["Olkiluoto 3", "2009", "2023", 14],
-    ["Vogtle 4", "2017", "2024", 7],
-    ["Hinkley Point C 1", "2025", "2030*", 5],
-    ["Barakah 4", "2020", "2024", 4],
-    ["Taishan 1/2", locale.common.unknown, "2018 / 2019", null]
-  ].map(([name, planned, actual, delay]) => `<li>
-            <div class="schedule-label"><strong>${name}</strong><span>${planned} → ${actual}</span></div>
-            <div class="schedule-track${delay === null ? " schedule-track-unknown" : ""}" aria-label="${delay === null ? escapeHtml(locale.common.unknown) : `+${delay}`}"><span${delay === null ? "" : ` style="--bar-width: ${Math.round(delay / 14 * 100)}%"`}></span></div>
-            <strong class="schedule-delay">${delay === null ? "?" : `+${delay}`}</strong>
-          </li>`).join("\n");
+  const timeline = [
+    { id: "olkiluoto-3", initial: "2009", current: "2023", start: 2009.3, end: 2023.3, delay: 14, type: "actual" },
+    { id: "flamanville-3", initial: "2012", current: "2024*", start: 2012, end: 2024.97, delay: 12, type: "actual" },
+    { id: "vogtle-3-4", initial: "2016 / 2017", current: "2023 / 2024", start: 2016, end: 2024.3, delay: 7, type: "actual" },
+    { id: "hinkley-point-c", initial: "2025", current: "2030*", start: 2025.95, end: 2030, delay: 5, type: "forecast" },
+    { id: "barakah-1-4", initial: "2017-2020", current: "2021-2024", start: 2017, end: 2024.68, delay: 4, type: "actual" },
+    { id: "taishan-1-2", initial: locale.common.unknown, current: "2018 / 2019", start: null, end: 2019.68, delay: null, type: "actual" }
+  ].map((record) => ({
+    ...record,
+    name: projectDisplay[record.id].name,
+    construction: Number(projectData.projects.find((project) => project.id === record.id).constructionStart[0].date.slice(0, 4))
+  }));
+  const scheduleRows = timeline.map((record, index) => renderTimelineRow(record, index, ui, locale)).join("\n");
+  const tableRows = timeline.map((record) => `<tr data-project="${record.id}" data-delay="${record.delay ?? -1}" data-start="${record.construction}">
+              <th scope="row"><a href="#${record.id}">${escapeHtml(record.name)}</a></th>
+              <td>${escapeHtml(record.initial)}</td>
+              <td>${escapeHtml(record.current)}${record.type === "forecast" ? ` · ${escapeHtml(ui.currentForecast)}` : ""}</td>
+              <td>${record.delay === null ? escapeHtml(locale.common.unknown) : `+${record.delay}`}</td>
+            </tr>`).join("\n");
+  const costRows = projectData.projects.map((project, index) => {
+    const projectCopy = copy.cases[project.id];
+    return `<article class="cost-record" data-project="${project.id}" data-delay="${project.delayYears ?? -1}" data-start="${project.constructionStart[0].date.slice(0, 4)}">
+            <header><span>${String(index + 1).padStart(2, "0")}</span><h3><a href="#${project.id}">${escapeHtml(projectDisplay[project.id].name)}</a></h3></header>
+            <dl>
+              <div><dt>${escapeHtml(locale.common.planned)}</dt><dd>${escapeHtml(formatProjectCost(project.costInitial, language.code, locale.common.unknown))}</dd></div>
+              <div><dt>${escapeHtml(locale.common.currentOrActual)}</dt><dd>${escapeHtml(formatProjectCost(project.costCurrent, language.code, locale.common.unknown))}</dd></div>
+            </dl>
+            <p>${escapeHtml(projectCopy.cost)}</p>
+            <a class="case-note-link" href="#${project.id}">${escapeHtml(ui.readCaseNote)}</a>
+          </article>`;
+  }).join("\n");
   const cases = projectData.projects.map((project) => renderProjectCase(language, locale, project)).join("\n");
 
   return `      <section class="detail-section container lead-section">
         <p class="lead-finding">${escapeHtml(copy.leadFinding)}</p>
+      </section>
+      <section class="detail-section container" aria-labelledby="schedule-heading">
+        <div class="section-heading-row">
+          <div><h2 id="schedule-heading">${escapeHtml(copy.chartHeading)}</h2><p class="section-introduction">${escapeHtml(copy.chartIntro)}</p></div>
+        </div>
+        <div class="project-explorer" id="project-explorer" data-project-explorer data-view="schedule">
+          <div class="explorer-toolbar">
+            <div class="explorer-tabs" role="tablist" aria-label="${escapeHtml(copy.chartHeading)}">
+              <button id="schedule-tab" type="button" role="tab" aria-selected="true" aria-controls="schedule-panel" data-explorer-tab="schedule">${escapeHtml(ui.scheduleShift)}</button>
+              <button id="cost-tab" type="button" role="tab" aria-selected="false" aria-controls="cost-panel" data-explorer-tab="cost">${escapeHtml(locale.common.costEvidence)}</button>
+            </div>
+            <label class="order-control">${escapeHtml(ui.order)}
+              <select data-project-order>
+                <option value="delay">${escapeHtml(ui.longestDelay)}</option>
+                <option value="construction">${escapeHtml(locale.common.constructionStart)}</option>
+              </select>
+            </label>
+            <div class="explorer-actions">
+              <button class="share-view" type="button" data-share-view data-share-title="${escapeHtml(copy.metaTitle)}" data-share-success="${escapeHtml(ui.linkCopied)}">${shareIcon()}<span>${escapeHtml(ui.shareView)}</span></button>
+              <a href="/data/projects.json" download>JSON</a>
+              <a href="/data/projects.csv" download>CSV</a>
+            </div>
+          </div>
+          <div class="explorer-panel" id="schedule-panel" role="tabpanel" aria-labelledby="schedule-tab" data-explorer-panel="schedule">
+            <figure class="timeline-chart">
+              <div class="timeline-heading" aria-hidden="true"><span>${escapeHtml(locale.nav.projects)}</span><span>${escapeHtml(ui.initialTarget)}</span><span>${escapeHtml(copy.chartHeading)}</span><span>${escapeHtml(ui.actualCurrent)}</span><span>${escapeHtml(ui.delay)}</span></div>
+              <div class="timeline-axis" aria-hidden="true"><span>2005</span><span>2010</span><span>2015</span><span>2020</span><span>2025</span><span>2030</span></div>
+              <ol class="timeline-list" data-project-list>${scheduleRows}</ol>
+              <div class="timeline-legend" aria-label="Legend">
+                <span class="legend-initial">${escapeHtml(ui.initialTarget)}</span>
+                <span class="legend-actual">${escapeHtml(ui.actualOperation)}</span>
+                <span class="legend-forecast">${escapeHtml(ui.currentForecast)}</span>
+              </div>
+              <figcaption>* ${escapeHtml(copy.chartCaveat)}</figcaption>
+            </figure>
+            <button class="view-toggle" type="button" data-view-toggle aria-expanded="false" aria-controls="schedule-table" data-chart-label="${escapeHtml(ui.viewAsChart)}" data-table-label="${escapeHtml(ui.viewAsTable)}">${tableIcon()}<span>${escapeHtml(ui.viewAsTable)}</span></button>
+            <div class="table-scroll schedule-table" id="schedule-table" hidden>
+              <table><thead><tr><th>${escapeHtml(locale.nav.projects)}</th><th>${escapeHtml(ui.initialTarget)}</th><th>${escapeHtml(ui.actualCurrent)}</th><th>${escapeHtml(ui.delay)}</th></tr></thead><tbody data-project-table>${tableRows}</tbody></table>
+            </div>
+          </div>
+          <div class="explorer-panel cost-panel" id="cost-panel" role="tabpanel" aria-labelledby="cost-tab" data-explorer-panel="cost">
+            <p class="cost-panel-intro">${escapeHtml(copy.caseIntro)}</p>
+            <div class="cost-records" data-project-list>${costRows}</div>
+          </div>
+        </div>
       </section>
       <section class="detail-section detail-band" aria-labelledby="project-method-heading">
         <div class="container split-layout">
@@ -439,20 +553,39 @@ function renderProjects(language, locale) {
           <ol class="method-list">${method}</ol>
         </div>
       </section>
-      <section class="detail-section container" aria-labelledby="schedule-heading">
-        <div class="section-heading-row">
-          <div><h2 id="schedule-heading">${escapeHtml(copy.chartHeading)}</h2><p class="section-introduction">${escapeHtml(copy.chartIntro)}</p></div>
-          <div class="download-panel"><strong>${escapeHtml(locale.common.dataDownloads)}</strong><a href="/data/projects.json" download>${escapeHtml(locale.common.downloadJson)}</a><a href="/data/projects.csv" download>${escapeHtml(locale.common.downloadCsv)}</a></div>
-        </div>
-        <figure class="schedule-chart">
-          <ol>${scheduleRows}</ol>
-          <figcaption>* ${escapeHtml(copy.chartCaveat)}</figcaption>
-        </figure>
-      </section>
       <section class="detail-section container" aria-labelledby="case-heading">
         <div class="detail-heading"><h2 id="case-heading">${escapeHtml(copy.caseHeading)}</h2><p>${escapeHtml(copy.caseIntro)}</p></div>
         <div class="project-cases">${cases}</div>
       </section>`;
+}
+
+function renderTimelineRow(record, index, ui, locale) {
+  const axisStart = 2005;
+  const axisEnd = 2031;
+  const position = (value) => `${Math.max(0, Math.min(100, (value - axisStart) / (axisEnd - axisStart) * 100)).toFixed(2)}%`;
+  const start = record.start === null ? position(record.end) : position(record.start);
+  const end = position(record.end);
+  return `<li class="timeline-row${index === 0 ? " is-selected" : ""}" data-project="${record.id}" data-delay="${record.delay ?? -1}" data-start="${record.construction}">
+              <a class="timeline-project" href="#${record.id}"><span>${String(index + 1).padStart(2, "0")}</span><strong>${escapeHtml(record.name)}</strong></a>
+              <span class="timeline-target" data-label="${escapeHtml(ui.initialTarget)}">${escapeHtml(record.initial)}</span>
+              <span class="timeline-interval${record.type === "forecast" ? " is-forecast" : ""}${record.start === null ? " current-only" : ""}" style="--start:${start};--end:${end}" aria-hidden="true"><i class="timeline-line"></i><i class="timeline-marker marker-start"></i><i class="timeline-marker marker-end"></i></span>
+              <span class="timeline-current" data-label="${escapeHtml(ui.actualCurrent)}">${escapeHtml(record.current)}${record.type === "forecast" ? `<small>${escapeHtml(ui.currentForecast)}</small>` : ""}</span>
+              <strong class="timeline-delay" data-label="${escapeHtml(ui.delay)}">${record.delay === null ? "?" : `+${record.delay}`}</strong>
+              <a class="mobile-case-link" href="#${record.id}">${escapeHtml(ui.readCaseNote)}</a>
+            </li>`;
+}
+
+function formatProjectCost(cost, languageCode, unknown) {
+  if (!cost || typeof cost.amount !== "number") {
+    return unknown;
+  }
+  const multiplier = cost.scale === "billion" ? 1_000_000_000 : 1;
+  return new Intl.NumberFormat(baseLocales.get(languageCode).languageTag, {
+    style: "currency",
+    currency: cost.currency,
+    notation: "compact",
+    maximumFractionDigits: 3
+  }).format(cost.amount * multiplier);
 }
 
 function renderProjectCase(language, locale, project) {
@@ -486,8 +619,10 @@ function renderSystemComparison(language, locale) {
 
 function renderCounterarguments(language, locale) {
   const copy = locale.counterarguments;
+  const ui = interfaceCopy[language.code];
+  const canonical = absoluteUrl(routeFor(language, "counterarguments"));
   const items = copy.items.map((item, index) => `<article class="objection-card" id="${item.id}">
-          <header><span>${String(index + 1).padStart(2, "0")}</span><h2>${escapeHtml(item.title)}</h2></header>
+          <header><span>${String(index + 1).padStart(2, "0")}</span><h2>${escapeHtml(item.title)}</h2><button class="inline-share objection-share" type="button" data-share-url="${escapeHtml(`${canonical}#${item.id}`)}" data-share-title="${escapeHtml(item.title)}" data-share-success="${escapeHtml(ui.linkCopied)}">${shareIcon()}<span>${escapeHtml(ui.share)}</span></button></header>
           <div class="objection-grid">
             <section><h3>${escapeHtml(copy.labels.true)}</h3><p>${escapeHtml(item.true)}</p></section>
             <section><h3>${escapeHtml(copy.labels.notDecisive)}</h3><p>${escapeHtml(item.notDecisive)}</p></section>

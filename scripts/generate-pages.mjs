@@ -10,6 +10,7 @@ vm.createContext(sandbox);
 vm.runInContext(contentSource, sandbox, { filename: "content.js" });
 const content = sandbox.SITE_CONTENT;
 const languages = JSON.parse(await readFile(path.join(root, "languages.json"), "utf8"));
+const interfaceCopy = JSON.parse(await readFile(path.join(root, "data", "interface-copy.json"), "utf8"));
 
 if (!content || content.schemaVersion !== 4) {
   throw new Error("content.js does not expose schema version 4.");
@@ -20,6 +21,9 @@ validateConfiguration();
 const locales = new Map();
 const detailLocales = new Map();
 for (const language of languages) {
+  if (!interfaceCopy[language.code]) {
+    throw new Error(`Interface copy is missing for '${language.code}'.`);
+  }
   const filename = path.join(root, "locales", `${language.code}.json`);
   const locale = JSON.parse(await readFile(filename, "utf8"));
   validateLocale(language, locale);
@@ -303,13 +307,20 @@ function languageMenu(currentLanguage, locale, pageId = "home") {
     return `              <li><a href="${routeFor(language, pageId)}" hreflang="${language.hreflang}" lang="${escapeHtml(target.languageTag)}"${current ? ' aria-current="page"' : ""}>${escapeHtml(target.name)}</a></li>`;
   }).join("\n");
 
-  return `
-          <details class="language-switcher">
+  return `<details class="language-switcher">
             <summary><span>${escapeHtml(locale.ui.language)}:</span> ${escapeHtml(locale.name)}</summary>
             <ul role="list">
 ${items}
             </ul>
           </details>`;
+}
+
+function shareIcon() {
+  return `<svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M12 3v12m0-12 4 4m-4-4L8 7M5 11v8h14v-8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square" stroke-linejoin="miter"/></svg>`;
+}
+
+function shareButton(ui, title, url, compact = false) {
+  return `<button class="share-action${compact ? " share-action-compact" : ""}" type="button" data-share-url="current" data-share-title="${escapeHtml(title)}" data-share-success="${escapeHtml(ui.linkCopied)}" aria-label="${escapeHtml(ui.sharePage)}">${shareIcon()}<span>${escapeHtml(ui.share)}</span></button>`;
 }
 
 function issueUrl(copy, locale) {
@@ -426,7 +437,7 @@ ${criteria}
       </section>`;
 }
 
-function argumentCards(locale, formattedDate) {
+function argumentCards(locale, formattedDate, ui, canonical) {
   return content.cards.map((card, index) => {
     const copy = locale.cards[card.id];
     const evidence = copy.evidence.map((paragraph) => (
@@ -474,7 +485,10 @@ ${sourceList(card, locale)}
               </details>
               <footer class="argument-footer">
                 <span>${escapeHtml(locale.ui.cardReviewed)} <time datetime="${content.reviewedAt}">${escapeHtml(formattedDate)}</time></span>
-                <a class="card-report-link" href="${escapeHtml(issueUrl(copy, locale))}" aria-label="${escapeHtml(`${locale.ui.reportCardError}: ${copy.title}`)}">${escapeHtml(locale.ui.reportCardError)}</a>
+                <div class="card-actions">
+                  <button class="inline-share" type="button" data-share-url="${escapeHtml(`${canonical}#${card.id}`)}" data-share-title="${escapeHtml(copy.title)}" data-share-success="${escapeHtml(ui.linkCopied)}">${shareIcon()}<span>${escapeHtml(ui.share)}</span></button>
+                  <a class="card-report-link" href="${escapeHtml(issueUrl(copy, locale))}" aria-label="${escapeHtml(`${locale.ui.reportCardError}: ${copy.title}`)}">${escapeHtml(locale.ui.reportCardError)}</a>
+                </div>
               </footer>
             </div>
           </article>
@@ -485,7 +499,7 @@ ${sourceList(card, locale)}
 function structuredData(language, locale, canonical) {
   return JSON.stringify({
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": ["WebPage", "CollectionPage"],
     url: canonical,
     name: locale.meta.title,
     description: locale.meta.description,
@@ -503,6 +517,17 @@ function structuredData(language, locale, canonical) {
       name: "Jodie O.",
       url: absoluteUrl(routeFor(language, "about")),
       sameAs: "https://github.com/TheAnonymous"
+    },
+    about: ["nuclear energy", "climate policy", "electricity systems", "energy infrastructure"],
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: content.cards.length,
+      itemListElement: content.cards.map((card, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: locale.cards[card.id].title,
+        url: `${canonical}#${card.id}`
+      }))
     }
   }).replaceAll("<", "\\u003c");
 }
@@ -516,8 +541,10 @@ function renderPage(language, locale) {
     timeZone: "UTC"
   }).format(new Date(`${content.reviewedAt}T00:00:00Z`));
   const sourcesControlled = content.cards.map((card) => `${card.id}-sources`).join(" ");
-  const socialImage = content.cards.find((card) => card.id === "fleet-outages").image;
+  const socialCard = content.cards.find((card) => card.id === content.pages.home.socialCard);
+  const socialImage = socialCard.image;
   const detailLocale = detailLocales.get(language.code);
+  const ui = interfaceCopy[language.code];
   const nav = detailLocale.nav;
   const statusKey = {
     master: "master",
@@ -525,14 +552,24 @@ function renderPage(language, locale) {
     "editor-reviewed": "editorReviewed",
     "native-reviewed": "nativeReviewed"
   }[detailLocale.translationStatus];
-  const tools = `
-        <div class="site-tools">
-          <nav aria-label="${escapeHtml(locale.ui.primaryNavigation)}">
+  const primaryLinks = `
             <a href="${routeFor(language, "projects")}">${escapeHtml(nav.projects)}</a>
             <a href="${routeFor(language, "system-comparison")}">${escapeHtml(nav.systemComparison)}</a>
             <a href="${routeFor(language, "counterarguments")}">${escapeHtml(nav.counterarguments)}</a>
-            <a href="${routeFor(language, "about")}">${escapeHtml(nav.about)}</a>
-          </nav>${languageMenu(language, locale, "home")}
+            <a href="${routeFor(language, "about")}">${escapeHtml(nav.about)}</a>`;
+  const tools = `
+        <div class="site-tools">
+          <nav class="primary-nav" aria-label="${escapeHtml(locale.ui.primaryNavigation)}">${primaryLinks}
+          </nav>
+          <div class="desktop-language">${languageMenu(language, locale, "home")}</div>
+          <details class="mobile-menu">
+            <summary>${escapeHtml(ui.menu)}</summary>
+            <div class="mobile-menu-panel">
+              <nav aria-label="${escapeHtml(locale.ui.primaryNavigation)}">${primaryLinks}</nav>
+              ${languageMenu(language, locale, "home")}
+            </div>
+          </details>
+          ${shareButton(ui, locale.meta.title, canonical, true)}
         </div>`;
 
   return `<!DOCTYPE html>
@@ -542,6 +579,7 @@ function renderPage(language, locale) {
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#171d21">
     <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Jodie O.">
     <meta name="description" content="${escapeHtml(locale.meta.description)}">
     <meta property="og:type" content="website">
     <meta property="og:title" content="${escapeHtml(locale.meta.title)}">
@@ -549,19 +587,21 @@ function renderPage(language, locale) {
     <meta property="og:url" content="${canonical}">
     <meta property="og:site_name" content="${escapeHtml(english.meta.title)}">
     <meta property="og:image" content="${content.siteUrl}${socialImage.fallback}">
+    <meta property="og:image:secure_url" content="${content.siteUrl}${socialImage.fallback}">
     <meta property="og:image:type" content="image/webp">
     <meta property="og:image:width" content="${socialImage.width}">
     <meta property="og:image:height" content="${socialImage.height}">
-    <meta property="og:image:alt" content="${escapeHtml(locale.cards["fleet-outages"].title)}">
+    <meta property="og:image:alt" content="${escapeHtml(locale.cards[socialCard.id].title)}">
 ${openGraphLocales(language)}
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="${escapeHtml(locale.meta.title)}">
     <meta name="twitter:description" content="${escapeHtml(locale.meta.ogDescription)}">
     <meta name="twitter:image" content="${content.siteUrl}${socialImage.fallback}">
-    <meta name="twitter:image:alt" content="${escapeHtml(locale.cards["fleet-outages"].title)}">
+    <meta name="twitter:image:alt" content="${escapeHtml(locale.cards[socialCard.id].title)}">
     <link rel="canonical" href="${canonical}">
 ${alternateLinks("home")}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="/assets/images/editorial/time.webp" as="image" type="image/webp" fetchpriority="high">
     <link rel="stylesheet" href="/styles.css">
     <title>${escapeHtml(locale.meta.title)}</title>
     <script type="application/ld+json">${structuredData(language, locale, canonical)}</script>
@@ -579,26 +619,32 @@ ${alternateLinks("home")}
         <div class="hero-copy">
           <h1>${escapeHtml(locale.page.title)}</h1>
           <p class="hero-introduction">${escapeHtml(locale.page.introduction)}</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="${routeFor(language, "projects")}">${escapeHtml(ui.exploreProjects)}</a>
+            <a class="hero-text-link" href="#overview">${escapeHtml(ui.readSummary)}</a>
+          </div>
+          <div class="hero-evidence" role="group" aria-label="${escapeHtml(locale.ui.evidenceStatus)}">
+            <span>${escapeHtml(locale.ui.reviewed)} · <time datetime="${content.reviewedAt}">${escapeHtml(formattedDate)}</time></span>
+            <span>${escapeHtml(detailLocale.common.translationStatus)} · <strong>${escapeHtml(detailLocale.common[statusKey])}</strong></span>
+            <a href="${routeFor(language, "about")}">${escapeHtml(locale.ui.howWeCheck)}</a>
+          </div>
         </div>
-        <div class="hero-meta" role="group" aria-label="${escapeHtml(locale.ui.evidenceStatus)}">
-          <span>${escapeHtml(locale.ui.reviewed)}</span>
-          <time datetime="${content.reviewedAt}">${escapeHtml(formattedDate)}</time>
-          <span>${escapeHtml(detailLocale.common.translationStatus)}</span>
-          <strong>${escapeHtml(detailLocale.common[statusKey])}</strong>
-          <a href="${routeFor(language, "about")}">${escapeHtml(locale.ui.howWeCheck)}</a>
-        </div>
+        <picture class="hero-visual">
+          <img src="/assets/images/editorial/time.webp" alt="" width="1600" height="900" fetchpriority="high" decoding="sync">
+        </picture>
       </div>
     </header>
+    <div class="share-status" role="status" aria-live="polite" aria-atomic="true" hidden></div>
 
     <main id="main-content" tabindex="-1">
+${summarySection(language, locale)}
+
       <section class="scope-section" aria-labelledby="scope-heading">
         <div class="container scope-layout">
           <h2 id="scope-heading">${escapeHtml(locale.ui.scopeHeading)}</h2>
           <p>${escapeHtml(locale.page.scope)}</p>
         </div>
       </section>
-
-${summarySection(language, locale)}
 
 ${balanceSection(locale)}
 
@@ -620,7 +666,7 @@ ${argumentNavigation(locale)}
         </nav>
 
         <ol id="argument-list" class="argument-grid" role="list" aria-label="${escapeHtml(locale.ui.argumentList)}">
-${argumentCards(locale, formattedDate)}
+${argumentCards(locale, formattedDate, ui, canonical)}
         </ol>
       </section>
 

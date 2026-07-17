@@ -14,6 +14,7 @@ const failures = [];
 const oldNamePattern = new RegExp(`${["Jakob", "Oesterling"].join(" ")}|${["Jakob", "O."].join(" ").replace(".", "\\.")}`);
 const englishLocale = JSON.parse(await readFile(path.join(root, "locales", "en.json"), "utf8"));
 const englishDetailLocale = JSON.parse(await readFile(path.join(root, "detail-locales", "en.json"), "utf8"));
+const interfaceCopy = JSON.parse(await readFile(path.join(root, "data", "interface-copy.json"), "utf8"));
 const technicalTokens = ["IPCC", "RTE", "IAEA", "IEA", "SMR", "GW", "PDF"];
 
 expect(content.cards.length === 12, "the evidence set must contain 12 cards");
@@ -22,6 +23,11 @@ expect(content.cards.filter((card) => card.core).length === 2, "exactly two card
 expect(Object.keys(content.pages).length === 5, "the site must define five page families");
 
 for (const language of languages) {
+  expect(Boolean(interfaceCopy[language.code]), `${language.code}: interface copy is missing`);
+  expect(
+    JSON.stringify(Object.keys(interfaceCopy[language.code] || {}).sort()) === JSON.stringify(Object.keys(interfaceCopy.en).sort()),
+    `${language.code}: interface copy shape differs`
+  );
   const locale = JSON.parse(await readFile(path.join(root, "locales", `${language.code}.json`), "utf8"));
   const filename = language.path === "/"
     ? path.join(root, "index.html")
@@ -44,8 +50,13 @@ for (const language of languages) {
   expect(html.includes('id="overview"'), `${language.code}: summary section missing`);
   expect(html.includes('id="balanced-case"'), `${language.code}: balanced-case section missing`);
   expect(html.includes('id="decision-test"'), `${language.code}: decision-test section missing`);
-  expect(count(html, 'type="image/avif"') === content.cards.length, `${language.code}: AVIF sources missing`);
+  expect(count(html, '<source ') === content.cards.length, `${language.code}: AVIF sources missing`);
   expect(count(html, 'class="argument-image"') === content.cards.length, `${language.code}: image fallbacks missing`);
+  expect(html.includes('class="hero-visual"'), `${language.code}: editorial hero visual is missing`);
+  expect(html.includes('class="hero-actions"'), `${language.code}: primary visitor paths are missing`);
+  expect(html.includes('class="share-action share-action-compact"'), `${language.code}: page sharing is missing`);
+  expect(count(html, 'class="inline-share"') === content.cards.length, `${language.code}: evidence sharing is incomplete`);
+  expect(html.includes('property="og:image:secure_url"'), `${language.code}: secure social image metadata is missing`);
   expect(count(html, "<h1>") === 1, `${language.code}: page must have one h1`);
   expect(html.includes('<link rel="icon" href="/favicon.svg" type="image/svg+xml">'), `${language.code}: favicon is missing`);
   const detailStatus = JSON.parse(await readFile(path.join(root, "detail-locales", `${language.code}.json`), "utf8"));
@@ -107,6 +118,8 @@ for (const language of languages) {
       const data = JSON.parse(structured[1]);
       expect(data.url === canonical, `${language.code}: structured-data URL mismatch`);
       expect(data.inLanguage === locale.languageTag, `${language.code}: structured-data language mismatch`);
+      expect(data.mainEntity?.["@type"] === "ItemList", `${language.code}: evidence ItemList schema is missing`);
+      expect(data.mainEntity?.numberOfItems === content.cards.length, `${language.code}: evidence ItemList is incomplete`);
     } catch (error) {
       failures.push(`${language.code}: structured data is invalid JSON (${error.message})`);
     }
@@ -135,6 +148,10 @@ for (const language of languages) {
     expect(html.includes(escapeHtml(copy.title)), `${language.code}/${pageId}: localized title is stale or missing`);
     expect(html.includes(escapeHtml(copy.metaDescription)), `${language.code}/${pageId}: localized metadata is stale or missing`);
     expect(html.includes('<link rel="icon" href="/favicon.svg" type="image/svg+xml">'), `${language.code}/${pageId}: favicon is missing`);
+    expect(html.includes('<script src="/app.js" defer></script>'), `${language.code}/${pageId}: interaction script is missing`);
+    expect(html.includes('class="share-action share-action-compact"'), `${language.code}/${pageId}: page sharing is missing`);
+    expect(html.includes('property="og:image:secure_url"'), `${language.code}/${pageId}: secure social image metadata is missing`);
+    expect(html.includes('property="og:image:alt"'), `${language.code}/${pageId}: social image alt text is missing`);
     expect(html.includes(`href="${routeFor(language, pageId)}" aria-current="page"`), `${language.code}/${pageId}: current navigation state is missing`);
     expect(!html.includes("\u2014"), `${language.code}/${pageId}: em dash found`);
     expect(!oldNamePattern.test(html), `${language.code}/${pageId}: old name found`);
@@ -158,7 +175,12 @@ for (const language of languages) {
 
     if (pageId === "projects") {
       expect(count(html, 'class="project-case"') === 6, `${language.code}: project dossier count is wrong`);
-      expect(count(html, 'class="schedule-track') === 6, `${language.code}: schedule chart is incomplete`);
+      expect(count(html, 'class="timeline-row') === 6, `${language.code}: schedule chart is incomplete`);
+      expect(html.includes('data-project-explorer'), `${language.code}: interactive project explorer is missing`);
+      expect(count(html, 'data-explorer-tab=') === 2, `${language.code}: project explorer views are incomplete`);
+      expect(html.includes('data-share-view'), `${language.code}: shareable project state is missing`);
+      expect(html.includes('id="schedule-table"'), `${language.code}: accessible schedule table is missing`);
+      expect(count(html, 'class="cost-record"') === 6, `${language.code}: cost evidence view is incomplete`);
       expect(html.includes('href="/data/projects.json"'), `${language.code}: JSON data download is missing`);
       expect(html.includes('href="/data/projects.csv"'), `${language.code}: CSV data download is missing`);
     } else if (pageId === "system-comparison") {
@@ -167,6 +189,7 @@ for (const language of languages) {
     } else if (pageId === "counterarguments") {
       expect(count(html, 'class="objection-card"') === 7, `${language.code}: objection count is wrong`);
       expect(count(html, 'class="objection-grid"') === 7, `${language.code}: objection structure is incomplete`);
+      expect(count(html, 'class="inline-share objection-share"') === 7, `${language.code}: objection sharing is incomplete`);
     } else if (pageId === "about") {
       expect(count(html, '<tr><th scope="row">') === languages.length, `${language.code}: translation status table is incomplete`);
       expect(html.includes("Jodie O."), `${language.code}: editorial responsibility is missing`);

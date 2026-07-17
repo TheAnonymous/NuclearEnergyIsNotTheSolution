@@ -15,7 +15,7 @@ globalThis.SITE_CONTENT = {
       schemaType: "WebPage",
       publishedAt: "2026-07-16",
       modifiedAt: "2026-07-17",
-      socialCard: "fleet-outages"
+      socialCard: "construction-time"
     },
     projects: {
       slug: "projects",
