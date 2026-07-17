@@ -446,9 +446,12 @@ function argumentCards(locale, formattedDate, ui, canonical) {
     const count = `${String(index + 1).padStart(2, "0")} / ${String(content.cards.length).padStart(2, "0")}`;
 
     const coreClass = card.core ? " argument-item-core" : "";
-    const coreLabel = card.core
-      ? `              <p class="argument-tier">${escapeHtml(locale.ui.coreArgument)}</p>\n`
-      : "";
+    const classification = card.core
+      ? `              <p class="argument-tier">${escapeHtml(locale.ui.coreArgument)} <span aria-hidden="true">·</span> ${escapeHtml(copy.navTitle)}</p>`
+      : `              <p class="claim-line">
+                <span class="claim-label">${escapeHtml(locale.ui.claim)}</span>
+                <span class="claim-copy">${escapeHtml(copy.navTitle)}</span>
+              </p>`;
 
     return `        <li class="argument-item${coreClass}" id="${card.id}">
           <article class="argument-card" aria-labelledby="${card.id}-title">
@@ -460,11 +463,7 @@ function argumentCards(locale, formattedDate, ui, canonical) {
               <span class="argument-number">${count}</span>
             </div>
             <div class="argument-content">
-${coreLabel}
-              <p class="claim-line">
-                <span class="claim-label">${escapeHtml(locale.ui.claim)}</span>
-                <span class="claim-copy">${escapeHtml(copy.navTitle)}</span>
-              </p>
+${classification}
               <h3 class="argument-title" id="${card.id}-title">${escapeHtml(copy.title)}</h3>
               <div class="evidence-copy">
 ${evidence}

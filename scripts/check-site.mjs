@@ -42,6 +42,8 @@ for (const language of languages) {
   expect(count(html, 'class="argument-item') === content.cards.length, `${language.code}: wrong card count`);
   expect(count(html, 'class="sources"') === content.cards.length, `${language.code}: wrong source-section count`);
   expect(count(html, 'class="argument-item argument-item-core"') === 2, `${language.code}: wrong core-argument count`);
+  expect(count(html, 'class="argument-tier"') === 2, `${language.code}: core classifications are incomplete`);
+  expect(count(html, 'class="claim-line"') === content.cards.length - 2, `${language.code}: decision-factor classifications are duplicated`);
   expect(count(html, 'class="summary-number"') === 3, `${language.code}: summary must contain three points`);
   expect(html.includes('href="#construction-time"'), `${language.code}: time summary points to the wrong evidence`);
   expect(html.includes('href="#cost-and-finance"'), `${language.code}: cost summary points to the wrong evidence`);
