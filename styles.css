@@ -2756,6 +2756,11 @@ h4 {
 }
 
 @media (max-width: 44rem) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+
   .hero-copy h1 {
     max-width: 12ch;
     font-size: clamp(3rem, 13vw, 4.2rem);
