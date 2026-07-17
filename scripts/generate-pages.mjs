@@ -11,18 +11,26 @@ vm.runInContext(contentSource, sandbox, { filename: "content.js" });
 const content = sandbox.SITE_CONTENT;
 const languages = JSON.parse(await readFile(path.join(root, "languages.json"), "utf8"));
 
-if (!content || content.schemaVersion !== 3) {
-  throw new Error("content.js does not expose schema version 3.");
+if (!content || content.schemaVersion !== 4) {
+  throw new Error("content.js does not expose schema version 4.");
 }
 
 validateConfiguration();
 
 const locales = new Map();
+const detailLocales = new Map();
 for (const language of languages) {
   const filename = path.join(root, "locales", `${language.code}.json`);
   const locale = JSON.parse(await readFile(filename, "utf8"));
   validateLocale(language, locale);
   locales.set(language.code, locale);
+
+  const detailFilename = path.join(root, "detail-locales", `${language.code}.json`);
+  const detailLocale = JSON.parse(await readFile(detailFilename, "utf8"));
+  if (detailLocale.code !== language.code || detailLocale.sourceRevision !== content.revision) {
+    throw new Error(`Detail locale '${language.code}' is missing or stale.`);
+  }
+  detailLocales.set(language.code, detailLocale);
 }
 
 const english = locales.get("en");
@@ -188,9 +196,18 @@ function validateConfiguration() {
   if (!Array.isArray(content.sections?.summaryTargets) || content.sections.summaryTargets.length !== 3) {
     throw new Error("The summary must define exactly three targets.");
   }
-  for (const targetId of content.sections.summaryTargets) {
-    if (targetId !== "decision-test" && !cardIds.has(targetId)) {
-      throw new Error(`Summary target '${targetId}' does not exist.`);
+  for (const target of content.sections.summaryTargets) {
+    if (!target || typeof target.id !== "string") {
+      throw new Error("Every summary target needs a stable key.");
+    }
+    if (target.target && !cardIds.has(target.target)) {
+      throw new Error(`Summary target '${target.target}' does not exist.`);
+    }
+    if (target.page && !content.pages[target.page]) {
+      throw new Error(`Summary page '${target.page}' does not exist.`);
+    }
+    if (!target.target && !target.page) {
+      throw new Error(`Summary key '${target.id}' has no destination.`);
     }
   }
   if (!Array.isArray(content.sections?.balanceSources) || content.sections.balanceSources.length === 0) {
@@ -248,11 +265,21 @@ function absoluteUrl(route) {
   return `${content.siteUrl}${route === "/" ? "/" : route}`;
 }
 
-function alternateLinks() {
+function routeFor(language, pageId = "home") {
+  const slug = content.pages[pageId]?.slug;
+  if (slug === undefined) {
+    throw new Error(`Unknown page '${pageId}'.`);
+  }
+  const prefix = language.code === "en" ? "/" : `/${language.code}/`;
+  return slug ? `${prefix}${slug}/` : prefix;
+}
+
+function alternateLinks(pageId = "home") {
   const links = languages.map((language) => (
-    `    <link rel="alternate" hreflang="${escapeHtml(language.hreflang)}" href="${escapeHtml(absoluteUrl(language.path))}">`
+    `    <link rel="alternate" hreflang="${escapeHtml(language.hreflang)}" href="${escapeHtml(absoluteUrl(routeFor(language, pageId)))}">`
   ));
-  links.push(`    <link rel="alternate" hreflang="x-default" href="${content.siteUrl}/">`);
+  const englishLanguage = languages.find((language) => language.code === "en");
+  links.push(`    <link rel="alternate" hreflang="x-default" href="${escapeHtml(absoluteUrl(routeFor(englishLanguage, pageId)))}">`);
   return links.join("\n");
 }
 
@@ -269,11 +296,11 @@ function openGraphLocales(currentLanguage) {
   ].join("\n");
 }
 
-function languageMenu(currentLanguage, locale) {
+function languageMenu(currentLanguage, locale, pageId = "home") {
   const items = languages.map((language) => {
     const target = locales.get(language.code);
     const current = language.code === currentLanguage.code;
-    return `              <li><a href="${language.path}" hreflang="${language.hreflang}" lang="${escapeHtml(target.languageTag)}"${current ? ' aria-current="page"' : ""}>${escapeHtml(target.name)}</a></li>`;
+    return `              <li><a href="${routeFor(language, pageId)}" hreflang="${language.hreflang}" lang="${escapeHtml(target.languageTag)}"${current ? ' aria-current="page"' : ""}>${escapeHtml(target.name)}</a></li>`;
   }).join("\n");
 
   return `
@@ -319,11 +346,12 @@ function argumentNavigation(locale) {
   }).join("\n");
 }
 
-function summarySection(locale) {
+function summarySection(language, locale) {
   const points = locale.page.summary.points.map((point, index) => {
-    const targetId = content.sections.summaryTargets[index];
+    const target = content.sections.summaryTargets[index];
+    const href = target.target ? `#${target.target}` : routeFor(language, target.page);
     return `          <li>
-            <a href="#${targetId}">
+            <a href="${href}">
               <span class="summary-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
               <span>${escapeHtml(point)}</span>
             </a>
@@ -463,6 +491,7 @@ function structuredData(language, locale, canonical) {
     description: locale.meta.description,
     inLanguage: locale.languageTag,
     dateModified: content.reviewedAt,
+    datePublished: content.publishedAt,
     isPartOf: {
       "@type": "WebSite",
       url: `${content.siteUrl}/`,
@@ -472,31 +501,38 @@ function structuredData(language, locale, canonical) {
     author: {
       "@type": "Person",
       name: "Jodie O.",
-      url: "https://github.com/TheAnonymous"
+      url: absoluteUrl(routeFor(language, "about")),
+      sameAs: "https://github.com/TheAnonymous"
     }
   }).replaceAll("<", "\\u003c");
 }
 
 function renderPage(language, locale) {
-  const canonical = absoluteUrl(language.path);
+  const canonical = absoluteUrl(routeFor(language, "home"));
   const formattedDate = new Intl.DateTimeFormat(locale.languageTag, {
     day: "numeric",
     month: "long",
     year: "numeric",
     timeZone: "UTC"
   }).format(new Date(`${content.reviewedAt}T00:00:00Z`));
-  const editorialNotesLabel = language.code === "en"
-    ? locale.ui.readEditorialNotes
-    : `${locale.ui.readEditorialNotes} (English)`;
   const sourcesControlled = content.cards.map((card) => `${card.id}-sources`).join(" ");
   const socialImage = content.cards.find((card) => card.id === "fleet-outages").image;
+  const detailLocale = detailLocales.get(language.code);
+  const nav = detailLocale.nav;
+  const statusKey = {
+    master: "master",
+    "machine-assisted": "machineAssisted",
+    "editor-reviewed": "editorReviewed",
+    "native-reviewed": "nativeReviewed"
+  }[detailLocale.translationStatus];
   const tools = `
         <div class="site-tools">
           <nav aria-label="${escapeHtml(locale.ui.primaryNavigation)}">
-            <a href="#overview">${escapeHtml(locale.ui.argumentsNav)}</a>
-            <a href="#method">${escapeHtml(locale.ui.methodNav)}</a>
-            <a href="${content.repository.url}">${escapeHtml(locale.ui.githubNav)}</a>
-          </nav>${languageMenu(language, locale)}
+            <a href="${routeFor(language, "projects")}">${escapeHtml(nav.projects)}</a>
+            <a href="${routeFor(language, "system-comparison")}">${escapeHtml(nav.systemComparison)}</a>
+            <a href="${routeFor(language, "counterarguments")}">${escapeHtml(nav.counterarguments)}</a>
+            <a href="${routeFor(language, "about")}">${escapeHtml(nav.about)}</a>
+          </nav>${languageMenu(language, locale, "home")}
         </div>`;
 
   return `<!DOCTYPE html>
@@ -524,7 +560,8 @@ ${openGraphLocales(language)}
     <meta name="twitter:image" content="${content.siteUrl}${socialImage.fallback}">
     <meta name="twitter:image:alt" content="${escapeHtml(locale.cards["fleet-outages"].title)}">
     <link rel="canonical" href="${canonical}">
-${alternateLinks()}
+${alternateLinks("home")}
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/styles.css">
     <title>${escapeHtml(locale.meta.title)}</title>
     <script type="application/ld+json">${structuredData(language, locale, canonical)}</script>
@@ -535,7 +572,7 @@ ${alternateLinks()}
 
     <header class="site-header">
       <div class="site-nav container">
-        <a class="site-name" href="#top" aria-label="${escapeHtml(locale.ui.siteHomeLabel)}">${escapeHtml(locale.meta.title)}</a>${tools}
+        <a class="site-name" href="${routeFor(language, "home")}" aria-label="${escapeHtml(locale.ui.siteHomeLabel)}">${escapeHtml(locale.meta.title)}</a>${tools}
       </div>
 
       <div class="hero container" id="top">
@@ -546,7 +583,9 @@ ${alternateLinks()}
         <div class="hero-meta" role="group" aria-label="${escapeHtml(locale.ui.evidenceStatus)}">
           <span>${escapeHtml(locale.ui.reviewed)}</span>
           <time datetime="${content.reviewedAt}">${escapeHtml(formattedDate)}</time>
-          <a href="#method">${escapeHtml(locale.ui.howWeCheck)}</a>
+          <span>${escapeHtml(detailLocale.common.translationStatus)}</span>
+          <strong>${escapeHtml(detailLocale.common[statusKey])}</strong>
+          <a href="${routeFor(language, "about")}">${escapeHtml(locale.ui.howWeCheck)}</a>
         </div>
       </div>
     </header>
@@ -559,7 +598,7 @@ ${alternateLinks()}
         </div>
       </section>
 
-${summarySection(locale)}
+${summarySection(language, locale)}
 
 ${balanceSection(locale)}
 
@@ -592,8 +631,8 @@ ${argumentCards(locale, formattedDate)}
             <p>${escapeHtml(locale.page.method)}</p>
           </div>
           <div class="method-actions">
-            <a class="button button-primary" href="${content.repository.issuesUrl}">${escapeHtml(locale.ui.reportError)}</a>
-            <a class="button button-secondary" href="/FACT_CHECKED_CONTENT.md"${language.code === "en" ? "" : ' hreflang="en" lang="en"'}>${escapeHtml(editorialNotesLabel)}</a>
+            <a class="button button-primary" href="${routeFor(language, "about")}">${escapeHtml(nav.about)}</a>
+            <a class="button button-secondary" href="${content.repository.issuesUrl}">${escapeHtml(locale.ui.reportError)}</a>
           </div>
         </div>
       </section>
@@ -605,7 +644,9 @@ ${argumentCards(locale, formattedDate)}
         <p>
           <a href="${content.repository.url}">${escapeHtml(locale.ui.sourceCode)}</a>
           <span aria-hidden="true">·</span>
-          <a href="${content.repository.issuesUrl}">${escapeHtml(locale.ui.corrections)}</a>
+          <a href="${routeFor(language, "about")}">${escapeHtml(nav.about)}</a>
+          <span aria-hidden="true">·</span>
+          <a href="${content.repository.url}/blob/main/CORRECTIONS.md">${escapeHtml(locale.ui.corrections)}</a>
         </p>
       </div>
     </footer>
@@ -615,17 +656,20 @@ ${argumentCards(locale, formattedDate)}
 }
 
 function renderSitemap() {
-  const alternateElements = languages.map((language) => (
-    `    <xhtml:link rel="alternate" hreflang="${escapeXml(language.hreflang)}" href="${escapeXml(absoluteUrl(language.path))}"/>`
-  )).concat([
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(`${content.siteUrl}/`)}"/>`
-  ]).join("\n");
+  const englishLanguage = languages.find((language) => language.code === "en");
+  const urls = Object.entries(content.pages).flatMap(([pageId, page]) => {
+    const alternateElements = languages.map((language) => (
+      `    <xhtml:link rel="alternate" hreflang="${escapeXml(language.hreflang)}" href="${escapeXml(absoluteUrl(routeFor(language, pageId)))}"/>`
+    )).concat([
+      `    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(absoluteUrl(routeFor(englishLanguage, pageId)))}"/>`
+    ]).join("\n");
 
-  const urls = languages.map((language) => `  <url>
-    <loc>${escapeXml(absoluteUrl(language.path))}</loc>
-    <lastmod>${escapeXml(content.reviewedAt)}</lastmod>
+    return languages.map((language) => `  <url>
+    <loc>${escapeXml(absoluteUrl(routeFor(language, pageId)))}</loc>
+    <lastmod>${escapeXml(page.modifiedAt)}</lastmod>
 ${alternateElements}
-  </url>`).join("\n");
+  </url>`);
+  }).join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">

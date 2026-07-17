@@ -1,0 +1,239 @@
+{
+  "code": "sl",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Domov",
+    "projects": "Rezultati projektov",
+    "systemComparison": "Primerjava sistemov",
+    "counterarguments": "Močni ugovori",
+    "about": "O projektu in metodi"
+  },
+  "common": {
+    "skipToContent": "Preskoči na vsebino",
+    "primaryNavigation": "Glavna navigacija",
+    "evidenceReviewed": "Dokazi pregledani",
+    "updated": "Posodobljeno",
+    "translationStatus": "Stanje prevoda",
+    "master": "Glavno besedilo",
+    "machineAssisted": "Strojno podprto",
+    "editorReviewed": "Uredniško pregledano",
+    "nativeReviewed": "Pregledal materni govorec",
+    "sources": "Viri",
+    "openSource": "Odpri vir",
+    "dataDownloads": "Prenosi podatkov",
+    "downloadJson": "Prenesi JSON",
+    "downloadCsv": "Prenesi CSV",
+    "unknown": "Neznano",
+    "notComparable": "Ni neposredno primerljivo",
+    "planned": "Načrtovano",
+    "currentOrActual": "Trenutno ali dejansko",
+    "constructionStart": "Začetek gradnje",
+    "commercialOperation": "Komercialno obratovanje",
+    "costEvidence": "Podatki o stroških",
+    "financingRisk": "Financiranje in tveganje",
+    "fairReading": "Uravnotežena presoja",
+    "method": "Metoda",
+    "limitations": "Omejitve",
+    "corrections": "Popravki",
+    "github": "Repozitorij GitHub",
+    "backToTop": "Nazaj na vrh"
+  },
+  "projects": {
+    "metaTitle": "Rezultati jedrskih projektov: obljube in izidi",
+    "metaDescription": "Na virih temelječa primerjava časovnic, stroškov in financiranja šestih nedavnih programov jedrske gradnje.",
+    "title": "Obljube in izidi",
+    "intro": "Šest projektov kaže zelo različne rezultate jedrske gradnje. Prvi tovrstni projekti v Evropi in ZDA so močno prekoračili prvotne časovnice, standardizirani programi v Aziji in ZAE pa so bili uspešnejši. Podatki ne podpirajo ene splošno veljavne trditve o času ali stroških gradnje.",
+    "leadFinding": "Najizrazitejši vzorec je pogojen: zrele zasnove, ponavljajoča se gradnja in izkušene dobavne verige izboljšajo izvedbo. Zaradi strukture financiranja in meja stroškov so preproste razvrstitve še vedno nezanesljive.",
+    "methodHeading": "Kako primerjava deluje",
+    "methodText": [
+      "Datumi uporabljajo uradne opredelitve začetka gradnje in komercialnega obratovanja, kjer so te na voljo. Priključitev na omrežje se ne šteje za komercialno obratovanje.",
+      "Prvotni in trenutni stroški se primerjajo le, kadar so cenovno leto, obseg projekta, število enot in obravnava financiranja dovolj jasni.",
+      "Strošek lastnika, izguba dobavitelja, strošek gradnje brez financiranja in celotni strošek financiranja so različna merila. Ne združujejo se v eno naslovno številko.",
+      "Vsak primer vključuje najmočnejšo uravnoteženo razlago, tudi dokaze, ki podpirajo uspešno izvedbo jedrskih projektov."
+    ],
+    "chartHeading": "Uresničevanje časovnice",
+    "chartIntro": "Graf primerja najzgodnejši navedeni cilj začetka obratovanja z dejanskim komercialnim obratovanjem ali s trenutnim ciljem, če gradnja še poteka.",
+    "chartCaveat": "Zgodnji cilji in uradni datumi gradnje uporabljajo različne faze projekta. Opombe k primerom te razlike ohranjajo.",
+    "caseHeading": "Opombe k primerom",
+    "caseIntro": "Spodnje navedbe stroškov ločujejo nominalne in realne cene, financiranje in lastniške deleže. Neznane vrednosti ostanejo neznane.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Gradnja se je začela decembra 2007. Obratovanje je bilo sprva pričakovano leta 2012. Prva priključitev na omrežje je sledila decembra 2024, polna moč pa decembra 2025. PRIS še vedno ne beleži datuma komercialnega obratovanja.",
+        "cost": "Prvotna ocena je znašala približno 3,3 milijarde EUR, pri čemer v povzetku dokazov ni bila jasno navedena cenovna osnova. Trenutna ocena EDF za gradnjo znaša 13,2 milijarde EUR v cenah iz leta 2015 brez obresti med gradnjo. Francosko računsko sodišče je leta 2020 ocenilo 19,1 milijarde EUR v cenah iz leta 2015 na širši osnovi, ki je vključevala financiranje, vendar je uporabilo zdaj zastarelo predpostavko o dokončanju. Številke merijo različne meje.",
+        "financing": "EDF je projekt vodil v svoji bilanci stanja. Lastništvo pod nadzorom države na koncu pušča znaten delež gradbenega in finančnega tveganja družbi in njenemu javnemu delničarju.",
+        "fairReading": "Flamanville je bil prvi EPR, zgrajen v Franciji po dolgi prekinitvi gradnje. Zrelost zasnove, napake v kakovosti in izgubljene industrijske izkušnje pomenijo opozorilo o ponovnem zagonu programa, ne pa splošno pravilo za vsak reaktor."
+      },
+      "olkiluoto-3": {
+        "schedule": "Gradnja se je začela avgusta 2005. Komercialno obratovanje je bilo pričakovano do konca aprila 2009, začelo pa se je maja 2023. Končna predaja družbi TVO je sledila junija 2025.",
+        "cost": "Prvotna pogodba na ključ s fiksno ceno je znašala približno 3 milijarde EUR. TVO je leta 2018 svojo skupno naložbo ocenil na 5,5 milijarde EUR. Končni strošek lastnika ni bil objavljen. Izgub dobavitelja se ne sme preprosto prišteti strošku lastnika.",
+        "financing": "TVO je svoje obveznosti lastnika financiral po finskem modelu Mankala. Pogodba na ključ s fiksno ceno je velik del tveganja prekoračitve gradbenih stroškov prenesla na dobaviteljski konzorcij Areva-Siemens, čemur sta sledila arbitraža in poravnava.",
+        "fairReading": "Olkiluoto 3 zdaj dobavlja veliko količino nizkoogljične električne energije. Leta 2025 je proizvedel 10,38 TWh brez nenačrtovane prekinitve. To ne izbriše izjemne zamude pri gradnji, vendar beleži vrednost obratujoče elektrarne."
+      },
+      "vogtle-3-4": {
+        "schedule": "Jedrska gradnja se je začela leta 2013. Enoti sta bili takrat pričakovani približno leta 2016 in 2017. Komercialno obratovanje se je začelo julija 2023 in aprila 2024.",
+        "cost": "Za 45,7% delež družbe Georgia Power je bilo leta 2009 potrjenega 4,418 milijarde USD kapitala. Trenutni znesek je približno 10,7 milijarde USD neto kapitala po jamstvih in povračilih ter približno 3,53 milijarde USD financiranja. Uradnega konsolidiranega končnega zneska za vse lastnike ni, zato tega deleža ni primerno preračunati na celoto.",
+        "financing": "Projekt je združeval naložbe komunalnih podjetij, regulirano povračilo stroškov in do 12 milijard USD zveznih posojilnih jamstev ZDA. Stečaj družbe Westinghouse je nadaljnje tveganje dokončanja prenesel na lastnike, kar je imelo pomembne posledice za odjemalce in delničarje.",
+        "fairReading": "Vogtle je dokončal dve standardizirani enoti AP1000 in obnovil ameriške izvedbene zmogljivosti, vendar šele po dolgi zamudi in veliki rasti stroškov. Naslednji projekti se lahko iz tega prizadevanja učijo, toda dejanski rezultati prvega programa ostajajo pomembni."
+      },
+      "hinkley-point-c": {
+        "schedule": "Formalna jedrska gradnja se je začela decembra 2018. Prvotni program je predvideval enoto 1 do konca leta 2025. EDF zdaj napoveduje leto 2030. To ostaja napoved, ne rezultat obratovanja.",
+        "cost": "Ocena EDF se je zvišala z 18,1 milijarde GBP na 35 milijard GBP, oboje v funtih iz leta 2015. Starejše opredelitve EDF so izključevale obresti med gradnjo in vplive deviznih tečajev. Najnovejša kratka posodobitev celotne meje ne ponovi. EDF navaja, da bi dodatnih dvanajst mesecev dodalo približno 1 milijardo GBP v funtih iz leta 2015.",
+        "financing": "EDF in CGN financirata gradnjo. 35-letna pogodba na razliko, vezana na inflacijo, podpira prihodke po začetku proizvodnje, skupaj z jamstvom Združenega kraljestva. Razvijalec nosi tveganje gradnje, potrošniki pa prek pogodbe del dolgoročnega cenovnega tveganja.",
+        "fairReading": "Hinkley ponuja jasnejšo strukturo prihodkov in tveganj, kot nakazuje preprosta oznaka javna subvencija. Hkrati ostaja še en evropski EPR z velikim podaljšanjem časovnice in rastjo gradbenih stroškov."
+      },
+      "barakah-1-4": {
+        "schedule": "Gradnja štirih enot APR-1400 se je začela med letoma 2012 in 2015. V komercialno obratovanje so vstopile od aprila 2021 do septembra 2024, po približno devetih letih gradnje na enoto.",
+        "cost": "Prvotna pogodba KEPCO naj bi znašala približno 20 bilijonov KRW, vendar njena cenovna osnova in natančen obseg nista jasna, uradni končni strošek pa ni na voljo. Znesek 2,42 milijarde USD, naveden leta 2023, se nanaša na refinanciranje, ne na strošek gradnje.",
+        "financing": "ENEC ima v lasti 82%, KEPCO pa 18%. Financiranje je sprva uporabljalo korejske izvozne kredite, pozneje pa banke ZAE. To je zmanjšalo negotovost financiranja, vendar ohranilo tveganja znotraj ustanov s podporo države.",
+        "fairReading": "Barakah je močan dokaz, da lahko standardna zasnova, ponavljajoče se enote, izkušen korejski dobavitelj in stabilno upravljanje programa zagotovijo veliko boljše rezultate kot nedavni zahodni projekti prve vrste. Brez primerljivega končnega stroška ni mogoče trdno trditi, da je ostal v okviru proračuna."
+      },
+      "taishan-1-2": {
+        "schedule": "Gradnja se je začela v letih 2009 in 2010. Komercialno obratovanje je sledilo decembra 2018 in septembra 2019. Javnih zgodnjih ciljev za leti 2013 in 2014 ni bilo mogoče dovolj dobro preveriti v dostopnih primarnih virih, zato se ne uporabljajo kot podatki o časovnici.",
+        "cost": "Uradni konsolidirani začetni in končni stroški z jasnim cenovnim letom in obsegom niso na voljo. Natančen odstotek prekoračitve bi zato nakazoval več gotovosti, kot jo dokazi dopuščajo.",
+        "financing": "Projekt je izvedlo skupno podjetje pod vodstvom skupine CGN, ki je pod nadzorom države, skupaj z EDF in regionalnim kitajskim partnerjem. Z državo povezano lastništvo in uveljavljen kitajski gradbeni program sta oblikovala njegovo okolje financiranja in izvedbe.",
+        "fairReading": "Taishan kaže, da je mogoče par EPR dokončati hitreje kot Olkiluoto ali Flamanville. Premalo primerljivi dokazi o stroških in prvotnih ciljih preprečujejo trdno trditev, da je bil končan pravočasno ali v okviru proračuna."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Poštena sistemska primerjava jedrske in obnovljive energije",
+    "metaDescription": "Pravila za primerjavo celovitih portfeljev nizkoogljične električne energije z enakim povpraševanjem, rokom in zanesljivostjo.",
+    "title": "Primerjajte sisteme, ne osamljenih tehnologij",
+    "intro": "Reaktor in vetrna elektrarna ne zagotavljata iste storitve. Tudi reaktor ni celovit elektroenergetski sistem. Pošten preizkus primerja portfelje, ki izpolnjujejo isto povpraševanje, omejitev ogljika, ciljno leto in standard zanesljivosti.",
+    "principleHeading": "Skupna meja",
+    "principleText": "En portfelj lahko izbere učinkovitost, vetrno, sončno in vodno energijo, omrežja, shranjevanje, prilagodljivo povpraševanje in druge zanesljive nizkoogljične vire. Drugi ima enake možnosti in dodatno novo jedrsko energijo kot možnost, ne kot zahtevo. Oba začneta z istim omrežjem, povpraševanjem, vremenom, omejitvami uvoza, cenovnim letom in scenariji financiranja.",
+    "decisionHeading": "Ločite štiri odločitve o jedrski energiji",
+    "decisions": [
+      {
+        "title": "Nadaljevati obratovanje obstoječega reaktorja",
+        "text": "Varno podaljšanje življenjske dobe uporablja obstoječe sredstvo in je lahko cenejše in hitrejše od katere koli nove elektrarne. Potrebuje lastno presojo za vsak posamezen primer."
+      },
+      {
+        "title": "Zgraditi en nov velik reaktor",
+        "text": "Posamezen projekt nosi tveganja lokacije, zasnove, izvedbe in financiranja, preden začne proizvajati električno energijo."
+      },
+      {
+        "title": "Zgraditi standardizirano serijo",
+        "text": "Ponavljajoča se gradnja lahko izboljša rezultate, vendar mora primerjava financirati in časovno načrtovati celoten program."
+      },
+      {
+        "title": "Zavezati se programu SMR",
+        "text": "Trditve o tovarniški proizvodnji in učenju je treba preveriti z več dokončanimi enotami, ne z napovedjo ponudnika ali enim pilotnim projektom."
+      }
+    ],
+    "testsHeading": "Dva uporabna preizkusa",
+    "tests": [
+      {
+        "title": "Preizkus storitve",
+        "text": "Ohranite nespremenjene povpraševanje, skupne emisije ogljika, ciljno leto in zanesljivost. Primerjajte celotne sistemske stroške."
+      },
+      {
+        "title": "Preizkus proračuna",
+        "text": "Ohranite nespremenjene proračun, ciljno leto in zanesljivost. Primerjajte dobavljeno nizkoogljično električno energijo in preprečene skupne emisije."
+      }
+    ],
+    "includeHeading": "Kaj mora vključevati skupni znesek",
+    "includeItems": [
+      "Gradnjo proizvodnih virov, obratovanje, gorivo, razgradnjo in odpadke",
+      "Financiranje, zamudo pri gradnji in tveganje prekoračitve stroškov",
+      "Omrežja, medsebojne povezave in omrežne storitve",
+      "Shranjevanje, prilagodljivost povpraševanja in rezervne zmogljivosti",
+      "Omejevanje proizvodnje, uvoz in emisije uvožene električne energije",
+      "Načrtovane zaustavitve, nepričakovane okvare in dobavo po ciljnem letu"
+    ],
+    "stressHeading": "Preizkusite zahtevna leta",
+    "stressText": "Zaženite več preteklih vremenskih let ter preizkusite dolgotrajno nizko vetrno in sončno proizvodnjo, sušo, vročino, visoko povpraševanje, omejen uvoz, cenovne šoke goriv, povezane zaustavitve reaktorjev in zamudo pri gradnji. Objavite razpone, ne le povprečnega primera.",
+    "limitsHeading": "Kaj lahko ta stran trdi",
+    "limitsText": "To je pravilnik za primerjavo, ne izvirni model elektroenergetskega sistema. Ne razglaša številčnega zmagovalca. Rezultate je treba objaviti le, če je mogoče pregledati vhodne podatke, negotovost in izračun.",
+    "sourcesHeading": "Uradni metodološki viri"
+  },
+  "counterarguments": {
+    "metaTitle": "Najmočnejši argumenti za jedrsko energijo z uravnoteženimi odgovori",
+    "metaDescription": "Sedem resnih argumentov za jedrsko energijo, kaj dokazujejo, kaj ostaja odprto in kateri dokazi bi spremenili naše stališče.",
+    "title": "Najmočnejši ugovori našemu stališču",
+    "intro": "Verodostojen argument proti dajanju prednosti novim reaktorjem mora obravnavati najboljše dokaze druge strani. Vsak odgovor navede, kaj je res, česa ne odloča in kaj bi spremenilo našo presojo.",
+    "labels": {
+      "true": "Kaj je res",
+      "notDecisive": "Česa to ne odloča",
+      "changeAssessment": "Kaj bi spremenilo našo presojo"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Jedrska energija je res nizkoogljična",
+        "true": "Da. IPCC jedrsko energijo opredeljuje kot razširljiv nizkoogljični vir. Emisije v življenjskem ciklu so v enakem nizkem razponu kot pri vetrni energiji ter daleč pod plinom ali premogom.",
+        "notDecisive": "To je močan argument proti fosilni proizvodnji, vendar ne odloča o izbiri med nizkoogljičnimi možnostmi. Pomembni so tudi čas gradnje, financiranje in skupne emisije, preprečene do roka.",
+        "changeAssessment": "Novim reaktorjem bi dali prednost tam, kjer pregledna regionalna primerjava pokaže, da do ciljnega datuma pri enaki zanesljivosti preprečijo več emisij na evro."
+      },
+      {
+        "id": "firm-power",
+        "title": "Jedrska energija pomaga, ko je vetrne in sončne proizvodnje malo",
+        "true": "Reaktorji proizvajajo neodvisno od vetra in sončne svetlobe. Razpoložljiva neprekinjena nizkoogljična energija je lahko dragocena v vremensko odvisnem sistemu.",
+        "notDecisive": "Tudi reaktorji imajo načrtovane in nepričakovane zaustavitve. Obdobja šibkega vetra so sistemski problem, ki ga lahko omrežja, shranjevanje, prilagodljivo povpraševanje, vodna energija in drugi zanesljivi čisti viri rešujejo v različnih kombinacijah.",
+        "changeAssessment": "Jedrska energija pridobi težo, če urni modeli z več vremenskimi leti pokažejo, da zagotavlja enako zanesljivost ceneje in odporneje po upoštevanju vseh stroškov rezerv in omrežja."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Francija, Švedska in Ontario kažejo, da jedrska energija deluje",
+        "true": "Kažejo, da lahko jedrska energija predstavlja velik del zanesljivega elektroenergetskega sistema z zelo nizkimi emisijami. Te rezultate bi bilo napačno zavrniti.",
+        "notDecisive": "Ti sistemi so nastajali več desetletij in uporabljajo tudi vodno energijo, obnovljive vire, omrežja in trgovanje. Njihova sedanja učinkovitost ne določa današnjih stroškov ali časa izvedbe novega reaktorja.",
+        "changeAssessment": "Močnejši argument bi bil sedanji program, ki te rezultate ponovi ob preglednih evropskih stroških, časovnicah in porazdelitvi tveganj."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Koreja, Kitajska in ZAE gradijo uspešneje",
+        "true": "Nedavne korejske in kitajske enote dokazujejo gradnjo v približno petih do šestih letih, ZAE pa so dokončali standardiziran program štirih enot. Jedrska energija ne potrebuje vedno petnajst let.",
+        "notDecisive": "Datumi ne dokazujejo nadzora stroškov. Zrele zasnove, ponovljena naročila, izkušeni dobavitelji, stabilna ureditev in državno podprto financiranje morda niso prenosljivi na nov trg.",
+        "changeAssessment": "Licencirana ponovljiva zasnova, izkušena izvedbena ekipa ter neodvisno pregledani stroški, časovnica in porazdelitev tveganj bi predlog močno okrepili."
+      },
+      {
+        "id": "land-use",
+        "title": "Jedrska energija uporablja malo zemljišč",
+        "true": "Jedrska energija dosega dobre rezultate pri zasedbi zemljišč in uporabi razsutih materialov na enoto električne energije.",
+        "notDecisive": "Primerjave morajo uporabljati isto mejo. Večina zemljišč znotraj vetrnega projekta ni fizično zasedena, strešna sončna energija doda malo rabe zemljišč, jedrska energija pa ima tudi odtise rudarjenja, hlajenja in odpadkov.",
+        "changeAssessment": "Jedrska energija pridobi vrednost tam, kjer so zemljišča ali biotska raznovrstnost zavezujoča omejitev in je skupna raba, strehe, proizvodnja na morju ter omrežja ne morejo rešiti."
+      },
+      {
+        "id": "germany",
+        "title": "Nemčija je zaprla jedrske elektrarne, medtem ko je še vedno kurila premog",
+        "true": "Nemčija je odstranila razpoložljivo nizkoogljično proizvodnjo, preden je opustila premog. Kjer bi nadaljnje delovanje reaktorjev nadomestilo fosilno proizvodnjo, bi bile emisije nižje. Varno podaljšanje življenjske dobe je lahko tudi poceni.",
+        "notDecisive": "To ne dokazuje upravičenosti nove gradnje. Nemška proizvodnja iz premoga in emisije so se leta 2023 zmanjšale, zato opaženi podatki prav tako ne podpirajo preproste trditve, da je izstop samodejno povečal rabo premoga.",
+        "changeAssessment": "Podpiramo ločeno presojo obstoječih elektrarn in podaljšanje obratovanja, kadar ga odobri regulator, je strošek nižji od primerljive alternative in je fosilna proizvodnja dokazljivo izpodrinjena."
+      },
+      {
+        "id": "smr",
+        "title": "SMR bi lahko rešili težavo stroškov in časovnice",
+        "true": "Manjši projekti, tovarniška proizvodnja in ponovljeni moduli bi lahko zmanjšali posamezno finančno izpostavljenost in gradbeno tveganje. Tehnični in regulativni napredek je resničen.",
+        "notDecisive": "Verjetna zasnova ni dokazana tržna cena. Prihranki zahtevajo uspešne prve projekte, veliko ponovljenih naročil, delujoče dobavne verige in dovolj učenja za izravnavo izgubljene ekonomije obsega.",
+        "changeAssessment": "Več standardiziranih elektrarn, dobavljenih različnim kupcem z neodvisno preverjenimi stroški, časovnicami in obratovalnimi rezultati, bi bistveno spremenilo naše mnenje."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "O projektu, dokazni metodi in popravkih",
+    "metaDescription": "Kdo je odgovoren za ta projekt, kako se uporabljajo viri in umetna inteligenca ter kje so meje strokovnega znanja in pregleda.",
+    "title": "O tem projektu",
+    "intro": "To je neodvisen javni informacijski projekt, ki zagovarja, da novi jedrski reaktorji ne bi smeli biti prva prednostna naloga podnebne politike. Njegovo stališče je izrecno, da lahko bralci sami presodijo dokaze in način njihove predstavitve.",
+    "scopeHeading": "Obseg",
+    "scopeText": "Spletno mesto se osredotoča predvsem na odločitve o novih reaktorjih v Evropi. Podaljšanja obstoječih elektrarn obravnava ločeno. Ne trdi, da ima jedrska energija visoke emisije ogljika ali da vsak reaktorski projekt propade.",
+    "authorHeading": "Uredniška odgovornost",
+    "authorText": "Jodie O. piše in vzdržuje projekt ter ima magistrski naziv iz okoljskega upravljanja. Magistrsko delo je primerjalo evropske elektroenergetske strategije.",
+    "qualificationLimit": "To znanje je pomembno za energetsko politiko, vendar ni kvalifikacija iz jedrskega inženirstva. Spletno mesto ni bilo strokovno recenzirano.",
+    "sourceHeading": "Pravila o virih",
+    "sourceText": "Prednost imajo primarni in uradni viri. Trditve morajo navesti ustrezno stran, preglednico ali razdelek, ohraniti meje stroškov in datumov ter ločiti navedena dejstva od naše razlage.",
+    "reviewHeading": "Postopek pregleda",
+    "reviewText": "Bistvene trditve se pred objavo preverijo glede na povezani vir. Nasprotujoči si dokazi in primeri, ugodni za jedrsko energijo, se ohranijo, kadar so pomembni. Datumi pregleda beležijo uredniško preverjanje, ne zunanjega potrjevanja.",
+    "aiHeading": "Uporaba umetne inteligence",
+    "aiText": "Umetna inteligenca je pomagala pri raziskovanju, pripravi besedila, prevajanju, kodi in ilustracijah. Ne šteje se za vir. Jodie O. izbira dokaze, ureja besedilo in sprejema uredniško odgovornost za objavljeni rezultat.",
+    "translationHeading": "Prevodi",
+    "translationText": "Angleščina je glavno besedilo. Različice v drugih jezikih so strojno podprte in jih naravni govorci še niso pregledali, razen če je v njihovem stanju izrecno navedeno drugače.",
+    "fundingHeading": "Financiranje in interesi",
+    "fundingText": "Zunanje financiranje ali materialna podpora nista bila prijavljena.",
+    "correctionsHeading": "Popravki",
+    "correctionsText": "Napake je mogoče prijaviti prek javnega repozitorija GitHub. Bistveni popravki morajo navesti, kaj se je spremenilo, zakaj se je spremenilo in kateri vir podpira popravek.",
+    "changeLogHeading": "Dnevnik sprememb",
+    "changeLogText": "Spremembe virov in vsebine se beležijo v zgodovini repozitorija. Različica, prikazana na vsaki strani, označuje različico besedila in podatkov, uporabljeno za njeno izdelavo."
+  }
+}

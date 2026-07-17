@@ -1,0 +1,239 @@
+{
+  "code": "es",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Inicio",
+    "projects": "Historial de proyectos",
+    "systemComparison": "Comparación de sistemas",
+    "counterarguments": "Objeciones sólidas",
+    "about": "Acerca del proyecto y método"
+  },
+  "common": {
+    "skipToContent": "Ir al contenido",
+    "primaryNavigation": "Navegación principal",
+    "evidenceReviewed": "Pruebas revisadas",
+    "updated": "Actualizado",
+    "translationStatus": "Estado de la traducción",
+    "master": "Texto original",
+    "machineAssisted": "Traducción asistida por máquina",
+    "editorReviewed": "Revisado por el equipo editorial",
+    "nativeReviewed": "Revisado por una persona nativa",
+    "sources": "Fuentes",
+    "openSource": "Abrir fuente",
+    "dataDownloads": "Descargas de datos",
+    "downloadJson": "Descargar JSON",
+    "downloadCsv": "Descargar CSV",
+    "unknown": "Desconocido",
+    "notComparable": "No es directamente comparable",
+    "planned": "Previsto",
+    "currentOrActual": "Actual o realizado",
+    "constructionStart": "Inicio de la construcción",
+    "commercialOperation": "Operación comercial",
+    "costEvidence": "Datos sobre costes",
+    "financingRisk": "Financiación y riesgo",
+    "fairReading": "Interpretación equilibrada",
+    "method": "Método",
+    "limitations": "Limitaciones",
+    "corrections": "Correcciones",
+    "github": "Repositorio de GitHub",
+    "backToTop": "Volver arriba"
+  },
+  "projects": {
+    "metaTitle": "Historial de proyectos nucleares: promesas y resultados",
+    "metaDescription": "Una comparación basada en fuentes de los plazos, costes y financiación de seis programas recientes de construcción nuclear.",
+    "title": "Promesas y resultados",
+    "intro": "Seis proyectos muestran una gran variedad de resultados en la construcción nuclear. Los primeros proyectos de su tipo en Europa y Estados Unidos superaron ampliamente sus calendarios iniciales, mientras que los programas estandarizados de Asia y los EAU obtuvieron mejores resultados. Los datos no respaldan una única afirmación universal sobre el tiempo o el coste de construcción.",
+    "leadFinding": "El patrón más sólido es condicional: los diseños maduros, la construcción repetida y las cadenas de suministro experimentadas mejoran la ejecución. La estructura financiera y los límites de los costes siguen haciendo poco fiables las clasificaciones simples.",
+    "methodHeading": "Cómo funciona la comparación",
+    "methodText": [
+      "Las fechas utilizan, cuando están disponibles, las definiciones oficiales de inicio de la construcción y operación comercial. La conexión a la red no se considera operación comercial.",
+      "Los costes originales y actuales solo se comparan cuando el año de precios, el alcance del proyecto, el número de unidades y el tratamiento de la financiación están suficientemente claros.",
+      "El coste del propietario, las pérdidas del proveedor, el coste de construcción sin financiación y el coste financiero total son medidas distintas. No se combinan en una sola cifra destacada.",
+      "Cada caso incluye la interpretación equilibrada más sólida, incluidas las pruebas que respaldan una ejecución nuclear satisfactoria."
+    ],
+    "chartHeading": "Historial de plazos",
+    "chartIntro": "El gráfico compara el primer objetivo de operación declarado con la operación comercial real, o con el objetivo actual cuando la construcción continúa.",
+    "chartCaveat": "Los primeros objetivos y las fechas oficiales de construcción corresponden a etapas distintas del proyecto. Las notas de cada caso conservan esas diferencias.",
+    "caseHeading": "Notas de los casos",
+    "caseIntro": "Las declaraciones de costes que figuran a continuación mantienen separados los precios nominales y reales, la financiación y las participaciones de propiedad. Los valores desconocidos siguen figurando como desconocidos.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "La construcción comenzó en diciembre de 2007. En un principio se esperaba que entrara en funcionamiento en 2012. La primera conexión a la red se produjo en diciembre de 2024 y la plena potencia se alcanzó en diciembre de 2025. PRIS sigue sin registrar una fecha de operación comercial.",
+        "cost": "La estimación inicial era de unos EUR 3.3 mil millones, sin una base de precios clara en los datos resumidos. La estimación actual de construcción de EDF es de EUR 13.2 mil millones a precios de 2015, sin intereses de construcción. En 2020, el Tribunal de Cuentas francés estimó EUR 19.1 mil millones a precios de 2015 con un alcance más amplio que incluía la financiación, pero utilizó un supuesto de finalización que ya está desactualizado. Las cifras miden límites distintos.",
+        "financing": "EDF mantuvo el proyecto en su balance. Su propiedad controlada por el Estado deja en última instancia una parte sustancial del riesgo de construcción y financiación en la empresa y en su accionista público.",
+        "fairReading": "Flamanville fue el primer EPR construido en Francia tras una larga interrupción de la actividad. La madurez del diseño, los fallos de calidad y la pérdida de experiencia industrial lo convierten en una advertencia sobre el reinicio de un programa, no en una ley universal para todos los reactores."
+      },
+      "olkiluoto-3": {
+        "schedule": "La construcción comenzó en agosto de 2005. La operación comercial estaba prevista para finales de abril de 2009 y comenzó en mayo de 2023. La entrega final a TVO tuvo lugar en junio de 2025.",
+        "cost": "El contrato llave en mano original de precio fijo ascendía a unos EUR 3 mil millones. TVO estimó su inversión total en EUR 5.5 mil millones en 2018; no se ha publicado un coste final real para el propietario. Las pérdidas del proveedor no deben sumarse sin más al coste del propietario.",
+        "financing": "TVO financió sus obligaciones como propietario mediante el modelo finlandés Mankala. Un contrato llave en mano de precio fijo transfirió gran parte del riesgo de sobrecostes de construcción al consorcio proveedor Areva-Siemens, seguido de arbitraje y un acuerdo.",
+        "fairReading": "Olkiluoto 3 suministra ahora una gran cantidad de electricidad baja en carbono. Generó 10.38 TWh en 2025 sin ninguna interrupción imprevista. Esto no borra el retraso extremo de la construcción, pero deja constancia del valor de la central en funcionamiento."
+      },
+      "vogtle-3-4": {
+        "schedule": "La construcción nuclear comenzó en 2013. En ese momento se esperaba que las unidades estuvieran listas en torno a 2016 y 2017; la operación comercial comenzó en julio de 2023 y abril de 2024.",
+        "cost": "Para la participación del 45.7% de Georgia Power, se certificaron USD 4.418 mil millones de capital en 2009. La cifra actual es de unos USD 10.7 mil millones de capital neto después de garantías y reembolsos, más unos USD 3.53 mil millones de financiación. No existe un total final oficial consolidado para todos los propietarios, por lo que esta participación no debe ampliarse proporcionalmente al proyecto completo.",
+        "financing": "El proyecto combinó inversión de las empresas eléctricas, recuperación regulada de costes y hasta USD 12 mil millones en garantías de préstamos federales de Estados Unidos. La quiebra de Westinghouse trasladó más riesgo de finalización a los propietarios, con consecuencias importantes para clientes y accionistas.",
+        "fairReading": "Vogtle completó dos unidades AP1000 estandarizadas y reconstruyó la capacidad de ejecución de Estados Unidos, pero solo tras un largo retraso y un fuerte aumento de costes. Los proyectos posteriores pueden aprender de ese esfuerzo, aunque el historial real del primer programa sigue siendo relevante."
+      },
+      "hinkley-point-c": {
+        "schedule": "La construcción nuclear formal comenzó en diciembre de 2018. El programa original fijaba para la Unidad 1 finales de 2025. EDF prevé ahora 2030. Sigue siendo una previsión, no un resultado operativo.",
+        "cost": "La estimación de EDF aumentó de GBP 18.1 mil millones a GBP 35 mil millones, ambas cifras en libras de 2015. Las definiciones anteriores de EDF excluían los intereses de construcción y los efectos de los tipos de cambio; la última actualización breve no repite todo el límite. EDF afirma que otros doce meses añadirían unos GBP 1 mil millones en libras de 2015.",
+        "financing": "EDF y CGN financian la construcción. Un Contrato por Diferencias de 35 años, vinculado a la inflación, respalda los ingresos una vez que comienza la generación, junto con una garantía del Reino Unido. El promotor asume el riesgo de construcción, mientras que los consumidores soportan parte del riesgo de precios a largo plazo mediante el contrato.",
+        "fairReading": "Hinkley ofrece una estructura de ingresos y riesgos más clara de lo que sugiere la simple etiqueta de subvención pública. También sigue siendo otro EPR europeo con un gran aumento del plazo y del coste de construcción."
+      },
+      "barakah-1-4": {
+        "schedule": "La construcción de las cuatro unidades APR-1400 comenzó entre 2012 y 2015. Entraron en operación comercial entre abril de 2021 y septiembre de 2024, tras unos nueve años de construcción por unidad.",
+        "cost": "El contrato original de KEPCO se cifró en unos KRW 20 billones, pero su base de precios y alcance exacto no están claros y no existe un coste final oficial. Una cifra de USD 2.42 mil millones comunicada en 2023 corresponde a una refinanciación, no al coste de construcción.",
+        "financing": "ENEC posee el 82% y KEPCO el 18%. La financiación utilizó inicialmente crédito a la exportación coreano y más tarde bancos de los EAU. Esto redujo la incertidumbre financiera, pero mantuvo los riesgos en instituciones respaldadas por los gobiernos.",
+        "fairReading": "Barakah aporta pruebas sólidas de que un diseño estándar, unidades repetidas, un proveedor coreano experimentado y una gobernanza estable del programa pueden ofrecer resultados mucho mejores que los recientes primeros proyectos occidentales de su tipo. Sin un coste final comparable, no permite afirmar con seguridad que se mantuvo dentro del presupuesto."
+      },
+      "taishan-1-2": {
+        "schedule": "La construcción comenzó en 2009 y 2010. La operación comercial llegó en diciembre de 2018 y septiembre de 2019. Los primeros objetivos públicos para 2013 y 2014 no pudieron verificarse con suficiente solidez en las fuentes primarias accesibles y, por tanto, no se utilizan como datos de calendario.",
+        "cost": "No se dispone de un coste inicial y final oficial consolidado con un año de precios y alcance claros. Por ello, un porcentaje preciso de sobrecoste sugeriría más certeza de la que permiten las pruebas.",
+        "financing": "El proyecto fue ejecutado por una empresa conjunta liderada por el grupo CGN, controlado por el Estado, con EDF y un socio regional chino. La propiedad vinculada al Estado y un programa chino de construcción ya establecido determinaron su entorno de financiación y ejecución.",
+        "fairReading": "Taishan demuestra que un par de EPR puede completarse más rápido que Olkiluoto o Flamanville. La insuficiente comparabilidad de los costes y de las pruebas sobre los objetivos originales impide afirmar con seguridad que terminó a tiempo o dentro del presupuesto."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Una comparación justa entre sistemas nucleares y renovables",
+    "metaDescription": "Reglas para comparar carteras completas de electricidad baja en carbono con la misma demanda, plazo y fiabilidad.",
+    "title": "Comparemos sistemas, no tecnologías aisladas",
+    "intro": "Un reactor y un parque eólico no prestan el mismo servicio. Un reactor tampoco constituye un sistema eléctrico completo. Una prueba justa compara carteras que satisfacen la misma demanda, restricción de carbono, año objetivo y nivel de fiabilidad.",
+    "principleHeading": "El límite común",
+    "principleText": "Una cartera puede elegir eficiencia, energía eólica, solar e hidráulica, redes, almacenamiento, demanda flexible y otros recursos firmes bajos en carbono. La segunda dispone de las mismas opciones más la nueva energía nuclear como posibilidad, no como requisito. Ambas parten de la misma red, demanda, meteorología, límites de importación, año de precios y escenarios de financiación.",
+    "decisionHeading": "Mantener separadas cuatro decisiones nucleares",
+    "decisions": [
+      {
+        "title": "Continuar con un reactor existente",
+        "text": "Una prolongación segura de la vida útil aprovecha un activo existente y puede ser más barata y rápida que cualquier central nueva. Necesita su propia evaluación para cada caso concreto."
+      },
+      {
+        "title": "Construir un nuevo reactor grande",
+        "text": "Un solo proyecto asume riesgos de emplazamiento, diseño, ejecución y financiación antes de producir electricidad."
+      },
+      {
+        "title": "Construir una serie estandarizada",
+        "text": "La construcción repetida puede mejorar los resultados, pero la comparación debe financiar y programar el programa completo."
+      },
+      {
+        "title": "Comprometerse con un programa de SMR",
+        "text": "Las afirmaciones sobre producción en fábrica y aprendizaje deben contrastarse con varias unidades terminadas, no con la previsión de un proveedor o un único proyecto piloto."
+      }
+    ],
+    "testsHeading": "Dos pruebas útiles",
+    "tests": [
+      {
+        "title": "Prueba de servicio",
+        "text": "Mantener constantes la demanda, las emisiones acumuladas de carbono, el año objetivo y la fiabilidad. Comparar el coste total del sistema."
+      },
+      {
+        "title": "Prueba de presupuesto",
+        "text": "Mantener constantes el presupuesto, el año objetivo y la fiabilidad. Comparar la electricidad baja en carbono suministrada y las emisiones acumuladas evitadas."
+      }
+    ],
+    "includeHeading": "Qué debe incluir el total",
+    "includeItems": [
+      "Construcción, operación, combustible, desmantelamiento y residuos de la generación",
+      "Financiación, retrasos de construcción y riesgo de sobrecostes",
+      "Redes, interconectores y servicios de red",
+      "Almacenamiento, flexibilidad de la demanda y capacidad de reserva",
+      "Vertidos de energía, importaciones y emisiones de la electricidad importada",
+      "Paradas programadas, fallos inesperados y entrega posterior al año objetivo"
+    ],
+    "stressHeading": "Probar años difíciles",
+    "stressText": "Utilizar varios años meteorológicos históricos y probar periodos prolongados de baja producción eólica y solar, sequía, calor, demanda elevada, importaciones restringidas, choques de precios del combustible, paradas correlacionadas de reactores y retrasos de construcción. Publicar intervalos, no solo el caso medio.",
+    "limitsHeading": "Qué puede afirmar esta página",
+    "limitsText": "Este es un conjunto de reglas de comparación, no un modelo original del sistema eléctrico. No declara un ganador numérico. Los resultados solo deben publicarse cuando puedan inspeccionarse los datos de entrada, la incertidumbre y el cálculo.",
+    "sourcesHeading": "Fuentes metodológicas oficiales"
+  },
+  "counterarguments": {
+    "metaTitle": "Los argumentos más sólidos a favor de la energía nuclear, respondidos con equilibrio",
+    "metaDescription": "Siete argumentos serios a favor de la energía nuclear, qué demuestran, qué queda abierto y qué pruebas cambiarían nuestra opinión.",
+    "title": "Las objeciones más sólidas a nuestra posición",
+    "intro": "Una postura creíble contra la prioridad de nuevos reactores debe abordar las mejores pruebas de la otra parte. Cada respuesta indica qué es cierto, qué no resuelve y qué cambiaría nuestra evaluación.",
+    "labels": {
+      "true": "Qué es cierto",
+      "notDecisive": "Qué no resuelve",
+      "changeAssessment": "Qué cambiaría nuestra evaluación"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "La energía nuclear es realmente baja en carbono",
+        "true": "Sí. El IPCC identifica la energía nuclear como una fuente baja en carbono ampliable. Las emisiones de su ciclo de vida se sitúan en el mismo rango bajo que las de la eólica y muy por debajo de las del gas o el carbón.",
+        "notDecisive": "Es un argumento sólido contra la generación fósil, pero no resuelve la elección entre opciones bajas en carbono. También importan el tiempo de construcción, la financiación y las emisiones acumuladas evitadas antes del plazo.",
+        "changeAssessment": "Daríamos prioridad a nuevos reactores allí donde una comparación regional transparente demuestre que evitan más emisiones por euro antes de la fecha objetivo y con la misma fiabilidad."
+      },
+      {
+        "id": "firm-power",
+        "title": "La energía nuclear ayuda cuando la producción eólica y solar es baja",
+        "true": "Los reactores generan con independencia del viento y la luz solar. Una electricidad baja en carbono, gestionable y disponible las veinticuatro horas puede ser valiosa en un sistema dependiente del clima.",
+        "notDecisive": "Los reactores también sufren paradas programadas e inesperadas. Los periodos de poco viento son un problema del sistema que las redes, el almacenamiento, la demanda flexible, la energía hidroeléctrica y otros recursos limpios firmes pueden resolver en distintas combinaciones.",
+        "changeAssessment": "La energía nuclear ganaría peso si modelos horarios con varios años meteorológicos demostraran que ofrece la misma fiabilidad con menor coste y mayor solidez tras contabilizar todos los costes de respaldo y red."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Francia, Suecia y Ontario demuestran que la energía nuclear funciona",
+        "true": "Demuestran que la energía nuclear puede constituir una parte importante de un sistema eléctrico fiable y con muy bajas emisiones de carbono. Sería erróneo descartar esos resultados.",
+        "notDecisive": "Estos sistemas se construyeron durante décadas y también utilizan energía hidroeléctrica, renovables, redes y comercio. Su rendimiento actual no determina el coste ni el tiempo de entrega de un reactor nuevo hoy.",
+        "changeAssessment": "El argumento sería más sólido si un programa actual reprodujera esos resultados con costes, calendarios y reparto de riesgos europeos transparentes."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Corea, China y los EAU construyen con más éxito",
+        "true": "Unidades coreanas y chinas recientes demuestran que es posible construir en unos cinco o seis años, mientras que los EAU completaron un programa estandarizado de cuatro unidades. La energía nuclear no siempre tarda quince años.",
+        "notDecisive": "Las fechas no demuestran el control de costes. Los diseños maduros, los pedidos repetidos, los proveedores experimentados, una regulación estable y la financiación respaldada por el Estado quizá no puedan trasladarse a un mercado nuevo.",
+        "changeAssessment": "Un diseño repetido y autorizado, un equipo de ejecución experimentado y una revisión independiente de costes, calendario y reparto de riesgos reforzarían mucho una propuesta."
+      },
+      {
+        "id": "land-use",
+        "title": "La energía nuclear ocupa poco terreno",
+        "true": "La energía nuclear obtiene buenos resultados en ocupación de suelo y uso de materiales a granel por unidad de electricidad.",
+        "notDecisive": "Las comparaciones deben utilizar el mismo límite. La mayor parte del terreno de un proyecto eólico no está ocupada físicamente, la solar en tejados añade poco uso de suelo y la energía nuclear también deja huellas de minería, refrigeración y residuos.",
+        "changeAssessment": "La energía nuclear gana valor cuando el suelo o la biodiversidad son la restricción determinante y el uso compartido, los tejados, la generación marina y las redes no pueden resolverla."
+      },
+      {
+        "id": "germany",
+        "title": "Alemania cerró centrales nucleares mientras seguía quemando carbón",
+        "true": "Alemania retiró generación baja en carbono disponible antes de abandonar el carbón. Allí donde la continuidad de los reactores hubiera desplazado generación fósil, las emisiones habrían sido menores. Las prolongaciones seguras de vida útil también pueden ser económicas.",
+        "notDecisive": "Esto no demuestra la conveniencia de nuevas construcciones. La generación con carbón y las emisiones alemanas descendieron en 2023, por lo que los datos observados tampoco respaldan la afirmación simple de que el abandono aumentó automáticamente el uso de carbón.",
+        "changeAssessment": "Apoyamos evaluar por separado las centrales existentes y prolongar su operación cuando el regulador lo apruebe, el coste sea inferior al de una alternativa equivalente y se demuestre que desplazan generación fósil."
+      },
+      {
+        "id": "smr",
+        "title": "Los SMR podrían resolver el problema de costes y plazos",
+        "true": "Los proyectos más pequeños, la producción en fábrica y los módulos repetidos podrían reducir la exposición financiera y el riesgo de construcción de cada proyecto. El progreso técnico y regulatorio es real.",
+        "notDecisive": "Un diseño plausible no es un precio de mercado demostrado. El ahorro exige primeros proyectos satisfactorios, muchos pedidos repetidos, cadenas de suministro funcionales y suficiente aprendizaje para compensar la pérdida de economías de escala.",
+        "changeAssessment": "Varias centrales estandarizadas entregadas a distintos clientes con costes, plazos y rendimiento operativo verificados de forma independiente cambiarían sustancialmente nuestra opinión."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Acerca del proyecto, método de pruebas y correcciones",
+    "metaDescription": "Quién es responsable de este proyecto, cómo se utilizan las fuentes y la IA, y cuáles son los límites de su experiencia y revisión.",
+    "title": "Acerca de este proyecto",
+    "intro": "Este es un proyecto independiente de información pública que sostiene que los nuevos reactores nucleares no deberían ser la primera prioridad de la política climática. Su posición es explícita para que cada lector pueda juzgar por sí mismo las pruebas y el enfoque.",
+    "scopeHeading": "Alcance",
+    "scopeText": "El sitio se centra principalmente en decisiones sobre nuevos reactores en Europa. Las prolongaciones de centrales existentes se tratan por separado. No afirma que la energía nuclear tenga emisiones elevadas de carbono ni que todos los proyectos de reactores fracasen.",
+    "authorHeading": "Responsabilidad editorial",
+    "authorText": "Jodie O. redacta y mantiene el proyecto y cuenta con un MSc in Environmental Governance. La tesis de máster comparó estrategias eléctricas europeas.",
+    "qualificationLimit": "Esta formación es pertinente para la política energética, pero no constituye una cualificación en ingeniería nuclear. El sitio no ha sido sometido a revisión por pares.",
+    "sourceHeading": "Política de fuentes",
+    "sourceText": "Se prefieren las fuentes primarias y oficiales. Las afirmaciones deben identificar la página, tabla o sección pertinente, conservar los límites de costes y fechas y distinguir los hechos comunicados de nuestra interpretación.",
+    "reviewHeading": "Proceso de revisión",
+    "reviewText": "Las afirmaciones sustanciales se comprueban con la fuente enlazada antes de publicarse. Se conservan las pruebas contradictorias y los casos favorables a la energía nuclear cuando son pertinentes. Las fechas de revisión registran la comprobación editorial, no una certificación externa.",
+    "aiHeading": "Uso de inteligencia artificial",
+    "aiText": "La IA ayudó con la investigación, redacción, traducción, código e ilustraciones. No se considera una fuente. Jodie O. selecciona las pruebas, edita el texto y asume la responsabilidad editorial del resultado publicado.",
+    "translationHeading": "Traducciones",
+    "translationText": "El inglés es el texto original. Las versiones en otros idiomas cuentan con asistencia automática y todavía no han sido revisadas por hablantes nativos, salvo que su estado indique expresamente lo contrario.",
+    "fundingHeading": "Financiación e intereses",
+    "fundingText": "No se ha declarado financiación externa ni apoyo material.",
+    "correctionsHeading": "Correcciones",
+    "correctionsText": "Los errores pueden comunicarse a través del repositorio público de GitHub. Las correcciones sustanciales deben indicar qué cambió, por qué cambió y qué fuente respalda la revisión.",
+    "changeLogHeading": "Registro de cambios",
+    "changeLogText": "Las revisiones de fuentes y contenido se registran en el historial del repositorio. La revisión que aparece en cada página identifica la versión del texto y los datos utilizada para generarla."
+  }
+}

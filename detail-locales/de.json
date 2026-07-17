@@ -1,0 +1,239 @@
+{
+  "code": "de",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Startseite",
+    "projects": "Projektbilanz",
+    "systemComparison": "Systemvergleich",
+    "counterarguments": "Starke Einwände",
+    "about": "Über das Projekt"
+  },
+  "common": {
+    "skipToContent": "Zum Inhalt springen",
+    "primaryNavigation": "Hauptnavigation",
+    "evidenceReviewed": "Belege geprüft",
+    "updated": "Aktualisiert",
+    "translationStatus": "Übersetzungsstatus",
+    "master": "Mastertext",
+    "machineAssisted": "Maschinell unterstützt",
+    "editorReviewed": "Redaktionell geprüft",
+    "nativeReviewed": "Muttersprachlich geprüft",
+    "sources": "Quellen",
+    "openSource": "Quelle öffnen",
+    "dataDownloads": "Daten herunterladen",
+    "downloadJson": "JSON herunterladen",
+    "downloadCsv": "CSV herunterladen",
+    "unknown": "Unbekannt",
+    "notComparable": "Nicht direkt vergleichbar",
+    "planned": "Geplant",
+    "currentOrActual": "Aktuell oder tatsächlich",
+    "constructionStart": "Baubeginn",
+    "commercialOperation": "Kommerzieller Betrieb",
+    "costEvidence": "Kostenbelege",
+    "financingRisk": "Finanzierung und Risiko",
+    "fairReading": "Faire Einordnung",
+    "method": "Methode",
+    "limitations": "Grenzen",
+    "corrections": "Korrekturen",
+    "github": "GitHub-Repository",
+    "backToTop": "Nach oben"
+  },
+  "projects": {
+    "metaTitle": "Bilanz von Atomprojekten: Versprechen und Ergebnis",
+    "metaDescription": "Ein quellenbasierter Vergleich von Terminen, Kosten und Finanzierung bei sechs neueren Atomprogrammen.",
+    "title": "Versprechen und Ergebnis",
+    "intro": "Sechs Projekte zeigen, wie unterschiedlich der Bau von Atomkraftwerken verlaufen kann. Europäische und US-amerikanische Erstprojekte verfehlten frühe Termine deutlich. Standardisierte Programme in Asien und den Emiraten schnitten besser ab. Eine allgemeingültige Bauzeit oder Kostenangabe lässt sich daraus nicht ableiten.",
+    "leadFinding": "Das klarste Muster ist an Bedingungen geknüpft: Ausgereifte Entwürfe, Serienbau und erfahrene Lieferketten verbessern die Ausführung. Unterschiedliche Finanzierung und Kostenabgrenzung machen einfache Ranglisten trotzdem unzuverlässig.",
+    "methodHeading": "So vergleichen wir",
+    "methodText": [
+      "Termine folgen nach Möglichkeit den offiziellen Definitionen für Baubeginn und kommerziellen Betrieb. Ein Netzanschluss gilt nicht als kommerzieller Betrieb.",
+      "Ursprüngliche und aktuelle Kosten werden nur verglichen, wenn Preisjahr, Projektumfang, Anzahl der Blöcke und Behandlung der Finanzierung hinreichend klar sind.",
+      "Kosten des Eigentümers, Verluste des Lieferanten, reine Baukosten und Gesamtkosten einschließlich Finanzierung sind verschiedene Größen. Sie werden nicht zu einer Schlagzeilenzahl vermischt.",
+      "Jeder Fall enthält die stärkste faire Einordnung, auch wenn sie für eine erfolgreiche Umsetzung von Kernenergie spricht."
+    ],
+    "chartHeading": "Terminbilanz",
+    "chartIntro": "Das Diagramm vergleicht das früheste genannte Betriebsziel mit dem tatsächlichen kommerziellen Betrieb oder dem aktuellen Ziel bei laufenden Projekten.",
+    "chartCaveat": "Frühe Zieltermine und offizielle Baudaten beziehen sich teils auf unterschiedliche Projektphasen. Die Falltexte erhalten diese Unterschiede.",
+    "caseHeading": "Die Projekte im Einzelnen",
+    "caseIntro": "Die Kostenangaben trennen nominale und reale Preise, Finanzierung und Eigentumsanteile. Was nicht belegt ist, bleibt als unbekannt gekennzeichnet.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Der Bau begann im Dezember 2007. Ursprünglich war der Betrieb für 2012 vorgesehen. Der erste Netzanschluss erfolgte im Dezember 2024, Volllast wurde im Dezember 2025 erreicht. Ein Datum für den kommerziellen Betrieb ist in PRIS weiterhin nicht eingetragen.",
+        "cost": "Die ursprüngliche Schätzung lag bei rund 3,3 Milliarden Euro; die Preisbasis ist in den zusammenfassenden Belegen nicht eindeutig. Die aktuelle EDF-Bauschätzung beträgt 13,2 Milliarden Euro zu Preisen von 2015, ohne Bauzeitzinsen. Der französische Rechnungshof schätzte 2020 breiter abgegrenzte Gesamtkosten von 19,1 Milliarden Euro zu Preisen von 2015, damals jedoch mit einer inzwischen überholten Terminannahme. Die Werte haben unterschiedliche Grenzen.",
+        "financing": "EDF trägt das Projekt in seiner Bilanz. Durch den staatlich kontrollierten Eigentümer verbleibt ein erheblicher Teil des Bau- und Finanzierungsrisikos beim Unternehmen und seinem öffentlichen Anteilseigner.",
+        "fairReading": "Flamanville war der erste EPR in Frankreich nach einer langen Baupause. Unreifer Entwurf, Qualitätsprobleme und verlorene Industrieerfahrung machen den Fall zu einer Warnung für den Neustart eines Programms, nicht zum Beweis technischer Unmöglichkeit."
+      },
+      "olkiluoto-3": {
+        "schedule": "Der Bau begann im August 2005. Der kommerzielle Betrieb war für Ende April 2009 vorgesehen und begann im Mai 2023. Die endgültige Übergabe an TVO folgte im Juni 2025.",
+        "cost": "Der ursprüngliche schlüsselfertige Festpreisvertrag lag bei rund 3 Milliarden Euro. TVO schätzte die eigene Gesamtinvestition 2018 auf 5,5 Milliarden Euro; eine abschließende Istsumme wurde nicht veröffentlicht. Verluste des Lieferanten dürfen nicht einfach zu den Eigentümerkosten addiert werden.",
+        "financing": "TVO finanzierte seine Verpflichtungen über das finnische Mankala-Modell. Der Festpreisvertrag übertrug einen großen Teil des Überschreitungsrisikos auf das Areva-Siemens-Konsortium. Es folgten Schiedsverfahren und ein Vergleich.",
+        "fairReading": "Olkiluoto 3 liefert heute große Mengen CO₂-armen Strom. 2025 erzeugte der Block 10,38 TWh ohne ungeplante Unterbrechung. Das macht die extreme Bauverspätung nicht ungeschehen, zeigt aber den Wert der nun betriebenen Anlage."
+      },
+      "vogtle-3-4": {
+        "schedule": "Der nukleare Bau begann 2013. Damals wurden die Blöcke ungefähr für 2016 und 2017 erwartet. Der kommerzielle Betrieb begann im Juli 2023 und im April 2024.",
+        "cost": "Für den Anteil von Georgia Power von 45,7 Prozent wurden 2009 Kapitalkosten von 4,418 Milliarden US-Dollar genehmigt. Die aktuelle Angabe liegt bei rund 10,7 Milliarden US-Dollar Nettokapital nach Garantien und Erstattungen, zuzüglich etwa 3,53 Milliarden US-Dollar Finanzierung. Ein amtlicher konsolidierter Endbetrag für alle Eigentümer liegt nicht vor und sollte nicht hochgerechnet werden.",
+        "financing": "Das Projekt verband Versorgerinvestitionen, regulierte Kostenerstattung und bis zu 12 Milliarden US-Dollar an Bundesgarantien. Die Insolvenz von Westinghouse verlagerte weiteres Fertigstellungsrisiko auf die Eigentümer, mit Folgen für Kundschaft und Anteilseigner.",
+        "fairReading": "Vogtle stellte zwei AP1000 fertig und baute US-Lieferfähigkeit neu auf, aber erst nach langer Verzögerung und starkem Kostenanstieg. Folgeprojekte können daraus lernen. Die tatsächliche Bilanz des ersten Programms bleibt dennoch entscheidungsrelevant."
+      },
+      "hinkley-point-c": {
+        "schedule": "Der offizielle nukleare Bau begann im Dezember 2018. Ursprünglich sollte Block 1 Ende 2025 anlaufen. EDF prognostiziert inzwischen 2030; es handelt sich weiterhin um eine Prognose, nicht um ein Betriebsergebnis.",
+        "cost": "Die EDF-Schätzung stieg von 18,1 auf 35 Milliarden Pfund, jeweils zu Preisen von 2015. Ältere EDF-Definitionen schlossen Bauzeitzinsen und Wechselkurseffekte aus; die jüngste Kurzmeldung wiederholt den Umfang nicht vollständig. Eine weitere Verzögerung um zwölf Monate würde laut EDF ungefähr eine weitere Milliarde Pfund zu Preisen von 2015 kosten.",
+        "financing": "EDF und CGN finanzieren den Bau. Ein 35-jähriger, inflationsgebundener Differenzvertrag stützt die Einnahmen erst nach Beginn der Erzeugung; zusätzlich besteht eine britische Garantie. Der Entwickler trägt das Baurisiko, die Stromkundschaft einen Teil des langfristigen Preisrisikos.",
+        "fairReading": "Hinkley hat eine klarere Erlös- und Risikostruktur, als das Etikett einer einfachen öffentlichen Subvention nahelegt. Zugleich ist es ein weiterer europäischer EPR mit stark gestiegenen Baukosten und Terminen. Mögliche Serienlerneffekte sind noch nicht das Endergebnis."
+      },
+      "barakah-1-4": {
+        "schedule": "Der Bau der vier APR-1400 begann zwischen 2012 und 2015. Die Blöcke gingen von April 2021 bis September 2024 in den kommerziellen Betrieb, nach jeweils ungefähr neun Jahren Bauzeit und rund vier Jahren gegenüber den frühen Zielen.",
+        "cost": "Der ursprüngliche KEPCO-Vertrag wurde mit ungefähr 20 Billionen koreanischen Won angegeben. Preisbasis und genauer Umfang sind jedoch unklar; eine offizielle abschließende Istsumme fehlt. Die 2023 gemeldeten 2,42 Milliarden US-Dollar betreffen eine Refinanzierung und sind keine Baukosten.",
+        "financing": "ENEC hält 82 Prozent, KEPCO 18 Prozent. Die Finanzierung nutzte zunächst koreanische Exportkredite und später auch Banken aus den Emiraten. Das senkte die Finanzierungsunsicherheit, hielt Risiken aber innerhalb staatlich gestützter Institutionen.",
+        "fairReading": "Barakah belegt, dass ein Standardentwurf, vier Serienblöcke, ein erfahrener koreanischer Lieferant und stabile Programmführung deutlich besser liefern können als jüngere westliche Erstprojekte. Ohne abschließende vergleichbare Kostenzahl lässt sich jedoch kein belastbares Urteil 'im Budget' fällen."
+      },
+      "taishan-1-2": {
+        "schedule": "Der Bau begann 2009 und 2010. Der kommerzielle Betrieb folgte im Dezember 2018 und September 2019. Öffentlich genannte frühe Ziele für 2013 und 2014 konnten in den zugänglichen Primärquellen nicht hinreichend verifiziert werden und werden daher nicht als Datensatz verwendet.",
+        "cost": "Eine amtliche konsolidierte Anfangs- und Endkostenzahl mit klarer Preisbasis und Abgrenzung ist nicht verfügbar. Eine genaue Überschreitungsquote würde deshalb mehr Sicherheit vorspiegeln, als die Quellen hergeben.",
+        "financing": "Das Gemeinschaftsunternehmen gehört CGN zu 51 Prozent, EDF zu 30 Prozent und Guangdong Energy zu 19 Prozent. Staatlich geprägtes Eigentum und ein etabliertes chinesisches Bauprogramm bestimmten das Finanzierungs- und Lieferumfeld.",
+        "fairReading": "Taishan zeigt, dass ein EPR-Paar schneller als Olkiluoto oder Flamanville fertiggestellt werden kann. Unzureichend vergleichbare Kosten- und Ursprungstermindaten erlauben aber keine belastbare Behauptung, das Projekt sei termingerecht oder im Budget geblieben."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Ein fairer Systemvergleich von Kernenergie und Erneuerbaren",
+    "metaDescription": "Regeln für den Vergleich vollständiger CO₂-armer Stromsysteme bei gleichem Bedarf, Zieljahr und gleicher Zuverlässigkeit.",
+    "title": "Systeme vergleichen, nicht einzelne Technologien",
+    "intro": "Ein Reaktor und ein Windpark liefern nicht dieselbe Dienstleistung. Ein Reaktor ist aber auch noch kein vollständiges Stromsystem. Ein fairer Test vergleicht Portfolios, die denselben Bedarf, dieselbe CO₂-Grenze, dasselbe Zieljahr und dieselbe Zuverlässigkeit erreichen.",
+    "principleHeading": "Die gemeinsame Abgrenzung",
+    "principleText": "Ein Portfolio darf Effizienz, Wind, Solar, Wasserkraft, Netze, Speicher, flexible Nachfrage und andere gesicherte CO₂-arme Quellen wählen. Das zweite hat dieselben Möglichkeiten plus neue Kernenergie als Option, nicht als Vorgabe. Beide beginnen mit demselben Netz, Bedarf, Wetter, Importgrenzen, Preisjahr und Finanzierungsszenarien.",
+    "decisionHeading": "Vier nukleare Entscheidungen getrennt bewerten",
+    "decisions": [
+      {
+        "title": "Einen bestehenden Reaktor weiterbetreiben",
+        "text": "Eine sichere Laufzeitverlängerung nutzt eine bestehende Anlage und kann günstiger und schneller als jeder Neubau sein. Sie braucht eine eigene Einzelfallprüfung."
+      },
+      {
+        "title": "Einen neuen Großreaktor bauen",
+        "text": "Ein Einzelprojekt trägt Standort-, Entwurfs-, Liefer- und Finanzierungsrisiken, bevor es Strom erzeugt."
+      },
+      {
+        "title": "Eine standardisierte Serie bauen",
+        "text": "Wiederholung kann die Leistung verbessern, doch der Vergleich muss das gesamte Programm finanzieren und terminieren."
+      },
+      {
+        "title": "Ein SMR-Programm beschließen",
+        "text": "Fabrik- und Lerneffekte sollten an mehreren fertiggestellten Blöcken geprüft werden, nicht an Herstellerprognosen oder einem einzelnen Pilotprojekt."
+      }
+    ],
+    "testsHeading": "Zwei sinnvolle Tests",
+    "tests": [
+      {
+        "title": "Leistungstest",
+        "text": "Nachfrage, kumulative CO₂-Emissionen, Zieljahr und Zuverlässigkeit bleiben gleich. Verglichen werden die vollständigen Systemkosten."
+      },
+      {
+        "title": "Budgettest",
+        "text": "Budget, Zieljahr und Zuverlässigkeit bleiben gleich. Verglichen werden gelieferter CO₂-armer Strom und kumulativ vermiedene Emissionen."
+      }
+    ],
+    "includeHeading": "Was die Gesamtrechnung enthalten muss",
+    "includeItems": [
+      "Bau, Betrieb, Brennstoff, Rückbau und Entsorgung",
+      "Finanzierung, Bauverzögerungen und Überschreitungsrisiken",
+      "Netze, Verbindungen und Systemdienstleistungen",
+      "Speicher, flexible Nachfrage und Reserveleistung",
+      "Abregelung, Importe und Emissionen importierten Stroms",
+      "Geplante Stillstände, unerwartete Ausfälle und Lieferung nach dem Zieljahr"
+    ],
+    "stressHeading": "Schwierige Jahre prüfen",
+    "stressText": "Mehrere historische Wetterjahre sowie längere Wind- und Sonnenflauten, Trockenheit, Hitze, hohe Nachfrage, begrenzte Importe, Brennstoffpreisschocks, gemeinsame Reaktorausfälle und Bauverzögerungen prüfen. Spannweiten veröffentlichen, nicht nur den Durchschnitt.",
+    "limitsHeading": "Was diese Seite aussagen kann",
+    "limitsText": "Dies ist ein Regelwerk für einen Vergleich, kein eigenes Stromsystemmodell. Es erklärt keinen numerischen Sieger. Ergebnisse sollten erst erscheinen, wenn Eingaben, Unsicherheiten und Rechenweg nachvollziehbar sind.",
+    "sourcesHeading": "Amtliche methodische Quellen"
+  },
+  "counterarguments": {
+    "metaTitle": "Die stärksten Argumente für Kernenergie, fair beantwortet",
+    "metaDescription": "Sieben ernsthafte Pro-Argumente, was sie belegen, was offenbleibt und welche Belege unsere Einschätzung ändern würden.",
+    "title": "Die stärksten Einwände gegen unsere Position",
+    "intro": "Wer neue Reaktoren nicht priorisieren will, muss die besten Gegenargumente ernst nehmen. Jede Antwort sagt, was stimmt, was dadurch nicht entschieden ist und was unsere Einschätzung ändern würde.",
+    "labels": {
+      "true": "Was stimmt",
+      "notDecisive": "Was das nicht entscheidet",
+      "changeAssessment": "Was unsere Einschätzung ändern würde"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Kernenergie ist tatsächlich CO₂-arm",
+        "true": "Ja. Der IPCC stuft Kernenergie als skalierbare CO₂-arme Quelle ein. Ihre Lebenszyklusemissionen liegen in derselben niedrigen Größenordnung wie Wind und weit unter Gas oder Kohle.",
+        "notDecisive": "Das spricht stark gegen fossile Erzeugung, entscheidet aber nicht zwischen CO₂-armen Möglichkeiten. Auch Bauzeit, Finanzierung und die bis zum Zieljahr vermiedenen Emissionen zählen.",
+        "changeAssessment": "Wir würden Neubauten dort priorisieren, wo ein transparenter regionaler Vergleich bei gleicher Zuverlässigkeit bis zum Zieljahr mehr vermiedene Emissionen pro Euro zeigt."
+      },
+      {
+        "id": "firm-power",
+        "title": "Kernkraft hilft bei wenig Wind und Sonne",
+        "true": "Reaktoren erzeugen unabhängig von Wind und Sonneneinstrahlung. Regelbarer, rund um die Uhr verfügbarer CO₂-armer Strom kann in einem wetterabhängigen System wertvoll sein.",
+        "notDecisive": "Auch Reaktoren haben geplante und ungeplante Ausfälle. Windflauten sind ein Systemproblem, das Netze, Speicher, flexible Nachfrage, Wasserkraft und andere gesicherte saubere Quellen in verschiedenen Kombinationen lösen können.",
+        "changeAssessment": "Kernenergie gewinnt an Gewicht, wenn stündliche Modelle über mehrere Wetterjahre zeigen, dass sie nach Einrechnung aller Netze und Reserven dieselbe Zuverlässigkeit günstiger und robuster erreicht."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Frankreich, Schweden und Ontario zeigen, dass Kernenergie funktioniert",
+        "true": "Diese Beispiele zeigen, dass Kernenergie einen großen Teil eines zuverlässigen und sehr CO₂-armen Stromsystems bilden kann. Diese Bilanz kleinzureden wäre falsch.",
+        "notDecisive": "Die Systeme entstanden über Jahrzehnte und nutzen auch Wasserkraft, Erneuerbare, Netze und Handel. Ihre heutige Leistung belegt weder Kosten noch Lieferzeit eines neuen Reaktors.",
+        "changeAssessment": "Überzeugender wäre ein heutiges Programm, das diese Ergebnisse mit transparenten europäischen Kosten, Terminen und Risikoregeln wiederholt."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, China und die Emirate bauen erfolgreicher",
+        "true": "Neuere koreanische und chinesische Blöcke belegen Bauzeiten von ungefähr fünf bis sechs Jahren. Die Emirate stellten ein standardisiertes Programm mit vier Blöcken fertig. Kernenergie dauert nicht immer fünfzehn Jahre.",
+        "notDecisive": "Termine beweisen keine Kostenkontrolle. Ausgereifte Entwürfe, Serienaufträge, erfahrene Lieferanten, stabile Regulierung und staatliche Finanzierung lassen sich nicht ohne Weiteres übertragen.",
+        "changeAssessment": "Ein bereits gebauter lizenzierter Entwurf, ein erfahrenes Ausführungsteam sowie unabhängig geprüfte Kosten, Termine und Risiken würden ein Vorhaben deutlich stärken."
+      },
+      {
+        "id": "land-use",
+        "title": "Kernenergie braucht wenig Fläche",
+        "true": "Kernenergie schneidet bei Flächenbelegung und Materialeinsatz pro erzeugter Strommenge gut ab.",
+        "notDecisive": "Vergleiche brauchen dieselbe Grenze. Der größte Teil eines Windparkgebiets ist nicht physisch belegt, Dachsolar benötigt kaum neue Fläche, und auch Kernenergie verursacht Flächenbedarf durch Bergbau, Kühlung und Entsorgung.",
+        "changeAssessment": "Kernenergie gewinnt an Wert, wenn Fläche oder Artenvielfalt tatsächlich den Ausschlag geben und Mehrfachnutzung, Dächer, Offshore-Anlagen und Netze das Problem nicht lösen."
+      },
+      {
+        "id": "germany",
+        "title": "Deutschland schaltete Kernkraft ab und verbrannte weiter Kohle",
+        "true": "Deutschland nahm verfügbare CO₂-arme Leistung vom Netz, bevor Kohle beendet war. Hätte der Weiterbetrieb fossile Erzeugung verdrängt, wären die Emissionen niedriger gewesen. Sichere Laufzeitverlängerungen können zudem günstig sein.",
+        "notDecisive": "Das begründet keinen Neubau. Kohleverstromung und Emissionen sanken 2023 in Deutschland, daher trägt die beobachtete Bilanz auch nicht die einfache Behauptung, der Ausstieg habe automatisch den Kohleeinsatz erhöht.",
+        "changeAssessment": "Wir bewerten bestehende Anlagen getrennt und unterstützen den Weiterbetrieb, wenn die Aufsicht zustimmt, die Kosten eine gleichwertige Alternative schlagen und fossile Erzeugung nachweislich verdrängt wird."
+      },
+      {
+        "id": "smr",
+        "title": "SMR könnten Kosten- und Terminprobleme lösen",
+        "true": "Kleinere Projekte, Fabrikfertigung und Serienmodule könnten den einzelnen Finanzierungsbedarf und das Baurisiko senken. Technischer und regulatorischer Fortschritt ist real.",
+        "notDecisive": "Ein plausibler Entwurf ist noch kein belegter Marktpreis. Einsparungen brauchen erfolgreiche Erstprojekte, viele gleiche Aufträge, funktionierende Lieferketten und genug Lernfortschritt, um verlorene Größenvorteile auszugleichen.",
+        "changeAssessment": "Mehrere standardisierte Anlagen für verschiedene Kunden mit unabhängig geprüften Kosten, Terminen und Betriebsdaten würden unsere Einschätzung deutlich ändern."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Über das Projekt, Methode und Korrekturen",
+    "metaDescription": "Wer für dieses Projekt verantwortlich ist, wie Quellen und KI verwendet werden und wo die Grenzen von Expertise und Prüfung liegen.",
+    "title": "Über dieses Projekt",
+    "intro": "Dies ist ein unabhängiges öffentliches Informationsprojekt mit der Position, dass neue Atomreaktoren in der Klimapolitik nicht an erster Stelle stehen sollten. Die Position ist ausdrücklich genannt, damit die Lesenden Belege und Einordnung selbst beurteilen können.",
+    "scopeHeading": "Gegenstand",
+    "scopeText": "Die Seite behandelt vor allem Entscheidungen über neue Reaktoren in Europa. Laufzeitverlängerungen bestehender Anlagen werden getrennt bewertet. Sie behauptet weder, Kernenergie sei CO₂-intensiv, noch, dass jedes Reaktorprojekt scheitert.",
+    "authorHeading": "Redaktionelle Verantwortung",
+    "authorText": "Jodie O. schreibt und pflegt das Projekt und hat einen MSc in Environmental Governance. Die Masterarbeit verglich europäische Stromstrategien.",
+    "qualificationLimit": "Dieser Hintergrund ist für Energiepolitik relevant, aber keine kerntechnische Fachqualifikation. Die Seite wurde nicht wissenschaftlich begutachtet.",
+    "sourceHeading": "Quellenregeln",
+    "sourceText": "Primärquellen und amtliche Quellen werden bevorzugt. Aussagen sollen die einschlägige Seite, Tabelle oder Textstelle nennen, Kosten- und Datumsgrenzen erhalten und berichtete Tatsachen von unserer Einordnung trennen.",
+    "reviewHeading": "Prüfverfahren",
+    "reviewText": "Wesentliche Aussagen werden vor Veröffentlichung mit der verlinkten Quelle abgeglichen. Widersprechende Belege und günstige Fälle für Kernenergie bleiben erhalten, wenn sie relevant sind. Prüfdaten dokumentieren redaktionelle Kontrolle, keine externe Zertifizierung.",
+    "aiHeading": "Einsatz künstlicher Intelligenz",
+    "aiText": "KI half bei Recherche, Entwurf, Übersetzung, Code und Illustrationen. Sie gilt nicht als Quelle. Jodie O. wählt die Belege aus, redigiert den Text und trägt die redaktionelle Verantwortung für die Veröffentlichung.",
+    "translationHeading": "Übersetzungen",
+    "translationText": "Englisch ist der Mastertext. Nicht englische Fassungen sind maschinell unterstützt und noch nicht muttersprachlich geprüft, sofern ihr Status nichts anderes angibt.",
+    "fundingHeading": "Finanzierung und Interessen",
+    "fundingText": "Es wurde keine externe Finanzierung oder materielle Unterstützung angegeben.",
+    "correctionsHeading": "Korrekturen",
+    "correctionsText": "Fehler können über das öffentliche GitHub-Repository gemeldet werden. Inhaltliche Korrekturen sollen benennen, was geändert wurde, warum es geändert wurde und welche Quelle die Änderung trägt.",
+    "changeLogHeading": "Änderungsprotokoll",
+    "changeLogText": "Quellen- und Inhaltsänderungen werden im Repository-Verlauf dokumentiert. Die auf jeder Seite angegebene Revision bezeichnet die verwendete Text- und Datenfassung."
+  }
+}

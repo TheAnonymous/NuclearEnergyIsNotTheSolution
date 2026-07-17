@@ -1,0 +1,239 @@
+{
+  "code": "da",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Forside",
+    "projects": "Projektresultater",
+    "systemComparison": "Systemsammenligning",
+    "counterarguments": "Stærke indvendinger",
+    "about": "Om projektet og metoden"
+  },
+  "common": {
+    "skipToContent": "Gå til indhold",
+    "primaryNavigation": "Hovednavigation",
+    "evidenceReviewed": "Dokumentation gennemgået",
+    "updated": "Opdateret",
+    "translationStatus": "Oversættelsesstatus",
+    "master": "Grundtekst",
+    "machineAssisted": "Maskinunderstøttet",
+    "editorReviewed": "Redaktionelt gennemgået",
+    "nativeReviewed": "Gennemgået af en modersmålstalende",
+    "sources": "Kilder",
+    "openSource": "Åben kildekode",
+    "dataDownloads": "Download af data",
+    "downloadJson": "Hent JSON",
+    "downloadCsv": "Hent CSV",
+    "unknown": "Ukendt",
+    "notComparable": "Ikke direkte sammenligneligt",
+    "planned": "Planlagt",
+    "currentOrActual": "Nuværende eller faktisk",
+    "constructionStart": "Byggestart",
+    "commercialOperation": "Kommerciel drift",
+    "costEvidence": "Omkostningsgrundlag",
+    "financingRisk": "Finansiering og risiko",
+    "fairReading": "Rimelig fortolkning",
+    "method": "Metode",
+    "limitations": "Begrænsninger",
+    "corrections": "Rettelser",
+    "github": "GitHub-arkiv",
+    "backToTop": "Tilbage til toppen"
+  },
+  "projects": {
+    "metaTitle": "Resultater for atomkraftprojekter: løfter og udfald",
+    "metaDescription": "En kildebaseret sammenligning af tidsplaner, omkostninger og finansiering for seks nyere atomkraftbyggeprogrammer.",
+    "title": "Løfter og udfald",
+    "intro": "Seks projekter viser en stor variation i resultaterne for byggeri af atomkraft. Europæiske og amerikanske førstegangsprojekter overskred deres tidlige tidsplaner markant, mens standardiserede programmer i Asien og De Forenede Arabiske Emirater klarede sig bedre. Resultaterne understøtter ikke én universel påstand om byggetid eller omkostninger.",
+    "leadFinding": "Det tydeligste mønster afhænger af betingelserne: modne design, gentaget byggeri og erfarne leverandørkæder forbedrer gennemførelsen. Finansieringsstruktur og afgrænsning af omkostninger gør stadig enkle rangordninger upålidelige.",
+    "methodHeading": "Sådan fungerer sammenligningen",
+    "methodText": [
+      "Datoerne følger officielle definitioner af byggestart og kommerciel drift, hvor de findes. Nettilslutning behandles ikke som kommerciel drift.",
+      "Oprindelige og nuværende omkostninger sammenlignes kun, når deres prisår, projektomfang, antal enheder og behandling af finansiering er tilstrækkeligt tydelige.",
+      "Ejeromkostninger, leverandørtab, byggeomkostninger uden finansiering og fulde finansieringsomkostninger er forskellige størrelser. De samles ikke i ét hovedtal.",
+      "Hvert eksempel omfatter den stærkeste rimelige fortolkning, herunder dokumentation, der understøtter vellykket gennemførelse af atomkraftprojekter."
+    ],
+    "chartHeading": "Resultater for tidsplaner",
+    "chartIntro": "Diagrammet sammenligner det tidligst oplyste driftsmål med den faktiske kommercielle drift eller det nuværende mål, hvor byggeriet fortsætter.",
+    "chartCaveat": "Tidlige mål og officielle byggedatoer henviser til forskellige projektfaser. Bemærkningerne til de enkelte eksempler bevarer disse forskelle.",
+    "caseHeading": "Bemærkninger til eksemplerne",
+    "caseIntro": "Oplysningerne om omkostninger nedenfor holder nominelle og reale priser, finansiering og ejerandele adskilt. Ukendte værdier forbliver ukendte.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Byggeriet begyndte i december 2007. Driften var oprindeligt forventet i 2012. Den første nettilslutning fulgte i december 2024 og fuld effekt i december 2025. PRIS har stadig ikke registreret en dato for kommerciel drift.",
+        "cost": "Det oprindelige skøn var cirka EUR 3.3 milliarder uden et klart prisgrundlag i den sammenfattede dokumentation. EDF's nuværende skøn over byggeomkostningerne er EUR 13.2 milliarder i 2015-priser uden byggerenter. I 2020 anslog den franske revisionsret omkostningerne til EUR 19.1 milliarder i 2015-priser med en bredere afgrænsning, der omfattede finansiering, men anvendte en antagelse om færdiggørelse, som nu er forældet. Tallene måler forskellige afgrænsninger.",
+        "financing": "EDF førte projektet på sin balance. Det statskontrollerede ejerskab efterlader i sidste ende en betydelig del af bygge- og finansieringsrisikoen hos selskabet og dets offentlige aktionær.",
+        "fairReading": "Flamanville var den første EPR, der blev bygget i Frankrig efter en lang pause i byggeriet. Designets modenhed, kvalitetsfejl og tabt industriel erfaring gør projektet til en advarsel om at genstarte et program, ikke en universel lov for alle reaktorer."
+      },
+      "olkiluoto-3": {
+        "schedule": "Byggeriet begyndte i august 2005. Kommerciel drift var forventet ved udgangen af april 2009 og begyndte i maj 2023. Den endelige overdragelse til TVO fulgte i juni 2025.",
+        "cost": "Den oprindelige fastpriskontrakt på en nøglefærdig leverance var på cirka EUR 3 milliarder. TVO anslog sin samlede investering til EUR 5.5 milliarder i 2018; ejerens endelige faktiske omkostninger er ikke offentliggjort. Leverandørens tab må ikke blot lægges til ejerens omkostninger.",
+        "financing": "TVO finansierede sine ejerforpligtelser gennem den finske Mankala-model. En fastpriskontrakt på en nøglefærdig leverance overførte en stor del af risikoen for overskridelse af byggeomkostningerne til leverandørkonsortiet Areva-Siemens, efterfulgt af voldgift og forlig.",
+        "fairReading": "Olkiluoto 3 leverer nu en stor mængde kulstoffattig elektricitet. Det producerede 10.38 TWh i 2025 uden en uplanlagt afbrydelse. Det fjerner ikke den ekstreme forsinkelse i byggeriet, men registrerer værdien af det idriftsatte anlæg."
+      },
+      "vogtle-3-4": {
+        "schedule": "Byggeriet af den nukleare del begyndte i 2013. Enhederne var dengang forventet omkring 2016 og 2017; kommerciel drift begyndte i juli 2023 og april 2024.",
+        "cost": "For Georgia Powers andel på 45.7% blev der godkendt kapitalomkostninger på USD 4.418 milliarder i 2009. Det nuværende tal er cirka USD 10.7 milliarder i nettokapital efter garantier og tilbagebetalinger plus cirka USD 3.53 milliarder i finansiering. Der findes ikke et officielt konsolideret slutbeløb for alle ejere, så denne andel bør ikke opskaleres.",
+        "financing": "Projektet kombinerede investeringer fra forsyningsselskaber, reguleret omkostningsdækning og op til USD 12 milliarder i føderale lånegarantier fra USA. Westinghouses konkurs flyttede yderligere risiko ved færdiggørelsen til ejerne med væsentlige konsekvenser for kunder og aktionærer.",
+        "fairReading": "Vogtle færdiggjorde to standardiserede AP1000-enheder og genopbyggede USA's gennemførelsesevne, men først efter lang forsinkelse og stor vækst i omkostningerne. Efterfølgende projekter kan lære af indsatsen, men det første programs faktiske resultater er fortsat relevante."
+      },
+      "hinkley-point-c": {
+        "schedule": "Det formelle byggeri af den nukleare del begyndte i december 2018. Det oprindelige program havde som mål, at enhed 1 skulle være klar ved udgangen af 2025. EDF forventer nu 2030. Det er fortsat en prognose, ikke et driftsresultat.",
+        "cost": "EDF's skøn steg fra GBP 18.1 milliarder til GBP 35 milliarder, begge i 2015-pund. Ældre definitioner fra EDF udelod byggerenter og valutaeffekter; den seneste korte opdatering gentager ikke den fulde afgrænsning. EDF oplyser, at yderligere tolv måneder vil tilføje cirka GBP 1 milliard i 2015-pund.",
+        "financing": "EDF og CGN finansierer byggeriet. En inflationsindekseret differencekontrakt på 35 år understøtter indtægterne, efter at produktionen begynder, sammen med en britisk garanti. Udvikleren bærer byggerisikoen, mens forbrugerne gennem kontrakten bærer en del af den langsigtede prisrisiko.",
+        "fairReading": "Hinkley har en tydeligere indtægts- og risikostruktur, end en forenklet betegnelse som offentlig støtte antyder. Det er samtidig endnu en europæisk EPR med en stor forøgelse af tidsplanen og byggeomkostningerne."
+      },
+      "barakah-1-4": {
+        "schedule": "Byggeriet af de fire APR-1400-enheder begyndte mellem 2012 og 2015. De gik i kommerciel drift fra april 2021 til september 2024 efter cirka ni års byggeri pr. enhed.",
+        "cost": "Den oprindelige KEPCO-kontrakt blev oplyst til cirka KRW 20 billioner, men prisgrundlaget og det præcise omfang er uklart, og der findes ikke et officielt endeligt resultat. Et tal på USD 2.42 milliarder, som blev oplyst i 2023, vedrører refinansiering, ikke byggeomkostninger.",
+        "financing": "ENEC ejer 82% og KEPCO 18%. Finansieringen anvendte oprindeligt koreansk eksportkredit og senere banker i De Forenede Arabiske Emirater. Det mindskede usikkerheden om finansieringen, men beholdt risiciene i statsstøttede institutioner.",
+        "fairReading": "Barakah er stærk dokumentation for, at et standarddesign, gentagne enheder, en erfaren koreansk leverandør og stabil programstyring kan levere langt bedre end nyere vestlige førstegangsprojekter. Uden en sammenlignelig slutomkostning kan projektet ikke understøtte en sikker påstand om, at budgettet blev overholdt."
+      },
+      "taishan-1-2": {
+        "schedule": "Byggeriet begyndte i 2009 og 2010. Kommerciel drift fulgte i december 2018 og september 2019. Offentlige tidlige mål for 2013 og 2014 kunne ikke bekræftes tilstrækkeligt i tilgængelige primærkilder og bruges derfor ikke som tidsplandata.",
+        "cost": "Der findes ikke officielle konsoliderede oprindelige og endelige omkostninger med et klart prisår og omfang. En præcis procentvis overskridelse ville derfor antyde større sikkerhed, end dokumentationen understøtter.",
+        "financing": "Projektet blev gennemført af et fællesforetagende ledet af den statskontrollerede CGN-gruppe sammen med EDF og en regional kinesisk partner. Statstilknyttet ejerskab og et etableret kinesisk byggeprogram formede rammerne for finansiering og gennemførelse.",
+        "fairReading": "Taishan viser, at et EPR-par kan færdiggøres hurtigere end Olkiluoto eller Flamanville. Utilstrækkeligt sammenlignelig dokumentation for omkostninger og oprindelige mål forhindrer en sikker påstand om, at projektet blev færdigt til tiden eller inden for budgettet."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "En rimelig systemsammenligning af atomkraft og vedvarende energi",
+    "metaDescription": "Regler for at sammenligne komplette kulstoffattige elporteføljer med samme efterspørgsel, frist og pålidelighed.",
+    "title": "Sammenlign systemer, ikke isolerede teknologier",
+    "intro": "En reaktor og en vindmøllepark leverer ikke den samme ydelse. En reaktor er heller ikke et komplet elsystem. En rimelig test sammenligner porteføljer, der opfylder samme efterspørgsel, kulstofbegrænsning, målår og standard for pålidelighed.",
+    "principleHeading": "Den fælles afgrænsning",
+    "principleText": "Den ene portefølje kan vælge effektivisering, vind, sol, vandkraft, net, lagring, fleksibelt forbrug og andre stabile kulstoffattige ressourcer. Den anden har de samme valg plus ny atomkraft som en mulighed, ikke et krav. Begge tager udgangspunkt i det samme net, forbrug, vejr, importgrænser, prisår og finansieringsscenarier.",
+    "decisionHeading": "Hold fire atomkraftbeslutninger adskilt",
+    "decisions": [
+      {
+        "title": "Fortsæt driften af en eksisterende reaktor",
+        "text": "En sikker levetidsforlængelse bruger et eksisterende aktiv og kan være billigere og hurtigere end ethvert nyt anlæg. Den kræver sin egen vurdering fra sag til sag."
+      },
+      {
+        "title": "Byg én ny stor reaktor",
+        "text": "Et enkelt projekt bærer risiko knyttet til byggeplads, design, levering og finansiering, før det producerer elektricitet."
+      },
+      {
+        "title": "Byg en standardiseret serie",
+        "text": "Gentagen opførelse kan forbedre resultaterne, men sammenligningen skal finansiere og tidsplanlægge hele programmet."
+      },
+      {
+        "title": "Forpligt dig til et SMR-program",
+        "text": "Påstande om fabriksproduktion og læring bør prøves mod flere færdigbyggede enheder, ikke en leverandørprognose eller ét pilotprojekt."
+      }
+    ],
+    "testsHeading": "To nyttige test",
+    "tests": [
+      {
+        "title": "Ydelsestest",
+        "text": "Hold efterspørgsel, samlede kulstofemissioner, målår og pålidelighed konstante. Sammenlign de fulde systemomkostninger."
+      },
+      {
+        "title": "Budgettest",
+        "text": "Hold budget, målår og pålidelighed konstante. Sammenlign leveret kulstoffattig elektricitet og samlede undgåede emissioner."
+      }
+    ],
+    "includeHeading": "Det skal totalen omfatte",
+    "includeItems": [
+      "Byggeri og drift af produktion, brændsel, nedlukning og affald",
+      "Finansiering, byggeforsinkelser og risiko for omkostningsoverskridelser",
+      "Net, udlandsforbindelser og nettjenester",
+      "Lagring, fleksibelt forbrug og reservekapacitet",
+      "Produktionsbegrænsning, import og emissioner fra importeret elektricitet",
+      "Planlagte driftsstop, uventede fejl og levering efter målåret"
+    ],
+    "stressHeading": "Test vanskelige år",
+    "stressText": "Brug flere historiske vejrår, og test langvarig lav vind- og solproduktion, tørke, varme, høj efterspørgsel, begrænset import, brændselsprischok, sammenfaldende reaktorudfald og byggeforsinkelser. Offentliggør intervaller, ikke kun gennemsnittet.",
+    "limitsHeading": "Det kan denne side hævde",
+    "limitsText": "Dette er et regelsæt for sammenligning, ikke en selvstændig model af elsystemet. Det udpeger ikke en talmæssig vinder. Resultater bør kun offentliggøres, når input, usikkerhed og beregning kan efterprøves.",
+    "sourcesHeading": "Officielle metodekilder"
+  },
+  "counterarguments": {
+    "metaTitle": "De stærkeste argumenter for atomkraft besvaret rimeligt",
+    "metaDescription": "Syv seriøse argumenter for atomkraft, hvad de fastslår, hvad der fortsat er uafklaret, og hvilken dokumentation der ville ændre vores syn.",
+    "title": "De stærkeste indvendinger mod vores holdning",
+    "intro": "En troværdig argumentation mod at prioritere nye reaktorer skal behandle den bedste dokumentation på den anden side. Hvert svar angiver, hvad der er sandt, hvad det ikke afgør, og hvad der ville ændre vores vurdering.",
+    "labels": {
+      "true": "Hvad der er sandt",
+      "notDecisive": "Hvad det ikke afgør",
+      "changeAssessment": "Hvad der ville ændre vores vurdering"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Atomkraft har faktisk lave kulstofudledninger",
+        "true": "Ja. IPCC betegner atomkraft som en skalerbar kulstoffattig energikilde. Udledningerne i hele livscyklussen ligger i samme lave interval som vindkraft og langt under gas eller kul.",
+        "notDecisive": "Det er et stærkt argument mod fossil elproduktion, men det afgør ikke valget mellem kulstoffattige løsninger. Byggetid, finansiering og samlede undgåede emissioner inden fristen har også betydning.",
+        "changeAssessment": "Vi ville prioritere nye reaktorer, hvor en gennemsigtig regional sammenligning viser, at de undgår flere emissioner pr. euro inden måldatoen med samme pålidelighed."
+      },
+      {
+        "id": "firm-power",
+        "title": "Atomkraft hjælper, når vind- og solproduktionen er lav",
+        "true": "Reaktorer producerer uafhængigt af vind og sollys. Regulerbar kulstoffattig strøm døgnet rundt kan være værdifuld i et vejrafhængigt system.",
+        "notDecisive": "Reaktorer har også planlagte og uventede driftsstop. Perioder med svag vind er et systemproblem, som net, lagring, fleksibelt forbrug, vandkraft og andre stabile rene ressourcer kan håndtere i forskellige kombinationer.",
+        "changeAssessment": "Atomkraft får større vægt, hvis timemodeller med flere vejrår viser, at den leverer samme pålidelighed billigere og mere robust, når alle omkostninger til reserve og net er medregnet."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Frankrig, Sverige og Ontario viser, at atomkraft fungerer",
+        "true": "De viser, at atomkraft kan udgøre en stor del af et pålideligt elsystem med meget lave emissioner. Det ville være forkert at afvise disse resultater.",
+        "notDecisive": "Disse systemer blev bygget over årtier og bruger også vandkraft, vedvarende energi, net og handel. Deres nuværende præstation fastslår ikke nutidens omkostninger eller leveringstid for en ny reaktor.",
+        "changeAssessment": "Et stærkere argument ville være et nutidigt program, der gentager disse resultater med gennemsigtige europæiske omkostninger, tidsplaner og risikofordeling."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Kina og De Forenede Arabiske Emirater bygger mere vellykket",
+        "true": "Nyere koreanske og kinesiske enheder dokumenterer byggeri på cirka fem til seks år, mens De Forenede Arabiske Emirater færdiggjorde et standardiseret program med fire enheder. Atomkraft tager ikke altid femten år at bygge.",
+        "notDecisive": "Datoer dokumenterer ikke omkostningskontrol. Modne design, gentagne ordrer, erfarne leverandører, stabil regulering og statsstøttet finansiering kan være vanskelige at overføre til et nyt marked.",
+        "changeAssessment": "Et godkendt gentagelsesdesign, et erfarent gennemførelsesteam og uafhængigt gennemgåede omkostninger, tidsplan og risikofordeling ville gøre et forslag langt stærkere."
+      },
+      {
+        "id": "land-use",
+        "title": "Atomkraft bruger lidt areal",
+        "true": "Atomkraft klarer sig godt med hensyn til arealforbrug og brug af bulkmaterialer pr. elektricitetsenhed.",
+        "notDecisive": "Sammenligninger skal anvende den samme afgrænsning. Det meste af arealet i et vindprojekt er ikke fysisk optaget, solceller på tage tilføjer kun lidt arealforbrug, og atomkraft har også aftryk fra minedrift, køling og affald.",
+        "changeAssessment": "Atomkraft får større værdi, hvor areal eller biodiversitet er den afgørende begrænsning, og sambrug, tage, havbaseret produktion og net ikke kan løse den."
+      },
+      {
+        "id": "germany",
+        "title": "Tyskland lukkede atomkraftværker, mens landet stadig brændte kul",
+        "true": "Tyskland fjernede tilgængelig kulstoffattig produktion, før kulkraften blev afviklet. Hvor fortsat reaktorproduktion ville have fortrængt fossil produktion, ville emissionerne have været lavere. Sikker levetidsforlængelse kan også være billig.",
+        "notDecisive": "Det fastslår ikke behovet for nybyggeri. Tysk kulproduktion og emissioner faldt i 2023, så de observerede resultater understøtter heller ikke en enkel påstand om, at udfasningen automatisk øgede brugen af kul.",
+        "changeAssessment": "Vi støtter, at eksisterende værker vurderes særskilt, og at driften forlænges, hvor myndigheden godkender det, omkostningen er lavere end en tilsvarende løsning, og fossil produktion beviseligt fortrænges."
+      },
+      {
+        "id": "smr",
+        "title": "Små modulære reaktorer kan måske løse problemet med omkostninger og tidsplan",
+        "true": "Mindre projekter, fabriksproduktion og gentagne moduler kan mindske den enkelte finansielle eksponering og byggerisiko. De tekniske og lovgivningsmæssige fremskridt er reelle.",
+        "notDecisive": "Et troværdigt design er ikke en dokumenteret markedspris. Besparelser kræver vellykkede førsteprojekter, mange gentagne ordrer, fungerende leverandørkæder og tilstrækkelig læring til at opveje mistede stordriftsfordele.",
+        "changeAssessment": "Flere standardiserede anlæg leveret til forskellige kunder med uafhængigt bekræftede omkostninger, tidsplaner og driftsresultater ville ændre vores syn væsentligt."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Om projektet, dokumentationsmetoden og rettelser",
+    "metaDescription": "Hvem der er ansvarlig for projektet, hvordan kilder og kunstig intelligens bruges, og hvor grænserne for ekspertise og gennemgang ligger.",
+    "title": "Om dette projekt",
+    "intro": "Dette er et uafhængigt offentligt informationsprojekt, som argumenterer for, at nye atomreaktorer ikke bør være den første klimapolitiske prioritet. Dets holdning er udtrykkelig, så læserne selv kan vurdere dokumentationen og vinklingen.",
+    "scopeHeading": "Omfang",
+    "scopeText": "Siden fokuserer hovedsageligt på beslutninger om nye reaktorer i Europa. Levetidsforlængelser for eksisterende værker behandles særskilt. Den hævder ikke, at atomkraft har høje kulstofudledninger, eller at alle reaktorprojekter mislykkes.",
+    "authorHeading": "Redaktionelt ansvar",
+    "authorText": "Jodie O. skriver og vedligeholder projektet og har en MSc in Environmental Governance. Specialet sammenlignede europæiske elstrategier.",
+    "qualificationLimit": "Denne baggrund er relevant for energipolitik, men den er ikke en uddannelse i atomteknik. Siden er ikke fagfællebedømt.",
+    "sourceHeading": "Kildepolitik",
+    "sourceText": "Primære og officielle kilder foretrækkes. Påstande bør angive den relevante side, tabel eller sektion, bevare afgrænsninger for omkostninger og datoer og skelne mellem rapporterede fakta og vores fortolkning.",
+    "reviewHeading": "Gennemgangsproces",
+    "reviewText": "Væsentlige påstande kontrolleres mod den angivne kilde inden offentliggørelse. Modstridende dokumentation og gunstige eksempler på atomkraft bevares, hvor de er relevante. Gennemgangsdatoer registrerer redaktionel kontrol, ikke ekstern certificering.",
+    "aiHeading": "Brug af kunstig intelligens",
+    "aiText": "Kunstig intelligens har hjulpet med research, udarbejdelse, oversættelse, kode og illustrationer. Den behandles ikke som en kilde. Jodie O. udvælger dokumentationen, redigerer teksten og påtager sig det redaktionelle ansvar for det offentliggjorte resultat.",
+    "translationHeading": "Oversættelser",
+    "translationText": "Engelsk er grundteksten. Ikke-engelske versioner er maskinunderstøttede og er endnu ikke gennemgået af modersmålstalende, medmindre deres status udtrykkeligt angiver andet.",
+    "fundingHeading": "Finansiering og interesser",
+    "fundingText": "Der er ikke oplyst nogen ekstern finansiering eller materiel støtte.",
+    "correctionsHeading": "Rettelser",
+    "correctionsText": "Fejl kan indberettes gennem det offentlige GitHub-arkiv. Væsentlige rettelser bør angive, hvad der blev ændret, hvorfor det blev ændret, og hvilken kilde der understøtter ændringen.",
+    "changeLogHeading": "Ændringslog",
+    "changeLogText": "Revisioner af kilder og indhold registreres i arkivets historik. Den revision, der vises på hver side, angiver den tekst- og dataversion, der blev brugt til at generere den."
+  }
+}

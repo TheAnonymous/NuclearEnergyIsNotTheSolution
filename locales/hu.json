@@ -217,7 +217,7 @@
     "ipcc-ar6-nuclear": "A 6.4.2.4. szakasz az építési időket, a projektek költség- és határidő-túllépéseit, a kezdeti beruházást és a regionális ellenpéldákat tárgyalja.",
     "iea-new-era": "A vezetői összefoglaló a finanszírozást, a megvalósítási kockázatot, az üzemanyagciklus koncentrációját és a feltételekhez kötött SMR-forgatókönyveket tárgyalja.",
     "iea-secure-transitions": "A vezetői összefoglaló az új építésektől elkülönítve értékeli a meglévő reaktorok üzemidő-hosszabbításának gazdaságosságát.",
-    "rte-france-2022": "Az atomenergiáról szóló szakasz 2022-re 54%-os, 2025-re 74,0%-os rendelkezésre állást, 2025-re 373,0 TWh termelést, valamint az okokat és a rendszerszintű hatásokat ismerteti.",
+    "rte-france-2025": "Az atomenergiáról szóló szakasz 2022-re 54%-os, 2025-re 74,0%-os rendelkezésre állást, 2025-re 373,0 TWh termelést, valamint az okokat és a rendszerszintű hatásokat ismerteti.",
     "rte-france-h1-2026": "A PDF 22–23. oldalán, a 10. ábra után szerepel a hőség okozta tényleges csökkenés a rendelkezésre álló atomerőművi teljesítményben júniusban és júliusban, továbbá a hőkibocsátási korlátok és a rendszer tartalékai.",
     "iaea-pris": "A reaktorok rendelkezésre állására vonatkozó globális adatok. Hozzáférés: 2026. július 16.",
     "euratom-market-2025": "Az uniós urán eredete, konverzió, dúsítás, az üzemanyaggyártás sérülékenységei és az energetikai vállalatok készletei. Hozzáférés: 2026. július 16.",
@@ -239,7 +239,7 @@
     "unscear-fukushima-2013": "Az A tudományos melléklet 76. bekezdése rögzíti az elővigyázatossági és szándékos kitelepítést, és megmagyarázza a hozzávetőleges teljes számot.",
     "who-fukushima-health-2016": "A közegészségügyi szakasz elkülöníti a sugárzás hatásait a kitelepítés és áttelepítés társadalmi és egészségügyi következményeitől.",
     "nea-liability-2022": "Ismerteti az üzemeltető €700 milliós minimumát és az elérhető kártérítést legalább €1.5 milliárdra emelő közfinanszírozási szinteket.",
-    "bundestag-liability-2010": "A 9. § a reaktorok kötelező pénzügyi biztosítékát legfeljebb €2.5 milliárdban határozza meg.",
+    "bmj-liability-current": "A 9. § a reaktorok kötelező pénzügyi biztosítékát legfeljebb €2.5 milliárdban határozza meg.",
     "eca-decommissioning-2016": "A 72–85. és 113–115. bekezdés dokumentálja a felülvizsgált költségbecsléseket és a finanszírozási hiányt, a végleges elhelyezés nélkül."
   }
 }

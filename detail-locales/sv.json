@@ -1,0 +1,239 @@
+{
+  "code": "sv",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Startsida",
+    "projects": "Projektens resultat",
+    "systemComparison": "Systemjämförelse",
+    "counterarguments": "Starka invändningar",
+    "about": "Om projektet och metoden"
+  },
+  "common": {
+    "skipToContent": "Hoppa till innehållet",
+    "primaryNavigation": "Huvudnavigering",
+    "evidenceReviewed": "Underlaget granskat",
+    "updated": "Uppdaterad",
+    "translationStatus": "Översättningsstatus",
+    "master": "Huvudtext",
+    "machineAssisted": "Maskinassisterad",
+    "editorReviewed": "Redaktionellt granskad",
+    "nativeReviewed": "Granskad av en modersmålstalare",
+    "sources": "Källor",
+    "openSource": "Öppna källa",
+    "dataDownloads": "Hämta data",
+    "downloadJson": "Hämta JSON",
+    "downloadCsv": "Hämta CSV",
+    "unknown": "Okänt",
+    "notComparable": "Inte direkt jämförbart",
+    "planned": "Planerat",
+    "currentOrActual": "Nuvarande eller faktiskt",
+    "constructionStart": "Byggstart",
+    "commercialOperation": "Kommersiell drift",
+    "costEvidence": "Kostnadsunderlag",
+    "financingRisk": "Finansiering och risk",
+    "fairReading": "Rättvisande tolkning",
+    "method": "Metod",
+    "limitations": "Begränsningar",
+    "corrections": "Rättelser",
+    "github": "GitHub-arkiv",
+    "backToTop": "Tillbaka till toppen"
+  },
+  "projects": {
+    "metaTitle": "Kärnkraftsprojektens resultat: löften och utfall",
+    "metaDescription": "En källbaserad jämförelse av tidsplaner, kostnader och finansiering för sex aktuella kärnkraftsprogram.",
+    "title": "Löften och utfall",
+    "intro": "Sex projekt visar mycket varierande resultat för kärnkraftsbyggen. De första projekten i sitt slag i Europa och USA överskred sina tidiga tidsplaner kraftigt, medan standardiserade program i Asien och Förenade Arabemiraten presterade bättre. Resultaten stöder inte ett enda allmängiltigt påstående om byggtid eller kostnad.",
+    "leadFinding": "Det tydligaste mönstret är villkorat: mogna konstruktioner, upprepat byggande och erfarna leveranskedjor förbättrar genomförandet. Finansieringsstrukturen och kostnadsgränserna gör ändå enkla rangordningar otillförlitliga.",
+    "methodHeading": "Så fungerar jämförelsen",
+    "methodText": [
+      "Datumen använder officiella definitioner av byggstart och kommersiell drift där sådana finns. Nätanslutning räknas inte som kommersiell drift.",
+      "Ursprungliga och aktuella kostnader jämförs endast när prisår, projektomfattning, antal enheter och hantering av finansiering är tillräckligt tydliga.",
+      "Ägarens kostnad, leverantörens förlust, byggkostnad utan finansiering och full finansieringskostnad är olika mått. De slås inte ihop till en enda rubriksiffra.",
+      "Varje fall innehåller den starkaste rättvisande tolkningen, inklusive underlag som stöder framgångsrikt genomförd kärnkraft."
+    ],
+    "chartHeading": "Tidsplanens utfall",
+    "chartIntro": "Diagrammet jämför det tidigaste angivna driftmålet med faktisk kommersiell drift, eller det nuvarande målet när bygget fortsätter.",
+    "chartCaveat": "Tidiga mål och officiella byggdatum utgår från olika projektfaser. Fallbeskrivningarna bevarar dessa skillnader.",
+    "caseHeading": "Fallbeskrivningar",
+    "caseIntro": "Kostnadsuppgifterna nedan håller isär nominella och reala priser, finansiering och ägarandelar. Okända värden förblir okända.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Bygget inleddes i december 2007. Drift förväntades ursprungligen 2012. Den första nätanslutningen följde i december 2024 och full effekt i december 2025. PRIS anger fortfarande inget datum för kommersiell drift.",
+        "cost": "Den ursprungliga uppskattningen var cirka 3,3 miljarder EUR, utan tydlig prisbas i det sammanfattande underlaget. EDF:s aktuella byggkostnadsprognos är 13,2 miljarder EUR i 2015 års priser, exklusive byggränta. År 2020 uppskattade Frankrikes revisionsrätt kostnaden till 19,1 miljarder EUR i 2015 års priser med en bredare avgränsning som inkluderade finansiering, men använde ett antagande om färdigställande som nu är inaktuellt. Siffrorna mäter olika avgränsningar.",
+        "financing": "EDF bar projektet i sin balansräkning. Det statskontrollerade ägandet lämnar i slutänden en betydande del av bygg- och finansieringsrisken hos bolaget och dess offentliga aktieägare.",
+        "fairReading": "Flamanville var den första EPR som byggdes i Frankrike efter ett långt bygguppehåll. Konstruktionens mognad, kvalitetsbrister och förlorad industriell erfarenhet gör projektet till en varning om att starta om ett program, inte en allmängiltig lag för varje reaktor."
+      },
+      "olkiluoto-3": {
+        "schedule": "Bygget inleddes i augusti 2005. Kommersiell drift förväntades senast i slutet av april 2009 och inleddes i maj 2023. Det slutliga överlämnandet till TVO följde i juni 2025.",
+        "cost": "Det ursprungliga nyckelfärdiga fastprisavtalet var på cirka 3 miljarder EUR. TVO uppskattade sin totala investering till 5,5 miljarder EUR 2018. Ägarens slutliga utfall har inte publicerats. Leverantörsförluster får inte bara läggas till ägarkostnaden.",
+        "financing": "TVO finansierade sina ägaråtaganden genom den finländska Mankala-modellen. Ett nyckelfärdigt fastprisavtal överförde en stor del av risken för byggkostnadsöverskridanden till leverantörskonsortiet Areva-Siemens, vilket följdes av skiljeförfarande och förlikning.",
+        "fairReading": "Olkiluoto 3 levererar nu en stor mängd koldioxidsnål el. Anläggningen producerade 10,38 TWh 2025 utan något oplanerat avbrott. Det tar inte bort den extrema byggförseningen men visar värdet av det kraftverk som nu är i drift."
+      },
+      "vogtle-3-4": {
+        "schedule": "Kärnkraftsbygget började 2013. Enheterna förväntades då stå klara omkring 2016 och 2017. Kommersiell drift inleddes i juli 2023 och april 2024.",
+        "cost": "För Georgia Powers andel på 45,7% godkändes 4,418 miljarder USD i kapital 2009. Den aktuella siffran är cirka 10,7 miljarder USD i nettokapital efter garantier och återbetalningar, plus cirka 3,53 miljarder USD i finansiering. Det finns ingen officiell konsoliderad slutsumma för alla ägare, så denna andel bör inte skalas upp.",
+        "financing": "Projektet kombinerade energibolagsinvesteringar, reglerad kostnadstäckning och upp till 12 miljarder USD i federala amerikanska lånegarantier. Westinghouses konkurs flyttade ytterligare färdigställanderisk till ägarna, med betydande följder för kunder och aktieägare.",
+        "fairReading": "Vogtle färdigställde två standardiserade AP1000-enheter och återuppbyggde amerikansk leveransförmåga, men först efter lång försening och kraftig kostnadsökning. Efterföljande projekt kan lära av arbetet, men det första programmets faktiska resultat är fortfarande relevant."
+      },
+      "hinkley-point-c": {
+        "schedule": "Det formella kärnkraftsbygget inleddes i december 2018. Det ursprungliga programmet siktade på enhet 1 i slutet av 2025. EDF prognostiserar nu 2030. Detta är fortfarande en prognos, inte ett driftresultat.",
+        "cost": "EDF:s uppskattning steg från 18,1 miljarder GBP till 35 miljarder GBP, båda i 2015 års pund. Äldre EDF-definitioner exkluderade byggränta och valutaeffekter. Den senaste korta uppdateringen upprepar inte hela avgränsningen. EDF uppger att ytterligare tolv månader skulle lägga till cirka 1 miljard GBP i 2015 års pund.",
+        "financing": "EDF och CGN finansierar bygget. Ett 35-årigt inflationsindexerat differenskontrakt stöder intäkterna efter att produktionen börjar, tillsammans med en brittisk garanti. Utvecklaren bär byggrisken medan konsumenterna genom avtalet bär en del av den långsiktiga prisrisken.",
+        "fairReading": "Hinkley har en tydligare intäkts- och riskstruktur än vad en enkel etikett om offentligt stöd antyder. Det är samtidigt ännu en europeisk EPR med en stor ökning av tidsplan och byggkostnad."
+      },
+      "barakah-1-4": {
+        "schedule": "Bygget av de fyra APR-1400-enheterna inleddes mellan 2012 och 2015. De togs i kommersiell drift från april 2021 till september 2024, efter ungefär nio byggår per enhet.",
+        "cost": "Det ursprungliga KEPCO-avtalet uppgavs vara på cirka 20 biljoner KRW, men prisbasen och den exakta omfattningen är oklara och inget officiellt slutligt utfall finns. En siffra på 2,42 miljarder USD som rapporterades 2023 avser refinansiering, inte byggkostnad.",
+        "financing": "ENEC äger 82% och KEPCO 18%. Finansieringen använde först koreanska exportkrediter och senare banker i Förenade Arabemiraten. Det minskade osäkerheten kring finansieringen men behöll riskerna inom statsstödda institutioner.",
+        "fairReading": "Barakah är starkt belägg för att en standardkonstruktion, upprepade enheter, en erfaren koreansk leverantör och stabil programstyrning kan prestera mycket bättre än de senaste västerländska projekten av sitt slag. Utan en jämförbar slutkostnad stöder det inte ett säkert påstående om att budgeten hölls."
+      },
+      "taishan-1-2": {
+        "schedule": "Bygget inleddes 2009 och 2010. Kommersiell drift följde i december 2018 och september 2019. Offentliga tidiga mål för 2013 och 2014 kunde inte verifieras tillräckligt väl i tillgängliga primärkällor och används därför inte som tidsplansdata.",
+        "cost": "Det finns ingen officiell konsoliderad start- och slutkostnad med tydligt prisår och tydlig omfattning. En exakt överskridandeprocent skulle därför ge intryck av större säkerhet än underlaget medger.",
+        "financing": "Projektet genomfördes av ett samriskföretag lett av den statskontrollerade CGN-koncernen, tillsammans med EDF och en regional kinesisk partner. Statsanknutet ägande och ett etablerat kinesiskt byggprogram formade finansierings- och leveransmiljön.",
+        "fairReading": "Taishan visar att ett EPR-par kan färdigställas snabbare än Olkiluoto eller Flamanville. Otillräckligt jämförbara uppgifter om kostnad och ursprungliga mål hindrar ett säkert påstående om att det blev klart i tid eller inom budget."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "En rättvis systemjämförelse mellan kärnkraft och förnybart",
+    "metaDescription": "Regler för att jämföra kompletta portföljer med koldioxidsnål el vid samma efterfrågan, tidsfrist och tillförlitlighet.",
+    "title": "Jämför system, inte isolerade tekniker",
+    "intro": "En reaktor och en vindkraftspark levererar inte samma tjänst. En reaktor är inte heller ett komplett elsystem. Ett rättvist test jämför portföljer som möter samma efterfrågan, koldioxidbegränsning, målår och tillförlitlighetskrav.",
+    "principleHeading": "Den gemensamma avgränsningen",
+    "principleText": "En portfölj kan välja effektivisering, vind-, sol- och vattenkraft, nät, lagring, flexibel efterfrågan och andra stabila koldioxidsnåla resurser. Den andra har samma val plus ny kärnkraft som ett alternativ, inte ett krav. Båda utgår från samma nät, efterfrågan, väder, importgränser, prisår och finansieringsscenarier.",
+    "decisionHeading": "Håll isär fyra kärnkraftsbeslut",
+    "decisions": [
+      {
+        "title": "Fortsätt driva en befintlig reaktor",
+        "text": "En säker livstidsförlängning använder en befintlig tillgång och kan vara billigare och snabbare än ett nytt kraftverk. Den behöver en egen bedömning från fall till fall."
+      },
+      {
+        "title": "Bygg en ny stor reaktor",
+        "text": "Ett enskilt projekt bär risker för plats, konstruktion, genomförande och finansiering innan det producerar el."
+      },
+      {
+        "title": "Bygg en standardiserad serie",
+        "text": "Upprepat byggande kan förbättra resultatet, men jämförelsen måste finansiera och tidsplanera hela programmet."
+      },
+      {
+        "title": "Åta sig ett SMR-program",
+        "text": "Påståenden om fabrikstillverkning och lärande bör testas mot flera färdigställda enheter, inte en leverantörsprognos eller ett enda pilotprojekt."
+      }
+    ],
+    "testsHeading": "Två användbara tester",
+    "tests": [
+      {
+        "title": "Tjänstetest",
+        "text": "Håll efterfrågan, kumulativa koldioxidutsläpp, målår och tillförlitlighet konstanta. Jämför hela systemkostnaden."
+      },
+      {
+        "title": "Budgettest",
+        "text": "Håll budget, målår och tillförlitlighet konstanta. Jämför levererad koldioxidsnål el och undvikna kumulativa utsläpp."
+      }
+    ],
+    "includeHeading": "Vad totalsumman måste omfatta",
+    "includeItems": [
+      "Byggande av produktion, drift, bränsle, avveckling och avfall",
+      "Finansiering, byggförsening och risk för kostnadsöverskridande",
+      "Nät, sammankopplingar och nättjänster",
+      "Lagring, efterfrågeflexibilitet och reservkapacitet",
+      "Produktionsbegränsning, import och utsläpp från importerad el",
+      "Planerade avställningar, oväntade fel och leverans efter målåret"
+    ],
+    "stressHeading": "Testa svåra år",
+    "stressText": "Kör flera historiska väderår och testa långvarigt låg vind- och solproduktion, torka, värme, hög efterfrågan, begränsad import, bränsleprischocker, samvarierande reaktoravställningar och byggförseningar. Publicera intervall, inte bara genomsnittsfallet.",
+    "limitsHeading": "Vad denna sida kan hävda",
+    "limitsText": "Detta är ett regelverk för jämförelser, inte en egen elsystemmodell. Det utser ingen numerisk vinnare. Resultat bör bara publiceras när indata, osäkerhet och beräkning kan granskas.",
+    "sourcesHeading": "Officiella metodkällor"
+  },
+  "counterarguments": {
+    "metaTitle": "De starkaste argumenten för kärnkraft, rättvist besvarade",
+    "metaDescription": "Sju seriösa argument för kärnkraft, vad de visar, vad som återstår och vilka belägg som skulle ändra vår bedömning.",
+    "title": "De starkaste invändningarna mot vår ståndpunkt",
+    "intro": "Ett trovärdigt argument mot att prioritera nya reaktorer måste bemöta den andra sidans bästa belägg. Varje svar anger vad som är sant, vad det inte avgör och vad som skulle ändra vår bedömning.",
+    "labels": {
+      "true": "Vad som är sant",
+      "notDecisive": "Vad det inte avgör",
+      "changeAssessment": "Vad som skulle ändra vår bedömning"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Kärnkraft är verkligen koldioxidsnål",
+        "true": "Ja. IPCC identifierar kärnkraft som en skalbar koldioxidsnål källa. Livscykelutsläppen ligger i samma låga intervall som vindkraft och långt under gas eller kol.",
+        "notDecisive": "Det är ett starkt argument mot fossil produktion, men avgör inte valet mellan koldioxidsnåla alternativ. Byggtid, finansiering och kumulativa utsläpp som undviks till tidsfristen spelar också roll.",
+        "changeAssessment": "Vi skulle prioritera nya reaktorer där en transparent regional jämförelse visar att de undviker mer utsläpp per euro till måldatumet med samma tillförlitlighet."
+      },
+      {
+        "id": "firm-power",
+        "title": "Kärnkraft hjälper när vind- och solproduktionen är låg",
+        "true": "Reaktorer producerar oberoende av vind och solljus. Reglerbar koldioxidsnål kraft dygnet runt kan vara värdefull i ett väderberoende system.",
+        "notDecisive": "Reaktorer har också planerade och oväntade avställningar. Perioder med lite vind är ett systemproblem som nät, lagring, flexibel efterfrågan, vattenkraft och andra stabila rena resurser kan lösa i olika kombinationer.",
+        "changeAssessment": "Kärnkraft får större tyngd om timmodeller med flera väderår visar att den uppnår samma tillförlitlighet billigare och robustare efter att alla reserv- och nätkostnader räknats in."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Frankrike, Sverige och Ontario visar att kärnkraft fungerar",
+        "true": "De visar att kärnkraft kan utgöra en stor del av ett tillförlitligt elsystem med mycket låga utsläpp. Det vore fel att avfärda dessa resultat.",
+        "notDecisive": "Dessa system byggdes under årtionden och använder också vattenkraft, förnybar energi, nät och handel. Deras nuvarande prestanda fastställer inte dagens kostnad eller leveranstid för en ny reaktor.",
+        "changeAssessment": "Det starkare fallet vore ett aktuellt program som upprepar resultaten med transparenta europeiska kostnader, tidsplaner och riskfördelning."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Kina och Förenade Arabemiraten bygger mer framgångsrikt",
+        "true": "Nya koreanska och kinesiska enheter visar byggande på ungefär fem till sex år, medan Förenade Arabemiraten färdigställde ett standardiserat program med fyra enheter. Kärnkraft tar inte alltid femton år.",
+        "notDecisive": "Datum bevisar inte kostnadskontroll. Mogna konstruktioner, upprepade beställningar, erfarna leverantörer, stabil reglering och statsstödd finansiering kanske inte kan överföras till en ny marknad.",
+        "changeAssessment": "En licensierad upprepningsbar konstruktion, ett erfaret genomförandeteam och oberoende granskade kostnader, tidsplaner och riskfördelning skulle göra ett förslag mycket starkare."
+      },
+      {
+        "id": "land-use",
+        "title": "Kärnkraft använder lite mark",
+        "true": "Kärnkraft presterar väl när det gäller markanvändning och mängd bulkmaterial per enhet el.",
+        "notDecisive": "Jämförelser måste använda samma avgränsning. Merparten av marken inom ett vindkraftsprojekt är inte fysiskt upptagen, taksolceller tillför liten markanvändning och kärnkraft har också avtryck från gruvdrift, kylning och avfall.",
+        "changeAssessment": "Kärnkraft får större värde där mark eller biologisk mångfald är den bindande begränsningen och samutnyttjande, tak, havsbaserad produktion och nät inte kan lösa den."
+      },
+      {
+        "id": "germany",
+        "title": "Tyskland stängde kärnkraftverk medan landet fortfarande eldade kol",
+        "true": "Tyskland tog bort tillgänglig koldioxidsnål produktion innan kolet hade avvecklats. Där fortsatt reaktordrift skulle ha trängt undan fossil produktion hade utsläppen varit lägre. Säkra livstidsförlängningar kan också vara billiga.",
+        "notDecisive": "Det visar inte att nybyggnation är motiverad. Tysklands kolkraftsproduktion och utsläpp minskade 2023, så det observerade utfallet stöder inte heller ett enkelt påstående om att avvecklingen automatiskt ökade kolanvändningen.",
+        "changeAssessment": "Vi stöder att befintliga anläggningar bedöms separat och att driften förlängs när tillsynsmyndigheten godkänner det, kostnaden är lägre än ett likvärdigt alternativ och fossil produktion bevisligen trängs undan."
+      },
+      {
+        "id": "smr",
+        "title": "SMR skulle kunna lösa kostnads- och tidsplansproblemet",
+        "true": "Mindre projekt, fabrikstillverkning och upprepade moduler skulle kunna minska den enskilda finansiella exponeringen och byggrisken. Tekniska och regulatoriska framsteg är verkliga.",
+        "notDecisive": "En trovärdig konstruktion är inte ett bevisat marknadspris. Besparingar kräver framgångsrika första projekt, många upprepade beställningar, fungerande leveranskedjor och tillräckligt lärande för att väga upp förlorade stordriftsfördelar.",
+        "changeAssessment": "Flera standardiserade anläggningar levererade till olika kunder med oberoende verifierade kostnader, tidsplaner och driftresultat skulle väsentligt ändra vår bedömning."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Om projektet, evidensmetoden och rättelser",
+    "metaDescription": "Vem som ansvarar för projektet, hur källor och AI används och var gränserna för dess expertis och granskning går.",
+    "title": "Om detta projekt",
+    "intro": "Detta är ett oberoende offentligt informationsprojekt som argumenterar för att nya kärnreaktorer inte bör vara klimatpolitikens första prioritet. Ståndpunkten är uttrycklig så att läsarna själva kan bedöma underlaget och framställningen.",
+    "scopeHeading": "Omfattning",
+    "scopeText": "Webbplatsen fokuserar främst på beslut om nya reaktorer i Europa. Livstidsförlängningar för befintliga anläggningar behandlas separat. Den påstår inte att kärnkraft har höga koldioxidutsläpp eller att varje reaktorprojekt misslyckas.",
+    "authorHeading": "Redaktionellt ansvar",
+    "authorText": "Jodie O. skriver och underhåller projektet och har en masterexamen i miljöstyrning. Examensarbetet jämförde europeiska elstrategier.",
+    "qualificationLimit": "Den bakgrunden är relevant för energipolitik men är inte en kvalifikation inom kärnteknik. Webbplatsen har inte sakkunniggranskats.",
+    "sourceHeading": "Källpolicy",
+    "sourceText": "Primära och officiella källor föredras. Påståenden bör ange relevant sida, tabell eller avsnitt, bevara kostnads- och datumgränser samt skilja rapporterade fakta från vår tolkning.",
+    "reviewHeading": "Granskningsprocess",
+    "reviewText": "Väsentliga påståenden kontrolleras mot den länkade källan före publicering. Motstridiga belägg och fall som är gynnsamma för kärnkraft behålls när de är relevanta. Granskningsdatum anger redaktionell kontroll, inte extern certifiering.",
+    "aiHeading": "Användning av artificiell intelligens",
+    "aiText": "AI har hjälpt till med forskning, utkast, översättning, kod och illustrationer. Den behandlas inte som en källa. Jodie O. väljer underlaget, redigerar texten och tar redaktionellt ansvar för det publicerade resultatet.",
+    "translationHeading": "Översättningar",
+    "translationText": "Engelska är huvudtexten. Versioner på andra språk är maskinassisterade och har ännu inte granskats av modersmålstalare, om deras status inte uttryckligen anger något annat.",
+    "fundingHeading": "Finansiering och intressen",
+    "fundingText": "Ingen extern finansiering eller materiellt stöd har redovisats.",
+    "correctionsHeading": "Rättelser",
+    "correctionsText": "Fel kan rapporteras via det offentliga GitHub-arkivet. Väsentliga rättelser bör ange vad som ändrades, varför det ändrades och vilken källa som stöder ändringen.",
+    "changeLogHeading": "Ändringslogg",
+    "changeLogText": "Ändringar av källor och innehåll registreras i arkivets historik. Den version som visas på varje sida anger vilken text- och dataversion som användes för att skapa den."
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "sources": {
+    "flamanville-pris": {
+      "title": "IAEA PRIS: Flamanville 3 reactor record",
+      "url": "https://pris.iaea.org/PRIS/CountryStatistics/ReactorDetails.aspx?current=873"
+    },
+    "flamanville-edf-2024": {
+      "title": "EDF: Flamanville 3 produces its first electricity, 2024",
+      "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-produces-its-first-electrons-on-the-national-electricity-grid"
+    },
+    "flamanville-edf-2025": {
+      "title": "EDF: Flamanville 3 reaches full nuclear thermal power, 2025",
+      "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/update-on-the-flamanville-epr-the-reactor-has-reached-100-of-nuclear-thermal-power"
+    },
+    "flamanville-audit": {
+      "title": "French Court of Accounts: the EPR programme",
+      "url": "https://www.ccomptes.fr/en/publications/epr-sector-new-dynamics-persistent-risks"
+    },
+    "flamanville-audit-2020": {
+      "title": "French Court of Accounts: the Flamanville EPR, 2020",
+      "url": "https://www.ccomptes.fr/en/documents/52261"
+    },
+    "olkiluoto-pris": {
+      "title": "IAEA PRIS: Olkiluoto 3 reactor record",
+      "url": "https://pris.iaea.org/pris/CountryStatistics/ReactorDetails.aspx?current=860"
+    },
+    "olkiluoto-original": {
+      "title": "TVO: original Olkiluoto 3 commercial-operation target",
+      "url": "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2016/hXGvNM5eG.html"
+    },
+    "olkiluoto-operation": {
+      "title": "TVO: regular Olkiluoto 3 production begins, 2023",
+      "url": "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2023/tvoconfirmsacceptanceofolkiluoto3eprandstartofwarrantyperiod.html"
+    },
+    "olkiluoto-takeover": {
+      "title": "TVO: final takeover of Olkiluoto 3, 2025",
+      "url": "https://www.tvo.fi/en/index/news/pressreleasesstockexchangereleases/2025/finaltakeoverofolkiluoto3plantunitaccepted.html"
+    },
+    "vogtle-pris-3": {
+      "title": "IAEA PRIS: Vogtle 3 reactor record",
+      "url": "https://pris.iaea.org/pris/CountryStatistics/ReactorDetails.aspx?current=1042"
+    },
+    "vogtle-pris-4": {
+      "title": "IAEA PRIS: Vogtle 4 reactor record",
+      "url": "https://pris.iaea.org/pris/CountryStatistics/ReactorDetails.aspx?current=1043"
+    },
+    "vogtle-doe": {
+      "title": "US Department of Energy: Vogtle loan guarantees",
+      "url": "https://www.energy.gov/edf/vogtle"
+    },
+    "vogtle-psc": {
+      "title": "Georgia Public Service Commission: Vogtle cost decision",
+      "url": "https://psc.ga.gov/newsroom/media-advisories/page5"
+    },
+    "vogtle-sec": {
+      "title": "Southern Company SEC filing: Vogtle project cost and financing",
+      "url": "https://www.sec.gov/Archives/edgar/data/3153/000009212224000089/so-20240930.htm"
+    },
+    "hinkley-edf-2016": {
+      "title": "EDF: Hinkley Point C agreements and original schedule",
+      "url": "https://www.edfenergy.com/energy/nuclear-new-build-projects/hinkley-point-c/news-views/agreements-in-place"
+    },
+    "hinkley-edf-2026": {
+      "title": "EDF: 2025 annual results and Hinkley Point C update",
+      "url": "https://www.edf.fr/en/2025-annual-results"
+    },
+    "hinkley-edf-cost-basis": {
+      "title": "EDF: clarification of Hinkley Point C cost basis",
+      "url": "https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/clarifications-on-hinkley-point-c-project"
+    },
+    "barakah-iaea": {
+      "title": "IAEA country nuclear-power profile: United Arab Emirates",
+      "url": "https://cnpp.iaea.org/public/countries/AE/profile/preview"
+    },
+    "barakah-pris-1": {
+      "title": "IAEA PRIS: Barakah 1 reactor record",
+      "url": "https://pris.iaea.org/pris/CountryStatistics/ReactorDetails.aspx?current=1050"
+    },
+    "barakah-enec-2015": {
+      "title": "ENEC: planned Barakah completion sequence, 2015",
+      "url": "https://www.enec.gov.ae/news/latest-news/director-general-of-international-atomic-energy-agency-visits-barakah/"
+    },
+    "barakah-kepco": {
+      "title": "KEPCO: Barakah project and contract value",
+      "url": "https://home.kepco.co.kr/kepco/indi/foreign/en/html/G/A/ENGAHP003.html"
+    },
+    "taishan-pris-1": {
+      "title": "IAEA PRIS: Taishan 1 reactor record",
+      "url": "https://pris.iaea.org/pris/CountryStatistics/ReactorDetails.aspx?current=918"
+    },
+    "taishan-pris-2": {
+      "title": "IAEA PRIS: Taishan 2 reactor record",
+      "url": "https://pris.iaea.org/pris/CountryStatistics/ReactorDetails.aspx?current=919"
+    },
+    "taishan-edf-1": {
+      "title": "EDF: Taishan 1 enters commercial operation",
+      "url": "https://www.edf.fr/en/edf/the-first-of-two-epr-reactors-at-china-s-taishan-nuclear-power-plant-enters-into-commercial-operation"
+    },
+    "taishan-edf-2": {
+      "title": "EDF: Taishan 2 enters commercial operation",
+      "url": "https://www.edf.fr/en/edf/the-second-epr-reactor-at-china-s-taishan-nuclear-power-plant-about-to-enter-into-commercial-operation"
+    },
+    "iea-financing": {
+      "title": "IEA: Financing nuclear projects, 2025",
+      "url": "https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/financing-nuclear-projects"
+    },
+    "iea-new-era": {
+      "title": "IEA: The Path to a New Era for Nuclear Energy, executive summary",
+      "url": "https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary"
+    },
+    "iea-nea-costs": {
+      "title": "IEA and OECD-NEA: Projected Costs of Generating Electricity 2020",
+      "url": "https://www.iea.org/reports/projected-costs-of-generating-electricity-2020"
+    },
+    "nea-system-cost": {
+      "title": "OECD-NEA: System Cost Analysis for Integrated Low-Carbon Electricity Systems",
+      "url": "https://oecd-nea.org/jcms/pl_91154/nea-system-cost-analysis-for-integrated-low-carbon-electricity-systems-a-guide-for-stakeholders-and-policymakers"
+    },
+    "ipcc-ar6": {
+      "title": "IPCC AR6 WGIII, Chapter 6: Energy Systems",
+      "url": "https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-6/"
+    },
+    "rte-ghg": {
+      "title": "RTE: French electricity greenhouse-gas emissions, 2025",
+      "url": "https://analysesetdonnees.rte-france.com/en/annual-review-2025/ghg-emissions"
+    },
+    "rte-key-findings": {
+      "title": "RTE: French Annual Electricity Review 2025, key findings",
+      "url": "https://analysesetdonnees.rte-france.com/en/annual-review-2025/keyfindings"
+    },
+    "rte-generation": {
+      "title": "RTE: French electricity generation and nuclear availability, 2025",
+      "url": "https://analysesetdonnees.rte-france.com/en/annual-review-2025/generation"
+    },
+    "canada-ontario": {
+      "title": "Government of Canada: clean electricity in Ontario",
+      "url": "https://www.canada.ca/en/services/environment/weather/climatechange/climate-plan/clean-electricity/overview-ontario.html"
+    },
+    "sweden-electricity": {
+      "title": "Swedish Energy Agency: electricity generation in 2024",
+      "url": "https://www.energimyndigheten.se/nyhetsarkiv/2025/okad-elanvandning-elproduktion-och-overforing-till-utlandet-under-2024/"
+    },
+    "iaea-shin-kori-1": {
+      "title": "IAEA PRIS: Shin-Kori 1 reactor record",
+      "url": "https://pris.iaea.org/PRIS/CountryStatistics/ReactorDetails.aspx?current=864"
+    },
+    "iaea-fuqing-5": {
+      "title": "IAEA PRIS: Fuqing 5 reactor record",
+      "url": "https://pris.iaea.org/PRIS/CountryStatistics/ReactorDetails.aspx?current=937"
+    },
+    "doe-land": {
+      "title": "US Department of Energy: nuclear energy and land use",
+      "url": "https://www.energy.gov/ne/articles/3-reasons-why-nuclear-clean-and-sustainable"
+    },
+    "nrel-wind-land": {
+      "title": "NREL: wind deployment and land use",
+      "url": "https://www.nrel.gov/news/detail/program/2022/nrel-explores-the-dynamic-nature-of-wind-deployment-and-land-use"
+    },
+    "bnetza-2023": {
+      "title": "German Federal Network Agency: electricity market in 2023",
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2024/20240103_SMARD.html"
+    },
+    "uba-2023": {
+      "title": "German Environment Agency: final emissions data for 2023",
+      "url": "https://www.umweltbundesamt.de/en/press/pressinformation/final-data-for-2023-climate-damaging-emissions-fell"
+    },
+    "nea-smr": {
+      "title": "OECD-NEA: Small Modular Reactor Dashboard",
+      "url": "https://cms.oecd-nea.org/jcms/pl_107879/nea-small-modular-reactor-digital-dashboard"
+    }
+  },
+  "projectSources": {
+    "flamanville-3": ["flamanville-pris", "flamanville-edf-2024", "flamanville-edf-2025", "flamanville-audit", "flamanville-audit-2020"],
+    "olkiluoto-3": ["olkiluoto-pris", "olkiluoto-original", "olkiluoto-operation", "olkiluoto-takeover"],
+    "vogtle-3-4": ["vogtle-pris-3", "vogtle-pris-4", "vogtle-doe", "vogtle-psc", "vogtle-sec"],
+    "hinkley-point-c": ["hinkley-edf-2016", "hinkley-edf-cost-basis", "hinkley-edf-2026"],
+    "barakah-1-4": ["barakah-iaea", "barakah-pris-1", "barakah-enec-2015", "barakah-kepco"],
+    "taishan-1-2": ["taishan-pris-1", "taishan-pris-2", "taishan-edf-1", "taishan-edf-2"]
+  },
+  "systemSources": ["iea-financing", "iea-nea-costs", "nea-system-cost", "ipcc-ar6"],
+  "objectionSources": {
+    "low-carbon": ["ipcc-ar6", "rte-ghg"],
+    "firm-power": ["iea-new-era", "ipcc-ar6", "rte-generation"],
+    "low-carbon-countries": ["rte-key-findings", "canada-ontario", "sweden-electricity"],
+    "successful-builds": ["ipcc-ar6", "iaea-shin-kori-1", "iaea-fuqing-5", "barakah-iaea"],
+    "land-use": ["ipcc-ar6", "doe-land", "nrel-wind-land"],
+    "germany": ["iea-nea-costs", "bnetza-2023", "uba-2023"],
+    "smr": ["iea-new-era", "nea-smr", "ipcc-ar6"]
+  }
+}

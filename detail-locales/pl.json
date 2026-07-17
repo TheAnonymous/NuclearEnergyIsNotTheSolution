@@ -1,0 +1,239 @@
+{
+  "code": "pl",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Strona główna",
+    "projects": "Wyniki projektów",
+    "systemComparison": "Porównanie systemów",
+    "counterarguments": "Najmocniejsze zastrzeżenia",
+    "about": "O projekcie i metodzie"
+  },
+  "common": {
+    "skipToContent": "Przejdź do treści",
+    "primaryNavigation": "Nawigacja główna",
+    "evidenceReviewed": "Dowody sprawdzone",
+    "updated": "Zaktualizowano",
+    "translationStatus": "Status tłumaczenia",
+    "master": "Tekst źródłowy",
+    "machineAssisted": "Tłumaczenie wspomagane maszynowo",
+    "editorReviewed": "Sprawdzone redakcyjnie",
+    "nativeReviewed": "Sprawdzone przez rodzimego użytkownika języka",
+    "sources": "Źródła",
+    "openSource": "Otwórz źródło",
+    "dataDownloads": "Pobieranie danych",
+    "downloadJson": "Pobierz JSON",
+    "downloadCsv": "Pobierz CSV",
+    "unknown": "Nieznane",
+    "notComparable": "Brak bezpośredniej porównywalności",
+    "planned": "Planowane",
+    "currentOrActual": "Obecne lub rzeczywiste",
+    "constructionStart": "Rozpoczęcie budowy",
+    "commercialOperation": "Eksploatacja komercyjna",
+    "costEvidence": "Dane o kosztach",
+    "financingRisk": "Finansowanie i ryzyko",
+    "fairReading": "Wyważona interpretacja",
+    "method": "Metoda",
+    "limitations": "Ograniczenia",
+    "corrections": "Korekty",
+    "github": "Repozytorium GitHub",
+    "backToTop": "Wróć na górę"
+  },
+  "projects": {
+    "metaTitle": "Wyniki projektów jądrowych: obietnice i rezultaty",
+    "metaDescription": "Oparte na źródłach porównanie harmonogramów, kosztów i finansowania sześciu niedawnych programów budowy elektrowni jądrowych.",
+    "title": "Obietnice i rezultaty",
+    "intro": "Sześć projektów pokazuje bardzo zróżnicowane wyniki budowy elektrowni jądrowych. Pierwsze tego rodzaju projekty w Europie i USA znacznie przekroczyły pierwotne harmonogramy, natomiast standaryzowane programy w Azji i ZEA wypadły lepiej. Dane nie potwierdzają jednego uniwersalnego twierdzenia o czasie ani kosztach budowy.",
+    "leadFinding": "Najsilniejsza zależność jest warunkowa: dojrzałe konstrukcje, powtarzalność budowy i doświadczone łańcuchy dostaw poprawiają realizację. Struktura finansowania i granice kosztów nadal sprawiają, że proste rankingi są niewiarygodne.",
+    "methodHeading": "Jak działa porównanie",
+    "methodText": [
+      "Daty opierają się na oficjalnych definicjach rozpoczęcia budowy i eksploatacji komercyjnej, jeśli są dostępne. Podłączenie do sieci nie jest traktowane jako eksploatacja komercyjna.",
+      "Koszty pierwotne i obecne porównuje się tylko wtedy, gdy rok cenowy, zakres projektu, liczba bloków i sposób ujęcia finansowania są wystarczająco jasne.",
+      "Koszt właściciela, strata dostawcy, koszt budowy bez finansowania i pełny koszt finansowania to różne miary. Nie łączy się ich w jedną liczbę nagłówkową.",
+      "Każdy przypadek zawiera najmocniejszą wyważoną interpretację, w tym dowody przemawiające za udaną realizacją energetyki jądrowej."
+    ],
+    "chartHeading": "Realizacja harmonogramu",
+    "chartIntro": "Wykres porównuje najwcześniej deklarowany termin uruchomienia z rzeczywistym rozpoczęciem eksploatacji komercyjnej lub z obecnym terminem, jeśli budowa trwa.",
+    "chartCaveat": "Wczesne cele i oficjalne daty rozpoczęcia budowy odnoszą się do różnych etapów projektu. Opisy przypadków zachowują te rozróżnienia.",
+    "caseHeading": "Opisy przypadków",
+    "caseIntro": "Poniższe informacje o kosztach oddzielają ceny nominalne i realne, finansowanie oraz udziały właścicielskie. Nieznane wartości pozostają nieznane.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Budowę rozpoczęto w grudniu 2007 roku. Początkowo uruchomienie przewidywano na 2012 rok. Pierwsze podłączenie do sieci nastąpiło w grudniu 2024 roku, a pełną moc osiągnięto w grudniu 2025 roku. PRIS nadal nie podaje daty rozpoczęcia eksploatacji komercyjnej.",
+        "cost": "Początkowy szacunek wynosił około 3,3 mld EUR, bez wyraźnej podstawy cenowej w zestawieniu dowodów. Obecny szacunek kosztów budowy EDF to 13,2 mld EUR w cenach z 2015 roku, bez odsetek za okres budowy. W 2020 roku francuski Trybunał Obrachunkowy oszacował koszt na 19,1 mld EUR w cenach z 2015 roku według szerszego zakresu obejmującego finansowanie, lecz przyjął obecnie nieaktualny termin ukończenia. Liczby obejmują różne zakresy.",
+        "financing": "EDF utrzymywał projekt we własnym bilansie. Kontrolowana przez państwo struktura własności ostatecznie pozostawia znaczną część ryzyka budowy i finansowania po stronie spółki oraz jej publicznego akcjonariusza.",
+        "fairReading": "Flamanville był pierwszym reaktorem EPR zbudowanym we Francji po długiej przerwie w budowie. Niedojrzałość projektu, wady jakościowe i utracone doświadczenie przemysłowe czynią z niego ostrzeżenie dotyczące wznawiania programu, a nie uniwersalne prawo dotyczące każdego reaktora."
+      },
+      "olkiluoto-3": {
+        "schedule": "Budowę rozpoczęto w sierpniu 2005 roku. Eksploatację komercyjną planowano do końca kwietnia 2009 roku, a rozpoczęła się w maju 2023 roku. Ostateczne przekazanie TVO nastąpiło w czerwcu 2025 roku.",
+        "cost": "Pierwotny ryczałtowy kontrakt pod klucz opiewał na około 3 mld EUR. W 2018 roku TVO oszacowało swoją łączną inwestycję na 5,5 mld EUR. Ostatecznego kosztu poniesionego przez właściciela nie opublikowano. Strat dostawcy nie wolno po prostu dodawać do kosztu właściciela.",
+        "financing": "TVO finansowało swoje zobowiązania właścicielskie w ramach fińskiego modelu Mankala. Ryczałtowy kontrakt pod klucz przeniósł dużą część ryzyka przekroczenia kosztów budowy na konsorcjum dostawców Areva-Siemens, po czym nastąpiły arbitraż i ugoda.",
+        "fairReading": "Olkiluoto 3 dostarcza obecnie dużą ilość niskoemisyjnej energii elektrycznej. W 2025 roku wyprodukował 10,38 TWh bez nieplanowanej przerwy. Nie usuwa to skrajnego opóźnienia budowy, ale odnotowuje wartość działającej elektrowni."
+      },
+      "vogtle-3-4": {
+        "schedule": "Budowę części jądrowej rozpoczęto w 2013 roku. Bloki miały wtedy zostać uruchomione około 2016 i 2017 roku. Eksploatacja komercyjna rozpoczęła się w lipcu 2023 i kwietniu 2024 roku.",
+        "cost": "Dla udziału Georgia Power wynoszącego 45,7% w 2009 roku zatwierdzono kapitał w wysokości 4,418 mld USD. Obecna wartość to około 10,7 mld USD kapitału netto po gwarancjach i zwrotach oraz około 3,53 mld USD kosztów finansowania. Nie ma oficjalnej skonsolidowanej końcowej sumy dla wszystkich właścicieli, dlatego nie należy proporcjonalnie powiększać tej wartości udziału.",
+        "financing": "Projekt łączył inwestycje przedsiębiorstw energetycznych, regulowany zwrot kosztów i federalne gwarancje kredytowe USA do 12 mld USD. Upadłość Westinghouse przeniosła dalsze ryzyko ukończenia na właścicieli, co miało istotne konsekwencje dla klientów i akcjonariuszy.",
+        "fairReading": "Vogtle ukończył dwa standaryzowane bloki AP1000 i odbudował amerykańskie zdolności realizacyjne, ale dopiero po dużym opóźnieniu i znacznym wzroście kosztów. Kolejne projekty mogą skorzystać z tych doświadczeń, jednak rzeczywiste wyniki pierwszego programu pozostają istotne."
+      },
+      "hinkley-point-c": {
+        "schedule": "Formalna budowa części jądrowej rozpoczęła się w grudniu 2018 roku. Pierwotny program zakładał uruchomienie bloku 1 do końca 2025 roku. EDF przewiduje obecnie 2030 rok. To nadal prognoza, a nie wynik eksploatacyjny.",
+        "cost": "Szacunek EDF wzrósł z 18,1 mld GBP do 35 mld GBP, w obu przypadkach w funtach z 2015 roku. Starsze definicje EDF wyłączały odsetki za okres budowy i skutki kursów walutowych. Najnowsza krótka aktualizacja nie powtarza pełnego zakresu. Według EDF kolejne dwanaście miesięcy zwiększyłoby koszt o około 1 mld GBP w funtach z 2015 roku.",
+        "financing": "EDF i CGN finansują budowę. Powiązany z inflacją kontrakt różnicowy na 35 lat wspiera przychody po rozpoczęciu wytwarzania, wraz z gwarancją brytyjską. Deweloper ponosi ryzyko budowy, a konsumenci część długoterminowego ryzyka cenowego wynikającego z kontraktu.",
+        "fairReading": "Hinkley oferuje bardziej przejrzystą strukturę przychodów i ryzyka, niż sugeruje proste określenie dotacji publicznej. Pozostaje jednak kolejnym europejskim EPR ze znacznym wzrostem harmonogramu i kosztów budowy."
+      },
+      "barakah-1-4": {
+        "schedule": "Budowę czterech bloków APR-1400 rozpoczęto między 2012 a 2015 rokiem. Weszły do eksploatacji komercyjnej od kwietnia 2021 do września 2024 roku, po około dziewięciu latach budowy każdego bloku.",
+        "cost": "Pierwotny kontrakt KEPCO miał według doniesień wartość około 20 bln KRW, lecz jego podstawa cenowa i dokładny zakres są niejasne, a oficjalny końcowy koszt nie jest dostępny. Kwota 2,42 mld USD podana w 2023 roku dotyczy refinansowania, a nie kosztu budowy.",
+        "financing": "ENEC posiada 82%, a KEPCO 18%. Finansowanie początkowo korzystało z koreańskich kredytów eksportowych, a później z banków ZEA. Zmniejszyło to niepewność finansowania, ale pozostawiło ryzyko w instytucjach wspieranych przez państwo.",
+        "fairReading": "Barakah stanowi mocny dowód, że standardowy projekt, powtarzalne bloki, doświadczony koreański dostawca i stabilne zarządzanie programem mogą zapewnić znacznie lepsze wyniki niż niedawne zachodnie projekty pierwszego rodzaju. Bez porównywalnego kosztu końcowego nie można na tej podstawie stanowczo twierdzić, że projekt zmieścił się w budżecie."
+      },
+      "taishan-1-2": {
+        "schedule": "Budowę rozpoczęto w 2009 i 2010 roku. Eksploatacja komercyjna rozpoczęła się w grudniu 2018 i wrześniu 2019 roku. Publicznie podawanych wczesnych celów na 2013 i 2014 rok nie udało się wystarczająco dobrze potwierdzić w dostępnych źródłach pierwotnych, dlatego nie wykorzystano ich jako danych harmonogramowych.",
+        "cost": "Nie ma oficjalnego skonsolidowanego kosztu początkowego i końcowego z jasno określonym rokiem cenowym oraz zakresem. Dokładny procent przekroczenia sugerowałby zatem większą pewność, niż pozwalają na to dowody.",
+        "financing": "Projekt zrealizowała spółka joint venture kierowana przez kontrolowaną przez państwo grupę CGN, z udziałem EDF i regionalnego partnera chińskiego. Powiązana z państwem własność i ugruntowany chiński program budowlany ukształtowały warunki finansowania i realizacji.",
+        "fairReading": "Taishan pokazuje, że parę reaktorów EPR można ukończyć szybciej niż Olkiluoto lub Flamanville. Niewystarczająco porównywalne dane o kosztach i pierwotnych celach uniemożliwiają stanowcze stwierdzenie, że projekt ukończono terminowo lub w budżecie."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Rzetelne porównanie systemowe energetyki jądrowej i odnawialnej",
+    "metaDescription": "Zasady porównywania kompletnych portfeli niskoemisyjnej energii elektrycznej przy tym samym popycie, terminie i poziomie niezawodności.",
+    "title": "Porównuj systemy, nie odosobnione technologie",
+    "intro": "Reaktor i farma wiatrowa nie świadczą tej samej usługi. Reaktor również nie jest kompletnym systemem elektroenergetycznym. Uczciwy test porównuje portfele zaspokajające ten sam popyt, ograniczenie emisji dwutlenku węgla, rok docelowy i standard niezawodności.",
+    "principleHeading": "Wspólna granica",
+    "principleText": "Jeden portfel może obejmować efektywność, energię wiatrową, słoneczną i wodną, sieci, magazynowanie, elastyczny popyt oraz inne stabilne źródła niskoemisyjne. Drugi ma te same możliwości, a dodatkowo nową energetykę jądrową jako opcję, nie wymóg. Oba zaczynają od tej samej sieci, popytu, pogody, ograniczeń importu, roku cenowego i scenariuszy finansowania.",
+    "decisionHeading": "Rozdziel cztery decyzje dotyczące energetyki jądrowej",
+    "decisions": [
+      {
+        "title": "Kontynuacja pracy istniejącego reaktora",
+        "text": "Bezpieczne przedłużenie okresu eksploatacji wykorzystuje istniejące aktywa i może być tańsze oraz szybsze niż jakakolwiek nowa elektrownia. Wymaga osobnej oceny każdego przypadku."
+      },
+      {
+        "title": "Budowa jednego nowego dużego reaktora",
+        "text": "Pojedynczy projekt ponosi ryzyko lokalizacji, konstrukcji, realizacji i finansowania, zanim zacznie wytwarzać energię elektryczną."
+      },
+      {
+        "title": "Budowa standaryzowanej serii",
+        "text": "Powtarzalna budowa może poprawić wyniki, ale porównanie musi finansować i uwzględniać w harmonogramie cały program."
+      },
+      {
+        "title": "Zobowiązanie do programu SMR",
+        "text": "Twierdzenia o produkcji fabrycznej i uczeniu się należy sprawdzać na podstawie kilku ukończonych bloków, a nie prognozy dostawcy lub jednego projektu pilotażowego."
+      }
+    ],
+    "testsHeading": "Dwa przydatne testy",
+    "tests": [
+      {
+        "title": "Test usługi",
+        "text": "Utrzymaj stałe popyt, skumulowane emisje dwutlenku węgla, rok docelowy i niezawodność. Porównaj pełny koszt systemu."
+      },
+      {
+        "title": "Test budżetu",
+        "text": "Utrzymaj stałe budżet, rok docelowy i niezawodność. Porównaj dostarczoną niskoemisyjną energię elektryczną i uniknięte skumulowane emisje."
+      }
+    ],
+    "includeHeading": "Co musi obejmować suma",
+    "includeItems": [
+      "Budowę źródeł wytwórczych, eksploatację, paliwo, likwidację i odpady",
+      "Finansowanie, opóźnienie budowy i ryzyko przekroczenia kosztów",
+      "Sieci, połączenia międzysystemowe i usługi sieciowe",
+      "Magazynowanie, elastyczność popytu i moc rezerwową",
+      "Ograniczanie produkcji, import i emisje związane z importowaną energią",
+      "Planowane postoje, nieoczekiwane awarie i dostawy po roku docelowym"
+    ],
+    "stressHeading": "Badaj trudne lata",
+    "stressText": "Przeprowadź analizę dla kilku historycznych lat pogodowych i zbadaj długotrwałą niską produkcję wiatrową i słoneczną, suszę, upał, wysoki popyt, ograniczony import, szoki cen paliw, skorelowane wyłączenia reaktorów oraz opóźnienia budowy. Publikuj zakresy, nie tylko przypadek średni.",
+    "limitsHeading": "Co można twierdzić na tej stronie",
+    "limitsText": "To zbiór zasad porównania, a nie autorski model systemu elektroenergetycznego. Nie wskazuje liczbowego zwycięzcy. Wyniki należy publikować wyłącznie wtedy, gdy można sprawdzić dane wejściowe, niepewność i obliczenia.",
+    "sourcesHeading": "Oficjalne źródła metodyczne"
+  },
+  "counterarguments": {
+    "metaTitle": "Najmocniejsze argumenty za energetyką jądrową i uczciwe odpowiedzi",
+    "metaDescription": "Siedem poważnych argumentów za energetyką jądrową, to, co wykazują, kwestie nadal otwarte oraz dowody, które zmieniłyby naszą ocenę.",
+    "title": "Najmocniejsze zastrzeżenia wobec naszego stanowiska",
+    "intro": "Wiarygodny argument przeciwko priorytetowemu traktowaniu nowych reaktorów musi zmierzyć się z najlepszymi dowodami drugiej strony. Każda odpowiedź wskazuje, co jest prawdą, czego to nie rozstrzyga i co zmieniłoby naszą ocenę.",
+    "labels": {
+      "true": "Co jest prawdą",
+      "notDecisive": "Czego to nie rozstrzyga",
+      "changeAssessment": "Co zmieniłoby naszą ocenę"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Energetyka jądrowa rzeczywiście jest niskoemisyjna",
+        "true": "Tak. IPCC uznaje energetykę jądrową za skalowalne źródło niskoemisyjne. Emisje w całym cyklu życia mieszczą się w tym samym niskim przedziale co energia wiatrowa i są znacznie niższe niż w przypadku gazu lub węgla.",
+        "notDecisive": "To mocny argument przeciwko wytwarzaniu z paliw kopalnych, ale nie rozstrzyga wyboru między opcjami niskoemisyjnymi. Znaczenie mają również czas budowy, finansowanie i skumulowane emisje uniknięte do terminu docelowego.",
+        "changeAssessment": "Priorytetowo traktowalibyśmy nowe reaktory tam, gdzie przejrzyste porównanie regionalne wykaże, że pozwalają uniknąć większych emisji na każde euro do terminu docelowego przy tej samej niezawodności."
+      },
+      {
+        "id": "firm-power",
+        "title": "Energetyka jądrowa pomaga, gdy produkcja wiatrowa i słoneczna jest niska",
+        "true": "Reaktory wytwarzają energię niezależnie od wiatru i nasłonecznienia. Dyspozycyjna, całodobowa energia niskoemisyjna może być cenna w systemie zależnym od pogody.",
+        "notDecisive": "Reaktory mają również planowane i nieoczekiwane wyłączenia. Okresy słabego wiatru są problemem systemowym, który sieci, magazyny, elastyczny popyt, elektrownie wodne i inne stabilne czyste źródła mogą rozwiązywać w różnych kombinacjach.",
+        "changeAssessment": "Znaczenie energetyki jądrowej rośnie, jeśli godzinowe modele obejmujące wiele lat pogodowych pokażą, że zapewnia tę samą niezawodność taniej i stabilniej po uwzględnieniu wszystkich kosztów rezerwy oraz sieci."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Francja, Szwecja i Ontario pokazują, że energetyka jądrowa działa",
+        "true": "Pokazują, że energetyka jądrowa może stanowić dużą część niezawodnego systemu elektroenergetycznego o bardzo niskiej emisji. Odrzucanie tych wyników byłoby błędem.",
+        "notDecisive": "Systemy te budowano przez dziesięciolecia i wykorzystują one również energię wodną, odnawialną, sieci oraz handel. Ich obecne działanie nie określa dzisiejszego kosztu ani czasu realizacji nowego reaktora.",
+        "changeAssessment": "Mocniejszym argumentem byłby obecny program odtwarzający te wyniki przy przejrzystych europejskich kosztach, harmonogramach i podziale ryzyka."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Chiny i ZEA budują skuteczniej",
+        "true": "Niedawne koreańskie i chińskie bloki pokazują możliwość budowy w około pięć do sześciu lat, a ZEA ukończyły standaryzowany program czterech bloków. Energetyka jądrowa nie zawsze wymaga piętnastu lat.",
+        "notDecisive": "Daty nie dowodzą kontroli kosztów. Dojrzałe projekty, powtarzalne zamówienia, doświadczeni dostawcy, stabilne regulacje i finansowanie wspierane przez państwo mogą nie dać się przenieść na nowy rynek.",
+        "changeAssessment": "Licencjonowany powtarzalny projekt, doświadczony zespół wykonawczy oraz niezależnie zweryfikowane koszty, harmonogram i podział ryzyka znacznie wzmocniłyby propozycję."
+      },
+      {
+        "id": "land-use",
+        "title": "Energetyka jądrowa zajmuje mało terenu",
+        "true": "Energetyka jądrowa wypada dobrze pod względem zajętego terenu i zużycia materiałów masowych na jednostkę energii elektrycznej.",
+        "notDecisive": "Porównania muszą stosować tę samą granicę. Większość terenu farmy wiatrowej nie jest fizycznie zajęta, fotowoltaika dachowa wymaga niewiele dodatkowego terenu, a energetyka jądrowa również pozostawia ślad związany z górnictwem, chłodzeniem i odpadami.",
+        "changeAssessment": "Energetyka jądrowa zyskuje na wartości tam, gdzie teren lub różnorodność biologiczna stanowią wiążące ograniczenie, a współużytkowanie, dachy, wytwarzanie morskie i sieci nie mogą go rozwiązać."
+      },
+      {
+        "id": "germany",
+        "title": "Niemcy zamknęły elektrownie jądrowe, nadal spalając węgiel",
+        "true": "Niemcy wycofały dostępne niskoemisyjne moce przed zakończeniem spalania węgla. Tam, gdzie dalsza praca reaktorów zastąpiłaby wytwarzanie z paliw kopalnych, emisje byłyby niższe. Bezpieczne przedłużenia okresu eksploatacji mogą być również niedrogie.",
+        "notDecisive": "Nie dowodzi to zasadności nowej budowy. Niemieckie wytwarzanie z węgla i emisje spadły w 2023 roku, więc obserwowane dane nie potwierdzają również prostego twierdzenia, że odejście automatycznie zwiększyło zużycie węgla.",
+        "changeAssessment": "Popieramy odrębną ocenę istniejących elektrowni i przedłużanie ich eksploatacji, jeśli regulator je zatwierdza, koszt jest niższy od równoważnej alternatywy, a wytwarzanie z paliw kopalnych zostaje w sposób możliwy do wykazania zastąpione."
+      },
+      {
+        "id": "smr",
+        "title": "SMR-y mogłyby rozwiązać problem kosztów i harmonogramu",
+        "true": "Mniejsze projekty, produkcja fabryczna i powtarzalne moduły mogłyby ograniczyć indywidualne narażenie finansowe oraz ryzyko budowy. Postęp techniczny i regulacyjny jest rzeczywisty.",
+        "notDecisive": "Wiarygodny projekt nie oznacza wykazanej ceny rynkowej. Oszczędności wymagają udanych pierwszych projektów, wielu powtarzalnych zamówień, sprawnych łańcuchów dostaw i wystarczającego uczenia się, aby zrównoważyć utratę korzyści skali.",
+        "changeAssessment": "Kilka standaryzowanych elektrowni dostarczonych różnym klientom z niezależnie zweryfikowanymi kosztami, harmonogramami i wynikami eksploatacji istotnie zmieniłoby naszą ocenę."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "O projekcie, metodzie dowodowej i korektach",
+    "metaDescription": "Kto odpowiada za projekt, jak wykorzystuje się źródła i AI oraz gdzie leżą granice wiedzy specjalistycznej i przeglądu.",
+    "title": "O tym projekcie",
+    "intro": "To niezależny publiczny projekt informacyjny, który argumentuje, że nowe reaktory jądrowe nie powinny być głównym priorytetem polityki klimatycznej. Jego stanowisko jest jawne, aby czytelnicy mogli samodzielnie ocenić dowody i sposób ujęcia tematu.",
+    "scopeHeading": "Zakres",
+    "scopeText": "Strona skupia się głównie na decyzjach dotyczących nowych reaktorów w Europie. Przedłużenia pracy istniejących elektrowni są traktowane oddzielnie. Nie twierdzi, że energetyka jądrowa jest wysokoemisyjna ani że każdy projekt reaktora kończy się niepowodzeniem.",
+    "authorHeading": "Odpowiedzialność redakcyjna",
+    "authorText": "Jodie O. tworzy i prowadzi projekt oraz ma tytuł MSc w dziedzinie zarządzania środowiskiem. Praca magisterska porównywała europejskie strategie elektroenergetyczne.",
+    "qualificationLimit": "To wykształcenie jest istotne dla polityki energetycznej, ale nie stanowi kwalifikacji z inżynierii jądrowej. Strona nie została poddana recenzji naukowej.",
+    "sourceHeading": "Polityka źródeł",
+    "sourceText": "Preferowane są źródła pierwotne i oficjalne. Twierdzenia powinny wskazywać odpowiednią stronę, tabelę lub sekcję, zachowywać granice kosztów i dat oraz odróżniać podane fakty od naszej interpretacji.",
+    "reviewHeading": "Proces weryfikacji",
+    "reviewText": "Istotne twierdzenia są przed publikacją sprawdzane w powiązanym źródle. Sprzeczne dowody i korzystne dla energetyki jądrowej przypadki są zachowywane, gdy mają znaczenie. Daty przeglądu oznaczają kontrolę redakcyjną, a nie zewnętrzną certyfikację.",
+    "aiHeading": "Wykorzystanie sztucznej inteligencji",
+    "aiText": "AI wspomagała badania, redagowanie, tłumaczenie, kod i ilustracje. Nie jest traktowana jako źródło. Jodie O. wybiera dowody, redaguje tekst i przyjmuje odpowiedzialność redakcyjną za opublikowany materiał.",
+    "translationHeading": "Tłumaczenia",
+    "translationText": "Tekst angielski jest tekstem źródłowym. Wersje w innych językach są wspomagane maszynowo i nie zostały jeszcze sprawdzone przez rodzimych użytkowników języka, chyba że ich status wyraźnie stanowi inaczej.",
+    "fundingHeading": "Finansowanie i interesy",
+    "fundingText": "Nie zadeklarowano żadnego finansowania zewnętrznego ani istotnego wsparcia.",
+    "correctionsHeading": "Korekty",
+    "correctionsText": "Błędy można zgłaszać za pośrednictwem publicznego repozytorium GitHub. Istotne korekty powinny wskazywać, co się zmieniło, dlaczego oraz które źródło uzasadnia zmianę.",
+    "changeLogHeading": "Dziennik zmian",
+    "changeLogText": "Zmiany źródeł i treści są zapisywane w historii repozytorium. Wersja widoczna na każdej stronie określa wersję tekstu i danych użytych do jej wygenerowania."
+  }
+}

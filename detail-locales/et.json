@@ -1,0 +1,239 @@
+{
+  "code": "et",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Avaleht",
+    "projects": "Projektide ülevaade",
+    "systemComparison": "Süsteemide võrdlus",
+    "counterarguments": "Tugevad vastuväited",
+    "about": "Projektist ja meetodist"
+  },
+  "common": {
+    "skipToContent": "Liigu sisu juurde",
+    "primaryNavigation": "Põhinavigatsioon",
+    "evidenceReviewed": "Tõendid läbi vaadatud",
+    "updated": "Uuendatud",
+    "translationStatus": "Tõlke olek",
+    "master": "Alustekst",
+    "machineAssisted": "Masintõlke abil koostatud",
+    "editorReviewed": "Toimetaja kontrollitud",
+    "nativeReviewed": "Emakeelse kõneleja kontrollitud",
+    "sources": "Allikad",
+    "openSource": "Ava allikas",
+    "dataDownloads": "Andmete allalaadimine",
+    "downloadJson": "Laadi JSON alla",
+    "downloadCsv": "Laadi CSV alla",
+    "unknown": "Teadmata",
+    "notComparable": "Ei ole otseselt võrreldav",
+    "planned": "Kavandatud",
+    "currentOrActual": "Praegune või tegelik",
+    "constructionStart": "Ehituse algus",
+    "commercialOperation": "Ärikasutus",
+    "costEvidence": "Kuluandmed",
+    "financingRisk": "Rahastamine ja risk",
+    "fairReading": "Tasakaalustatud tõlgendus",
+    "method": "Meetod",
+    "limitations": "Piirangud",
+    "corrections": "Parandused",
+    "github": "GitHubi repositoorium",
+    "backToTop": "Tagasi üles"
+  },
+  "projects": {
+    "metaTitle": "Tuumaprojektide ülevaade: lubadused ja tulemused",
+    "metaDescription": "Allikapõhine võrdlus kuue hiljutise tuumaenergia ehitusprogrammi ajakavadest, kuludest ja rahastamisest.",
+    "title": "Lubadused ja tulemused",
+    "intro": "Kuus projekti näitavad, kui erinevad võivad olla tuumaehituse tulemused. Euroopa ja USA esmakordsed projektid ületasid suurelt oma esialgseid ajakavasid, samal ajal kui Aasia ja AÜE standarditud programmid edenesid paremini. Need andmed ei toeta üht üldkehtivat väidet ehitusaja ega maksumuse kohta.",
+    "leadFinding": "Kõige selgem muster sõltub tingimustest: küps lahendus, korduv ehitamine ja kogenud tarneahel parandavad teostust. Rahastamismudel ja kulude piiritlemine muudavad lihtsad pingeread siiski ebausaldusväärseks.",
+    "methodHeading": "Kuidas võrdlus toimib",
+    "methodText": [
+      "Kuupäevad põhinevad võimaluse korral ehituse alguse ja ärikasutuse ametlikel määratlustel. Võrku ühendamist ei käsitleta ärikasutusena.",
+      "Algseid ja praegusi kulusid võrreldakse ainult siis, kui hinnatase, projekti ulatus, plokkide arv ja rahastamise käsitlus on piisavalt selged.",
+      "Omaniku kulu, tarnija kahjum, rahastamiseta ehituskulu ja täielik rahastamiskulu on erinevad näitajad. Neid ei liideta üheks peamiseks arvuks.",
+      "Iga juhtum sisaldab tugevaimat tasakaalustatud tõlgendust, sealhulgas tõendeid tuumaenergia eduka teostamise kohta."
+    ],
+    "chartHeading": "Ajakava ülevaade",
+    "chartIntro": "Graafik võrdleb kõige varasemat avaldatud käitamiseesmärki tegeliku ärikasutuse algusega või praeguse eesmärgiga, kui ehitus veel kestab.",
+    "chartCaveat": "Varased eesmärgid ja ametlikud ehituskuupäevad kajastavad projekti eri etappe. Juhtumite märkused säilitavad need erinevused.",
+    "caseHeading": "Juhtumite märkused",
+    "caseIntro": "Allpool toodud kuluandmetes hoitakse nominaal- ja reaalhinnad, rahastamine ning omandiosad eraldi. Teadmata väärtused jäävad teadmata väärtusteks.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Ehitus algas 2007. aasta detsembris. Käitamist oodati algselt 2012. aastal. Esimene võrguühendus toimus 2024. aasta detsembris ja täisvõimsus saavutati 2025. aasta detsembris. PRISes puudub endiselt ärikasutuse kuupäev.",
+        "cost": "Esialgne hinnang oli umbes EUR 3.3 miljardit, kuid koondandmetes puudub selge hinnabaas. EDFi praegune ehituskulude hinnang on EUR 13.2 miljardit 2015. aasta hindades, ilma ehitusaegsete intressideta. 2020. aastal hindas Prantsusmaa kontrollikoda laiema, rahastamist sisaldava arvestuse järgi maksumuseks EUR 19.1 miljardit 2015. aasta hindades, kuid kasutas nüüdseks aegunud valmimiseeldust. Arvud hõlmavad erinevaid kulupiire.",
+        "financing": "EDF kajastas projekti oma bilansis. Riigi kontrollitav omand jätab märkimisväärse osa ehitus- ja rahastamisriskist lõppkokkuvõttes ettevõttele ning selle avalikule aktsionärile.",
+        "fairReading": "Flamanville oli esimene pärast pikka ehituspausi Prantsusmaal ehitatud EPR. Lahenduse küpsus, kvaliteedipuudused ja kaotatud tööstuskogemus teevad sellest hoiatuse programmi taaskäivitamise kohta, mitte üldise seaduspära iga reaktori kohta."
+      },
+      "olkiluoto-3": {
+        "schedule": "Ehitus algas 2005. aasta augustis. Ärikasutust oodati 2009. aasta aprilli lõpuks ja see algas 2023. aasta mais. Lõplik üleandmine TVO-le toimus 2025. aasta juunis.",
+        "cost": "Algne fikseeritud hinnaga võtmed-kätte-leping oli ligikaudu EUR 3 miljardit. TVO hindas oma koguinvesteeringuks EUR 5.5 miljardit 2018. aastal; omaniku lõplikku tegelikku kulu ei ole avaldatud. Tarnija kahjumeid ei tohi lihtsalt omaniku kulule liita.",
+        "financing": "TVO rahastas oma omaniku kohustusi Soome Mankala mudeli kaudu. Fikseeritud hinnaga võtmed-kätte-leping kandis suure osa ehituse kallinemise riskist Areva-Siemensi tarnijate konsortsiumile, millele järgnesid vahekohtumenetlus ja kokkulepe.",
+        "fairReading": "Olkiluoto 3 annab nüüd suure koguse väikese süsinikuheitega elektrit. See tootis 10.38 TWh 2025. aastal ilma ühegi planeerimata katkestuseta. See ei tühista äärmuslikku ehitusviivitust, kuid näitab töötava jaama väärtust."
+      },
+      "vogtle-3-4": {
+        "schedule": "Tuumaosa ehitus algas 2013. aastal. Plokke oodati toona umbes 2016. ja 2017. aastal; ärikasutus algas 2023. aasta juulis ja 2024. aasta aprillis.",
+        "cost": "Georgia Poweri 45.7% osaluse kohta kinnitati kapitalina USD 4.418 miljardit 2009. aastal. Praegune näitaja on pärast garantiisid ja tagasimakseid ligikaudu USD 10.7 miljardit netokapitali, millele lisandub umbes USD 3.53 miljardit rahastamiskulu. Kõigi omanike kohta puudub ametlik konsolideeritud lõppsumma, mistõttu ei tohi seda osalust kogu projektile laiendada.",
+        "financing": "Projekt ühendas energiaettevõtete investeeringud, reguleeritud kulude tagasisaamise ja kuni USD 12 miljardit USA föderaalseid laenutagatisi. Westinghouse'i pankrot kandis täiendava valmimisriski omanikele ning sellel olid olulised tagajärjed klientidele ja aktsionäridele.",
+        "fairReading": "Vogtle viis lõpule kaks standarditud AP1000 plokki ja taastas USA teostusvõimekuse, kuid alles pärast pikka viivitust ja suurt kulukasvu. Järgnevad projektid võivad sellest tööst õppida, ent esimese programmi tegelik tulemus on endiselt oluline."
+      },
+      "hinkley-point-c": {
+        "schedule": "Ametlik tuumaosa ehitus algas 2018. aasta detsembris. Algse programmi järgi pidi plokk 1 valmima 2025. aasta lõpuks. EDF prognoosib nüüd 2030. aastat. See on endiselt prognoos, mitte käitamistulemus.",
+        "cost": "EDFi hinnang kasvas GBP 18.1 miljardi tasemelt GBP 35 miljardi tasemele, mõlemad 2015. aasta naelades. EDFi vanemad määratlused jätsid välja ehitusaegsed intressid ja valuutakursi mõju; viimane lühike ajakohastus ei korda kogu kulupiiri. EDFi sõnul lisaks veel kaksteist kuud ligikaudu GBP 1 miljardi 2015. aasta naelades.",
+        "financing": "Ehitust rahastavad EDF ja CGN. 35-aastane inflatsiooniga seotud hinnavaheleping toetab tulusid pärast elektritootmise algust ning sellele lisandub Ühendkuningriigi garantii. Arendaja kannab ehitusriski, tarbijad aga lepingu kaudu osa pikaajalisest hinnariskist.",
+        "fairReading": "Hinkley tulude ja riskide struktuur on selgem, kui lihtne avaliku toetuse silt võiks arvata. Samal ajal on see järjekordne Euroopa EPR, mille ajakava ja ehituskulud on oluliselt kasvanud."
+      },
+      "barakah-1-4": {
+        "schedule": "Nelja APR-1400 ploki ehitus algas aastatel 2012 kuni 2015. Ärikasutus algas ajavahemikus 2021. aasta aprillist 2024. aasta septembrini, pärast ligikaudu üheksa aasta pikkust ehitust iga ploki kohta.",
+        "cost": "KEPCO algse lepingu maksumuseks teatati ligikaudu KRW 20 triljonit, kuid selle hinnabaas ja täpne ulatus on ebaselged ning ametlik lõplik tegelik kulu puudub. Teatatud USD 2.42 miljardi suurune summa 2023. aastal puudutab refinantseerimist, mitte ehituskulu.",
+        "financing": "ENECile kuulub 82% ja KEPCO-le 18%. Rahastamisel kasutati algul Korea ekspordikrediiti ja hiljem AÜE panku. See vähendas rahastamise ebakindlust, kuid jättis riskid valitsuste toetatud institutsioonidesse.",
+        "fairReading": "Barakah on tugev tõend, et standardlahendus, korduvad plokid, kogenud Korea tarnija ja stabiilne programmijuhtimine võivad saavutada palju parema tulemuse kui hiljutised Lääne esmakordsed projektid. Võrreldava lõpliku kulu puudumisel ei saa selle põhjal kindlalt väita, et eelarvest peeti kinni."
+      },
+      "taishan-1-2": {
+        "schedule": "Ehitus algas 2009. ja 2010. aastal. Ärikasutus järgnes 2018. aasta detsembris ja 2019. aasta septembris. Avalikke varaseid eesmärke 2013. ja 2014. aastaks ei õnnestunud kättesaadavates esmasallikates piisavalt kinnitada ning seetõttu ei kasutata neid ajakavaandmetena.",
+        "cost": "Ametlikku konsolideeritud alg- ja lõppkulu koos selge hinnataseme ja ulatusega ei ole avaldatud. Täpne ülekulu protsent jätaks seetõttu mulje suuremast kindlusest, kui tõendid võimaldavad.",
+        "financing": "Projekti viis ellu riigi kontrollitava CGNi grupi juhitud ühisettevõte koos EDFi ja piirkondliku Hiina partneriga. Riigiga seotud omand ja väljakujunenud Hiina ehitusprogramm kujundasid selle rahastamis- ja teostuskeskkonna.",
+        "fairReading": "Taishan näitab, et EPRi paar on võimalik valmis ehitada kiiremini kui Olkiluoto või Flamanville. Ebapiisavalt võrreldavad kuluandmed ja esialgsete eesmärkide tõendid ei võimalda kindlalt väita, et projekt valmis õigel ajal või eelarve piires."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Tuuma- ja taastuvenergiasüsteemide õiglane võrdlus",
+    "metaDescription": "Reeglid täielike väikese süsinikuheitega elektriportfellide võrdlemiseks sama nõudluse, tähtaja ja töökindluse alusel.",
+    "title": "Võrdle süsteeme, mitte eraldiseisvaid tehnoloogiaid",
+    "intro": "Reaktor ja tuulepark ei paku sama teenust. Ka reaktor üksi ei ole terviklik elektrisüsteem. Õiglane test võrdleb portfelle, mis täidavad sama nõudluse, süsinikupiirangu, sihtaasta ja töökindlusstandardi.",
+    "principleHeading": "Ühine piir",
+    "principleText": "Üks portfell võib valida energiatõhususe, tuule-, päikese- ja hüdroenergia, võrgud, salvestuse, paindliku nõudluse ning muud juhitavad väikese süsinikuheitega allikad. Teisel on samad valikud ning lisaks uus tuumaenergia kui võimalus, mitte nõue. Mõlemad lähtuvad samast võrgust, nõudlusest, ilmast, impordipiirangutest, hinnatasemest ja rahastamisstsenaariumidest.",
+    "decisionHeading": "Hoia neli tuumaenergiat puudutavat otsust lahus",
+    "decisions": [
+      {
+        "title": "Jätka olemasoleva reaktori käitamist",
+        "text": "Ohutu tööea pikendamine kasutab olemasolevat vara ning võib olla odavam ja kiirem kui ükskõik milline uus jaam. Seda tuleb hinnata eraldi iga üksikjuhtumi puhul."
+      },
+      {
+        "title": "Ehita üks uus suur reaktor",
+        "text": "Üksikprojekt kannab asukoha, lahenduse, teostuse ja rahastamise riski juba enne elektritootmise algust."
+      },
+      {
+        "title": "Ehita standarditud seeria",
+        "text": "Korduv ehitamine võib tulemusi parandada, kuid võrdluses tuleb rahastada ja ajakavastada kogu programm."
+      },
+      {
+        "title": "Võta kohustus SMRi programmi elluviimiseks",
+        "text": "Väiteid tehasetootmise ja õppimise kohta tuleks kontrollida mitme valminud ploki, mitte tarnija prognoosi või ühe pilootprojekti põhjal."
+      }
+    ],
+    "testsHeading": "Kaks kasulikku testi",
+    "tests": [
+      {
+        "title": "Teenuse test",
+        "text": "Hoia nõudlus, kumulatiivne süsinikuheide, sihtaasta ja töökindlus muutumatuna. Võrdle süsteemi kogukulu."
+      },
+      {
+        "title": "Eelarvetest",
+        "text": "Hoia eelarve, sihtaasta ja töökindlus muutumatuna. Võrdle tarnitud väikese süsinikuheitega elektrit ja välditud kumulatiivseid heitkoguseid."
+      }
+    ],
+    "includeHeading": "Mida kogusumma peab sisaldama",
+    "includeItems": [
+      "Tootmisvõimsuse ehitus, käitamine, kütus, dekomisjoneerimine ja jäätmed",
+      "Rahastamine, ehitusviivitus ja ülekulu risk",
+      "Võrgud, ühendused ja võrguteenused",
+      "Salvestus, paindlik nõudlus ja reservvõimsus",
+      "Tootmise piiramine, import ja imporditud elektri heitkogused",
+      "Plaanilised seisakud, ootamatud rikked ja valmimine pärast sihtaastat"
+    ],
+    "stressHeading": "Katseta keerulisi aastaid",
+    "stressText": "Kasuta mitme ajaloolise aasta ilmaandmeid ja testi pikki vähese tuule- ja päikesetoodangu perioode, põuda, kuumust, suurt nõudlust, piiratud importi, kütuse hinnašokke, samaaegseid reaktoriseisakuid ning ehitusviivitusi. Avalda vahemikud, mitte ainult keskmine juhtum.",
+    "limitsHeading": "Mida see leht saab väita",
+    "limitsText": "See on võrdlusjuhend, mitte uus elektrisüsteemi mudel. See ei kuuluta arvulist võitjat. Tulemusi tuleks avaldada ainult siis, kui sisendeid, ebakindlust ja arvutust saab kontrollida.",
+    "sourcesHeading": "Ametlikud metoodikaallikad"
+  },
+  "counterarguments": {
+    "metaTitle": "Tugevaimad tuumaenergia argumendid ja tasakaalustatud vastused",
+    "metaDescription": "Seitse tõsiseltvõetavat tuumaenergia argumenti, mida need tõendavad, mis jääb lahtiseks ja millised tõendid muudaksid meie hinnangut.",
+    "title": "Tugevaimad vastuväited meie seisukohale",
+    "intro": "Usutav seisukoht, mis ei sea uusi reaktoreid esikohale, peab käsitlema teise poole parimaid tõendeid. Iga vastus ütleb, mis on tõsi, mida see ei otsusta ja mis muudaks meie hinnangut.",
+    "labels": {
+      "true": "Mis on tõsi",
+      "notDecisive": "Mida see ei otsusta",
+      "changeAssessment": "Mis muudaks meie hinnangut"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Tuumaenergia on tõepoolest väikese süsinikuheitega",
+        "true": "Jah. IPCC nimetab tuumaenergiat ulatuslikult rakendatavaks väikese süsinikuheitega energiaallikaks. Kogu olelusringi heide on tuuleenergiaga samas madalas vahemikus ning palju väiksem kui gaasil või söel.",
+        "notDecisive": "See on tugev argument fossiilse tootmise vastu, kuid ei otsusta valikut väikese süsinikuheitega lahenduste vahel. Olulised on ka ehitusaeg, rahastamine ja tähtajaks välditud kumulatiivne heide.",
+        "changeAssessment": "Seaksime uued reaktorid esikohale seal, kus läbipaistev piirkondlik võrdlus näitab, et need väldivad sihtkuupäevaks sama töökindluse juures rohkem heidet euro kohta."
+      },
+      {
+        "id": "firm-power",
+        "title": "Tuumaenergia aitab siis, kui tuule- ja päikeseenergia toodang on väike",
+        "true": "Reaktorid toodavad tuulest ja päikesevalgusest sõltumatult. Juhitav ja ööpäev läbi kättesaadav väikese süsinikuheitega elekter võib ilmast sõltuvas süsteemis olla väärtuslik.",
+        "notDecisive": "Ka reaktoritel on plaanilisi ja ootamatuid seisakuid. Tuuletud perioodid on süsteemi probleem, mida võrgud, salvestus, paindlik nõudlus, hüdroenergia ja muud juhitavad puhtad energiaallikad saavad eri kombinatsioonides lahendada.",
+        "changeAssessment": "Tuumaenergia tähtsus kasvaks, kui tunnipõhised mitme ilma-aasta mudelid näitaksid, et see tagab sama töökindluse odavamalt ja kindlamalt pärast kõigi varu- ja võrgukulude arvestamist."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Prantsusmaa, Rootsi ja Ontario näitavad, et tuumaenergia toimib",
+        "true": "Need näitavad, et tuumaenergia võib moodustada suure osa töökindlast ja väga väikese süsinikuheitega elektrisüsteemist. Neid tulemusi oleks vale eirata.",
+        "notDecisive": "Need süsteemid ehitati aastakümnete jooksul ning kasutavad ka hüdro- ja taastuvenergiat, võrke ja kaubandust. Nende praegune toimivus ei tõenda tänapäevase uue reaktori maksumust ega valmimisaega.",
+        "changeAssessment": "Argument oleks tugevam, kui tänapäevane programm kordaks neid tulemusi läbipaistvate Euroopa kulude, ajakavade ja riskijaotuse juures."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Hiina ja AÜE ehitavad edukamalt",
+        "true": "Hiljutised Korea ja Hiina plokid näitavad, et ehitus on võimalik umbes viie kuni kuue aastaga, samas kui AÜE lõpetas standarditud nelja plokiga programmi. Tuumaenergia ehitus ei kesta alati viisteist aastat.",
+        "notDecisive": "Kuupäevad ei tõenda kulude kontrolli. Küpseid lahendusi, korduvaid tellimusi, kogenud tarnijaid, stabiilset regulatsiooni ja riigi tagatud rahastamist ei pruugi olla võimalik uuele turule üle kanda.",
+        "changeAssessment": "Loa saanud korduv lahendus, kogenud teostusmeeskond ning sõltumatult kontrollitud kulud, ajakava ja riskijaotus muudaksid ettepaneku palju tugevamaks."
+      },
+      {
+        "id": "land-use",
+        "title": "Tuumaenergia kasutab vähe maad",
+        "true": "Tuumaenergial on väike maakasutus ja puistematerjalide vajadus toodetud elektriühiku kohta.",
+        "notDecisive": "Võrdlustes peab kasutama sama piiri. Suurem osa tuulepargi alast ei ole füüsiliselt hõivatud, katusepäike lisab vähe maakasutust ning tuumaenergial on ka kaevandamise, jahutuse ja jäätmete jalajälg.",
+        "changeAssessment": "Tuumaenergia väärtus kasvab seal, kus maa või elurikkus on määrav piirang ning kooskasutus, katused, meretuuleenergia ja võrgud ei suuda seda lahendada."
+      },
+      {
+        "id": "germany",
+        "title": "Saksamaa sulges tuumajaamu, põletades samal ajal edasi sütt",
+        "true": "Saksamaa kõrvaldas kättesaadava väikese süsinikuheitega tootmise enne söest loobumist. Seal, kus reaktorite jätkuv töö oleks asendanud fossiilset tootmist, oleks heide olnud väiksem. Ohutu tööea pikendamine võib olla ka odav.",
+        "notDecisive": "See ei tõenda uue ehituse vajalikkust. Saksamaa söepõhine tootmine ja heide vähenesid 2023. aastal, mistõttu tegelikud andmed ei toeta ka lihtsat väidet, et loobumine suurendas automaatselt söekasutust.",
+        "changeAssessment": "Toetame olemasolevate jaamade eraldi hindamist ja töö pikendamist, kui regulaator selle heaks kiidab, kulu on samaväärsest alternatiivist väiksem ning fossiilse tootmise asendamine on tõendatud."
+      },
+      {
+        "id": "smr",
+        "title": "SMRid võiksid lahendada kulu- ja ajakavaprobleemi",
+        "true": "Väiksemad projektid, tehases tootmine ja korduvad moodulid võiksid vähendada üksiku projekti rahastamis- ja ehitusriski. Tehniline ja regulatiivne areng on tõeline.",
+        "notDecisive": "Usutav lahendus ei ole tõendatud turuhind. Sääst eeldab edukaid esimesi projekte, paljusid kordustellimusi, toimivaid tarneahelaid ja piisavat õppimist, et korvata mastaabisäästu vähenemine.",
+        "changeAssessment": "Mitu eri klientidele tarnitud standarditud jaama, mille kulud, ajakavad ja käitamistulemused on sõltumatult kontrollitud, muudaksid meie seisukohta oluliselt."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Projektist, tõendite meetodist ja parandustest",
+    "metaDescription": "Kes projekti eest vastutab, kuidas kasutatakse allikaid ja tehisintellekti ning kus on selle pädevuse ja kontrolli piirid.",
+    "title": "Projektist",
+    "intro": "See on sõltumatu avalik teabeprojekt, mis leiab, et uued tuumareaktorid ei peaks olema kliimapoliitika esimene prioriteet. Seisukoht on selgelt välja öeldud, et lugejad saaksid tõendeid ja raamistikku ise hinnata.",
+    "scopeHeading": "Ulatus",
+    "scopeText": "Veebileht keskendub peamiselt Euroopas uute reaktorite kohta tehtavatele otsustele. Olemasolevate jaamade tööea pikendamist käsitletakse eraldi. Leht ei väida, et tuumaenergia oleks suure süsinikuheitega või et iga reaktoriprojekt ebaõnnestuks.",
+    "authorHeading": "Toimetusvastutus",
+    "authorText": "Jodie O. kirjutab ja haldab projekti ning on omandanud MSc in Environmental Governance kraadi. Magistritöös võrreldi Euroopa elektristrateegiaid.",
+    "qualificationLimit": "See taust on energiapoliitika jaoks asjakohane, kuid ei ole tuumainseneri kvalifikatsioon. Veebileht ei ole läbinud eelretsenseerimist.",
+    "sourceHeading": "Allikapõhimõtted",
+    "sourceText": "Eelistatakse esmaseid ja ametlikke allikaid. Väited peaksid nimetama asjakohase lehe, tabeli või jaotise, säilitama kulude ja kuupäevade piirid ning eristama avaldatud fakte meie tõlgendusest.",
+    "reviewHeading": "Kontrolliprotsess",
+    "reviewText": "Olulisi väiteid kontrollitakse enne avaldamist lingitud allika põhjal. Vastuolulised tõendid ja tuumaenergiat toetavad juhtumid säilitatakse, kui need on asjakohased. Kontrollikuupäevad tähistavad toimetuslikku läbivaatust, mitte välist sertifitseerimist.",
+    "aiHeading": "Tehisintellekti kasutamine",
+    "aiText": "Tehisintellekt aitas uurimistöö, kirjutamise, tõlkimise, koodi ja illustratsioonidega. Seda ei käsitleta allikana. Jodie O. valib tõendid, toimetab teksti ja vastutab avaldatud tulemuse eest.",
+    "translationHeading": "Tõlked",
+    "translationText": "Ingliskeelne tekst on alustekst. Muukeelsed versioonid on koostatud masinabi kasutades ning emakeelsed kõnelejad ei ole neid veel kontrollinud, kui staatus ei ütle selgelt teisiti.",
+    "fundingHeading": "Rahastamine ja huvid",
+    "fundingText": "Välist rahastamist ega materiaalset toetust ei ole deklareeritud.",
+    "correctionsHeading": "Parandused",
+    "correctionsText": "Vigadest saab teatada avaliku GitHubi repositooriumi kaudu. Sisulistes parandustes tuleks märkida, mis muutus, miks see muutus ja milline allikas parandust toetab.",
+    "changeLogHeading": "Muudatuste logi",
+    "changeLogText": "Allikate ja sisu parandused salvestatakse repositooriumi ajalukku. Igal lehel kuvatav versioon tähistab selle loomiseks kasutatud teksti- ja andmeversiooni."
+  }
+}

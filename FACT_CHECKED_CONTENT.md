@@ -244,6 +244,37 @@ SMRs already operate in Russia and China. What is missing is a track record of r
 - [IAEA, SMR initiative update (4 August 2025)](https://www.iaea.org/newscenter/news/iaea-expands-global-initiative-to-boost-knowledge-of-small-modular-reactors): operating units in China and Russia.
 - [IEA, *The Path to a New Era for Nuclear Energy* (2025)](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary): conditions behind projected SMR deployment.
 
+## Project record
+
+The project page compares Flamanville 3, Olkiluoto 3, Vogtle 3 and 4, Hinkley Point C, Barakah 1 to 4 and Taishan 1 and 2. These cases were chosen to include difficult first projects, completed Western projects and stronger serial-build counterexamples.
+
+The comparison follows four rules:
+
+- use the IAEA PRIS construction-start field where possible;
+- keep first grid connection, testing and commercial operation separate;
+- preserve currencies, price years, ownership shares and cost boundaries rather than converting them into a false common total;
+- publish unknown original targets or final costs as unknown rather than filling gaps from secondary estimates.
+
+The strongest supported conclusion is conditional. Recent European and US first projects suffered severe schedule and cost problems. Repeated Asian and Emirati projects show that these results are not inevitable, but their final costs are often less transparent. The reusable evidence and source URLs are published in [`data/projects.json`](data/projects.json) and [`data/projects.csv`](data/projects.csv).
+
+## System comparison rules
+
+A fair comparison tests complete portfolios against the same hourly demand, cumulative carbon constraint, target year and reliability standard. A portfolio without new reactors may choose efficiency, renewables, grids, storage, flexible demand and other firm low-carbon resources. A second portfolio has the same choices plus new nuclear as an option, not a requirement.
+
+The calculation must include financing, delay risk, networks, storage, reserves, demand flexibility, curtailment, imports, outages, fuel, decommissioning and waste. Several weather years and adverse cases are needed. The site publishes this as a rulebook, not as an original model result.
+
+Four decisions remain separate: continuing a safe existing plant, building one new large reactor, financing a standardised series and committing to an SMR programme. Evidence for one is not automatically evidence for another.
+
+## Strong objections
+
+The counterargument page addresses seven claims that would weaken a one-sided case: low life-cycle emissions, firm output during low-wind periods, the records of France, Sweden and Ontario, stronger programmes in Korea, China and the UAE, low land use, Germany's nuclear exit and possible SMR learning. Every response states what the objection establishes, what it leaves undecided and what evidence would change the site's assessment.
+
+## Authorship and review limits
+
+Jodie O. has editorial responsibility and holds an MSc in Environmental Governance. The master's thesis compared European electricity strategies. This is relevant energy-policy training, not a nuclear-engineering qualification, and the site has not been peer reviewed.
+
+AI assisted research, drafting, translation, code and illustrations. It is not accepted as evidence. Linked sources support factual claims, and Jodie O. remains responsible for selection, wording and publication. English is the master text. Other languages are marked as machine-assisted until a stronger review status is justified. External funding or material support has not been stated.
+
 ## Editorial rules
 
 - Keep **new construction**, **continued operation** and **lifetime extension** distinct.

@@ -1,0 +1,239 @@
+{
+  "code": "fi",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Etusivu",
+    "projects": "Hankkeiden toteumat",
+    "systemComparison": "Järjestelmävertailu",
+    "counterarguments": "Vahvat vastaväitteet",
+    "about": "Tietoa ja menetelmä"
+  },
+  "common": {
+    "skipToContent": "Siirry sisältöön",
+    "primaryNavigation": "Päänavigointi",
+    "evidenceReviewed": "Aineisto tarkistettu",
+    "updated": "Päivitetty",
+    "translationStatus": "Käännöksen tila",
+    "master": "Pääteksti",
+    "machineAssisted": "Koneavusteinen",
+    "editorReviewed": "Toimituksellisesti tarkistettu",
+    "nativeReviewed": "Äidinkielisen puhujan tarkistama",
+    "sources": "Lähteet",
+    "openSource": "Avaa lähde",
+    "dataDownloads": "Lataa aineisto",
+    "downloadJson": "Lataa JSON",
+    "downloadCsv": "Lataa CSV",
+    "unknown": "Tuntematon",
+    "notComparable": "Ei suoraan vertailukelpoinen",
+    "planned": "Suunniteltu",
+    "currentOrActual": "Nykyinen tai toteutunut",
+    "constructionStart": "Rakentamisen aloitus",
+    "commercialOperation": "Kaupallinen käyttö",
+    "costEvidence": "Kustannustiedot",
+    "financingRisk": "Rahoitus ja riski",
+    "fairReading": "Tasapuolinen tulkinta",
+    "method": "Menetelmä",
+    "limitations": "Rajoitukset",
+    "corrections": "Korjaukset",
+    "github": "GitHub-tietovarasto",
+    "backToTop": "Takaisin ylös"
+  },
+  "projects": {
+    "metaTitle": "Ydinvoimahankkeiden toteumat: lupaukset ja tulokset",
+    "metaDescription": "Lähteisiin perustuva vertailu kuuden viimeaikaisen ydinvoiman rakennusohjelman aikatauluista, kustannuksista ja rahoituksesta.",
+    "title": "Lupaukset ja tulokset",
+    "intro": "Kuusi hanketta osoittaa, että ydinvoiman rakentamisen tulokset vaihtelevat suuresti. Euroopan ja Yhdysvaltojen ensimmäiset lajissaan olevat hankkeet ylittivät varhaiset aikataulunsa reilusti, kun taas standardoidut ohjelmat Aasiassa ja Arabiemiirikunnissa suoriutuivat paremmin. Toteumat eivät tue yhtä yleispätevää väitettä rakentamisajasta tai kustannuksista.",
+    "leadFinding": "Vahvin havainto on ehdollinen: kypsät suunnitelmat, toistuva rakentaminen ja kokeneet toimitusketjut parantavat toteutusta. Rahoitusrakenne ja kustannusten rajaukset tekevät silti yksinkertaisista paremmuusjärjestyksistä epäluotettavia.",
+    "methodHeading": "Näin vertailu tehdään",
+    "methodText": [
+      "Päivämäärissä käytetään virallisia rakentamisen aloituksen ja kaupallisen käytön määritelmiä, kun ne ovat saatavilla. Verkkokytkentää ei katsota kaupalliseksi käytöksi.",
+      "Alkuperäisiä ja nykyisiä kustannuksia verrataan vain, kun hintavuosi, hankkeen laajuus, yksiköiden määrä ja rahoituksen käsittely ovat riittävän selviä.",
+      "Omistajan kustannus, toimittajan tappio, rakentamisen kustannus ilman rahoitusta ja rahoituksen kokonaiskustannus ovat eri mittareita. Niitä ei yhdistetä yhdeksi otsikkoluvuksi.",
+      "Jokaiseen tapaukseen sisältyy vahvin tasapuolinen tulkinta, myös onnistunutta ydinvoiman toteutusta tukeva näyttö."
+    ],
+    "chartHeading": "Aikataulun toteutuminen",
+    "chartIntro": "Kaavio vertaa varhaisinta ilmoitettua käyttötavoitetta toteutuneeseen kaupalliseen käyttöön tai nykyiseen tavoitteeseen rakentamisen yhä jatkuessa.",
+    "chartCaveat": "Varhaiset tavoitteet ja viralliset rakentamispäivät perustuvat hankkeen eri vaiheisiin. Tapauskuvauksissa nämä erot säilytetään.",
+    "caseHeading": "Tapauskuvaukset",
+    "caseIntro": "Alla olevissa kustannustiedoissa nimelliset ja reaaliset hinnat, rahoitus ja omistusosuudet pidetään erillään. Tuntemattomat arvot jätetään tuntemattomiksi.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Rakentaminen alkoi joulukuussa 2007. Käytön odotettiin alun perin alkavan vuonna 2012. Ensimmäinen verkkokytkentä tapahtui joulukuussa 2024 ja täysi teho saavutettiin joulukuussa 2025. PRIS ei edelleenkään ilmoita kaupallisen käytön päivämäärää.",
+        "cost": "Alkuperäinen arvio oli noin 3,3 miljardia EUR, eikä yhteenvetoaineistossa ollut selvää hintaperustaa. EDF:n nykyinen rakennuskustannusarvio on 13,2 miljardia EUR vuoden 2015 hinnoin ilman rakennusaikaisia korkoja. Ranskan tilintarkastustuomioistuin arvioi vuonna 2020 kustannukseksi 19,1 miljardia EUR vuoden 2015 hinnoin laajemmalla, rahoituksen sisältävällä rajauksella, mutta käytti nyt vanhentunutta oletusta valmistumisesta. Luvut mittaavat eri kokonaisuuksia.",
+        "financing": "EDF kantoi hankkeen taseessaan. Sen valtio-omisteisuus jättää lopulta huomattavan osan rakentamis- ja rahoitusriskistä yhtiölle ja sen julkiselle osakkeenomistajalle.",
+        "fairReading": "Flamanville oli ensimmäinen Ranskaan pitkän rakentamistauon jälkeen rakennettu EPR. Suunnittelun kypsyys, laatuvirheet ja menetetty teollinen kokemus tekevät siitä varoituksen ohjelman uudelleenkäynnistyksestä, eivät yleispätevää sääntöä kaikille reaktoreille."
+      },
+      "olkiluoto-3": {
+        "schedule": "Rakentaminen alkoi elokuussa 2005. Kaupallisen käytön odotettiin alkavan huhtikuun 2009 loppuun mennessä, ja se alkoi toukokuussa 2023. Lopullinen luovutus TVO:lle tapahtui kesäkuussa 2025.",
+        "cost": "Alkuperäinen kiinteähintainen avaimet käteen -sopimus oli noin 3 miljardia EUR. TVO arvioi kokonaisinvestointinsa 5,5 miljardiksi EUR vuonna 2018. Omistajan lopullista toteutunutta kustannusta ei ole julkaistu. Toimittajan tappioita ei pidä suoraan lisätä omistajan kustannukseen.",
+        "financing": "TVO rahoitti omistajavelvoitteensa suomalaisen Mankala-mallin avulla. Kiinteähintainen avaimet käteen -sopimus siirsi suuren osan rakentamisen ylitysriskistä Areva-Siemens-toimittajakonsortiolle, minkä jälkeen asiaa käsiteltiin välimiesmenettelyssä ja sovinnolla.",
+        "fairReading": "Olkiluoto 3 tuottaa nyt suuren määrän vähähiilistä sähköä. Se tuotti 10,38 TWh vuonna 2025 ilman suunnittelematonta keskeytystä. Tämä ei poista rakentamisen äärimmäistä viivästystä, mutta kertoo toimivan laitoksen arvosta."
+      },
+      "vogtle-3-4": {
+        "schedule": "Ydinvoimalan rakentaminen alkoi vuonna 2013. Yksiköiden odotettiin tuolloin valmistuvan noin vuosina 2016 ja 2017. Kaupallinen käyttö alkoi heinäkuussa 2023 ja huhtikuussa 2024.",
+        "cost": "Georgia Powerin 45,7% osuudelle vahvistettiin vuonna 2009 pääomaa 4,418 miljardia USD. Nykyinen luku on noin 10,7 miljardia USD nettomääräistä pääomaa takausten ja hyvitysten jälkeen sekä noin 3,53 miljardia USD rahoitusta. Kaikille omistajille ei ole virallista konsolidoitua loppusummaa, joten tätä osuutta ei pidä skaalata kokonaisuudeksi.",
+        "financing": "Hanke yhdisti energiayhtiöiden investointeja, säänneltyä kustannusten takaisinperintää ja enintään 12 miljardia USD Yhdysvaltain liittovaltion lainatakauksia. Westinghousen konkurssi siirsi lisää valmistumisriskiä omistajille, millä oli merkittäviä seurauksia asiakkaille ja osakkeenomistajille.",
+        "fairReading": "Vogtle sai valmiiksi kaksi standardoitua AP1000-yksikköä ja rakensi uudelleen Yhdysvaltain toteutuskykyä, mutta vasta pitkän viivästyksen ja suuren kustannuskasvun jälkeen. Seuraavat hankkeet voivat hyödyntää tätä työtä, mutta ensimmäisen ohjelman toteutunut tulos on silti olennainen."
+      },
+      "hinkley-point-c": {
+        "schedule": "Virallinen ydinvoimalan rakentaminen alkoi joulukuussa 2018. Alkuperäisen ohjelman tavoitteena oli yksikkö 1 vuoden 2025 loppuun mennessä. EDF ennustaa nyt vuotta 2030. Tämä on yhä ennuste, ei käyttötulos.",
+        "cost": "EDF:n arvio nousi 18,1 miljardista GBP 35 miljardiin GBP, kumpikin vuoden 2015 punnissa. EDF:n vanhemmat määritelmät jättivät rakennusaikaiset korot ja valuuttakurssivaikutukset pois. Viimeisin lyhyt päivitys ei toista koko rajausta. EDF:n mukaan kaksitoista lisäkuukautta kasvattaisi kustannusta noin 1 miljardilla GBP vuoden 2015 punnissa.",
+        "financing": "EDF ja CGN rahoittavat rakentamisen. Inflaatioon sidottu 35 vuoden hinnanerosopimus tukee tuloja tuotannon alettua Yhdistyneen kuningaskunnan takauksen ohella. Kehittäjä kantaa rakentamisriskin, kun taas kuluttajat kantavat sopimuksen kautta osan pitkän aikavälin hintariskistä.",
+        "fairReading": "Hinkleyn tulo- ja riskirakenne on selkeämpi kuin pelkkä julkinen tuki -nimitys antaa ymmärtää. Se on silti jälleen yksi eurooppalainen EPR, jonka aikataulu ja rakennuskustannukset ovat kasvaneet voimakkaasti."
+      },
+      "barakah-1-4": {
+        "schedule": "Neljän APR-1400-yksikön rakentaminen alkoi vuosien 2012 ja 2015 välillä. Ne aloittivat kaupallisen käytön huhtikuun 2021 ja syyskuun 2024 välillä, noin yhdeksän rakennusvuoden jälkeen yksikköä kohti.",
+        "cost": "Alkuperäisen KEPCO-sopimuksen arvoksi ilmoitettiin noin 20 biljoonaa KRW, mutta sen hintaperusta ja tarkka laajuus ovat epäselvät, eikä virallista lopullista toteumaa ole saatavilla. Vuonna 2023 ilmoitettu 2,42 miljardia USD koskee jälleenrahoitusta, ei rakentamiskustannusta.",
+        "financing": "ENEC omistaa 82% ja KEPCO 18%. Rahoituksessa käytettiin aluksi Korean vientiluottoa ja myöhemmin Arabiemiirikuntien pankkeja. Tämä vähensi rahoituksen epävarmuutta mutta piti riskit valtioiden tukemissa laitoksissa.",
+        "fairReading": "Barakah on vahva osoitus siitä, että standardoitu suunnitelma, toistetut yksiköt, kokenut korealainen toimittaja ja vakaa ohjelman hallinto voivat toteuttaa hankkeen selvästi paremmin kuin viimeaikaiset länsimaiset ensimmäiset lajissaan olevat projektit. Ilman vertailukelpoista loppukustannusta se ei osoita varmasti budjetissa pysymistä."
+      },
+      "taishan-1-2": {
+        "schedule": "Rakentaminen alkoi vuosina 2009 ja 2010. Kaupallinen käyttö alkoi joulukuussa 2018 ja syyskuussa 2019. Julkisia varhaisia tavoitteita vuosille 2013 ja 2014 ei pystytty varmistamaan riittävän hyvin saatavilla olevista ensisijaisista lähteistä, joten niitä ei käytetä aikataulutietoina.",
+        "cost": "Saatavilla ei ole virallista konsolidoitua alku- ja loppukustannusta, jolla olisi selvä hintavuosi ja rajaus. Tarkka ylitysprosentti antaisi siksi suuremman varmuuden vaikutelman kuin näyttö sallii.",
+        "financing": "Hankkeen toteutti valtion määräysvallassa olevan CGN-konsernin johtama yhteisyritys yhdessä EDF:n ja alueellisen kiinalaisen kumppanin kanssa. Valtiosidonnainen omistus ja vakiintunut kiinalainen rakennusohjelma muokkasivat sen rahoitus- ja toteutusympäristöä.",
+        "fairReading": "Taishan osoittaa, että EPR-pari voidaan saada valmiiksi Olkiluotoa tai Flamanvillea nopeammin. Riittämättömästi vertailukelpoiset kustannus- ja alkuperäistavoitetiedot estävät varman väitteen siitä, että se valmistui ajoissa tai budjetissa."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Tasapuolinen ydinvoiman ja uusiutuvien järjestelmävertailu",
+    "metaDescription": "Säännöt kokonaisten vähähiilisten sähköportfolioiden vertaamiseen samalla kysynnällä, määräajalla ja luotettavuudella.",
+    "title": "Vertaa järjestelmiä, älä irrallisia teknologioita",
+    "intro": "Reaktori ja tuulipuisto eivät tarjoa samaa palvelua. Reaktori ei myöskään ole kokonainen sähköjärjestelmä. Tasapuolinen testi vertaa portfolioita, jotka täyttävät saman kysynnän, hiilirajoitteen, tavoitevuoden ja luotettavuusvaatimuksen.",
+    "principleHeading": "Yhteinen rajaus",
+    "principleText": "Yksi portfolio voi valita tehokkuutta, tuuli-, aurinko- ja vesivoimaa, verkkoja, varastointia, joustavaa kysyntää ja muita vakaita vähähiilisiä resursseja. Toisella on samat vaihtoehdot ja lisäksi uusi ydinvoima mahdollisuutena, ei vaatimuksena. Kumpikin lähtee samasta verkosta, kysynnästä, säästä, tuontirajoista, hintavuodesta ja rahoitusskenaarioista.",
+    "decisionHeading": "Pidä neljä ydinvoimapäätöstä erillään",
+    "decisions": [
+      {
+        "title": "Jatka nykyisen reaktorin käyttöä",
+        "text": "Turvallinen käyttöiän pidennys hyödyntää olemassa olevaa omaisuutta ja voi olla halvempi ja nopeampi kuin mikään uusi laitos. Se vaatii oman tapauskohtaisen arviointinsa."
+      },
+      {
+        "title": "Rakenna yksi uusi suuri reaktori",
+        "text": "Yksittäiseen hankkeeseen liittyy sijainti-, suunnittelu-, toteutus- ja rahoitusriski ennen kuin se tuottaa sähköä."
+      },
+      {
+        "title": "Rakenna standardoitu sarja",
+        "text": "Toistuva rakentaminen voi parantaa tuloksia, mutta vertailussa on rahoitettava ja aikataulutettava koko ohjelma."
+      },
+      {
+        "title": "Sitoudu SMR-ohjelmaan",
+        "text": "Tehdastuotantoa ja oppimista koskevat väitteet on testattava useilla valmistuneilla yksiköillä, ei toimittajan ennusteella tai yhdellä pilottihankkeella."
+      }
+    ],
+    "testsHeading": "Kaksi hyödyllistä testiä",
+    "tests": [
+      {
+        "title": "Palvelutesti",
+        "text": "Pidä kysyntä, kumulatiiviset hiilipäästöt, tavoitevuosi ja luotettavuus samoina. Vertaa järjestelmän kokonaiskustannusta."
+      },
+      {
+        "title": "Budjettitesti",
+        "text": "Pidä budjetti, tavoitevuosi ja luotettavuus samoina. Vertaa toimitettua vähähiilistä sähköä ja vältettyjä kumulatiivisia päästöjä."
+      }
+    ],
+    "includeHeading": "Mitä kokonaismäärään on sisällytettävä",
+    "includeItems": [
+      "Tuotannon rakentaminen, käyttö, polttoaine, käytöstäpoisto ja jätteet",
+      "Rahoitus, rakentamisen viivästyminen ja kustannusylityksen riski",
+      "Verkot, yhdysjohdot ja verkkopalvelut",
+      "Varastointi, kysyntäjousto ja varakapasiteetti",
+      "Tuotannon rajoittaminen, tuonti ja tuontisähkön päästöt",
+      "Suunnitellut seisokit, odottamattomat viat ja toimitus tavoitevuoden jälkeen"
+    ],
+    "stressHeading": "Testaa vaikeita vuosia",
+    "stressText": "Aja useita historiallisia säävuosia ja testaa pitkittynyttä heikkoa tuuli- ja aurinkotuotantoa, kuivuutta, kuumuutta, suurta kysyntää, rajoitettua tuontia, polttoaineiden hintasokkeja, samanaikaisia reaktoriseisokkeja ja rakentamisen viivästymistä. Julkaise vaihteluvälit, älä vain keskimääräistä tapausta.",
+    "limitsHeading": "Mitä tällä sivulla voidaan väittää",
+    "limitsText": "Tämä on vertailusäännöstö, ei alkuperäinen sähköjärjestelmämalli. Se ei julista numeerista voittajaa. Tulokset tulee julkaista vain, jos lähtötiedot, epävarmuus ja laskenta voidaan tarkastaa.",
+    "sourcesHeading": "Viralliset menetelmälähteet"
+  },
+  "counterarguments": {
+    "metaTitle": "Vahvimmat ydinvoimaa puoltavat väitteet ja tasapuoliset vastaukset",
+    "metaDescription": "Seitsemän vakavasti otettavaa ydinvoimaa puoltavaa väitettä, mitä ne osoittavat, mikä jää avoimeksi ja millainen näyttö muuttaisi arviotamme.",
+    "title": "Vahvimmat vastaväitteet kannallemme",
+    "intro": "Uskottavan uusien reaktorien ensisijaisuutta vastustavan kannan on käsiteltävä toisen osapuolen paras näyttö. Jokainen vastaus kertoo, mikä on totta, mitä se ei ratkaise ja mikä muuttaisi arviotamme.",
+    "labels": {
+      "true": "Mikä on totta",
+      "notDecisive": "Mitä se ei ratkaise",
+      "changeAssessment": "Mikä muuttaisi arviotamme"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Ydinvoima on todella vähähiilistä",
+        "true": "Kyllä. IPCC tunnistaa ydinvoiman skaalautuvaksi vähähiiliseksi lähteeksi. Elinkaaripäästöt ovat samalla alhaisella tasolla kuin tuulivoimalla ja paljon kaasua tai hiiltä pienemmät.",
+        "notDecisive": "Tämä on vahva peruste fossiilista tuotantoa vastaan, mutta se ei ratkaise vähähiilisten vaihtoehtojen välistä valintaa. Myös rakennusaika, rahoitus ja määräaikaan mennessä vältetyt kumulatiiviset päästöt merkitsevät.",
+        "changeAssessment": "Asettaisimme uudet reaktorit etusijalle siellä, missä avoin alueellinen vertailu osoittaa niiden välttävän tavoitepäivään mennessä enemmän päästöjä euroa kohti samalla luotettavuudella."
+      },
+      {
+        "id": "firm-power",
+        "title": "Ydinvoima auttaa, kun tuuli- ja aurinkotuotanto on vähäistä",
+        "true": "Reaktorit tuottavat sähköä tuulesta ja auringonvalosta riippumatta. Säädettävä, ympärivuorokautinen vähähiilinen sähkö voi olla arvokasta säästä riippuvassa järjestelmässä.",
+        "notDecisive": "Reaktoreilla on myös suunniteltuja ja odottamattomia seisokkeja. Heikkotuuliset jaksot ovat järjestelmäongelma, johon verkot, varastointi, joustava kysyntä, vesivoima ja muut vakaat puhtaat resurssit voivat vastata eri yhdistelmin.",
+        "changeAssessment": "Ydinvoiman painoarvo kasvaa, jos useita säävuosia käsittelevät tuntimallit osoittavat sen täyttävän saman luotettavuuden edullisemmin ja kestävämmin, kun kaikki vara- ja verkkokustannukset on laskettu."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Ranska, Ruotsi ja Ontario osoittavat ydinvoiman toimivan",
+        "true": "Ne osoittavat, että ydinvoima voi muodostaa suuren osan luotettavasta ja erittäin vähäpäästöisestä sähköjärjestelmästä. Näiden tulosten sivuuttaminen olisi väärin.",
+        "notDecisive": "Nämä järjestelmät rakennettiin vuosikymmenten kuluessa, ja ne käyttävät myös vesivoimaa, uusiutuvia energialähteitä, verkkoja ja kaupankäyntiä. Niiden nykyinen suorituskyky ei määritä uuden reaktorin nykyisiä kustannuksia tai toimitusaikaa.",
+        "changeAssessment": "Vahvempi tapaus olisi nykyinen ohjelma, joka toistaisi nämä tulokset avoimilla eurooppalaisilla kustannuksilla, aikatauluilla ja riskinjaolla."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Kiina ja Arabiemiirikunnat rakentavat onnistuneemmin",
+        "true": "Viimeaikaiset korealaiset ja kiinalaiset yksiköt osoittavat rakentamisen noin viidessä tai kuudessa vuodessa, ja Arabiemiirikunnat sai valmiiksi standardoidun neljän yksikön ohjelman. Ydinvoiman rakentaminen ei aina vie viittätoista vuotta.",
+        "notDecisive": "Päivämäärät eivät osoita kustannusten hallintaa. Kypsät suunnitelmat, toistuvat tilaukset, kokeneet toimittajat, vakaa sääntely ja valtion tukema rahoitus eivät välttämättä siirry uudelle markkinalle.",
+        "changeAssessment": "Lisensoitu toistettava suunnitelma, kokenut toteutustiimi sekä riippumattomasti tarkastetut kustannukset, aikataulu ja riskinjako vahvistaisivat ehdotusta merkittävästi."
+      },
+      {
+        "id": "land-use",
+        "title": "Ydinvoima käyttää vähän maata",
+        "true": "Ydinvoima menestyy hyvin maa-alan ja sähkön yksikköä kohti käytettyjen massamateriaalien vertailussa.",
+        "notDecisive": "Vertailuissa on käytettävä samaa rajausta. Suurin osa tuulivoimahankkeen alueesta ei ole fyysisesti varattu, kattosähkö lisää maankäyttöä vain vähän, ja ydinvoimaan liittyy myös kaivostoiminnan, jäähdytyksen ja jätteiden jalanjälkiä.",
+        "changeAssessment": "Ydinvoiman arvo kasvaa siellä, missä maa tai luonnon monimuotoisuus on sitova rajoite eivätkä yhteiskäyttö, katot, merituotanto ja verkot pysty ratkaisemaan sitä."
+      },
+      {
+        "id": "germany",
+        "title": "Saksa sulki ydinvoimaloita polttaessaan yhä hiiltä",
+        "true": "Saksa poisti käytettävissä olevaa vähähiilistä tuotantoa ennen hiilestä luopumista. Siellä, missä reaktorien toiminnan jatkaminen olisi korvannut fossiilista tuotantoa, päästöt olisivat olleet pienemmät. Turvalliset käyttöiän pidennykset voivat myös olla edullisia.",
+        "notDecisive": "Tämä ei osoita uusien rakennushankkeiden perusteltavuutta. Saksan hiilivoimatuotanto ja päästöt vähenivät vuonna 2023, joten havaittu kehitys ei myöskään tue yksinkertaista väitettä, että luopuminen lisäsi automaattisesti hiilen käyttöä.",
+        "changeAssessment": "Kannatamme nykyisten laitosten erillistä arviointia ja käytön jatkamista, kun sääntelyviranomainen hyväksyy sen, kustannus alittaa vastaavan vaihtoehdon ja fossiilista tuotantoa korvataan osoitettavasti."
+      },
+      {
+        "id": "smr",
+        "title": "SMR:t voisivat ratkaista kustannus- ja aikatauluongelman",
+        "true": "Pienemmät hankkeet, tehdastuotanto ja toistuvat moduulit voisivat pienentää yksittäistä rahoitusvastuuta ja rakentamisriskiä. Tekninen ja sääntelyyn liittyvä edistys on todellista.",
+        "notDecisive": "Uskottava suunnitelma ei ole osoitettu markkinahinta. Säästöt edellyttävät onnistuneita ensimmäisiä hankkeita, useita toistuvia tilauksia, toimivia toimitusketjuja ja riittävää oppimista mittakaavaetujen menetyksen korvaamiseksi.",
+        "changeAssessment": "Useat eri asiakkaille toimitetut standardoidut laitokset, joiden kustannukset, aikataulut ja käyttötulokset on varmennettu riippumattomasti, muuttaisivat näkemystämme olennaisesti."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Tietoa, näyttömenetelmä ja korjaukset",
+    "metaDescription": "Kuka vastaa hankkeesta, miten lähteitä ja tekoälyä käytetään sekä missä sen asiantuntemuksen ja tarkistuksen rajat ovat.",
+    "title": "Tietoa tästä hankkeesta",
+    "intro": "Tämä on riippumaton julkinen tietohanke, jonka mukaan uusien ydinreaktorien ei pitäisi olla ilmastopolitiikan ensisijainen tavoite. Sen kanta ilmaistaan avoimesti, jotta lukijat voivat itse arvioida näyttöä ja sen kehystystä.",
+    "scopeHeading": "Rajaus",
+    "scopeText": "Sivusto keskittyy pääasiassa päätöksiin uusista reaktoreista Euroopassa. Nykyisten laitosten käyttöiän pidennyksiä käsitellään erikseen. Se ei väitä ydinvoiman olevan runsashiilistä tai jokaisen reaktorihankkeen epäonnistuvan.",
+    "authorHeading": "Toimituksellinen vastuu",
+    "authorText": "Jodie O. kirjoittaa ja ylläpitää hanketta ja on suorittanut ympäristöhallinnon maisterintutkinnon. Pro gradu -tutkielmassa verrattiin eurooppalaisia sähköstrategioita.",
+    "qualificationLimit": "Tämä tausta on olennainen energiapolitiikassa, mutta se ei ole ydintekniikan pätevyys. Sivustoa ei ole vertaisarvioitu.",
+    "sourceHeading": "Lähdekäytäntö",
+    "sourceText": "Ensisijaisia ja virallisia lähteitä suositaan. Väitteissä tulee yksilöidä asiaankuuluva sivu, taulukko tai osa, säilyttää kustannus- ja päivämäärärajaukset sekä erottaa ilmoitetut tosiasiat tulkinnastamme.",
+    "reviewHeading": "Tarkistusprosessi",
+    "reviewText": "Olennaiset väitteet tarkistetaan linkitetystä lähteestä ennen julkaisua. Ristiriitainen näyttö ja ydinvoiman kannalta myönteiset tapaukset säilytetään, kun ne ovat merkityksellisiä. Tarkistuspäivät kertovat toimituksellisesta tarkistuksesta, eivät ulkoisesta sertifioinnista.",
+    "aiHeading": "Tekoälyn käyttö",
+    "aiText": "Tekoäly avusti tutkimuksessa, tekstin laatimisessa, kääntämisessä, ohjelmoinnissa ja kuvituksessa. Sitä ei käsitellä lähteenä. Jodie O. valitsee näytön, muokkaa tekstin ja ottaa toimituksellisen vastuun julkaistusta lopputuloksesta.",
+    "translationHeading": "Käännökset",
+    "translationText": "Englanti on pääteksti. Muut kieliversiot ovat koneavusteisia, eivätkä äidinkieliset puhujat ole vielä tarkistaneet niitä, ellei niiden tilassa nimenomaisesti toisin ilmoiteta.",
+    "fundingHeading": "Rahoitus ja sidonnaisuudet",
+    "fundingText": "Ulkoista rahoitusta tai aineellista tukea ei ole ilmoitettu.",
+    "correctionsHeading": "Korjaukset",
+    "correctionsText": "Virheistä voi ilmoittaa julkisessa GitHub-tietovarastossa. Olennaisissa korjauksissa tulee kertoa, mikä muuttui, miksi se muuttui ja mikä lähde tukee muutosta.",
+    "changeLogHeading": "Muutosloki",
+    "changeLogText": "Lähteiden ja sisällön muutokset kirjataan tietovaraston historiaan. Kullakin sivulla näkyvä versio yksilöi sen luomiseen käytetyn teksti- ja tietoversion."
+  }
+}

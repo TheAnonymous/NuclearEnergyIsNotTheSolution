@@ -1,0 +1,239 @@
+{
+  "code": "fr",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Accueil",
+    "projects": "Bilan des projets",
+    "systemComparison": "Comparaison des systèmes",
+    "counterarguments": "Objections solides",
+    "about": "À propos et méthode"
+  },
+  "common": {
+    "skipToContent": "Aller au contenu",
+    "primaryNavigation": "Navigation principale",
+    "evidenceReviewed": "Éléments vérifiés",
+    "updated": "Mis à jour",
+    "translationStatus": "Statut de la traduction",
+    "master": "Texte de référence",
+    "machineAssisted": "Traduction assistée par machine",
+    "editorReviewed": "Relu par la rédaction",
+    "nativeReviewed": "Relu par une personne de langue maternelle",
+    "sources": "Sources",
+    "openSource": "Ouvrir la source",
+    "dataDownloads": "Téléchargement des données",
+    "downloadJson": "Télécharger le JSON",
+    "downloadCsv": "Télécharger le CSV",
+    "unknown": "Inconnu",
+    "notComparable": "Pas directement comparable",
+    "planned": "Prévu",
+    "currentOrActual": "Actuel ou réalisé",
+    "constructionStart": "Début de la construction",
+    "commercialOperation": "Mise en service commerciale",
+    "costEvidence": "Données sur les coûts",
+    "financingRisk": "Financement et risques",
+    "fairReading": "Lecture équilibrée",
+    "method": "Méthode",
+    "limitations": "Limites",
+    "corrections": "Corrections",
+    "github": "Dépôt GitHub",
+    "backToTop": "Retour en haut"
+  },
+  "projects": {
+    "metaTitle": "Bilan des projets nucléaires : promesses et résultats",
+    "metaDescription": "Une comparaison fondée sur des sources des délais, des coûts et du financement de six programmes récents de construction nucléaire.",
+    "title": "Promesses et résultats",
+    "intro": "Six projets illustrent des résultats très variés dans la construction nucléaire. Les premiers projets de leur type en Europe et aux États-Unis ont largement dépassé leurs calendriers initiaux, tandis que les programmes standardisés en Asie et aux EAU ont obtenu de meilleurs résultats. Ces bilans ne permettent pas d'affirmer qu'il existe un délai ou un coût de construction universel.",
+    "leadFinding": "Le constat le plus solide est conditionnel : des conceptions matures, des constructions en série et des chaînes d'approvisionnement expérimentées améliorent la réalisation. La structure du financement et le périmètre des coûts rendent néanmoins les classements simples peu fiables.",
+    "methodHeading": "Fonctionnement de la comparaison",
+    "methodText": [
+      "Les dates reposent, lorsqu'elles sont disponibles, sur les définitions officielles du début de la construction et de la mise en service commerciale. Un raccordement au réseau n'est pas assimilé à une mise en service commerciale.",
+      "Les coûts initiaux et actuels ne sont comparés que lorsque l'année de référence des prix, le périmètre du projet, le nombre d'unités et le traitement du financement sont suffisamment clairs.",
+      "Le coût pour le propriétaire, la perte du fournisseur, le coût de construction hors financement et le coût complet avec financement sont des mesures différentes. Elles ne sont pas fusionnées en un seul chiffre mis en avant.",
+      "Chaque cas présente l'interprétation équilibrée la plus solide, y compris les éléments qui témoignent d'une réalisation nucléaire réussie."
+    ],
+    "chartHeading": "Bilan des délais",
+    "chartIntro": "Le graphique compare le premier objectif d'exploitation annoncé à la mise en service commerciale réelle, ou à l'objectif actuel lorsque la construction se poursuit.",
+    "chartCaveat": "Les premiers objectifs et les dates officielles de construction correspondent à des étapes différentes du projet. Les notes consacrées à chaque cas conservent ces distinctions.",
+    "caseHeading": "Notes par projet",
+    "caseIntro": "Les données de coût ci-dessous distinguent les prix nominaux des prix réels, le financement et les parts de propriété. Les valeurs inconnues restent indiquées comme telles.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "La construction a commencé en décembre 2007. La mise en service était initialement prévue en 2012. Le premier raccordement au réseau a eu lieu en décembre 2024 et la pleine puissance a été atteinte en décembre 2025. PRIS ne mentionne toujours aucune date de mise en service commerciale.",
+        "cost": "L'estimation initiale était d'environ EUR 3.3 milliards, sans base de prix claire dans les données de synthèse. L'estimation actuelle des coûts de construction d'EDF est de EUR 13.2 milliards aux prix de 2015, hors intérêts intercalaires. En 2020, la Cour des comptes française a estimé EUR 19.1 milliards aux prix de 2015 selon un périmètre plus large incluant le financement, mais à partir d'une hypothèse d'achèvement désormais dépassée. Ces chiffres couvrent des périmètres différents.",
+        "financing": "EDF a porté le projet dans son bilan. Son actionnariat contrôlé par l'État laisse en définitive une part importante des risques de construction et de financement à l'entreprise et à son actionnaire public.",
+        "fairReading": "Flamanville était le premier EPR construit en France après une longue interruption des chantiers. La maturité de la conception, les défauts de qualité et la perte d'expérience industrielle en font un avertissement sur la relance d'un programme, et non une règle universelle applicable à chaque réacteur."
+      },
+      "olkiluoto-3": {
+        "schedule": "La construction a commencé en août 2005. La mise en service commerciale était prévue pour fin avril 2009 et a débuté en mai 2023. La remise définitive à TVO a suivi en juin 2025.",
+        "cost": "Le contrat initial clé en main à prix fixe représentait environ EUR 3 milliards. TVO a estimé son investissement total à EUR 5.5 milliards en 2018 ; aucun coût réel final pour le propriétaire n'a été publié. Les pertes du fournisseur ne doivent pas être simplement ajoutées au coût du propriétaire.",
+        "financing": "TVO a financé ses obligations de propriétaire selon le modèle finlandais Mankala. Un contrat clé en main à prix fixe a transféré une grande partie du risque de dépassement des coûts de construction au consortium fournisseur Areva-Siemens, avant un arbitrage puis un accord.",
+        "fairReading": "Olkiluoto 3 fournit désormais une grande quantité d'électricité bas carbone. Il a produit 10.38 TWh en 2025 sans interruption imprévue. Cela n'efface pas le retard extrême de la construction, mais rend compte de la valeur de la centrale en exploitation."
+      },
+      "vogtle-3-4": {
+        "schedule": "La construction nucléaire a commencé en 2013. Les unités étaient alors attendues vers 2016 et 2017 ; leur mise en service commerciale a débuté en juillet 2023 et en avril 2024.",
+        "cost": "Pour la participation de 45.7% de Georgia Power, un capital de USD 4.418 milliards a été certifié en 2009. Le montant actuel est d'environ USD 10.7 milliards de capital net après garanties et remboursements, auquel s'ajoutent environ USD 3.53 milliards de financement. Il n'existe aucun total final officiel consolidé pour tous les propriétaires ; cette participation ne doit donc pas être extrapolée à l'ensemble du projet.",
+        "financing": "Le projet a combiné l'investissement des compagnies d'électricité, la récupération réglementée des coûts et jusqu'à USD 12 milliards de garanties de prêts fédérales américaines. La faillite de Westinghouse a transféré un risque d'achèvement supplémentaire aux propriétaires, avec des conséquences importantes pour les clients et les actionnaires.",
+        "fairReading": "Vogtle a achevé deux unités AP1000 standardisées et reconstitué une capacité américaine de réalisation, mais seulement après un long retard et une forte hausse des coûts. Les projets suivants pourront tirer les leçons de cet effort, mais le bilan réel de ce premier programme reste pertinent."
+      },
+      "hinkley-point-c": {
+        "schedule": "La construction nucléaire officielle a commencé en décembre 2018. Le programme initial visait l'Unité 1 pour fin 2025. EDF prévoit désormais 2030. Il s'agit toujours d'une prévision et non d'un résultat d'exploitation.",
+        "cost": "L'estimation d'EDF est passée de GBP 18.1 milliards à GBP 35 milliards, dans les deux cas en livres de 2015. Les anciennes définitions d'EDF excluaient les intérêts intercalaires et les effets de change ; la dernière brève mise à jour ne rappelle pas le périmètre complet. EDF indique que douze mois supplémentaires ajouteraient environ GBP 1 milliard en livres de 2015.",
+        "financing": "EDF et CGN financent la construction. Un contrat pour différence de 35 ans, indexé sur l'inflation, garantit les recettes après le début de la production, en complément d'une garantie britannique. Le promoteur assume le risque de construction, tandis que les consommateurs portent une partie du risque de prix à long terme par l'intermédiaire du contrat.",
+        "fairReading": "Hinkley présente une structure de recettes et de risques plus claire que ne le suggère la simple étiquette de subvention publique. Il reste aussi un autre EPR européen marqué par une forte augmentation des délais et des coûts de construction."
+      },
+      "barakah-1-4": {
+        "schedule": "La construction des quatre unités APR-1400 a commencé entre 2012 et 2015. Elles ont été mises en service commercial entre avril 2021 et septembre 2024, après environ neuf années de construction par unité.",
+        "cost": "Le contrat initial de KEPCO a été annoncé à environ KRW 20 billions, mais sa base de prix et son périmètre exact sont incertains et aucun coût réel final officiel n'est disponible. Un montant de USD 2.42 milliards annoncé en 2023 concerne un refinancement, et non le coût de construction.",
+        "financing": "ENEC détient 82% et KEPCO 18%. Le financement a d'abord fait appel au crédit coréen à l'exportation, puis à des banques des EAU. Cela a réduit l'incertitude financière, mais maintenu les risques au sein d'institutions soutenues par les pouvoirs publics.",
+        "fairReading": "Barakah montre de façon convaincante qu'une conception standard, des unités répétées, un fournisseur coréen expérimenté et une gouvernance stable du programme peuvent faire nettement mieux que les récents premiers projets occidentaux de leur type. Faute de coût final comparable, il ne permet pas d'affirmer avec certitude que le budget a été respecté."
+      },
+      "taishan-1-2": {
+        "schedule": "La construction a commencé en 2009 et 2010. La mise en service commerciale a suivi en décembre 2018 et septembre 2019. Les premiers objectifs publics pour 2013 et 2014 n'ont pas pu être suffisamment vérifiés dans les sources primaires accessibles et ne sont donc pas utilisés comme données de calendrier.",
+        "cost": "Aucun coût initial et final officiel consolidé, avec une année de prix et un périmètre clairs, n'est disponible. Un pourcentage précis de dépassement donnerait donc une impression de certitude supérieure à ce que permettent les données.",
+        "financing": "Le projet a été réalisé par une coentreprise dirigée par le groupe CGN, contrôlé par l'État, avec EDF et un partenaire régional chinois. L'actionnariat lié à l'État et un programme chinois de construction bien établi ont façonné son environnement de financement et de réalisation.",
+        "fairReading": "Taishan montre qu'une paire d'EPR peut être achevée plus rapidement qu'Olkiluoto ou Flamanville. Des données insuffisamment comparables sur les coûts et les objectifs initiaux empêchent d'affirmer avec certitude que le projet a respecté le calendrier ou le budget."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Une comparaison équitable des systèmes nucléaire et renouvelable",
+    "metaDescription": "Des règles pour comparer des portefeuilles complets d'électricité bas carbone répondant aux mêmes demande, échéance et fiabilité.",
+    "title": "Comparer des systèmes, pas des technologies isolées",
+    "intro": "Un réacteur et un parc éolien ne rendent pas le même service. Un réacteur ne constitue pas non plus un système électrique complet. Une comparaison équitable porte sur des portefeuilles qui répondent aux mêmes demande, contrainte carbone, année cible et norme de fiabilité.",
+    "principleHeading": "Le périmètre commun",
+    "principleText": "Un portefeuille peut choisir l'efficacité, l'éolien, le solaire, l'hydraulique, les réseaux, le stockage, la demande flexible et d'autres ressources bas carbone pilotables. Le second dispose des mêmes choix, auxquels s'ajoute le nouveau nucléaire comme option et non comme obligation. Les deux partent du même réseau, de la même demande, des mêmes conditions météorologiques, limites d'importation, année de prix et scénarios de financement.",
+    "decisionHeading": "Distinguer quatre décisions nucléaires",
+    "decisions": [
+      {
+        "title": "Poursuivre l'exploitation d'un réacteur existant",
+        "text": "Une prolongation sûre de la durée de vie utilise un actif existant et peut être moins chère et plus rapide que toute nouvelle centrale. Elle nécessite une évaluation propre à chaque cas."
+      },
+      {
+        "title": "Construire un nouveau grand réacteur",
+        "text": "Un projet unique supporte des risques liés au site, à la conception, à la réalisation et au financement avant de produire de l'électricité."
+      },
+      {
+        "title": "Construire une série standardisée",
+        "text": "La répétition des constructions peut améliorer les performances, mais la comparaison doit financer et planifier l'ensemble du programme."
+      },
+      {
+        "title": "S'engager dans un programme de SMR",
+        "text": "Les affirmations relatives à la fabrication en usine et à l'apprentissage doivent être vérifiées à partir de plusieurs unités achevées, et non d'une prévision de fournisseur ou d'un seul projet pilote."
+      }
+    ],
+    "testsHeading": "Deux tests utiles",
+    "tests": [
+      {
+        "title": "Test de service",
+        "text": "Maintenir constants la demande, les émissions cumulées de carbone, l'année cible et la fiabilité. Comparer le coût complet du système."
+      },
+      {
+        "title": "Test budgétaire",
+        "text": "Maintenir constants le budget, l'année cible et la fiabilité. Comparer l'électricité bas carbone livrée et les émissions cumulées évitées."
+      }
+    ],
+    "includeHeading": "Ce que le total doit inclure",
+    "includeItems": [
+      "Construction, exploitation, combustible, démantèlement et déchets de la production",
+      "Financement, retard de construction et risque de dépassement",
+      "Réseaux, interconnexions et services de réseau",
+      "Stockage, flexibilité de la demande et capacité de réserve",
+      "Écrêtement, importations et émissions de l'électricité importée",
+      "Arrêts programmés, défaillances imprévues et livraison après l'année cible"
+    ],
+    "stressHeading": "Tester les années difficiles",
+    "stressText": "Utiliser plusieurs années météorologiques historiques et tester de longues périodes de faible production éolienne et solaire, la sécheresse, la chaleur, une forte demande, des importations restreintes, des chocs sur le prix des combustibles, des arrêts corrélés de réacteurs et des retards de construction. Publier des fourchettes, pas uniquement le cas moyen.",
+    "limitsHeading": "Ce que cette page peut affirmer",
+    "limitsText": "Il s'agit d'un cadre de comparaison, et non d'un modèle original du système électrique. Il ne désigne pas de vainqueur chiffré. Les résultats ne devraient être publiés que si les données d'entrée, les incertitudes et le calcul peuvent être examinés.",
+    "sourcesHeading": "Sources méthodologiques officielles"
+  },
+  "counterarguments": {
+    "metaTitle": "Les arguments les plus solides en faveur du nucléaire, avec des réponses équilibrées",
+    "metaDescription": "Sept arguments sérieux en faveur du nucléaire, ce qu'ils établissent, ce qui reste ouvert et les éléments qui modifieraient notre avis.",
+    "title": "Les objections les plus solides à notre position",
+    "intro": "Une argumentation crédible contre la priorité donnée aux nouveaux réacteurs doit répondre aux meilleures données du camp opposé. Chaque réponse précise ce qui est vrai, ce qui ne permet pas de trancher et ce qui modifierait notre évaluation.",
+    "labels": {
+      "true": "Ce qui est vrai",
+      "notDecisive": "Ce qui ne permet pas de trancher",
+      "changeAssessment": "Ce qui modifierait notre évaluation"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "L'énergie nucléaire est réellement bas carbone",
+        "true": "Oui. Le GIEC considère le nucléaire comme une source bas carbone déployable à grande échelle. Ses émissions sur l'ensemble du cycle de vie se situent dans la même fourchette basse que l'éolien et bien en dessous du gaz ou du charbon.",
+        "notDecisive": "C'est un argument solide contre la production fossile, mais il ne tranche pas le choix entre les solutions bas carbone. Le délai de construction, le financement et les émissions cumulées évitées avant l'échéance comptent aussi.",
+        "changeAssessment": "Nous donnerions la priorité aux nouveaux réacteurs lorsqu'une comparaison régionale transparente montre qu'ils évitent davantage d'émissions par euro avant la date cible, avec la même fiabilité."
+      },
+      {
+        "id": "firm-power",
+        "title": "Le nucléaire est utile lorsque la production éolienne et solaire est faible",
+        "true": "Les réacteurs produisent indépendamment du vent et de l'ensoleillement. Une production bas carbone pilotable et disponible en continu peut être précieuse dans un système dépendant de la météo.",
+        "notDecisive": "Les réacteurs connaissent aussi des arrêts programmés et imprévus. Les périodes de faible vent sont un problème de système auquel les réseaux, le stockage, la demande flexible, l'hydraulique et d'autres ressources propres pilotables peuvent répondre selon différentes combinaisons.",
+        "changeAssessment": "Le nucléaire gagnerait en poids si des modèles horaires couvrant plusieurs années météorologiques montraient qu'il assure la même fiabilité à moindre coût et de façon plus robuste, après prise en compte de tous les coûts de secours et de réseau."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "La France, la Suède et l'Ontario montrent que le nucléaire fonctionne",
+        "true": "Ils montrent que le nucléaire peut représenter une grande part d'un système électrique fiable et très bas carbone. Il serait erroné d'écarter ces résultats.",
+        "notDecisive": "Ces systèmes ont été construits sur plusieurs décennies et utilisent également l'hydraulique, les renouvelables, les réseaux et les échanges. Leurs performances actuelles n'établissent ni le coût actuel ni le délai de livraison d'un nouveau réacteur.",
+        "changeAssessment": "L'argument serait plus solide si un programme actuel reproduisait ces résultats avec des coûts, des délais et une allocation des risques transparents en Europe."
+      },
+      {
+        "id": "successful-builds",
+        "title": "La Corée, la Chine et les EAU construisent avec plus de succès",
+        "true": "Des unités coréennes et chinoises récentes montrent qu'une construction en cinq à six ans environ est possible, tandis que les EAU ont achevé un programme standardisé de quatre unités. Le nucléaire ne prend pas toujours quinze ans.",
+        "notDecisive": "Les dates ne prouvent pas la maîtrise des coûts. Des conceptions matures, des commandes répétées, des fournisseurs expérimentés, une réglementation stable et un financement soutenu par l'État ne sont pas forcément transposables à un nouveau marché.",
+        "changeAssessment": "Une conception répétée et autorisée, une équipe de réalisation expérimentée ainsi qu'un examen indépendant des coûts, du calendrier et de la répartition des risques rendraient un projet beaucoup plus convaincant."
+      },
+      {
+        "id": "land-use",
+        "title": "Le nucléaire occupe peu de terrain",
+        "true": "Le nucléaire obtient de bons résultats pour l'occupation des sols et l'utilisation de matériaux en vrac par unité d'électricité.",
+        "notDecisive": "Les comparaisons doivent porter sur le même périmètre. La majeure partie du terrain d'un parc éolien n'est pas physiquement occupée, le solaire en toiture ajoute peu d'emprise au sol, et le nucléaire a aussi une empreinte liée aux mines, au refroidissement et aux déchets.",
+        "changeAssessment": "Le nucléaire gagne en valeur lorsque le foncier ou la biodiversité constitue la contrainte déterminante et que l'usage partagé, les toitures, la production en mer et les réseaux ne permettent pas de la résoudre."
+      },
+      {
+        "id": "germany",
+        "title": "L'Allemagne a fermé des centrales nucléaires tout en continuant à brûler du charbon",
+        "true": "L'Allemagne a retiré une production bas carbone disponible avant de sortir du charbon. Là où le maintien des réacteurs aurait remplacé une production fossile, les émissions auraient été plus faibles. Les prolongations sûres de durée de vie peuvent aussi être peu coûteuses.",
+        "notDecisive": "Cela ne démontre pas l'intérêt de nouvelles constructions. La production au charbon et les émissions allemandes ont diminué en 2023, de sorte que le bilan observé ne confirme pas non plus l'affirmation simpliste selon laquelle la sortie aurait automatiquement accru l'usage du charbon.",
+        "changeAssessment": "Nous sommes favorables à une évaluation séparée des centrales existantes et à la poursuite de leur exploitation lorsque l'autorité de sûreté l'approuve, que le coût est inférieur à celui d'une solution équivalente et qu'un remplacement de la production fossile est démontré."
+      },
+      {
+        "id": "smr",
+        "title": "Les SMR pourraient résoudre le problème des coûts et des délais",
+        "true": "Des projets plus petits, une production en usine et des modules répétés pourraient réduire l'exposition financière individuelle et le risque de construction. Les progrès techniques et réglementaires sont réels.",
+        "notDecisive": "Une conception plausible n'est pas un prix de marché démontré. Les économies exigent des premiers projets réussis, de nombreuses commandes répétées, des chaînes d'approvisionnement fonctionnelles et un apprentissage suffisant pour compenser la perte d'économies d'échelle.",
+        "changeAssessment": "Plusieurs centrales standardisées livrées à des clients différents, avec des coûts, des délais et des performances d'exploitation vérifiés de façon indépendante, modifieraient sensiblement notre avis."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "À propos, méthode d'évaluation des données et corrections",
+    "metaDescription": "Qui est responsable de ce projet, comment les sources et l'IA sont utilisées, et quelles sont les limites de son expertise et de sa révision.",
+    "title": "À propos de ce projet",
+    "intro": "Ce projet indépendant d'information du public défend l'idée que les nouveaux réacteurs nucléaires ne devraient pas constituer la première priorité de la politique climatique. Sa position est explicite afin que chaque lecteur puisse juger par lui-même les données et leur présentation.",
+    "scopeHeading": "Périmètre",
+    "scopeText": "Le site porte principalement sur les décisions relatives aux nouveaux réacteurs en Europe. La prolongation des centrales existantes est traitée séparément. Il n'affirme ni que l'énergie nucléaire est fortement carbonée, ni que chaque projet de réacteur échoue.",
+    "authorHeading": "Responsabilité éditoriale",
+    "authorText": "Jodie O. rédige et maintient le projet et est titulaire d'un MSc in Environmental Governance. Le mémoire de master comparait les stratégies électriques européennes.",
+    "qualificationLimit": "Cette formation est pertinente pour la politique énergétique, mais ne constitue pas une qualification en ingénierie nucléaire. Le site n'a pas été évalué par des pairs.",
+    "sourceHeading": "Politique relative aux sources",
+    "sourceText": "Les sources primaires et officielles sont privilégiées. Les affirmations doivent identifier la page, le tableau ou la section concernée, respecter les périmètres de coût et de date, et distinguer les faits rapportés de notre interprétation.",
+    "reviewHeading": "Processus de révision",
+    "reviewText": "Les affirmations importantes sont vérifiées dans la source liée avant publication. Les éléments contradictoires et les cas favorables au nucléaire sont conservés lorsqu'ils sont pertinents. Les dates de révision indiquent une vérification éditoriale, et non une certification externe.",
+    "aiHeading": "Utilisation de l'intelligence artificielle",
+    "aiText": "L'IA a contribué aux recherches, à la rédaction, à la traduction, au code et aux illustrations. Elle n'est pas considérée comme une source. Jodie O. choisit les éléments probants, révise le texte et assume la responsabilité éditoriale du résultat publié.",
+    "translationHeading": "Traductions",
+    "translationText": "L'anglais est le texte de référence. Les versions dans d'autres langues sont assistées par machine et n'ont pas encore été relues par des personnes de langue maternelle, sauf indication contraire explicite dans leur statut.",
+    "fundingHeading": "Financement et intérêts",
+    "fundingText": "Aucun financement externe ni soutien matériel n'a été déclaré.",
+    "correctionsHeading": "Corrections",
+    "correctionsText": "Les erreurs peuvent être signalées dans le dépôt GitHub public. Les corrections substantielles doivent préciser ce qui a changé, pourquoi, et quelle source justifie la révision.",
+    "changeLogHeading": "Journal des modifications",
+    "changeLogText": "Les révisions des sources et du contenu sont consignées dans l'historique du dépôt. La révision affichée sur chaque page indique la version du texte et des données utilisée pour la générer."
+  }
+}

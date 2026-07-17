@@ -1,0 +1,239 @@
+{
+  "code": "lt",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Pradžia",
+    "projects": "Projektų rezultatai",
+    "systemComparison": "Sistemų palyginimas",
+    "counterarguments": "Stipriausi prieštaravimai",
+    "about": "Apie projektą ir metodą"
+  },
+  "common": {
+    "skipToContent": "Pereiti prie turinio",
+    "primaryNavigation": "Pagrindinė navigacija",
+    "evidenceReviewed": "Įrodymai patikrinti",
+    "updated": "Atnaujinta",
+    "translationStatus": "Vertimo būsena",
+    "master": "Pirminis tekstas",
+    "machineAssisted": "Versta su automatine pagalba",
+    "editorReviewed": "Redakcijos patikrinta",
+    "nativeReviewed": "Patikrinta gimtakalbio",
+    "sources": "Šaltiniai",
+    "openSource": "Atvirasis kodas",
+    "dataDownloads": "Duomenų atsisiuntimas",
+    "downloadJson": "Atsisiųsti JSON",
+    "downloadCsv": "Atsisiųsti CSV",
+    "unknown": "Nežinoma",
+    "notComparable": "Tiesiogiai nepalyginama",
+    "planned": "Planuota",
+    "currentOrActual": "Dabartinė arba faktinė",
+    "constructionStart": "Statybos pradžia",
+    "commercialOperation": "Komercinė eksploatacija",
+    "costEvidence": "Duomenys apie sąnaudas",
+    "financingRisk": "Finansavimas ir rizika",
+    "fairReading": "Subalansuotas vertinimas",
+    "method": "Metodas",
+    "limitations": "Ribotumai",
+    "corrections": "Pataisymai",
+    "github": "GitHub saugykla",
+    "backToTop": "Grįžti į pradžią"
+  },
+  "projects": {
+    "metaTitle": "Branduolinės energetikos projektų rezultatai: pažadai ir baigtis",
+    "metaDescription": "Šaltiniais pagrįstas šešių naujausių branduolinių statybos programų terminų, sąnaudų ir finansavimo palyginimas.",
+    "title": "Pažadai ir baigtis",
+    "intro": "Šeši projektai rodo labai skirtingus branduolinių elektrinių statybos rezultatus. Europoje ir JAV pirmą kartą statyti projektai gerokai viršijo ankstyvuosius terminus, o standartizuotos programos Azijoje ir JAE buvo sėkmingesnės. Šie duomenys nepagrindžia vieno universalaus teiginio apie statybos trukmę ar sąnaudas.",
+    "leadFinding": "Ryškiausias dėsningumas yra sąlyginis: brandūs projektai, kartotinė statyba ir patyrusios tiekimo grandinės pagerina įgyvendinimą. Tačiau dėl finansavimo struktūros ir skirtingų sąnaudų ribų paprasti reitingai išlieka nepatikimi.",
+    "methodHeading": "Kaip atliekamas palyginimas",
+    "methodText": [
+      "Kai įmanoma, datos nustatomos pagal oficialias statybos pradžios ir komercinės eksploatacijos apibrėžtis. Prijungimas prie tinklo nelaikomas komercine eksploatacija.",
+      "Pradinės ir dabartinės sąnaudos lyginamos tik tada, kai pakankamai aiškūs kainų metai, projekto apimtis, blokų skaičius ir finansavimo traktavimas.",
+      "Savininko sąnaudos, tiekėjo nuostoliai, statybos sąnaudos be finansavimo ir visos finansavimo sąnaudos yra skirtingi rodikliai. Jie nesujungiami į vieną pagrindinį skaičių.",
+      "Kiekvienu atveju pateikiamas stipriausias subalansuotas vertinimas, įskaitant sėkmingą branduolinių projektų įgyvendinimą patvirtinančius įrodymus."
+    ],
+    "chartHeading": "Terminų laikymasis",
+    "chartIntro": "Diagramoje anksčiausiai paskelbtas veiklos pradžios tikslas lyginamas su faktine komercine eksploatacija arba dabartiniu tikslu, jei statyba dar vyksta.",
+    "chartCaveat": "Ankstyvieji tikslai ir oficialios statybos datos nurodo skirtingus projekto etapus. Atvejų pastabose šie skirtumai išlaikomi.",
+    "caseHeading": "Pastabos apie projektus",
+    "caseIntro": "Toliau pateiktuose sąnaudų aprašymuose atskiriamos nominaliosios ir realiosios kainos, finansavimas ir nuosavybės dalys. Nežinomos vertės taip ir žymimos.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Statyba prasidėjo 2007 m. gruodį. Iš pradžių eksploataciją tikėtasi pradėti 2012 m. Pirmą kartą prie tinklo prijungta 2024 m. gruodį, o visa galia pasiekta 2025 m. gruodį. PRIS vis dar nenurodo komercinės eksploatacijos datos.",
+        "cost": "Pradinė sąmata buvo apie EUR 3.3 mlrd., o suvestiniuose įrodymuose aiškus kainų pagrindas nenurodytas. Dabartinė EDF statybos sąmata yra EUR 13.2 mlrd. 2015 m. kainomis, neįskaitant statybos laikotarpio palūkanų. Prancūzijos Audito Rūmai 2020 m. apskaičiavo EUR 19.1 mlrd. 2015 m. kainomis pagal platesnę apimtį, apimančią finansavimą, tačiau rėmėsi jau pasenusia užbaigimo prielaida. Šie skaičiai apima skirtingas ribas.",
+        "financing": "EDF projektą finansavo savo balanse. Kadangi bendrovę kontroliuoja valstybė, didelė statybos ir finansavimo rizikos dalis galiausiai tenka bendrovei ir jos viešajam akcininkui.",
+        "fairReading": "Flamanville buvo pirmasis Prancūzijoje pastatytas EPR po ilgos statybų pertraukos. Nepakankama projekto branda, kokybės trūkumai ir prarasta pramonės patirtis yra perspėjimas apie programos paleidimą iš naujo, o ne visuotinė taisyklė kiekvienam reaktoriui."
+      },
+      "olkiluoto-3": {
+        "schedule": "Statyba prasidėjo 2005 m. rugpjūtį. Komercinės eksploatacijos tikėtasi iki 2009 m. balandžio pabaigos, o ji prasidėjo 2023 m. gegužę. Galutinis perdavimas TVO įvyko 2025 m. birželį.",
+        "cost": "Pradinė fiksuotos kainos statybos iki visiško parengimo sutartis siekė apie EUR 3 mlrd. TVO bendras savo investicijas įvertino EUR 5.5 mlrd. 2018 m.; galutinės savininko sąnaudos nepaskelbtos. Tiekėjo nuostolių negalima tiesiog pridėti prie savininko sąnaudų.",
+        "financing": "TVO savininko įsipareigojimus finansavo pagal Suomijos Mankala modelį. Fiksuotos kainos statybos iki visiško parengimo sutartis didelę statybos pabrangimo rizikos dalį perkėlė Areva-Siemens tiekėjų konsorciumui, po to vyko arbitražas ir buvo sudarytas susitarimas.",
+        "fairReading": "Olkiluoto 3 dabar tiekia daug mažo anglies dioksido pėdsako elektros. Jis pagamino 10.38 TWh 2025 m. be neplanuotų pertrūkių. Tai nepanaikina itin ilgo statybos vėlavimo, bet parodo veikiančios elektrinės vertę."
+      },
+      "vogtle-3-4": {
+        "schedule": "Branduolinės dalies statyba prasidėjo 2013 m. Tuo metu blokų tikėtasi maždaug 2016 ir 2017 m.; komercinė eksploatacija prasidėjo 2023 m. liepą ir 2024 m. balandį.",
+        "cost": "Georgia Power 45.7% daliai buvo patvirtinta USD 4.418 mlrd. kapitalo 2009 m. Dabartinis skaičius yra apie USD 10.7 mlrd. grynojo kapitalo po garantijų ir grąžinimų, taip pat apie USD 3.53 mlrd. finansavimo. Oficialios konsoliduotos galutinės visų savininkų sumos nėra, todėl šios dalies negalima proporcingai didinti.",
+        "financing": "Projektas sujungė energetikos bendrovių investicijas, reguliuojamą sąnaudų susigrąžinimą ir iki USD 12 mlrd. JAV federalinių paskolų garantijų. Westinghouse bankrotas papildomą užbaigimo riziką perkėlė savininkams, o tai turėjo svarbių pasekmių klientams ir akcininkams.",
+        "fairReading": "Vogtle užbaigė du standartizuotus AP1000 blokus ir atkūrė JAV gebėjimą įgyvendinti tokius projektus, tačiau tik po ilgo vėlavimo ir didelio sąnaudų augimo. Vėlesni projektai gali pasimokyti iš šios patirties, bet pirmosios programos faktiniai rezultatai tebėra svarbūs."
+      },
+      "hinkley-point-c": {
+        "schedule": "Oficiali branduolinės dalies statyba prasidėjo 2018 m. gruodį. Pradinėje programoje 1 bloką planuota paleisti iki 2025 m. pabaigos. Dabar EDF prognozuoja 2030 m. Tai tebėra prognozė, o ne eksploatacijos rezultatas.",
+        "cost": "EDF sąmata išaugo nuo GBP 18.1 mlrd. iki GBP 35 mlrd., abi sumos nurodytos 2015 m. svarais. Ankstesnės EDF apibrėžtys neįtraukė statybos laikotarpio palūkanų ir valiutų kursų poveikio; naujausiame trumpame pranešime visa apimtis nepakartojama. EDF teigia, kad dar dvylika mėnesių pridėtų apie GBP 1 mlrd. 2015 m. svarais.",
+        "financing": "Statybą finansuoja EDF ir CGN. Pradėjus gamybą pajamas kartu su Jungtinės Karalystės garantija remia 35 metų su infliacija susieta Contract for Difference. Vystytojas prisiima statybos riziką, o vartotojai per sutartį prisiima dalį ilgalaikės kainų rizikos.",
+        "fairReading": "Hinkley pajamų ir rizikos struktūra yra aiškesnė, nei leidžia manyti paprasta viešosios subsidijos etiketė. Kartu tai dar vienas Europos EPR, kurio terminai ir statybos sąnaudos smarkiai išaugo."
+      },
+      "barakah-1-4": {
+        "schedule": "Keturių APR-1400 blokų statyba prasidėjo 2012-2015 m. Komercinė jų eksploatacija pradėta nuo 2021 m. balandžio iki 2024 m. rugsėjo, kiekvieno bloko statybai trukus maždaug devynerius metus.",
+        "cost": "Pranešta, kad pradinė KEPCO sutartis siekė apie KRW 20 trilijonų, tačiau jos kainų pagrindas ir tiksli apimtis neaiškūs, o oficialios galutinės sumos nėra. Nurodyta USD 2.42 mlrd. suma, apie kurią pranešta 2023 m., susijusi su refinansavimu, o ne statybos sąnaudomis.",
+        "financing": "ENEC priklauso 82%, o KEPCO 18%. Iš pradžių finansavimui naudotas Korėjos eksporto kreditas, vėliau JAE bankai. Tai sumažino finansavimo neapibrėžtumą, tačiau rizika liko valstybės remiamose institucijose.",
+        "fairReading": "Barakah yra tvirtas įrodymas, kad standartinis projektas, kartotiniai blokai, patyręs Korėjos tiekėjas ir stabili programos valdysena gali duoti daug geresnių rezultatų nei naujausi Vakarų pirmieji projektai. Neturint palyginamų galutinių sąnaudų, negalima tvirtai teigti, kad projektas neviršijo biudžeto."
+      },
+      "taishan-1-2": {
+        "schedule": "Statyba prasidėjo 2009 ir 2010 m. Komercinė eksploatacija pradėta 2018 m. gruodį ir 2019 m. rugsėjį. Viešai skelbtų pradinių 2013 ir 2014 m. tikslų nepavyko pakankamai patikimai patikrinti prieinamuose pirminiuose šaltiniuose, todėl jie nenaudojami kaip tvarkaraščio duomenys.",
+        "cost": "Oficialių konsoliduotų pradinių ir galutinių sąnaudų su aiškiais kainų metais ir apimtimi nėra. Todėl tikslus pabrangimo procentas sudarytų didesnio tikrumo įspūdį, nei leidžia įrodymai.",
+        "financing": "Projektą įgyvendino valstybės kontroliuojamos CGN grupės vadovaujama bendra įmonė su EDF ir regioniniu Kinijos partneriu. Su valstybe susijusi nuosavybė ir įsitvirtinusi Kinijos statybos programa formavo finansavimo ir įgyvendinimo aplinką.",
+        "fairReading": "Taishan rodo, kad EPR porą galima užbaigti greičiau nei Olkiluoto ar Flamanville. Nepakankamai palyginami sąnaudų ir pradinių tikslų duomenys neleidžia tvirtai teigti, kad ji buvo užbaigta laiku ar neviršijant biudžeto."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Sąžiningas branduolinės ir atsinaujinančiosios energetikos sistemų palyginimas",
+    "metaDescription": "Taisyklės visiems mažo anglies dioksido pėdsako elektros portfeliams palyginti pagal tą pačią paklausą, terminą ir patikimumą.",
+    "title": "Lyginkite sistemas, o ne pavienes technologijas",
+    "intro": "Reaktorius ir vėjo elektrinių parkas neteikia tos pačios paslaugos. Pats reaktorius taip pat nėra visa elektros energetikos sistema. Sąžiningame vertinime lyginami portfeliai, kurie tenkina tą pačią paklausą, anglies dioksido ribą, tikslinius metus ir patikimumo standartą.",
+    "principleHeading": "Bendros ribos",
+    "principleText": "Vienas portfelis gali rinktis energijos vartojimo efektyvumą, vėjo, saulės ir hidroenergiją, tinklus, kaupimą, lanksčią paklausą ir kitus patikimai prieinamus mažo anglies dioksido pėdsako išteklius. Antrasis turi tas pačias galimybes ir papildomai gali, bet neprivalo, rinktis naują branduolinę energetiką. Abiem taikomi tas pats tinklas, paklausa, orai, importo ribos, kainų metai ir finansavimo scenarijai.",
+    "decisionHeading": "Atskirai vertinkite keturis branduolinės energetikos sprendimus",
+    "decisions": [
+      {
+        "title": "Tęsti esamo reaktoriaus eksploatavimą",
+        "text": "Saugiai pratęsus eksploatavimo laiką naudojamas esamas turtas, todėl tai gali būti pigiau ir greičiau už bet kokią naują elektrinę. Kiekvieną atvejį reikia vertinti atskirai."
+      },
+      {
+        "title": "Pastatyti vieną naują didelį reaktorių",
+        "text": "Vienam projektui tenka vietos, projektavimo, įgyvendinimo ir finansavimo rizika dar prieš pradedant gaminti elektrą."
+      },
+      {
+        "title": "Statyti standartizuotą seriją",
+        "text": "Kartotinė statyba gali pagerinti rezultatus, tačiau lyginant būtina finansuoti ir suplanuoti visą programą."
+      },
+      {
+        "title": "Įsipareigoti vykdyti SMR programą",
+        "text": "Teiginius apie gamyklinę gamybą ir mokymąsi reikėtų tikrinti pagal kelis užbaigtus blokus, o ne tiekėjo prognozę ar vieną bandomąjį projektą."
+      }
+    ],
+    "testsHeading": "Du naudingi bandymai",
+    "tests": [
+      {
+        "title": "Paslaugos bandymas",
+        "text": "Nekeisti paklausos, bendro išmetamo anglies dioksido kiekio, tikslinių metų ir patikimumo. Palyginti visas sistemos sąnaudas."
+      },
+      {
+        "title": "Biudžeto bandymas",
+        "text": "Nekeisti biudžeto, tikslinių metų ir patikimumo. Palyginti patiektą mažo anglies dioksido pėdsako elektrą ir bendrą išvengtą išmetamųjų teršalų kiekį."
+      }
+    ],
+    "includeHeading": "Kas turi būti įtraukta į bendrą sumą",
+    "includeItems": [
+      "Gamybos objektų statyba ir eksploatacija, kuras, eksploatavimo nutraukimas ir atliekos",
+      "Finansavimas, statybos vėlavimas ir pabrangimo rizika",
+      "Tinklai, jungtys ir tinklo paslaugos",
+      "Kaupimas, paklausos lankstumas ir rezerviniai pajėgumai",
+      "Gamybos ribojimas, importas ir importuotos elektros išmetamieji teršalai",
+      "Planuojami sustabdymai, netikėti gedimai ir pateikimas po tikslinių metų"
+    ],
+    "stressHeading": "Tikrinkite sudėtingus metus",
+    "stressText": "Naudokite kelis istorinių orų metus ir tikrinkite ilgalaikę mažą vėjo bei saulės gamybą, sausrą, karštį, didelę paklausą, ribotą importą, kuro kainų šuolius, tarpusavyje susijusius reaktorių sustojimus ir statybos vėlavimą. Skelbkite intervalus, ne vien vidutinį atvejį.",
+    "limitsHeading": "Ką šiame puslapyje galima teigti",
+    "limitsText": "Tai palyginimo taisyklių rinkinys, o ne originalus elektros energetikos sistemos modelis. Jis neskelbia skaitinio laimėtojo. Rezultatus reikėtų skelbti tik tada, kai galima patikrinti įvesties duomenis, neapibrėžtumą ir skaičiavimą.",
+    "sourcesHeading": "Oficialūs metodikos šaltiniai"
+  },
+  "counterarguments": {
+    "metaTitle": "Stipriausi argumentai už branduolinę energetiką ir sąžiningi atsakymai",
+    "metaDescription": "Septyni rimti argumentai už branduolinę energetiką, ką jie įrodo, kas lieka neatsakyta ir kokie įrodymai pakeistų mūsų vertinimą.",
+    "title": "Stipriausi prieštaravimai mūsų pozicijai",
+    "intro": "Patikimi argumentai prieš pirmenybę naujiems reaktoriams turi nagrinėti geriausius kitos pusės įrodymus. Kiekviename atsakyme nurodoma, kas tiesa, ko tai nenulemia ir kas pakeistų mūsų vertinimą.",
+    "labels": {
+      "true": "Kas yra tiesa",
+      "notDecisive": "Ko tai nenulemia",
+      "changeAssessment": "Kas pakeistų mūsų vertinimą"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Branduolinė energetika iš tiesų yra mažo anglies dioksido pėdsako",
+        "true": "Taip. IPCC branduolinę energetiką įvardija kaip plačiu mastu diegiamą mažo anglies dioksido pėdsako šaltinį. Viso gyvavimo ciklo išmetamieji teršalai yra tame pačiame žemame intervale kaip vėjo energetikos ir gerokai mažesni nei dujų ar anglių.",
+        "notDecisive": "Tai stiprus argumentas prieš iškastinio kuro gamybą, tačiau jis nenulemia pasirinkimo tarp mažo anglies dioksido pėdsako variantų. Taip pat svarbi statybos trukmė, finansavimas ir iki termino bendrai išvengtas išmetamųjų teršalų kiekis.",
+        "changeAssessment": "Pirmenybę naujiems reaktoriams teiktume ten, kur skaidrus regioninis palyginimas rodo, kad iki tikslinės datos ir esant tam pačiam patikimumui jie leidžia išvengti daugiau teršalų už vieną euro."
+      },
+      {
+        "id": "firm-power",
+        "title": "Branduolinė energetika padeda, kai vėjo ir saulės gamyba maža",
+        "true": "Reaktoriai gamina nepriklausomai nuo vėjo ir saulės šviesos. Dispečerinė, visą parą prieinama mažo anglies dioksido pėdsako galia gali būti vertinga nuo orų priklausomoje sistemoje.",
+        "notDecisive": "Reaktoriai taip pat turi planuojamų ir netikėtų sustojimų. Mažo vėjo laikotarpiai yra sistemos problema, kurią įvairiais deriniais gali spręsti tinklai, kaupimas, lanksti paklausa, hidroenergija ir kiti stabilūs švarūs ištekliai.",
+        "changeAssessment": "Branduolinė energetika įgytų daugiau svorio, jei valandiniai kelių orų metų modeliai parodytų, kad įskaičiavus visas rezervų ir tinklo sąnaudas ji tokį pat patikimumą pasiekia pigiau ir atspariau."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Prancūzija, Švedija ir Ontarijas rodo, kad branduolinė energetika veikia",
+        "true": "Jos rodo, kad branduolinė energetika gali sudaryti didelę patikimos, labai mažai teršiančios elektros sistemos dalį. Būtų klaidinga atmesti šiuos rezultatus.",
+        "notDecisive": "Šios sistemos kurtos dešimtmečius ir taip pat naudoja hidroenergiją, atsinaujinančius išteklius, tinklus bei prekybą. Dabartiniai jų rezultatai nenustato šiandieninės naujo reaktoriaus kainos ar pateikimo laiko.",
+        "changeAssessment": "Stipresnis įrodymas būtų dabartinė programa, kuri šiuos rezultatus pakartotų su skaidriomis Europos sąnaudomis, terminais ir rizikos paskirstymu."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korėja, Kinija ir JAE stato sėkmingiau",
+        "true": "Naujausi Korėjos ir Kinijos blokai rodo maždaug penkerių-šešerių metų statybą, o JAE užbaigė standartizuotą keturių blokų programą. Branduolinė statyba ne visada trunka penkiolika metų.",
+        "notDecisive": "Datos neįrodo sąnaudų kontrolės. Brandūs projektai, kartotiniai užsakymai, patyrę tiekėjai, stabilus reguliavimas ir valstybės remiamas finansavimas gali būti neperkeliami į naują rinką.",
+        "changeAssessment": "Licencijuotas kartotinis projektas, patyrusi įgyvendinimo komanda ir nepriklausomai patikrintos sąnaudos, terminai bei rizikos paskirstymas pasiūlymą labai sustiprintų."
+      },
+      {
+        "id": "land-use",
+        "title": "Branduolinei energetikai reikia nedaug žemės",
+        "true": "Branduolinė energetika pasižymi nedideliu žemės užėmimu ir birių medžiagų naudojimu vienam elektros energijos vienetui.",
+        "notDecisive": "Palyginimuose turi būti naudojamos vienodos ribos. Didžioji dalis vėjo parko teritorijos nėra fiziškai užimta, saulės moduliai ant stogų beveik neprideda žemės naudojimo, o branduolinė energetika taip pat daro poveikį per kasybą, aušinimą ir atliekas.",
+        "changeAssessment": "Branduolinės energetikos vertė didėja ten, kur žemė arba biologinė įvairovė yra pagrindinis ribojantis veiksnys ir to negali išspręsti bendras žemės naudojimas, stogai, jūrinė gamyba ar tinklai."
+      },
+      {
+        "id": "germany",
+        "title": "Vokietija uždarė branduolines elektrines, nors vis dar degino anglis",
+        "true": "Vokietija pašalino prieinamą mažo anglies dioksido pėdsako gamybą prieš atsisakydama anglių. Ten, kur tolesnė reaktorių gamyba būtų pakeitusi iškastinę gamybą, išmetamųjų teršalų būtų buvę mažiau. Saugus eksploatacijos pratęsimas taip pat gali būti nebrangus.",
+        "notDecisive": "Tai neįrodo naujos statybos būtinybės. Vokietijos gamyba iš anglių ir išmetamieji teršalai 2023 m. sumažėjo, todėl faktiniai duomenys taip pat nepagrindžia paprasto teiginio, kad pasitraukimas automatiškai padidino anglių naudojimą.",
+        "changeAssessment": "Pritariame atskiram esamų elektrinių vertinimui ir eksploatacijos pratęsimui, kai reguliuotojas tai patvirtina, sąnaudos yra mažesnės už lygiavertę alternatyvą ir akivaizdžiai pakeičiama iškastinė gamyba."
+      },
+      {
+        "id": "smr",
+        "title": "SMR galėtų išspręsti sąnaudų ir terminų problemą",
+        "true": "Mažesni projektai, gamyba gamyklose ir kartotiniai moduliai galėtų sumažinti kiekvieno projekto finansinę riziką ir statybos riziką. Techninė ir reguliavimo pažanga yra reali.",
+        "notDecisive": "Tikėtinas projektas dar nėra įrodyta rinkos kaina. Sutaupymui reikia sėkmingų pirmųjų projektų, daug kartotinių užsakymų, veikiančių tiekimo grandinių ir pakankamo mokymosi, kad būtų atsverta prarasta masto ekonomija.",
+        "changeAssessment": "Kelios standartizuotos elektrinės, pateiktos skirtingiems klientams su nepriklausomai patikrintomis sąnaudomis, terminais ir veiklos rezultatais, iš esmės pakeistų mūsų požiūrį."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Apie projektą, įrodymų metodą ir pataisymus",
+    "metaDescription": "Kas atsakingas už projektą, kaip naudojami šaltiniai ir DI ir kokios yra kompetencijos bei peržiūros ribos.",
+    "title": "Apie šį projektą",
+    "intro": "Tai nepriklausomas viešas informacinis projektas, teigiantis, kad nauji branduoliniai reaktoriai neturėtų būti pirmasis klimato politikos prioritetas. Jo pozicija nurodyta atvirai, kad skaitytojai galėtų patys įvertinti įrodymus ir pasirinktą požiūrį.",
+    "scopeHeading": "Apimtis",
+    "scopeText": "Svetainėje daugiausia nagrinėjami sprendimai dėl naujų reaktorių Europoje. Esamų elektrinių eksploatacijos pratęsimas vertinamas atskirai. Neteigiama, kad branduolinė energetika yra tarši ar kad kiekvienas reaktoriaus projektas žlunga.",
+    "authorHeading": "Redakcinė atsakomybė",
+    "authorText": "Jodie O. rašo ir prižiūri projektą ir turi Environmental Governance MSc laipsnį. Magistro darbe buvo lyginamos Europos elektros energetikos strategijos.",
+    "qualificationLimit": "Ši patirtis svarbi energetikos politikai, tačiau tai nėra branduolinės inžinerijos kvalifikacija. Svetainė nebuvo recenzuota mokslininkų.",
+    "sourceHeading": "Šaltinių politika",
+    "sourceText": "Pirmenybė teikiama pirminiams ir oficialiems šaltiniams. Teiginiai turėtų nurodyti atitinkamą puslapį, lentelę ar skirsnį, išlaikyti sąnaudų ir datų ribas ir atskirti pateiktus faktus nuo mūsų interpretacijos.",
+    "reviewHeading": "Tikrinimo procesas",
+    "reviewText": "Esminiai teiginiai prieš paskelbiant tikrinami pagal susietą šaltinį. Prieštaringi įrodymai ir branduolinei energetikai palankūs atvejai paliekami, kai yra svarbūs. Tikrinimo datos rodo redakcinę patikrą, o ne išorinį patvirtinimą.",
+    "aiHeading": "Dirbtinio intelekto naudojimas",
+    "aiText": "DI padėjo atlikti tyrimą, rengti tekstus, versti, rašyti kodą ir kurti iliustracijas. Jis nelaikomas šaltiniu. Jodie O. pasirenka įrodymus, redaguoja tekstą ir prisiima redakcinę atsakomybę už paskelbtą rezultatą.",
+    "translationHeading": "Vertimai",
+    "translationText": "Pirminis tekstas yra anglų kalba. Versijos kitomis kalbomis parengtos su automatine pagalba ir dar nepatikrintos gimtakalbių, nebent jų būsenoje aiškiai nurodyta kitaip.",
+    "fundingHeading": "Finansavimas ir interesai",
+    "fundingText": "Apie išorinį finansavimą ar materialinę paramą nepranešta.",
+    "correctionsHeading": "Pataisymai",
+    "correctionsText": "Apie klaidas galima pranešti viešoje GitHub saugykloje. Esminiuose pataisymuose reikėtų nurodyti, kas ir kodėl pakeista bei kuris šaltinis pagrindžia pakeitimą.",
+    "changeLogHeading": "Pakeitimų žurnalas",
+    "changeLogText": "Šaltinių ir turinio pakeitimai registruojami saugyklos istorijoje. Kiekviename puslapyje rodoma redakcija nurodo jam generuoti naudotą teksto ir duomenų versiją."
+  }
+}

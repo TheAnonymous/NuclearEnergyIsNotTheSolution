@@ -1,0 +1,239 @@
+{
+  "code": "ro",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Pagina principală",
+    "projects": "Bilanțul proiectelor",
+    "systemComparison": "Compararea sistemelor",
+    "counterarguments": "Obiecții solide",
+    "about": "Despre proiect și metodă"
+  },
+  "common": {
+    "skipToContent": "Treci la conținut",
+    "primaryNavigation": "Navigare principală",
+    "evidenceReviewed": "Dovezi verificate",
+    "updated": "Actualizat",
+    "translationStatus": "Starea traducerii",
+    "master": "Text principal",
+    "machineAssisted": "Asistată automat",
+    "editorReviewed": "Verificată editorial",
+    "nativeReviewed": "Verificată de un vorbitor nativ",
+    "sources": "Surse",
+    "openSource": "Deschide sursa",
+    "dataDownloads": "Descărcări de date",
+    "downloadJson": "Descarcă JSON",
+    "downloadCsv": "Descarcă CSV",
+    "unknown": "Necunoscut",
+    "notComparable": "Nu este direct comparabil",
+    "planned": "Planificat",
+    "currentOrActual": "Actual sau realizat",
+    "constructionStart": "Începerea construcției",
+    "commercialOperation": "Exploatare comercială",
+    "costEvidence": "Dovezi privind costurile",
+    "financingRisk": "Finanțare și risc",
+    "fairReading": "Interpretare echilibrată",
+    "method": "Metodă",
+    "limitations": "Limitări",
+    "corrections": "Corecturi",
+    "github": "Depozit GitHub",
+    "backToTop": "Înapoi sus"
+  },
+  "projects": {
+    "metaTitle": "Bilanțul proiectelor nucleare: promisiuni și rezultate",
+    "metaDescription": "O comparație bazată pe surse a calendarelor, costurilor și finanțării pentru șase programe recente de construcții nucleare.",
+    "title": "Promisiuni și rezultate",
+    "intro": "Șase proiecte arată rezultate foarte diferite în construcția centralelor nucleare. Primele proiecte de acest tip din Europa și SUA au depășit cu mult calendarele inițiale, în timp ce programele standardizate din Asia și EAU au avut rezultate mai bune. Datele nu susțin o singură afirmație universală despre durata sau costul construcției.",
+    "leadFinding": "Cel mai clar tipar este condiționat: proiectele mature, construcția repetată și lanțurile de aprovizionare cu experiență îmbunătățesc realizarea. Structura finanțării și limitele costurilor fac în continuare nesigure clasamentele simple.",
+    "methodHeading": "Cum funcționează comparația",
+    "methodText": [
+      "Datele folosesc definițiile oficiale ale începerii construcției și exploatării comerciale, acolo unde sunt disponibile. Conectarea la rețea nu este considerată exploatare comercială.",
+      "Costurile inițiale și actuale sunt comparate numai dacă anul prețurilor, sfera proiectului, numărul de unități și tratamentul finanțării sunt suficient de clare.",
+      "Costul proprietarului, pierderea furnizorului, costul construcției fără finanțare și costul integral al finanțării sunt măsuri diferite. Ele nu sunt reunite într-o singură cifră de titlu.",
+      "Fiecare caz include cea mai solidă interpretare echilibrată, inclusiv dovezi care susțin realizarea cu succes a unor proiecte nucleare."
+    ],
+    "chartHeading": "Bilanțul calendarului",
+    "chartIntro": "Graficul compară cea mai timpurie țintă de exploatare declarată cu exploatarea comercială reală sau cu ținta actuală, dacă lucrările continuă.",
+    "chartCaveat": "Țintele inițiale și datele oficiale ale construcției folosesc etape diferite ale proiectului. Notele de caz păstrează aceste distincții.",
+    "caseHeading": "Note de caz",
+    "caseIntro": "Declarațiile de cost de mai jos mențin separate prețurile nominale și reale, finanțarea și cotele de proprietate. Valorile necunoscute rămân necunoscute.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Construcția a început în decembrie 2007. Exploatarea era prevăzută inițial în 2012. Prima conectare la rețea a urmat în decembrie 2024, iar puterea maximă în decembrie 2025. PRIS nu înregistrează încă o dată a exploatării comerciale.",
+        "cost": "Estimarea inițială era de aproximativ 3,3 miliarde EUR, fără o bază clară a prețurilor în sinteza dovezilor. Estimarea actuală a EDF pentru construcție este de 13,2 miliarde EUR la prețurile din 2015, fără dobânzile din timpul construcției. În 2020, Curtea de Conturi din Franța a estimat 19,1 miliarde EUR la prețurile din 2015 pe o bază mai largă, care includea finanțarea, dar a folosit o ipoteză de finalizare acum depășită. Cifrele măsoară limite diferite.",
+        "financing": "EDF a inclus proiectul în propriul bilanț. Proprietatea sa controlată de stat lasă în cele din urmă o parte substanțială a riscului de construcție și finanțare companiei și acționarului său public.",
+        "fairReading": "Flamanville a fost primul EPR construit în Franța după o lungă întrerupere a construcțiilor. Maturitatea proiectului, deficiențele de calitate și pierderea experienței industriale îl fac un avertisment privind relansarea unui program, nu o regulă universală pentru orice reactor."
+      },
+      "olkiluoto-3": {
+        "schedule": "Construcția a început în august 2005. Exploatarea comercială era așteptată până la sfârșitul lui aprilie 2009 și a început în mai 2023. Predarea finală către TVO a urmat în iunie 2025.",
+        "cost": "Contractul inițial la preț fix, la cheie, era de aproximativ 3 miliarde EUR. TVO și-a estimat investiția totală la 5,5 miliarde EUR în 2018. Costul final al proprietarului nu a fost publicat. Pierderile furnizorului nu trebuie pur și simplu adăugate costului proprietarului.",
+        "financing": "TVO și-a finanțat obligațiile de proprietar prin modelul finlandez Mankala. Un contract la preț fix, la cheie, a transferat mare parte din riscul depășirii costurilor de construcție consorțiului furnizor Areva-Siemens, urmat de arbitraj și acord.",
+        "fairReading": "Olkiluoto 3 furnizează acum o cantitate mare de electricitate cu emisii reduse. A produs 10,38 TWh în 2025 fără nicio întrerupere neplanificată. Aceasta nu șterge întârzierea extremă a construcției, dar consemnează valoarea centralei aflate în funcțiune."
+      },
+      "vogtle-3-4": {
+        "schedule": "Construcția nucleară a început în 2013. Unitățile erau atunci așteptate în jurul anilor 2016 și 2017. Exploatarea comercială a început în iulie 2023 și aprilie 2024.",
+        "cost": "Pentru cota de 45,7% a Georgia Power, în 2009 au fost certificate 4,418 miliarde USD sub formă de capital. Valoarea actuală este de aproximativ 10,7 miliarde USD capital net după garanții și rambursări, plus aproximativ 3,53 miliarde USD finanțare. Nu există un total final oficial consolidat pentru toți proprietarii, deci această cotă nu trebuie extrapolată.",
+        "financing": "Proiectul a combinat investiții ale companiilor de utilități, recuperarea reglementată a costurilor și garanții federale americane pentru împrumuturi de până la 12 miliarde USD. Falimentul Westinghouse a transferat proprietarilor riscuri suplimentare de finalizare, cu consecințe importante pentru clienți și acționari.",
+        "fairReading": "Vogtle a finalizat două unități AP1000 standardizate și a refăcut capacitatea de realizare din SUA, dar numai după o întârziere lungă și o creștere majoră a costurilor. Proiectele ulterioare pot învăța din acest efort, însă rezultatele reale ale primului program rămân relevante."
+      },
+      "hinkley-point-c": {
+        "schedule": "Construcția nucleară oficială a început în decembrie 2018. Programul inițial prevedea unitatea 1 pentru sfârșitul anului 2025. EDF estimează acum anul 2030. Aceasta rămâne o prognoză, nu un rezultat de exploatare.",
+        "cost": "Estimarea EDF a crescut de la 18,1 miliarde GBP la 35 miliarde GBP, ambele în lire din 2015. Definițiile mai vechi ale EDF excludeau dobânda din timpul construcției și efectele cursului valutar. Cea mai recentă actualizare scurtă nu repetă limita completă. EDF afirmă că alte douăsprezece luni ar adăuga aproximativ 1 miliard GBP în lire din 2015.",
+        "financing": "EDF și CGN finanțează construcția. Un contract pentru diferență pe 35 de ani, indexat cu inflația, susține veniturile după începerea producției, alături de o garanție britanică. Dezvoltatorul suportă riscul construcției, iar consumatorii suportă prin contract o parte din riscul de preț pe termen lung.",
+        "fairReading": "Hinkley oferă o structură a veniturilor și riscurilor mai clară decât sugerează eticheta simplă de subvenție publică. Rămâne însă un alt EPR european cu o creștere mare a calendarului și costurilor de construcție."
+      },
+      "barakah-1-4": {
+        "schedule": "Construcția celor patru unități APR-1400 a început între 2012 și 2015. Acestea au intrat în exploatare comercială din aprilie 2021 până în septembrie 2024, după aproximativ nouă ani de construcție pentru fiecare unitate.",
+        "cost": "Contractul inițial KEPCO a fost raportat la aproximativ 20 de mii de miliarde KRW, dar baza prețurilor și sfera exactă sunt neclare și nu este disponibil un cost final oficial. O valoare de 2,42 miliarde USD raportată în 2023 privește refinanțarea, nu costul construcției.",
+        "financing": "ENEC deține 82%, iar KEPCO 18%. Finanțarea a folosit inițial credite de export coreene și ulterior bănci din EAU. Aceasta a redus incertitudinea finanțării, dar a menținut riscurile în cadrul instituțiilor sprijinite de stat.",
+        "fairReading": "Barakah este o dovadă solidă că un proiect standard, unități repetate, un furnizor coreean experimentat și o guvernanță stabilă a programului pot avea rezultate mult mai bune decât proiectele occidentale recente, primele de acest tip. Fără un cost final comparabil, nu poate susține o afirmație fermă privind încadrarea în buget."
+      },
+      "taishan-1-2": {
+        "schedule": "Construcția a început în 2009 și 2010. Exploatarea comercială a urmat în decembrie 2018 și septembrie 2019. Țintele publice timpurii pentru 2013 și 2014 nu au putut fi verificate suficient de bine în sursele primare accesibile și, prin urmare, nu sunt folosite ca date de calendar.",
+        "cost": "Nu este disponibil un cost inițial și final oficial consolidat, cu un an al prețurilor și o sferă clare. Un procent exact al depășirii ar sugera așadar mai multă certitudine decât permit dovezile.",
+        "financing": "Proiectul a fost realizat de o întreprindere comună condusă de grupul CGN, controlat de stat, împreună cu EDF și un partener regional chinez. Proprietatea legată de stat și un program chinez de construcții consacrat i-au modelat mediul de finanțare și realizare.",
+        "fairReading": "Taishan arată că o pereche de EPR poate fi finalizată mai repede decât Olkiluoto sau Flamanville. Dovezile insuficient comparabile privind costurile și țintele inițiale împiedică o afirmație fermă că a fost realizat la timp sau în limita bugetului."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "O comparație echitabilă între sistemele nucleare și regenerabile",
+    "metaDescription": "Reguli pentru compararea portofoliilor complete de energie electrică cu emisii reduse, cu aceeași cerere, același termen și aceeași fiabilitate.",
+    "title": "Comparați sisteme, nu tehnologii izolate",
+    "intro": "Un reactor și un parc eolian nu oferă același serviciu. Nici un reactor nu este un sistem electric complet. Un test echitabil compară portofolii care satisfac aceeași cerere, aceeași limită de carbon, același an țintă și același standard de fiabilitate.",
+    "principleHeading": "Limita comună",
+    "principleText": "Un portofoliu poate alege eficiență, energie eoliană, solară și hidroelectrică, rețele, stocare, cerere flexibilă și alte resurse ferme cu emisii reduse. Al doilea are aceleași opțiuni, plus energia nucleară nouă ca posibilitate, nu ca cerință. Ambele pornesc de la aceeași rețea, cerere, vreme, limite de import, an al prețurilor și scenarii de finanțare.",
+    "decisionHeading": "Separați patru decizii privind energia nucleară",
+    "decisions": [
+      {
+        "title": "Continuarea unui reactor existent",
+        "text": "Prelungirea în siguranță a duratei de viață folosește un activ existent și poate fi mai ieftină și mai rapidă decât orice centrală nouă. Necesită propria evaluare de la caz la caz."
+      },
+      {
+        "title": "Construirea unui reactor mare nou",
+        "text": "Un singur proiect implică riscuri legate de amplasament, proiectare, realizare și finanțare înainte de a produce electricitate."
+      },
+      {
+        "title": "Construirea unei serii standardizate",
+        "text": "Construcția repetată poate îmbunătăți rezultatele, dar comparația trebuie să finanțeze și să planifice întregul program."
+      },
+      {
+        "title": "Angajamentul pentru un program SMR",
+        "text": "Afirmațiile privind fabricația și învățarea trebuie testate pe mai multe unități finalizate, nu pe prognoza unui furnizor sau pe un singur proiect-pilot."
+      }
+    ],
+    "testsHeading": "Două teste utile",
+    "tests": [
+      {
+        "title": "Testul serviciului",
+        "text": "Mențineți constante cererea, emisiile cumulate de carbon, anul țintă și fiabilitatea. Comparați costul integral al sistemului."
+      },
+      {
+        "title": "Testul bugetului",
+        "text": "Mențineți constante bugetul, anul țintă și fiabilitatea. Comparați electricitatea cu emisii reduse livrată și emisiile cumulate evitate."
+      }
+    ],
+    "includeHeading": "Ce trebuie să includă totalul",
+    "includeItems": [
+      "Construcția capacităților de producție, exploatarea, combustibilul, dezafectarea și deșeurile",
+      "Finanțarea, întârzierea construcției și riscul depășirii costurilor",
+      "Rețelele, interconexiunile și serviciile de rețea",
+      "Stocarea, flexibilitatea cererii și capacitatea de rezervă",
+      "Limitarea producției, importurile și emisiile electricității importate",
+      "Opririle planificate, defecțiunile neașteptate și livrarea după anul țintă"
+    ],
+    "stressHeading": "Testați anii dificili",
+    "stressText": "Rulați mai mulți ani meteorologici istorici și testați perioade prelungite cu producție eoliană și solară redusă, secetă, căldură, cerere mare, importuri restricționate, șocuri ale prețurilor combustibililor, opriri corelate ale reactoarelor și întârzieri ale construcției. Publicați intervale, nu doar cazul mediu.",
+    "limitsHeading": "Ce poate afirma această pagină",
+    "limitsText": "Acesta este un set de reguli de comparație, nu un model original al sistemului electric. Nu declară un câștigător numeric. Rezultatele ar trebui publicate numai atunci când datele de intrare, incertitudinea și calculul pot fi examinate.",
+    "sourcesHeading": "Surse metodologice oficiale"
+  },
+  "counterarguments": {
+    "metaTitle": "Cele mai puternice argumente pentru energia nucleară, cu răspunsuri echilibrate",
+    "metaDescription": "Șapte argumente serioase pro-nucleare, ce demonstrează, ce rămâne deschis și ce dovezi ne-ar schimba opinia.",
+    "title": "Cele mai puternice obiecții față de poziția noastră",
+    "intro": "O poziție credibilă împotriva prioritizării reactoarelor noi trebuie să răspundă celor mai bune dovezi ale celeilalte părți. Fiecare răspuns arată ce este adevărat, ce nu decide și ce ne-ar schimba evaluarea.",
+    "labels": {
+      "true": "Ce este adevărat",
+      "notDecisive": "Ce nu decide",
+      "changeAssessment": "Ce ne-ar schimba evaluarea"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Energia nucleară are într-adevăr emisii reduse de carbon",
+        "true": "Da. IPCC identifică energia nucleară drept o sursă cu emisii reduse, care poate fi extinsă. Emisiile pe ciclul de viață se află în același interval redus ca energia eoliană și mult sub gaz sau cărbune.",
+        "notDecisive": "Acesta este un argument puternic împotriva producției fosile, dar nu decide alegerea dintre opțiunile cu emisii reduse. Contează și durata construcției, finanțarea și emisiile cumulate evitate până la termen.",
+        "changeAssessment": "Am acorda prioritate reactoarelor noi acolo unde o comparație regională transparentă arată că evită mai multe emisii per euro până la data țintă, la aceeași fiabilitate."
+      },
+      {
+        "id": "firm-power",
+        "title": "Energia nucleară ajută atunci când producția eoliană și solară este redusă",
+        "true": "Reactoarele produc independent de vânt și lumina solară. Energia cu emisii reduse, controlabilă și disponibilă permanent, poate fi valoroasă într-un sistem dependent de vreme.",
+        "notDecisive": "Reactoarele au și opriri planificate și neprevăzute. Perioadele cu vânt slab sunt o problemă de sistem pe care rețelele, stocarea, cererea flexibilă, hidroenergia și alte resurse curate ferme o pot aborda în combinații diferite.",
+        "changeAssessment": "Energia nucleară capătă mai multă importanță dacă modelele orare pentru mai mulți ani meteorologici arată că oferă aceeași fiabilitate mai ieftin și mai robust după includerea tuturor costurilor de rezervă și rețea."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Franța, Suedia și Ontario arată că energia nucleară funcționează",
+        "true": "Ele arată că energia nucleară poate reprezenta o mare parte dintr-un sistem electric fiabil, cu emisii foarte reduse. Ar fi greșit să respingem aceste rezultate.",
+        "notDecisive": "Aceste sisteme au fost construite în decursul mai multor decenii și folosesc și hidroenergie, surse regenerabile, rețele și schimburi. Performanța lor actuală nu stabilește costul sau durata de realizare actuală a unui reactor nou.",
+        "changeAssessment": "Argumentul mai puternic ar fi un program actual care reproduce aceste rezultate cu costuri, calendare și alocarea riscurilor transparente în Europa."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Coreea, China și EAU construiesc cu mai mult succes",
+        "true": "Unități coreene și chineze recente demonstrează construcția în aproximativ cinci până la șase ani, iar EAU au finalizat un program standardizat de patru unități. Energia nucleară nu durează întotdeauna cincisprezece ani.",
+        "notDecisive": "Datele nu dovedesc controlul costurilor. Proiectele mature, comenzile repetate, furnizorii experimentați, reglementarea stabilă și finanțarea sprijinită de stat s-ar putea să nu fie transferabile pe o piață nouă.",
+        "changeAssessment": "Un proiect repetabil autorizat, o echipă de realizare experimentată și costuri, calendar și alocare a riscurilor verificate independent ar face o propunere mult mai solidă."
+      },
+      {
+        "id": "land-use",
+        "title": "Energia nucleară folosește puțin teren",
+        "true": "Energia nucleară are rezultate bune privind ocuparea terenului și utilizarea materialelor în vrac pe unitate de electricitate.",
+        "notDecisive": "Comparațiile trebuie să folosească aceeași limită. Cea mai mare parte a terenului dintr-un parc eolian nu este ocupată fizic, panourile solare de pe acoperișuri adaugă puțină utilizare a terenului, iar energia nucleară are și amprente de minerit, răcire și deșeuri.",
+        "changeAssessment": "Energia nucleară devine mai valoroasă acolo unde terenul sau biodiversitatea reprezintă constrângerea decisivă, iar utilizarea comună, acoperișurile, producția offshore și rețelele nu o pot rezolva."
+      },
+      {
+        "id": "germany",
+        "title": "Germania a închis centrale nucleare în timp ce continua să ardă cărbune",
+        "true": "Germania a eliminat producție disponibilă cu emisii reduse înainte de a renunța la cărbune. Acolo unde continuarea funcționării reactoarelor ar fi înlocuit producția fosilă, emisiile ar fi fost mai mici. Prelungirile sigure ale duratei de viață pot fi și ieftine.",
+        "notDecisive": "Aceasta nu demonstrează argumentul pentru construcții noi. Producția pe cărbune și emisiile Germaniei au scăzut în 2023, astfel încât datele observate nu susțin nici afirmația simplă că renunțarea a crescut automat utilizarea cărbunelui.",
+        "changeAssessment": "Susținem evaluarea separată a centralelor existente și prelungirea exploatării atunci când autoritatea de reglementare o aprobă, costul este mai mic decât al unei alternative echivalente și producția fosilă este înlocuită în mod demonstrabil."
+      },
+      {
+        "id": "smr",
+        "title": "SMR-urile ar putea rezolva problema costurilor și calendarului",
+        "true": "Proiectele mai mici, producția în fabrică și modulele repetate ar putea reduce expunerea financiară individuală și riscul de construcție. Progresul tehnic și de reglementare este real.",
+        "notDecisive": "Un proiect plauzibil nu este un preț de piață demonstrat. Economiile necesită prime proiecte reușite, multe comenzi repetate, lanțuri de aprovizionare funcționale și suficientă învățare pentru a compensa pierderea economiilor de scară.",
+        "changeAssessment": "Mai multe centrale standardizate livrate unor clienți diferiți, cu costuri, calendare și performanțe de exploatare verificate independent, ne-ar schimba substanțial opinia."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Despre proiect, metoda de evaluare a dovezilor și corecturi",
+    "metaDescription": "Cine răspunde de acest proiect, cum sunt folosite sursele și IA și care sunt limitele competenței și verificării sale.",
+    "title": "Despre acest proiect",
+    "intro": "Acesta este un proiect public independent de informare care susține că reactoarele nucleare noi nu ar trebui să fie prima prioritate a politicii climatice. Poziția sa este explicită, astfel încât cititorii să poată judeca singuri dovezile și modul de prezentare.",
+    "scopeHeading": "Domeniu",
+    "scopeText": "Site-ul se concentrează în principal pe deciziile privind reactoarele noi din Europa. Prelungirile centralelor existente sunt tratate separat. Nu susține că energia nucleară are emisii ridicate de carbon sau că orice proiect de reactor eșuează.",
+    "authorHeading": "Responsabilitate editorială",
+    "authorText": "Jodie O. scrie și întreține proiectul și deține un masterat în guvernanța mediului. Lucrarea de master a comparat strategiile europene în domeniul energiei electrice.",
+    "qualificationLimit": "Această pregătire este relevantă pentru politica energetică, dar nu reprezintă o calificare în inginerie nucleară. Site-ul nu a fost evaluat de experți independenți.",
+    "sourceHeading": "Politica privind sursele",
+    "sourceText": "Sunt preferate sursele primare și oficiale. Afirmațiile trebuie să identifice pagina, tabelul sau secțiunea relevantă, să păstreze limitele costurilor și datelor și să distingă faptele raportate de interpretarea noastră.",
+    "reviewHeading": "Procesul de verificare",
+    "reviewText": "Afirmațiile importante sunt verificate în raport cu sursa asociată înainte de publicare. Dovezile contradictorii și cazurile favorabile energiei nucleare sunt păstrate acolo unde sunt relevante. Datele verificării consemnează controlul editorial, nu certificarea externă.",
+    "aiHeading": "Utilizarea inteligenței artificiale",
+    "aiText": "IA a asistat cercetarea, redactarea, traducerea, codul și ilustrațiile. Nu este tratată ca sursă. Jodie O. selectează dovezile, editează textul și acceptă responsabilitatea editorială pentru rezultatul publicat.",
+    "translationHeading": "Traduceri",
+    "translationText": "Engleza este textul principal. Versiunile în alte limbi sunt asistate automat și nu au fost încă verificate de vorbitori nativi, cu excepția cazului în care starea lor indică explicit altceva.",
+    "fundingHeading": "Finanțare și interese",
+    "fundingText": "Nu a fost declarată nicio finanțare externă sau susținere materială.",
+    "correctionsHeading": "Corecturi",
+    "correctionsText": "Erorile pot fi raportate prin depozitul public GitHub. Corecturile importante trebuie să arate ce s-a schimbat, de ce s-a schimbat și ce sursă susține revizuirea.",
+    "changeLogHeading": "Jurnalul modificărilor",
+    "changeLogText": "Revizuirile surselor și conținutului sunt înregistrate în istoricul depozitului. Revizia afișată pe fiecare pagină identifică versiunea textului și a datelor folosită pentru generarea sa."
+  }
+}

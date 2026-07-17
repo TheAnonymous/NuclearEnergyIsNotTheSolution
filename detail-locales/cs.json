@@ -1,0 +1,239 @@
+{
+  "code": "cs",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Úvod",
+    "projects": "Přehled projektů",
+    "systemComparison": "Srovnání systémů",
+    "counterarguments": "Závažné námitky",
+    "about": "O projektu a metodě"
+  },
+  "common": {
+    "skipToContent": "Přejít k obsahu",
+    "primaryNavigation": "Hlavní navigace",
+    "evidenceReviewed": "Podklady zkontrolovány",
+    "updated": "Aktualizováno",
+    "translationStatus": "Stav překladu",
+    "master": "Výchozí text",
+    "machineAssisted": "Strojově podpořený",
+    "editorReviewed": "Redakčně zkontrolovaný",
+    "nativeReviewed": "Zkontrolovaný rodilým mluvčím",
+    "sources": "Zdroje",
+    "openSource": "Otevřený zdrojový kód",
+    "dataDownloads": "Stažení dat",
+    "downloadJson": "Stáhnout JSON",
+    "downloadCsv": "Stáhnout CSV",
+    "unknown": "Neznámé",
+    "notComparable": "Nelze přímo porovnat",
+    "planned": "Plánované",
+    "currentOrActual": "Současné nebo skutečné",
+    "constructionStart": "Zahájení výstavby",
+    "commercialOperation": "Komerční provoz",
+    "costEvidence": "Podklady o nákladech",
+    "financingRisk": "Financování a rizika",
+    "fairReading": "Vyvážený výklad",
+    "method": "Metoda",
+    "limitations": "Omezení",
+    "corrections": "Opravy",
+    "github": "Repozitář GitHub",
+    "backToTop": "Zpět nahoru"
+  },
+  "projects": {
+    "metaTitle": "Přehled jaderných projektů: sliby a výsledky",
+    "metaDescription": "Srovnání harmonogramů, nákladů a financování šesti nedávných programů výstavby jaderných elektráren založené na zdrojích.",
+    "title": "Sliby a výsledky",
+    "intro": "Šest projektů ukazuje široké rozpětí výsledků výstavby jaderných elektráren. Evropské a americké projekty prvního svého druhu výrazně překročily své původní harmonogramy, zatímco standardizované programy v Asii a SAE si vedly lépe. Tyto záznamy nepodporují jediné univerzální tvrzení o době výstavby ani nákladech.",
+    "leadFinding": "Nejvýraznější zákonitost závisí na podmínkách: vyzrálé návrhy, opakovaná výstavba a zkušené dodavatelské řetězce zlepšují realizaci. Struktura financování a vymezení nákladů však stále znemožňují spolehlivé jednoduché žebříčky.",
+    "methodHeading": "Jak srovnání funguje",
+    "methodText": [
+      "Data používají oficiální definice zahájení výstavby a komerčního provozu, pokud jsou dostupné. Připojení k síti se nepovažuje za komerční provoz.",
+      "Původní a současné náklady se porovnávají pouze tehdy, když jsou dostatečně jasné jejich cenový rok, rozsah projektu, počet bloků a způsob započtení financování.",
+      "Náklady vlastníka, ztráta dodavatele, investiční náklady bez financování a úplné náklady financování jsou rozdílné veličiny. Neslučují se do jednoho hlavního údaje.",
+      "Každý případ obsahuje nejsilnější vyvážený výklad včetně podkladů, které svědčí o úspěšné realizaci jaderných projektů."
+    ],
+    "chartHeading": "Dodržení harmonogramu",
+    "chartIntro": "Graf porovnává nejstarší uvedený cíl zahájení provozu se skutečným komerčním provozem, případně se současným cílem tam, kde výstavba pokračuje.",
+    "chartCaveat": "První cíle a oficiální data zahájení výstavby se vztahují k různým etapám projektu. Poznámky k jednotlivým případům tato rozlišení zachovávají.",
+    "caseHeading": "Poznámky k případům",
+    "caseIntro": "Níže uvedené údaje o nákladech oddělují nominální a reálné ceny, financování a vlastnické podíly. Neznámé hodnoty zůstávají neznámé.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Výstavba začala v prosinci 2007. Provoz se původně očekával v roce 2012. První připojení k síti následovalo v prosinci 2024 a plného výkonu bylo dosaženo v prosinci 2025. PRIS stále neuvádí datum komerčního provozu.",
+        "cost": "Původní odhad činil přibližně EUR 3.3 miliardy, přičemž souhrnné podklady neuvádějí jasnou cenovou základnu. Současný odhad stavebních nákladů společnosti EDF činí EUR 13.2 miliardy v cenách roku 2015 bez úroků během výstavby. Francouzský účetní dvůr v roce 2020 odhadl náklady na EUR 19.1 miliardy v cenách roku 2015 na širším základě, která zahrnovala financování, ale použil již zastaralý předpoklad dokončení. Údaje měří rozdílné rozsahy.",
+        "financing": "EDF vedla projekt ve své rozvaze. Její státem kontrolované vlastnictví nakonec ponechává značnou část stavebního a finančního rizika společnosti a jejímu veřejnému akcionáři.",
+        "fairReading": "Flamanville byl první EPR postavený ve Francii po dlouhé přestávce ve výstavbě. Vyzrálost návrhu, nedostatky v kvalitě a ztracené průmyslové zkušenosti z něj činí varování před obnovením programu, nikoli univerzální zákon platný pro každý reaktor."
+      },
+      "olkiluoto-3": {
+        "schedule": "Výstavba začala v srpnu 2005. Komerční provoz se očekával do konce dubna 2009 a začal v květnu 2023. Konečné předání společnosti TVO následovalo v červnu 2025.",
+        "cost": "Původní pevná cena za dodávku na klíč činila přibližně EUR 3 miliardy. TVO odhadovala svou celkovou investici na EUR 5.5 miliardy v roce 2018; konečné skutečné náklady vlastníka nebyly zveřejněny. Ztráty dodavatele nelze jednoduše přičíst k nákladům vlastníka.",
+        "financing": "TVO financovala své závazky vlastníka prostřednictvím finského modelu Mankala. Smlouva na klíč s pevnou cenou přenesla velkou část rizika překročení stavebních nákladů na dodavatelské konsorcium Areva-Siemens, po čemž následovala arbitráž a dohoda.",
+        "fairReading": "Olkiluoto 3 nyní dodává velké množství nízkouhlíkové elektřiny. Vyrobilo 10.38 TWh v roce 2025 bez neplánovaného přerušení. To nevymazává mimořádné zpoždění výstavby, ale zaznamenává hodnotu provozované elektrárny."
+      },
+      "vogtle-3-4": {
+        "schedule": "Výstavba jaderné části začala v roce 2013. Bloky se tehdy očekávaly přibližně v letech 2016 a 2017; komerční provoz začal v červenci 2023 a dubnu 2024.",
+        "cost": "Pro 45.7% podíl společnosti Georgia Power byly schváleny kapitálové náklady ve výši USD 4.418 miliardy v roce 2009. Současný údaj činí přibližně USD 10.7 miliardy čistých kapitálových nákladů po zárukách a náhradách plus přibližně USD 3.53 miliardy nákladů na financování. Oficiální konsolidovaná konečná částka pro všechny vlastníky neexistuje, a proto by se tento podíl neměl přepočítávat na celek.",
+        "financing": "Projekt spojil investice energetických společností, regulovanou úhradu nákladů a federální úvěrové záruky USA až do výše USD 12 miliard. Úpadek společnosti Westinghouse přesunul další riziko dokončení na vlastníky, což mělo významné důsledky pro zákazníky a akcionáře.",
+        "fairReading": "Vogtle dokončil dva standardizované bloky AP1000 a obnovil realizační schopnosti USA, ale až po dlouhém zpoždění a velkém růstu nákladů. Navazující projekty se mohou z tohoto úsilí poučit, skutečné výsledky prvního programu však zůstávají podstatné."
+      },
+      "hinkley-point-c": {
+        "schedule": "Formální výstavba jaderné části začala v prosinci 2018. Původní program počítal s blokem 1 na konci roku 2025. EDF nyní předpovídá rok 2030. Stále jde o prognózu, nikoli výsledek provozu.",
+        "cost": "Odhad EDF vzrostl z GBP 18.1 miliardy na GBP 35 miliard, oba údaje jsou v librách roku 2015. Starší definice EDF nezahrnovaly úroky během výstavby a kurzové vlivy; nejnovější stručná aktualizace úplný rozsah znovu neuvádí. EDF uvádí, že dalších dvanáct měsíců by přidalo přibližně GBP 1 miliardu v librách roku 2015.",
+        "financing": "EDF a CGN financují výstavbu. Příjmy po zahájení výroby podporuje smlouva o vyrovnání rozdílu na 35 let navázaná na inflaci spolu se zárukou Spojeného království. Developer nese stavební riziko, zatímco spotřebitelé prostřednictvím smlouvy nesou část dlouhodobého cenového rizika.",
+        "fairReading": "Hinkley nabízí jasnější strukturu příjmů a rizik, než naznačuje zjednodušující označení za veřejnou dotaci. Zároveň zůstává dalším evropským EPR s velkým prodloužením harmonogramu a nárůstem stavebních nákladů."
+      },
+      "barakah-1-4": {
+        "schedule": "Výstavba čtyř bloků APR-1400 začala mezi lety 2012 a 2015. Do komerčního provozu vstupovaly od dubna 2021 do září 2024 po zhruba devíti letech výstavby každého bloku.",
+        "cost": "Původní smlouva se společností KEPCO byla uváděna v hodnotě přibližně KRW 20 bilionů, její cenová základna a přesný rozsah jsou však nejasné a oficiální konečné náklady nejsou k dispozici. Částka USD 2.42 miliardy uvedená v roce 2023 se týká refinancování, nikoli stavebních nákladů.",
+        "financing": "ENEC vlastní 82% a KEPCO 18%. Financování původně využívalo korejské vývozní úvěry a později banky v SAE. Tím se snížila nejistota financování, ale rizika zůstala v institucích podporovaných státem.",
+        "fairReading": "Barakah je přesvědčivým dokladem, že standardní návrh, opakované bloky, zkušený korejský dodavatel a stabilní řízení programu mohou přinést mnohem lepší výsledky než nedávné západní projekty prvního svého druhu. Bez srovnatelných konečných nákladů nelze pevně tvrdit, že byl dodržen rozpočet."
+      },
+      "taishan-1-2": {
+        "schedule": "Výstavba začala v letech 2009 a 2010. Komerční provoz následoval v prosinci 2018 a září 2019. Veřejně uváděné původní cíle pro roky 2013 a 2014 se nepodařilo dostatečně ověřit v dostupných primárních zdrojích, a proto nejsou použity jako údaje o harmonogramu.",
+        "cost": "Nejsou k dispozici oficiální konsolidované původní a konečné náklady s jasným cenovým rokem a rozsahem. Přesné procento překročení by proto naznačovalo větší jistotu, než jakou podklady umožňují.",
+        "financing": "Projekt uskutečnil společný podnik vedený státem kontrolovanou skupinou CGN se společností EDF a regionálním čínským partnerem. Vlastnictví spojené se státem a zavedený čínský stavební program formovaly prostředí financování a realizace.",
+        "fairReading": "Taishan ukazuje, že dvojici EPR lze dokončit rychleji než Olkiluoto nebo Flamanville. Nedostatečně srovnatelné podklady o nákladech a původních cílech brání pevnému tvrzení, že byl projekt dokončen včas nebo v rámci rozpočtu."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Vyvážené systémové srovnání jádra a obnovitelných zdrojů",
+    "metaDescription": "Pravidla pro srovnání úplných nízkouhlíkových portfolií elektřiny při stejné poptávce, termínu a spolehlivosti.",
+    "title": "Porovnávejte systémy, nikoli izolované technologie",
+    "intro": "Reaktor a větrná elektrárna neposkytují stejnou službu. Ani reaktor není úplnou elektrizační soustavou. Vyvážený test porovnává portfolia, která uspokojí stejnou poptávku, uhlíkové omezení, cílový rok a standard spolehlivosti.",
+    "principleHeading": "Společné vymezení",
+    "principleText": "Jedno portfolio může zvolit úspory, větrnou, solární a vodní energii, sítě, akumulaci, flexibilní poptávku a další stabilní nízkouhlíkové zdroje. Druhé má stejné možnosti a navíc novou jadernou energetiku jako volbu, nikoli povinnost. Obě vycházejí ze stejné sítě, poptávky, počasí, dovozních omezení, cenového roku a scénářů financování.",
+    "decisionHeading": "Oddělujte čtyři různá jaderná rozhodnutí",
+    "decisions": [
+      {
+        "title": "Pokračovat v provozu stávajícího reaktoru",
+        "text": "Bezpečné prodloužení životnosti využívá stávající zařízení a může být levnější a rychlejší než jakákoli nová elektrárna. Vyžaduje vlastní posouzení pro každý jednotlivý případ."
+      },
+      {
+        "title": "Postavit jeden nový velký reaktor",
+        "text": "Jediný projekt nese rizika spojená s lokalitou, návrhem, realizací a financováním ještě předtím, než začne vyrábět elektřinu."
+      },
+      {
+        "title": "Postavit standardizovanou sérii",
+        "text": "Opakovaná výstavba může zlepšit výsledky, ale srovnání musí financovat a časově naplánovat celý program."
+      },
+      {
+        "title": "Zavázat se k programu SMR",
+        "text": "Tvrzení o tovární výrobě a přínosu učení by se měla ověřovat na několika dokončených blocích, nikoli podle prognózy dodavatele nebo jediného pilotního projektu."
+      }
+    ],
+    "testsHeading": "Dva užitečné testy",
+    "tests": [
+      {
+        "title": "Test služby",
+        "text": "Udržte konstantní poptávku, kumulované emise uhlíku, cílový rok a spolehlivost. Porovnejte úplné systémové náklady."
+      },
+      {
+        "title": "Rozpočtový test",
+        "text": "Udržte konstantní rozpočet, cílový rok a spolehlivost. Porovnejte dodanou nízkouhlíkovou elektřinu a celkové množství odvrácených emisí."
+      }
+    ],
+    "includeHeading": "Co musí celková hodnota zahrnovat",
+    "includeItems": [
+      "Výstavbu a provoz výroby, palivo, vyřazování z provozu a odpad",
+      "Financování, zpoždění výstavby a riziko překročení nákladů",
+      "Sítě, přeshraniční propojení a síťové služby",
+      "Akumulaci, flexibilitu poptávky a rezervní výkon",
+      "Omezování výroby, dovoz a emise z dovážené elektřiny",
+      "Plánované odstávky, neočekávané poruchy a dodávky po cílovém roce"
+    ],
+    "stressHeading": "Otestujte obtížné roky",
+    "stressText": "Použijte několik historických roků počasí a otestujte dlouhodobě nízkou výrobu z větru a slunce, sucho, horko, vysokou poptávku, omezený dovoz, cenové šoky u paliv, souběžné odstávky reaktorů a zpoždění výstavby. Zveřejňujte rozpětí, nikoli pouze průměrný případ.",
+    "limitsHeading": "Co může tato stránka tvrdit",
+    "limitsText": "Jde o soubor pravidel pro srovnání, nikoli o původní model elektrizační soustavy. Neurčuje číselného vítěze. Výsledky by měly být zveřejněny pouze tehdy, když lze zkontrolovat vstupní údaje, nejistotu i výpočet.",
+    "sourcesHeading": "Oficiální metodické zdroje"
+  },
+  "counterarguments": {
+    "metaTitle": "Nejsilnější argumenty pro jadernou energetiku s vyváženými odpověďmi",
+    "metaDescription": "Sedm závažných argumentů pro jadernou energetiku, co dokládají, co zůstává otevřené a jaké podklady by změnily náš názor.",
+    "title": "Nejsilnější námitky proti našemu postoji",
+    "intro": "Věrohodná argumentace proti upřednostňování nových reaktorů musí zohlednit nejlepší podklady druhé strany. Každá odpověď uvádí, co je pravda, co není rozhodující a co by změnilo naše hodnocení.",
+    "labels": {
+      "true": "Co je pravda",
+      "notDecisive": "O čem to nerozhoduje",
+      "changeAssessment": "Co by změnilo naše hodnocení"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Jaderná energetika je skutečně nízkouhlíková",
+        "true": "Ano. IPCC označuje jadernou energetiku za škálovatelný nízkouhlíkový zdroj. Emise za celý životní cyklus jsou ve stejně nízkém rozmezí jako u větru a hluboko pod plynem nebo uhlím.",
+        "notDecisive": "Je to silný argument proti výrobě z fosilních zdrojů, ale nerozhoduje o volbě mezi nízkouhlíkovými možnostmi. Záleží také na době výstavby, financování a kumulovaných emisích odvrácených do stanoveného termínu.",
+        "changeAssessment": "Nové reaktory bychom upřednostnili tam, kde transparentní regionální srovnání ukáže, že při stejné spolehlivosti odvrátí do cílového data více emisí na jedno euro."
+      },
+      {
+        "id": "firm-power",
+        "title": "Jádro pomáhá při nízké výrobě z větru a slunce",
+        "true": "Reaktory vyrábějí nezávisle na větru a slunečním svitu. Řiditelný nepřetržitý nízkouhlíkový výkon může být v systému závislém na počasí cenný.",
+        "notDecisive": "Také reaktory mají plánované a neočekávané odstávky. Období slabého větru jsou systémovým problémem, který mohou sítě, akumulace, flexibilní poptávka, vodní energetika a jiné spolehlivé čisté zdroje řešit v různých kombinacích.",
+        "changeAssessment": "Jaderná energetika získá na významu, pokud hodinové modely s několika roky počasí ukážou, že po započtení všech nákladů na zálohy a sítě poskytuje stejnou spolehlivost levněji a odolněji."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Francie, Švédsko a Ontario ukazují, že jádro funguje",
+        "true": "Ukazují, že jaderná energetika může tvořit velkou část spolehlivé elektrizační soustavy s velmi nízkými emisemi. Bylo by chybou tyto výsledky odmítat.",
+        "notDecisive": "Tyto systémy vznikaly po desetiletí a využívají také vodní energetiku, obnovitelné zdroje, sítě a obchod. Jejich současný výkon neurčuje dnešní cenu ani dobu dodání nového reaktoru.",
+        "changeAssessment": "Silnějším argumentem by byl současný program, který tyto výsledky zopakuje s transparentními evropskými náklady, harmonogramy a rozdělením rizik."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Čína a SAE stavějí úspěšněji",
+        "true": "Nedávné korejské a čínské bloky dokládají výstavbu přibližně za pět až šest let, zatímco SAE dokončily standardizovaný program čtyř bloků. Jaderná výstavba netrvá vždy patnáct let.",
+        "notDecisive": "Data nedokládají kontrolu nákladů. Vyzrálé návrhy, opakované objednávky, zkušení dodavatelé, stabilní regulace a státem podporované financování nemusí být přenosné na nový trh.",
+        "changeAssessment": "Licencovaný opakovatelný návrh, zkušený realizační tým a nezávisle posouzené náklady, harmonogram a rozdělení rizik by návrh výrazně posílily."
+      },
+      {
+        "id": "land-use",
+        "title": "Jaderná energetika zabírá málo půdy",
+        "true": "Jaderná energetika dosahuje dobrých výsledků v záboru půdy a spotřebě objemových materiálů na jednotku elektřiny.",
+        "notDecisive": "Srovnání musejí používat stejné vymezení. Většina pozemků uvnitř větrného projektu není fyzicky zabrána, střešní solární elektrárny přidávají jen malý zábor půdy a jaderná energetika má také dopady těžby, chlazení a odpadu.",
+        "changeAssessment": "Jaderná energetika získává na hodnotě tam, kde jsou půda nebo biologická rozmanitost rozhodujícím omezením a kde je nemohou vyřešit společné využití půdy, střechy, výroba na moři ani sítě."
+      },
+      {
+        "id": "germany",
+        "title": "Německo zavřelo jaderné elektrárny, zatímco stále spalovalo uhlí",
+        "true": "Německo odstavilo dostupnou nízkouhlíkovou výrobu dříve, než ukončilo využívání uhlí. Tam, kde by pokračující výroba reaktorů vytlačila fosilní výrobu, by byly emise nižší. Bezpečné prodloužení životnosti může být také levné.",
+        "notDecisive": "To nedokládá důvod pro novou výstavbu. Německá výroba elektřiny z uhlí i emise v roce 2023 klesly, takže pozorované výsledky nepodporují ani zjednodušené tvrzení, že odchod od jádra automaticky zvýšil využití uhlí.",
+        "changeAssessment": "Podporujeme samostatné posuzování stávajících elektráren a prodloužení provozu tam, kde jej regulátor schválí, náklady jsou nižší než u rovnocenné alternativy a fosilní výroba je prokazatelně vytlačena."
+      },
+      {
+        "id": "smr",
+        "title": "Malé modulární reaktory by mohly vyřešit problém nákladů a harmonogramu",
+        "true": "Menší projekty, tovární výroba a opakované moduly by mohly snížit finanční expozici a stavební riziko jednotlivých projektů. Technický a regulační pokrok je skutečný.",
+        "notDecisive": "Věrohodný návrh není prokázanou tržní cenou. Úspory vyžadují úspěšné první projekty, mnoho opakovaných objednávek, fungující dodavatelské řetězce a dostatek zkušeností, které vyváží ztracené úspory z rozsahu.",
+        "changeAssessment": "Několik standardizovaných elektráren dodaných různým zákazníkům s nezávisle ověřenými náklady, harmonogramy a provozními výsledky by náš názor podstatně změnilo."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "O projektu, metodě práce s podklady a opravách",
+    "metaDescription": "Kdo za projekt odpovídá, jak se používají zdroje a umělá inteligence a kde leží hranice odbornosti a kontroly.",
+    "title": "O tomto projektu",
+    "intro": "Jde o nezávislý veřejný informační projekt, který prosazuje názor, že nové jaderné reaktory nemají být první prioritou klimatické politiky. Svůj postoj uvádí otevřeně, aby čtenáři mohli sami posoudit podklady a jejich rámování.",
+    "scopeHeading": "Rozsah",
+    "scopeText": "Web se zaměřuje především na rozhodování o nových reaktorech v Evropě. Prodloužení provozu stávajících elektráren posuzuje samostatně. Netvrdí, že jaderná energetika má vysoké emise ani že každý reaktorový projekt selže.",
+    "authorHeading": "Redakční odpovědnost",
+    "authorText": "Jodie O. projekt píše a spravuje a má titul MSc in Environmental Governance. Diplomová práce porovnávala evropské elektroenergetické strategie.",
+    "qualificationLimit": "Toto vzdělání je pro energetickou politiku relevantní, ale není kvalifikací v jaderném inženýrství. Web neprošel odborným recenzním řízením.",
+    "sourceHeading": "Pravidla pro zdroje",
+    "sourceText": "Přednost mají primární a oficiální zdroje. Tvrzení by měla určit příslušnou stránku, tabulku nebo oddíl, zachovat vymezení nákladů a dat a odlišit zveřejněná fakta od našeho výkladu.",
+    "reviewHeading": "Postup kontroly",
+    "reviewText": "Podstatná tvrzení se před zveřejněním kontrolují proti odkazovanému zdroji. Rozporné podklady a příznivé příklady jaderné energetiky zůstávají zachovány, pokud jsou relevantní. Data kontroly zaznamenávají redakční prověření, nikoli externí osvědčení.",
+    "aiHeading": "Použití umělé inteligence",
+    "aiText": "Umělá inteligence pomáhala s rešeršemi, přípravou textu, překladem, kódem a ilustracemi. Nepovažuje se za zdroj. Jodie O. vybírá podklady, upravuje text a přijímá redakční odpovědnost za zveřejněný výsledek.",
+    "translationHeading": "Překlady",
+    "translationText": "Angličtina je výchozím textem. Neanglické verze vznikly se strojovou podporou a dosud je nezkontrolovali rodilí mluvčí, pokud jejich stav výslovně neuvádí jinak.",
+    "fundingHeading": "Financování a zájmy",
+    "fundingText": "Nebylo oznámeno žádné externí financování ani věcná podpora.",
+    "correctionsHeading": "Opravy",
+    "correctionsText": "Chyby lze hlásit prostřednictvím veřejného repozitáře GitHub. Podstatné opravy by měly uvést, co se změnilo, proč se to změnilo a který zdroj úpravu podporuje.",
+    "changeLogHeading": "Přehled změn",
+    "changeLogText": "Úpravy zdrojů a obsahu se zaznamenávají v historii repozitáře. Revize uvedená na každé stránce označuje verzi textu a dat použitou k jejímu vytvoření."
+  }
+}

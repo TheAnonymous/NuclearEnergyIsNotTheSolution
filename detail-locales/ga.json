@@ -1,0 +1,239 @@
+{
+  "code": "ga",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Baile",
+    "projects": "Taifead na dtionscadal",
+    "systemComparison": "Comparáid córas",
+    "counterarguments": "Agóidí láidre",
+    "about": "Eolas agus modh"
+  },
+  "common": {
+    "skipToContent": "Léim chuig an ábhar",
+    "primaryNavigation": "Príomhnascleanúint",
+    "evidenceReviewed": "Fianaise athbhreithnithe",
+    "updated": "Nuashonraithe",
+    "translationStatus": "Stádas an aistriúcháin",
+    "master": "Bunthéacs",
+    "machineAssisted": "Le cúnamh meaisín",
+    "editorReviewed": "Athbhreithnithe ó thaobh eagarthóireachta de",
+    "nativeReviewed": "Athbhreithnithe ag cainteoir dúchais",
+    "sources": "Foinsí",
+    "openSource": "Oscail an fhoinse",
+    "dataDownloads": "Íoslódálacha sonraí",
+    "downloadJson": "Íoslódáil JSON",
+    "downloadCsv": "Íoslódáil CSV",
+    "unknown": "Anaithnid",
+    "notComparable": "Ní féidir comparáid dhíreach a dhéanamh",
+    "planned": "Beartaithe",
+    "currentOrActual": "Reatha nó iarbhír",
+    "constructionStart": "Tús na tógála",
+    "commercialOperation": "Oibriú tráchtála",
+    "costEvidence": "Fianaise ar chostais",
+    "financingRisk": "Maoiniú agus riosca",
+    "fairReading": "Léamh cothrom",
+    "method": "Modh",
+    "limitations": "Teorainneacha",
+    "corrections": "Ceartúcháin",
+    "github": "Stór GitHub",
+    "backToTop": "Ar ais go barr"
+  },
+  "projects": {
+    "metaTitle": "Taifead tionscadal núicléach: gealltanais agus torthaí",
+    "metaDescription": "Comparáid bunaithe ar fhoinsí idir sceidil, costais agus maoiniú sé chlár tógála núicléiche a rinneadh le déanaí.",
+    "title": "Gealltanais agus torthaí",
+    "intro": "Léiríonn sé thionscadal réimse leathan torthaí i dtógáil núicléach. Chuaigh tionscadail cheannródaíocha san Eoraip agus sna Stáit Aontaithe i bhfad thar a sceidil luatha, agus d'éirigh níos fearr le cláir chaighdeánaithe san Áise agus in Aontas na nÉimíríochtaí Arabacha. Ní thacaíonn na taifid le héileamh uilíoch amháin faoi am ná costas tógála.",
+    "leadFinding": "Tá an patrún is láidre coinníollach: feabhsaíonn dearaí aibí, tógáil athchleachtach agus slabhraí soláthair a bhfuil taithí acu an cur i gcrích. Fágann struchtúr an mhaoinithe agus teorainneacha na gcostas nach bhfuil ranguithe simplí iontaofa fós.",
+    "methodHeading": "Conas a oibríonn an chomparáid",
+    "methodText": [
+      "Úsáidtear sainmhínithe oifigiúla ar thús na tógála agus ar oibriú tráchtála nuair atá siad ar fáil. Ní chaitear le nascadh leis an eangach mar oibriú tráchtála.",
+      "Ní dhéantar comparáid idir na costais bhunaidh agus na costais reatha ach amháin nuair atá bonnbhliain na bpraghsanna, raon an tionscadail, líon na n-aonad agus láimhseáil an mhaoinithe soiléir go leor.",
+      "Is tomhais éagsúla iad costas an úinéara, caillteanas an tsoláthraí, costas tógála gan maoiniú agus costas iomlán an mhaoinithe. Ní chuirtear le chéile iad in aon fhigiúr ceannlíne amháin.",
+      "Áirítear i ngach cás an léamh cothrom is láidre, lena n-áirítear fianaise a thacaíonn le cur i gcrích rathúil tionscadal núicléach."
+    ],
+    "chartHeading": "Taifead an sceidil",
+    "chartIntro": "Cuirtear sa chairt an sprioc oibriúcháin is luaithe a luadh i gcomparáid leis an oibriú tráchtála iarbhír, nó leis an sprioc reatha má tá an tógáil fós ar siúl.",
+    "chartCaveat": "Baineann spriocanna luatha agus dátaí oifigiúla tógála le céimeanna éagsúla den tionscadal. Coinnítear na difríochtaí sin sna nótaí cáis.",
+    "caseHeading": "Nótaí cáis",
+    "caseIntro": "Coinnítear praghsanna ainmniúla agus réadacha, maoiniú agus scaireanna úinéireachta ar leithligh sna ráitis chostais thíos. Fágtar luachanna anaithnide mar luachanna anaithnide.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Cuireadh tús leis an tógáil i mí na Nollag 2007. Bhíothas ag súil le hoibriú ar dtús in 2012. Nascadh leis an eangach den chéad uair i mí na Nollag 2024 agus baineadh lánchumhacht amach i mí na Nollag 2025. Níl aon dáta oibriúcháin tráchtála taifeadta ag PRIS fós.",
+        "cost": "Ba é thart ar EUR 3.3 billiún an meastachán tosaigh, gan bonn praghsanna soiléir san fhianaise achomair. Is é EUR 13.2 billiún i bpraghsanna 2015 meastachán reatha tógála EDF, gan ús tógála san áireamh. In 2020, mheas Cúirt Iniúchóirí na Fraince EUR 19.1 billiún i bpraghsanna 2015 ar bhonn níos leithne a chuimsigh maoiniú, ach d'úsáid sí toimhde críochnaithe atá as dáta anois. Tomhaiseann na figiúirí teorainneacha éagsúla.",
+        "financing": "D'iompair EDF an tionscadal ar a chlár comhardaithe. Fágann úinéireacht na cuideachta faoi rialú an stáit sciar suntasach den riosca tógála agus maoinithe ar an gcuideachta agus ar a scairshealbhóir poiblí sa deireadh.",
+        "fairReading": "Ba é Flamanville an chéad EPR a tógadh sa Fhrainc tar éis bearna fhada sa tógáil. Fágann aibíocht an dearaidh, teipeanna cáilíochta agus taithí thionsclaíoch a cailleadh gur rabhadh é faoi chlár a atosú, seachas riail uilíoch do gach imoibreoir."
+      },
+      "olkiluoto-3": {
+        "schedule": "Cuireadh tús leis an tógáil i mí Lúnasa 2005. Bhíothas ag súil le hoibriú tráchtála faoi dheireadh mhí Aibreáin 2009 agus cuireadh tús leis i mí na Bealtaine 2023. Tugadh an tionscadal ar láimh go críochnaitheach do TVO i mí an Mheithimh 2025.",
+        "cost": "B'fhiú thart ar EUR 3 billiún an bunconradh lánchríochnaithe ar phraghas seasta. Mheas TVO gurbh é EUR 5.5 billiún a infheistíocht iomlán in 2018; níor foilsíodh costas deiridh iarbhír an úinéara. Níor cheart caillteanais an tsoláthraí a chur go simplí le costas an úinéara.",
+        "financing": "Mhaoinigh TVO a oibleagáidí mar úinéir trí mhúnla Mankala na Fionlainne. D'aistrigh conradh lánchríochnaithe ar phraghas seasta cuid mhór den riosca a bhain le sárú costas tógála chuig cuibhreannas soláthraithe Areva-Siemens, agus lean eadráin agus socrú ina dhiaidh sin.",
+        "fairReading": "Soláthraíonn Olkiluoto 3 cuid mhór leictreachais ísealcharbóin anois. Ghin sé 10.38 TWh in 2025 gan aon bhriseadh neamhphleanáilte. Ní chealaíonn sé sin an mhoill ollmhór tógála, ach taifeadann sé luach an stáisiúin atá ag feidhmiú."
+      },
+      "vogtle-3-4": {
+        "schedule": "Cuireadh tús leis an tógáil núicléach in 2013. Bhíothas ag súil leis na haonaid thart ar 2016 agus 2017 ansin; cuireadh tús le hoibriú tráchtála i mí Iúil 2023 agus i mí Aibreáin 2024.",
+        "cost": "Maidir le sciar 45.7% Georgia Power, deimhníodh USD 4.418 billiún de chaipiteal in 2009. Is é thart ar USD 10.7 billiún de ghlanchaipiteal an figiúr reatha tar éis ráthaíochtaí agus aisíocaíochtaí, móide thart ar USD 3.53 billiún de mhaoiniú. Níl aon iomlán deiridh oifigiúil comhdhlúite ann do na húinéirí uile, mar sin níor cheart an sciar seo a mhéadú go scála an tionscadail iomláin.",
+        "financing": "Cuireadh infheistíocht ó fhóntais, aisghabháil rialáilte costas agus suas le USD 12 billiún i ráthaíochtaí iasachta cónaidhme de chuid na Stát Aontaithe le chéile sa tionscadal. D'aistrigh féimheacht Westinghouse tuilleadh riosca críochnaithe chuig na húinéirí, agus bhí iarmhairtí tábhachtacha aige sin do chustaiméirí agus do scairshealbhóirí.",
+        "fairReading": "Chríochnaigh Vogtle dhá aonad chaighdeánaithe AP1000 agus d'atóg sé cumas cur i gcrích sna Stáit Aontaithe, ach níor tharla sé sin ach tar éis moill fhada agus ardú mór costais. D'fhéadfadh tionscadail ina dhiaidh seo foghlaim ón iarracht sin, ach tá taifead iarbhír an chéad chláir ábhartha fós."
+      },
+      "hinkley-point-c": {
+        "schedule": "Cuireadh tús leis an tógáil fhoirmiúil núicléach i mí na Nollag 2018. Bhí Aonad 1 dírithe ar dheireadh 2025 sa bhunchlár. Tá 2030 á thuar ag EDF anois. Réamhaisnéis atá ann fós, ní toradh oibriúcháin.",
+        "cost": "D'ardaigh meastachán EDF ó GBP 18.1 billiún go GBP 35 billiún, iad araon i bpuint 2015. D'fhág sainmhínithe níos sine EDF ús tógála agus éifeachtaí rátaí malairte as an áireamh; ní athluaitear an teorainn iomlán sa nuashonrú gairid is déanaí. Deir EDF go gcuirfeadh dhá mhí dhéag eile thart ar GBP 1 billiún i bpuint 2015 leis.",
+        "financing": "Maoiníonn EDF agus CGN an tógáil. Tacaíonn Conradh le haghaidh Difríochta 35 bliain, atá nasctha le boilsciú, le hioncam tar éis thús na giniúna, in éineacht le ráthaíocht ón Ríocht Aontaithe. Iompraíonn an forbróir an riosca tógála, agus iompraíonn tomhaltóirí cuid den riosca praghais fadtéarmach tríd an gconradh.",
+        "fairReading": "Tá struchtúr ioncaim agus riosca Hinkley níos soiléire ná mar a thugann lipéad simplí fóirdheontais phoiblí le fios. Is EPR Eorpach eile é fós a bhfuil méadú mór tagtha ar a sceideal agus ar a chostas tógála."
+      },
+      "barakah-1-4": {
+        "schedule": "Cuireadh tús le tógáil na gceithre aonad APR-1400 idir 2012 agus 2015. Chuaigh siad i mbun oibriú tráchtála ó mhí Aibreáin 2021 go mí Mheán Fómhair 2024, tar éis thart ar naoi mbliana tógála in aghaidh an aonaid.",
+        "cost": "Tuairiscíodh gurbh fhiú thart ar KRW 20 trilliún bunconradh KEPCO, ach níl bonn a phraghsanna ná a raon beacht soiléir agus níl aon toradh deiridh oifigiúil ar fáil. Baineann figiúr USD 2.42 billiún a tuairiscíodh in 2023 le hathmhaoiniú, ní le costas tógála.",
+        "financing": "Tá 82% faoi úinéireacht ENEC agus 18% faoi úinéireacht KEPCO. Bhain an maoiniú úsáid as creidmheas onnmhairiúcháin ón gCóiré ar dtús agus as bainc Aontas na nÉimíríochtaí Arabacha níos déanaí. Laghdaigh sé sin an éiginnteacht maoinithe, ach choinnigh sé na rioscaí laistigh d'institiúidí a bhfuil tacaíocht rialtais acu.",
+        "fairReading": "Is fianaise láidir é Barakah gur féidir le dearadh caighdeánach, aonaid athchleachtacha, soláthraí Cóiréach a bhfuil taithí aige agus rialachas cobhsaí cláir cur i gcrích i bhfad níos fearr ná tionscadail cheannródaíocha an Iarthair le déanaí. Gan costas deiridh inchomparáide, ní féidir leis tacú le héileamh daingean gur cloíodh leis an mbuiséad."
+      },
+      "taishan-1-2": {
+        "schedule": "Cuireadh tús leis an tógáil in 2009 agus 2010. Thosaigh oibriú tráchtála i mí na Nollag 2018 agus i mí Mheán Fómhair 2019. Níorbh fhéidir na spriocanna poiblí luatha do 2013 agus 2014 a dheimhniú sách maith sna bunfhoinsí inrochtana agus mar sin ní úsáidtear iad mar shonraí sceidil.",
+        "cost": "Níl aon chostas tosaigh agus deiridh oifigiúil comhdhlúite ar fáil le bonnbhliain shoiléir praghsanna agus raon soiléir. Thabharfadh céatadán beacht sáraithe le tuiscint go bhfuil níos mó cinnteachta ann ná mar a thacaíonn an fhianaise leis.",
+        "financing": "Chuir comhfhiontar faoi stiúir ghrúpa CGN, atá faoi rialú an stáit, an tionscadal i gcrích le EDF agus comhpháirtí réigiúnach Síneach. Mhúnlaigh úinéireacht a bhí nasctha leis an stát agus clár seanbhunaithe tógála na Síne a thimpeallacht maoinithe agus cur i gcrích.",
+        "fairReading": "Léiríonn Taishan gur féidir péire EPR a chríochnú níos tapúla ná Olkiluoto nó Flamanville. Cuireann fianaise nach bhfuil inchomparáide go leor maidir le costais agus spriocanna bunaidh cosc ar éileamh daingean gur críochnaíodh in am nó laistigh den bhuiséad é."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Comparáid chothrom idir córais núicléacha agus in-athnuaite",
+    "metaDescription": "Rialacha chun punanna iomlána leictreachais ísealcharbóin a chur i gcomparáid leis an éileamh, spriocdháta agus iontaofacht chéanna.",
+    "title": "Déan comparáid idir córais, ní idir teicneolaíochtaí aonair",
+    "intro": "Ní sholáthraíonn imoibreoir agus feirm ghaoithe an tseirbhís chéanna. Ní córas iomlán leictreachais é imoibreoir ach oiread. Déanann tástáil chothrom comparáid idir punanna a chomhlíonann an t-éileamh céanna, an srian carbóin céanna, an spriocbhliain chéanna agus an caighdeán iontaofachta céanna.",
+    "principleHeading": "An teorainn choiteann",
+    "principleText": "Féadfaidh punann amháin éifeachtúlacht, gaoth, grian, hidreachumhacht, eangacha, stóráil, éileamh solúbtha agus acmhainní seasmhacha ísealcharbóin eile a roghnú. Tá na roghanna céanna ag an dara punann agus cumhacht núicléach nua mar rogha bhreise, ní mar riachtanas. Tosaíonn an dá cheann leis an eangach, éileamh, aimsir, teorainneacha iompórtála, bonnbhliain praghsanna agus cásanna maoinithe céanna.",
+    "decisionHeading": "Coinnigh ceithre chinneadh núicléacha ar leithligh",
+    "decisions": [
+      {
+        "title": "Leanúint d'imoibreoir atá ann cheana",
+        "text": "Úsáideann síneadh sábháilte saoil sócmhainn atá ann cheana agus d'fhéadfadh sé a bheith níos saoire agus níos tapúla ná aon stáisiún nua. Teastaíonn measúnú ar leith dó ó chás go cás."
+      },
+      {
+        "title": "Imoibreoir mór nua amháin a thógáil",
+        "text": "Iompraíonn tionscadal aonair riosca láithreáin, dearaidh, cur i gcrích agus maoinithe sula dtáirgeann sé leictreachas."
+      },
+      {
+        "title": "Sraith chaighdeánaithe a thógáil",
+        "text": "D'fhéadfadh tógáil athchleachtach an fheidhmíocht a fheabhsú, ach caithfidh an chomparáid an clár iomlán a mhaoiniú agus a sceidealú."
+      },
+      {
+        "title": "Gealltanas a thabhairt do chlár SMR",
+        "text": "Ba cheart éilimh faoi tháirgeadh monarchan agus foghlaim a thástáil i gcoinne roinnt aonad críochnaithe, ní réamhaisnéis soláthraí ná treoirthionscadal amháin."
+      }
+    ],
+    "testsHeading": "Dhá thástáil úsáideacha",
+    "tests": [
+      {
+        "title": "Tástáil seirbhíse",
+        "text": "Coinnigh éileamh, astaíochtaí carnacha carbóin, an spriocbhliain agus iontaofacht seasta. Déan comparáid idir costas iomlán na gcóras."
+      },
+      {
+        "title": "Tástáil bhuiséid",
+        "text": "Coinnigh buiséad, an spriocbhliain agus iontaofacht seasta. Déan comparáid idir an leictreachas ísealcharbóin a soláthraíodh agus na hastaíochtaí carnacha a seachnaíodh."
+      }
+    ],
+    "includeHeading": "Cad a chaithfear a áireamh san iomlán",
+    "includeItems": [
+      "Tógáil giniúna, oibriú, breosla, díchoimisiúnú agus dramhaíl",
+      "Maoiniú, moill tógála agus riosca sáraithe costais",
+      "Eangacha, idirnascairí agus seirbhísí eangaí",
+      "Stóráil, solúbthacht éilimh agus acmhainn chúltaca",
+      "Ciorrú táirgeachta, iompórtálacha agus astaíochtaí ó chumhacht iompórtáilte",
+      "Múchtaí pleanáilte, teipeanna gan choinne agus soláthar tar éis na spriocbhliana"
+    ],
+    "stressHeading": "Tástáil blianta deacra",
+    "stressText": "Rith roinnt blianta aimsire stairiúla agus tástáil tréimhsí fada de tháirgeadh íseal gaoithe agus gréine, triomach, teas, éileamh ard, iompórtálacha srianta, turraingí praghais breosla, múchtaí comhghaolmhara imoibreoirí agus moill tógála. Foilsigh raonta, ní an meánchás amháin.",
+    "limitsHeading": "Cad is féidir leis an leathanach seo a mhaíomh",
+    "limitsText": "Leabhar rialacha comparáide é seo, ní samhail bhunaidh de chóras cumhachta. Ní fhógraíonn sé buaiteoir uimhriúil. Níor cheart torthaí a fhoilsiú ach amháin nuair is féidir na hionchuir, an éiginnteacht agus an ríomh a scrúdú.",
+    "sourcesHeading": "Foinsí oifigiúla modheolaíochta"
+  },
+  "counterarguments": {
+    "metaTitle": "Na hargóintí is láidre ar son na cumhachta núicléiche, freagartha go cothrom",
+    "metaDescription": "Seacht n-argóint thromchúiseacha ar son na cumhachta núicléiche, an méid a chruthaíonn siad, an méid atá fós oscailte agus an fhianaise a d'athródh ár dtuairim.",
+    "title": "Na hagóidí is láidre i gcoinne ár seasaimh",
+    "intro": "Caithfidh cás inchreidte i gcoinne tosaíocht a thabhairt d'imoibreoirí nua aghaidh a thabhairt ar an bhfianaise is fearr ar an taobh eile. Luaitear i ngach freagra cad atá fíor, cad nach réitíonn sé agus cad a d'athródh ár measúnú.",
+    "labels": {
+      "true": "Cad atá fíor",
+      "notDecisive": "Cad nach réitíonn sé",
+      "changeAssessment": "Cad a d'athródh ár measúnú"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Tá cumhacht núicléach ísealcharbóin i ndáiríre",
+        "true": "Tá. Aithníonn an IPCC cumhacht núicléach mar fhoinse ísealcharbóin is féidir a mhéadú. Tá astaíochtaí saolré sa raon íseal céanna le cumhacht ghaoithe agus i bhfad faoi bhun gáis nó guail.",
+        "notDecisive": "Is cás láidir é sin i gcoinne giniúint iontaise, ach ní réitíonn sé an rogha idir roghanna ísealcharbóin. Tá am tógála, maoiniú agus na hastaíochtaí carnacha a sheachnaítear faoin spriocdháta tábhachtach freisin.",
+        "changeAssessment": "Thabharfaimis tosaíocht d'imoibreoirí nua nuair a léiríonn comparáid réigiúnach thrédhearcach go seachnaíonn siad níos mó astaíochtaí in aghaidh an euro faoin spriocdháta leis an iontaofacht chéanna."
+      },
+      {
+        "id": "firm-power",
+        "title": "Cabhraíonn cumhacht núicléach nuair atá táirgeadh gaoithe agus gréine íseal",
+        "true": "Gineann imoibreoirí go neamhspleách ar ghaoth agus ar sholas na gréine. D'fhéadfadh cumhacht ísealcharbóin inrialaithe, atá ar fáil de ló agus d'oíche, a bheith luachmhar i gcóras atá ag brath ar an aimsir.",
+        "notDecisive": "Bíonn múchtaí pleanáilte agus gan choinne ag imoibreoirí freisin. Is fadhb chórais iad tréimhsí gaoithe ísle ar féidir le heangacha, stóráil, éileamh solúbtha, hidreachumhacht agus acmhainní glana seasmhacha eile dul i ngleic leo i gcomhcheangail éagsúla.",
+        "changeAssessment": "Bheadh níos mó tábhachta ag baint le cumhacht núicléach dá léireodh samhlacha in aghaidh na huaire thar roinnt blianta aimsire go soláthraíonn sí an iontaofacht chéanna ar chostas níos ísle agus ar bhealach níos seasmhaí tar éis gach costas cúltaca agus eangaí a áireamh."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Léiríonn an Fhrainc, an tSualainn agus Ontario go n-oibríonn cumhacht núicléach",
+        "true": "Léiríonn siad gur féidir le cumhacht núicléach a bheith ina cuid mhór de chóras leictreachais iontaofa, fíor-ísealcharbóin. Bheadh sé mícheart neamhaird a dhéanamh de na taifid sin.",
+        "notDecisive": "Tógadh na córais seo thar na blianta fada agus úsáideann siad hidreachumhacht, foinsí in-athnuaite, eangacha agus trádáil freisin. Ní chruthaíonn a bhfeidhmíocht reatha costas ná am cur i gcrích imoibreora nua sa lá atá inniu ann.",
+        "changeAssessment": "Bheadh an cás níos láidre dá ndéanfadh clár reatha na torthaí sin a mhacasamhlú le costais, sceidil agus leithdháileadh riosca trédhearcach san Eoraip."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Tógann an Chóiré, an tSín agus Aontas na nÉimíríochtaí Arabacha ar bhealach níos rathúla",
+        "true": "Léiríonn aonaid Chóiréacha agus Shíneacha le déanaí gur féidir tógáil a dhéanamh i thart ar chúig nó sé bliana, agus chríochnaigh Aontas na nÉimíríochtaí Arabacha clár caighdeánaithe ceithre aonad. Ní thógann cumhacht núicléach cúig bliana déag i gcónaí.",
+        "notDecisive": "Ní chruthaíonn dátaí go raibh smacht ar na costais. B'fhéidir nach féidir dearaí aibí, orduithe athchleachtacha, soláthraithe a bhfuil taithí acu, rialáil chobhsaí agus maoiniú le tacaíocht stáit a aistriú chuig margadh nua.",
+        "changeAssessment": "Dhéanfadh dearadh athchleachtach ceadúnaithe, foireann cur i gcrích a bhfuil taithí aici agus costais, sceideal agus leithdháileadh riosca arna n-athbhreithniú go neamhspleách togra i bhfad níos láidre."
+      },
+      {
+        "id": "land-use",
+        "title": "Is beag talamh a úsáideann cumhacht núicléach",
+        "true": "Tá feidhmíocht mhaith ag cumhacht núicléach maidir le háitiú talún agus úsáid bunábhar in aghaidh an aonaid leictreachais.",
+        "notDecisive": "Caithfidh comparáidí an teorainn chéanna a úsáid. Níl an chuid is mó den talamh laistigh de thionscadal gaoithe áitithe go fisiciúil, is beag úsáid bhreise talún a bhaineann le grianphainéil ar dhíonta, agus tá lorg mianadóireachta, fuaraithe agus dramhaíola ag cumhacht núicléach freisin.",
+        "changeAssessment": "Éiríonn cumhacht núicléach níos luachmhaire nuair is é talamh nó bithéagsúlacht an srian cinntitheach agus nuair nach féidir le comhúsáid, díonta, giniúint amach ón gcósta agus eangacha é a réiteach."
+      },
+      {
+        "id": "germany",
+        "title": "Dhún an Ghearmáin stáisiúin núicléacha agus í fós ag dó gual",
+        "true": "Chuir an Ghearmáin deireadh le giniúint ísealcharbóin a bhí ar fáil sular chuir sí deireadh le gual. I gcásanna ina mbeadh oibriú leanúnach imoibreoirí tar éis giniúint iontaise a ionadú, bheadh astaíochtaí níos ísle. Is féidir le síntí sábháilte saoil a bheith saor freisin.",
+        "notDecisive": "Ní chruthaíonn sé sin an cás le haghaidh tógáil nua. Thit giniúint guail agus astaíochtaí na Gearmáine in 2023, mar sin ní thacaíonn an taifead iarbhír leis an éileamh simplí gur mhéadaigh an scor úsáid guail go huathoibríoch ach oiread.",
+        "changeAssessment": "Tacaímid le measúnú ar leith a dhéanamh ar stáisiúin atá ann cheana agus lena n-oibriú a shíneadh nuair a cheadaíonn an rialtóir é, nuair atá an costas níos fearr ná rogha choibhéiseach agus nuair a léirítear go soiléir go gcuirtear giniúint iontaise as áit."
+      },
+      {
+        "id": "smr",
+        "title": "D'fhéadfadh SMRanna fadhb an chostais agus an sceidil a réiteach",
+        "true": "D'fhéadfadh tionscadail níos lú, táirgeadh monarchan agus modúil athchleachtacha riosca aonair maoinithe agus tógála a laghdú. Tá dul chun cinn teicniúil agus rialála ann i ndáiríre.",
+        "notDecisive": "Ní praghas margaidh cruthaithe é dearadh sochreidte. Teastaíonn tionscadail tosaigh rathúla, go leor orduithe athchleachtacha, slabhraí soláthair feidhmiúla agus dóthain foghlama chun caillteanas barainneachtaí scála a chúiteamh chun coigilteas a bhaint amach.",
+        "changeAssessment": "D'athródh roinnt stáisiún caighdeánaithe a sholáthrófaí do chustaiméirí éagsúla ar chostais, sceidil agus feidhmíocht oibriúcháin a bheadh fíoraithe go neamhspleách ár dtuairim go suntasach."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Eolas, modh fianaise agus ceartúcháin",
+    "metaDescription": "Cé atá freagrach as an tionscadal seo, conas a úsáidtear foinsí agus intleacht shaorga, agus cá bhfuil teorainneacha a shaineolais agus a athbhreithnithe.",
+    "title": "Eolas faoin tionscadal seo",
+    "intro": "Is tionscadal neamhspleách faisnéise poiblí é seo a áitíonn nár cheart gurb iad imoibreoirí núicléacha nua an chéad tosaíocht i mbeartas aeráide. Luaitear a sheasamh go soiléir ionas gur féidir le léitheoirí an fhianaise agus an cur i láthair a mheas dóibh féin.",
+    "scopeHeading": "Raon",
+    "scopeText": "Díríonn an suíomh go príomha ar chinntí faoi imoibreoirí nua san Eoraip. Déileáiltear ar leithligh le síntí ar stáisiúin atá ann cheana. Ní mhaíonn sé go bhfuil cumhacht núicléach ardcharbóin ná go dteipeann ar gach tionscadal imoibreora.",
+    "authorHeading": "Freagracht eagarthóireachta",
+    "authorText": "Scríobhann agus cothabhálann Jodie O. an tionscadal agus tá MSc in Environmental Governance bainte amach. Rinne an tráchtas máistreachta comparáid idir straitéisí leictreachais na hEorpa.",
+    "qualificationLimit": "Tá an cúlra sin ábhartha do bheartas fuinnimh, ach ní cáilíocht innealtóireachta núicléiche é. Ní dhearnadh athbhreithniú piaraí ar an suíomh.",
+    "sourceHeading": "Beartas foinsí",
+    "sourceText": "Tugtar tosaíocht d'fhoinsí príomhúla agus oifigiúla. Ba cheart d'éilimh an leathanach, tábla nó rannán ábhartha a aithint, teorainneacha costais agus dáta a chaomhnú, agus fíricí tuairiscithe a idirdhealú ónár léirmhíniú.",
+    "reviewHeading": "Próiseas athbhreithnithe",
+    "reviewText": "Seiceáiltear éilimh shuntasacha i gcoinne na foinse nasctha roimh fhoilsiú. Coinnítear fianaise chontrártha agus cásanna atá fabhrach don chumhacht núicléach nuair atá siad ábhartha. Taifeadann dátaí athbhreithnithe seiceáil eagarthóireachta, ní deimhniú seachtrach.",
+    "aiHeading": "Úsáid na hintleachta saorga",
+    "aiText": "Chabhraigh intleacht shaorga le taighde, dréachtú, aistriúchán, cód agus léaráidí. Ní chaitear léi mar fhoinse. Roghnaíonn Jodie O. an fhianaise, cuireann sí an téacs in eagar agus glacann sí freagracht eagarthóireachta as an toradh foilsithe.",
+    "translationHeading": "Aistriúcháin",
+    "translationText": "Is é an Béarla an bunthéacs. Cuireadh leaganacha i dteangacha eile le chéile le cúnamh meaisín agus níor athbhreithnigh cainteoirí dúchais iad fós, mura ndeir a stádas a mhalairt go sainráite.",
+    "fundingHeading": "Maoiniú agus leasanna",
+    "fundingText": "Níor dearbhaíodh aon mhaoiniú seachtrach ná tacaíocht ábhartha.",
+    "correctionsHeading": "Ceartúcháin",
+    "correctionsText": "Is féidir earráidí a thuairisciú tríd an stór poiblí GitHub. Ba cheart a shonrú i gceartúcháin shubstaintiúla cad a d'athraigh, cén fáth ar athraigh sé agus cén fhoinse a thacaíonn leis an leasú.",
+    "changeLogHeading": "Loga athruithe",
+    "changeLogText": "Taifeadtar leasuithe ar fhoinsí agus ar ábhar i stair an stóir. Sainaithníonn an leagan a thaispeántar ar gach leathanach an leagan téacs agus sonraí a úsáideadh chun é a chruthú."
+  }
+}

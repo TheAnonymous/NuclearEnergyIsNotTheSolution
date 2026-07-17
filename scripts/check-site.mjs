@@ -13,11 +13,13 @@ const content = sandbox.SITE_CONTENT;
 const failures = [];
 const oldNamePattern = new RegExp(`${["Jakob", "Oesterling"].join(" ")}|${["Jakob", "O."].join(" ").replace(".", "\\.")}`);
 const englishLocale = JSON.parse(await readFile(path.join(root, "locales", "en.json"), "utf8"));
+const englishDetailLocale = JSON.parse(await readFile(path.join(root, "detail-locales", "en.json"), "utf8"));
 const technicalTokens = ["IPCC", "RTE", "IAEA", "IEA", "SMR", "GW", "PDF"];
 
 expect(content.cards.length === 12, "the evidence set must contain 12 cards");
-expect(content.schemaVersion === 3, "content schema version must be 3");
+expect(content.schemaVersion === 4, "content schema version must be 4");
 expect(content.cards.filter((card) => card.core).length === 2, "exactly two cards must be core arguments");
+expect(Object.keys(content.pages).length === 5, "the site must define five page families");
 
 for (const language of languages) {
   const locale = JSON.parse(await readFile(path.join(root, "locales", `${language.code}.json`), "utf8"));
@@ -35,6 +37,9 @@ for (const language of languages) {
   expect(count(html, 'class="sources"') === content.cards.length, `${language.code}: wrong source-section count`);
   expect(count(html, 'class="argument-item argument-item-core"') === 2, `${language.code}: wrong core-argument count`);
   expect(count(html, 'class="summary-number"') === 3, `${language.code}: summary must contain three points`);
+  expect(html.includes('href="#construction-time"'), `${language.code}: time summary points to the wrong evidence`);
+  expect(html.includes('href="#cost-and-finance"'), `${language.code}: cost summary points to the wrong evidence`);
+  expect(html.includes(`href="${routeFor(language, "system-comparison")}"`), `${language.code}: alternatives summary does not point to the system comparison`);
   expect(!html.includes('<q class="claim-copy">'), `${language.code}: old quoted claim pattern remains`);
   expect(html.includes('id="overview"'), `${language.code}: summary section missing`);
   expect(html.includes('id="balanced-case"'), `${language.code}: balanced-case section missing`);
@@ -42,6 +47,9 @@ for (const language of languages) {
   expect(count(html, 'type="image/avif"') === content.cards.length, `${language.code}: AVIF sources missing`);
   expect(count(html, 'class="argument-image"') === content.cards.length, `${language.code}: image fallbacks missing`);
   expect(count(html, "<h1>") === 1, `${language.code}: page must have one h1`);
+  expect(html.includes('<link rel="icon" href="/favicon.svg" type="image/svg+xml">'), `${language.code}: favicon is missing`);
+  const detailStatus = JSON.parse(await readFile(path.join(root, "detail-locales", `${language.code}.json`), "utf8"));
+  expect(html.includes(escapeHtml(detailStatus.common.translationStatus)), `${language.code}: visible translation status is missing`);
   expect(html.includes(escapeHtml(locale.meta.description)), `${language.code}: localized metadata missing`);
   expect(html.includes(escapeHtml(locale.cards["fleet-outages"].title)), `${language.code}: localized France card missing`);
   const sectionText = [
@@ -105,6 +113,67 @@ for (const language of languages) {
   }
 }
 
+for (const language of languages) {
+  const baseLocale = JSON.parse(await readFile(path.join(root, "locales", `${language.code}.json`), "utf8"));
+  const locale = JSON.parse(await readFile(path.join(root, "detail-locales", `${language.code}.json`), "utf8"));
+  expect(locale.sourceRevision === content.revision, `${language.code}: detail translation is stale`);
+  expect(locale.sourceDigest === englishDetailLocale.sourceDigest, `${language.code}: detail translation digest is stale`);
+  expect(language.code === "en" ? locale.translationStatus === "master" : locale.translationStatus !== "master", `${language.code}: translation status is dishonest`);
+  compareDetailShape(englishDetailLocale, locale, language.code);
+
+  for (const pageId of ["projects", "system-comparison", "counterarguments", "about"]) {
+    const copy = pageId === "system-comparison" ? locale.systemComparison : locale[pageId];
+    const filename = path.join(root, routeFor(language, pageId), "index.html");
+    const html = await readFile(filename, "utf8");
+    const canonical = `${content.siteUrl}${routeFor(language, pageId)}`;
+
+    expect(html.startsWith("<!DOCTYPE html>"), `${language.code}/${pageId}: missing doctype`);
+    expect(html.includes(`<html lang="${baseLocale.languageTag}">`), `${language.code}/${pageId}: wrong html lang`);
+    expect(html.includes(`<link rel="canonical" href="${canonical}">`), `${language.code}/${pageId}: wrong canonical`);
+    expect(count(html, 'rel="alternate" hreflang=') === languages.length + 1, `${language.code}/${pageId}: incomplete hreflang set`);
+    expect(count(html, "<h1>") === 1, `${language.code}/${pageId}: page must have one h1`);
+    expect(html.includes(escapeHtml(copy.title)), `${language.code}/${pageId}: localized title is stale or missing`);
+    expect(html.includes(escapeHtml(copy.metaDescription)), `${language.code}/${pageId}: localized metadata is stale or missing`);
+    expect(html.includes('<link rel="icon" href="/favicon.svg" type="image/svg+xml">'), `${language.code}/${pageId}: favicon is missing`);
+    expect(html.includes(`href="${routeFor(language, pageId)}" aria-current="page"`), `${language.code}/${pageId}: current navigation state is missing`);
+    expect(!html.includes("\u2014"), `${language.code}/${pageId}: em dash found`);
+    expect(!oldNamePattern.test(html), `${language.code}/${pageId}: old name found`);
+
+    const structured = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    if (!structured) {
+      failures.push(`${language.code}/${pageId}: structured data missing`);
+    } else {
+      try {
+        const data = JSON.parse(structured[1]);
+        const pageNode = data["@graph"]?.find((node) => node["@id"] === `${canonical}#page`);
+        expect(pageNode?.url === canonical, `${language.code}/${pageId}: structured-data URL mismatch`);
+        expect(pageNode?.inLanguage === baseLocale.languageTag, `${language.code}/${pageId}: structured-data language mismatch`);
+        if (pageId === "projects") {
+          expect(data["@graph"].some((node) => node["@type"] === "Dataset"), `${language.code}/${pageId}: Dataset schema is missing`);
+        }
+      } catch (error) {
+        failures.push(`${language.code}/${pageId}: structured data is invalid JSON (${error.message})`);
+      }
+    }
+
+    if (pageId === "projects") {
+      expect(count(html, 'class="project-case"') === 6, `${language.code}: project dossier count is wrong`);
+      expect(count(html, 'class="schedule-track') === 6, `${language.code}: schedule chart is incomplete`);
+      expect(html.includes('href="/data/projects.json"'), `${language.code}: JSON data download is missing`);
+      expect(html.includes('href="/data/projects.csv"'), `${language.code}: CSV data download is missing`);
+    } else if (pageId === "system-comparison") {
+      expect(count(html, '<li><span>') === 4, `${language.code}: system decision rules are incomplete`);
+      expect(count(html, '<div class="test-grid"><article>') === 1, `${language.code}: system tests are missing`);
+    } else if (pageId === "counterarguments") {
+      expect(count(html, 'class="objection-card"') === 7, `${language.code}: objection count is wrong`);
+      expect(count(html, 'class="objection-grid"') === 7, `${language.code}: objection structure is incomplete`);
+    } else if (pageId === "about") {
+      expect(count(html, '<tr><th scope="row">') === languages.length, `${language.code}: translation status table is incomplete`);
+      expect(html.includes("Jodie O."), `${language.code}: editorial responsibility is missing`);
+    }
+  }
+}
+
 for (const card of content.cards) {
   for (const imagePath of [card.image.src, card.image.fallback]) {
     const filename = path.join(root, imagePath.replace(/^\//, ""));
@@ -127,9 +196,11 @@ for (const card of content.cards) {
 }
 
 const sitemap = await readFile(path.join(root, "sitemap.xml"), "utf8");
-expect(count(sitemap, "<url>") === languages.length, "sitemap URL count is wrong");
+expect(count(sitemap, "<url>") === languages.length * Object.keys(content.pages).length, "sitemap URL count is wrong");
 for (const language of languages) {
-  expect(sitemap.includes(`<loc>${content.siteUrl}${language.path}</loc>`), `sitemap is missing ${language.code}`);
+  for (const pageId of Object.keys(content.pages)) {
+    expect(sitemap.includes(`<loc>${content.siteUrl}${routeFor(language, pageId)}</loc>`), `sitemap is missing ${language.code}/${pageId}`);
+  }
 }
 
 const robots = await readFile(path.join(root, "robots.txt"), "utf8");
@@ -139,6 +210,10 @@ const css = await readFile(path.join(root, "styles.css"), "utf8");
 expect(css.includes("--radius-small: 0;"), "small corner radius is not zero");
 expect(css.includes("--radius-medium: 0;"), "medium corner radius is not zero");
 expect(!/border-radius:\s*50%/.test(css), "round badge remains in CSS");
+expect(css.includes(".project-case"), "project dossier styles are missing");
+expect(css.includes(".objection-card"), "counterargument styles are missing");
+
+await checkInternalLinks();
 
 for (const filename of await textFiles(root)) {
   const text = await readFile(filename, "utf8");
@@ -151,7 +226,7 @@ if (failures.length > 0) {
   throw new Error(`Site checks failed:\n- ${failures.join("\n- ")}`);
 }
 
-console.log(`Site checks passed for ${languages.length} languages and ${content.cards.length} cards.`);
+console.log(`Site checks passed for ${languages.length * Object.keys(content.pages).length} localized pages, ${languages.length} languages and ${content.cards.length} evidence cards.`);
 
 function expect(condition, message) {
   if (!condition) {
@@ -170,6 +245,50 @@ function escapeHtml(value) {
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;")
     .replaceAll("'", "&#39;");
+}
+
+function routeFor(language, pageId = "home") {
+  const slug = content.pages[pageId]?.slug;
+  const prefix = language.code === "en" ? "/" : `/${language.code}/`;
+  return slug ? `${prefix}${slug}/` : prefix;
+}
+
+function compareDetailShape(master, translation, languageCode, pathLabel = "detail") {
+  if (Array.isArray(master)) {
+    expect(Array.isArray(translation), `${languageCode}: ${pathLabel} must remain an array`);
+    if (!Array.isArray(translation)) return;
+    expect(master.length === translation.length, `${languageCode}: array length differs at ${pathLabel}`);
+    master.forEach((item, index) => compareDetailShape(item, translation[index], languageCode, `${pathLabel}[${index}]`));
+    return;
+  }
+  if (master && typeof master === "object") {
+    expect(translation && typeof translation === "object" && !Array.isArray(translation), `${languageCode}: ${pathLabel} must remain an object`);
+    if (!translation || typeof translation !== "object" || Array.isArray(translation)) return;
+    const masterKeys = Object.keys(master).sort();
+    const translatedKeys = Object.keys(translation).sort();
+    expect(JSON.stringify(masterKeys) === JSON.stringify(translatedKeys), `${languageCode}: keys differ at ${pathLabel}`);
+    masterKeys.forEach((key) => compareDetailShape(master[key], translation[key], languageCode, `${pathLabel}.${key}`));
+    return;
+  }
+  expect(typeof master === typeof translation, `${languageCode}: value type differs at ${pathLabel}`);
+}
+
+async function checkInternalLinks() {
+  const htmlFiles = [];
+  for (const language of languages) {
+    for (const pageId of Object.keys(content.pages)) {
+      htmlFiles.push(path.join(root, routeFor(language, pageId), "index.html"));
+    }
+  }
+  const validRoutes = new Set(Object.keys(content.pages).flatMap((pageId) => languages.map((language) => routeFor(language, pageId))));
+  const validFiles = new Set(["/FACT_CHECKED_CONTENT.md", "/CORRECTIONS.md", "/data/projects.json", "/data/projects.csv", "/favicon.svg"]);
+  for (const filename of htmlFiles) {
+    const html = await readFile(filename, "utf8");
+    for (const match of html.matchAll(/<a\b[^>]*\shref="(\/[^"#?]*)/g)) {
+      const href = match[1];
+      expect(validRoutes.has(href) || validFiles.has(href), `${path.relative(root, filename)}: broken internal link '${href}'`);
+    }
+  }
 }
 
 function numericTokens(value) {

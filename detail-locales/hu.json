@@ -1,0 +1,239 @@
+{
+  "code": "hu",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Kezdőlap",
+    "projects": "Projekteredmények",
+    "systemComparison": "Rendszer-összehasonlítás",
+    "counterarguments": "Erős ellenérvek",
+    "about": "A projektről és a módszerről"
+  },
+  "common": {
+    "skipToContent": "Ugrás a tartalomra",
+    "primaryNavigation": "Fő navigáció",
+    "evidenceReviewed": "Bizonyítékok ellenőrizve",
+    "updated": "Frissítve",
+    "translationStatus": "Fordítás állapota",
+    "master": "Forrásszöveg",
+    "machineAssisted": "Gépi segítséggel készült",
+    "editorReviewed": "Szerkesztőileg ellenőrzött",
+    "nativeReviewed": "Anyanyelvi ellenőrzésen átesett",
+    "sources": "Források",
+    "openSource": "Nyílt forráskód",
+    "dataDownloads": "Adatok letöltése",
+    "downloadJson": "JSON letöltése",
+    "downloadCsv": "CSV letöltése",
+    "unknown": "Ismeretlen",
+    "notComparable": "Közvetlenül nem összehasonlítható",
+    "planned": "Tervezett",
+    "currentOrActual": "Jelenlegi vagy tényleges",
+    "constructionStart": "Építés kezdete",
+    "commercialOperation": "Kereskedelmi üzem",
+    "costEvidence": "Költségadatok",
+    "financingRisk": "Finanszírozás és kockázat",
+    "fairReading": "Méltányos értelmezés",
+    "method": "Módszer",
+    "limitations": "Korlátok",
+    "corrections": "Helyesbítések",
+    "github": "GitHub-adattár",
+    "backToTop": "Vissza az oldal tetejére"
+  },
+  "projects": {
+    "metaTitle": "Atomerőművi projektek mérlege: ígéretek és eredmények",
+    "metaDescription": "Hat közelmúltbeli atomerőmű-építési program ütemezésének, költségeinek és finanszírozásának forrásalapú összehasonlítása.",
+    "title": "Ígéretek és eredmények",
+    "intro": "Hat projekt mutatja, hogy az atomerőművek építési eredményei igen eltérők lehetnek. Az európai és amerikai első példányok messze túllépték korai ütemtervüket, míg az ázsiai és az EAE-beli szabványosított programok jobban teljesítettek. A tapasztalatok nem támasztanak alá egyetlen, minden esetre érvényes állítást az építési időről vagy a költségről.",
+    "leadFinding": "A legerősebb összefüggés feltételes: a kiforrott tervek, az ismétlődő építés és a tapasztalt ellátási láncok javítják a megvalósítást. A finanszírozás szerkezete és a költségek eltérő lehatárolása miatt az egyszerű rangsorok továbbra sem megbízhatók.",
+    "methodHeading": "Az összehasonlítás módszere",
+    "methodText": [
+      "A dátumok lehetőség szerint az építés kezdetének és a kereskedelmi üzemnek a hivatalos meghatározását követik. A hálózatra kapcsolás nem minősül kereskedelmi üzemnek.",
+      "Az eredeti és a jelenlegi költségeket csak akkor hasonlítjuk össze, ha az árak báziséve, a projekt terjedelme, a blokkok száma és a finanszírozás kezelése kellően világos.",
+      "A tulajdonos költsége, a szállító vesztesége, a finanszírozás nélküli építési költség és a teljes finanszírozási költség különböző mutató. Ezeket nem vonjuk össze egyetlen kiemelt számmá.",
+      "Minden esetnél bemutatjuk a legerősebb méltányos értelmezést, beleértve a sikeres nukleáris megvalósítást alátámasztó bizonyítékokat is."
+    ],
+    "chartHeading": "Az ütemtervek teljesülése",
+    "chartIntro": "A diagram a legkorábban közölt üzemkezdeti célt hasonlítja össze a tényleges kereskedelmi üzemmel, illetve folyamatban lévő építésnél a jelenlegi céllal.",
+    "chartCaveat": "A korai célok és a hivatalos építési dátumok eltérő projektfázisokra vonatkoznak. Az esetleírások megőrzik ezeket a különbségeket.",
+    "caseHeading": "Esetleírások",
+    "caseIntro": "Az alábbi költségadatok külön kezelik a nominális és reálárakat, a finanszírozást és a tulajdoni hányadokat. Az ismeretlen értékeket nem helyettesítjük becsléssel.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Az építés 2007 decemberében kezdődött. Az üzemkezdetet eredetileg 2012-re várták. Az első hálózatra kapcsolás 2024 decemberében, a teljes teljesítmény elérése pedig 2025 decemberében történt. A PRIS továbbra sem tart nyilván kereskedelmi üzemkezdeti dátumot.",
+        "cost": "A kezdeti becslés körülbelül EUR 3.3 milliárd volt, a kivonatos bizonyítékokból azonban nem derül ki egyértelmű árbázis. Az EDF jelenlegi építési becslése EUR 13.2 milliárd 2015-ös árakon, az építési időszak kamatai nélkül. A francia Számvevőszék 2020-ban EUR 19.1 milliárdot becsült 2015-ös árakon, szélesebb, a finanszírozást is tartalmazó alapon, de mára elavult befejezési feltételezéssel. A számok eltérő költséghatárokat mérnek.",
+        "financing": "Az EDF a saját mérlegében finanszírozta a projektet. Az állami ellenőrzés alatt álló tulajdon miatt az építési és finanszírozási kockázat jelentős része végső soron a vállalatnál és annak állami részvényesénél marad.",
+        "fairReading": "Flamanville volt az első Franciaországban épített EPR egy hosszú építési szünet után. A terv kiforratlansága, a minőségi hibák és az elveszett ipari tapasztalat a program újraindításának veszélyeire figyelmeztet, nem pedig minden reaktor esetére érvényes törvényszerűség."
+      },
+      "olkiluoto-3": {
+        "schedule": "Az építés 2005 augusztusában kezdődött. A kereskedelmi üzemet 2009 áprilisának végére várták, és 2023 májusában indult el. A TVO-nak történő végleges átadás 2025 júniusában következett.",
+        "cost": "Az eredeti, rögzített árú kulcsrakész szerződés értéke körülbelül EUR 3 milliárd volt. A TVO teljes beruházását EUR 5.5 milliárdra becsülte 2018-ban; a tulajdonos végső költségét nem tették közzé. A szállító veszteségeit nem szabad egyszerűen hozzáadni a tulajdonos költségéhez.",
+        "financing": "A TVO a finn Mankala-modellen keresztül finanszírozta tulajdonosi kötelezettségeit. A rögzített árú kulcsrakész szerződés az építési költségtúllépés kockázatának nagy részét az Areva-Siemens szállítói konzorciumra hárította, amit választottbírósági eljárás és egyezség követett.",
+        "fairReading": "Az Olkiluoto 3 ma már nagy mennyiségű alacsony kibocsátású villamos energiát termel. 10.38 TWh-t termelt 2025-ben úgy, hogy nem volt nem tervezett leállás. Ez nem teszi meg nem történtté a rendkívüli építési késést, de rögzíti a működő erőmű értékét."
+      },
+      "vogtle-3-4": {
+        "schedule": "A nukleáris építési munkák 2013-ban kezdődtek. A blokkokat akkor 2016, illetve 2017 körül várták; a kereskedelmi üzem 2023 júliusában és 2024 áprilisában indult el.",
+        "cost": "A Georgia Power 45.7%-os részesedésére USD 4.418 milliárd tőkét hagytak jóvá 2009-ben. A jelenlegi adat mintegy USD 10.7 milliárd nettó tőke a garanciák és visszatérítések után, valamint körülbelül USD 3.53 milliárd finanszírozás. Nincs hivatalos, összevont végösszeg valamennyi tulajdonosra, ezért ezt a részesedést nem szabad arányosan felszorozni.",
+        "financing": "A projekt közművállalati beruházást, szabályozott költségmegtérülést és legfeljebb USD 12 milliárd amerikai szövetségi hitelgaranciát egyesített. A Westinghouse csődje további befejezési kockázatot hárított a tulajdonosokra, ami jelentős következményekkel járt a fogyasztókra és a részvényesekre nézve.",
+        "fairReading": "A Vogtle két szabványosított AP1000 blokkot fejezett be, és újjáépítette az Egyesült Államok megvalósítási képességét, de csak hosszú késés és jelentős költségnövekedés után. A későbbi projektek tanulhatnak ebből, az első program tényleges eredménye azonban továbbra is releváns."
+      },
+      "hinkley-point-c": {
+        "schedule": "A hivatalos nukleáris építkezés 2018 decemberében kezdődött. Az eredeti program az 1. blokkot 2025 végére célozta meg. Az EDF most 2030-at jelez előre. Ez továbbra is előrejelzés, nem üzemelési eredmény.",
+        "cost": "Az EDF becslése GBP 18.1 milliárdról GBP 35 milliárdra emelkedett, mindkettő 2015-ös fontban. Az EDF régebbi meghatározásai kizárták az építési időszak kamatát és az árfolyamhatásokat; a legutóbbi rövid frissítés nem ismétli meg a teljes lehatárolást. Az EDF szerint további tizenkét hónap körülbelül GBP 1 milliárddal növelné az összeget 2015-ös fontban.",
+        "financing": "Az építést az EDF és a CGN finanszírozza. A termelés megkezdése után egy 35 éves, inflációhoz kötött Contract for Difference és egy brit garancia biztosít bevételt. A fejlesztő viseli az építési kockázatot, a fogyasztók pedig a szerződésen keresztül a hosszú távú árkockázat egy részét.",
+        "fairReading": "A Hinkley bevételi és kockázati szerkezete árnyaltabb annál, mint amit az egyszerű állami támogatás megjelölés sugall. Ugyanakkor ez is egy európai EPR, amelynek ütemezése és építési költsége jelentősen megnőtt."
+      },
+      "barakah-1-4": {
+        "schedule": "A négy APR-1400 blokk építése 2012 és 2015 között kezdődött. A blokkok 2021 áprilisa és 2024 szeptembere között álltak kereskedelmi üzembe, blokkonként körülbelül kilenc építési év után.",
+        "cost": "A hírek szerint az eredeti KEPCO-szerződés mintegy KRW 20 billió volt, de árbázisa és pontos terjedelme nem világos, és nincs hivatalos végleges adat. A közölt USD 2.42 milliárdos adat, amelyet 2023-ban jelentettek, refinanszírozásra, nem építési költségre vonatkozik.",
+        "financing": "Az ENEC tulajdoni hányada 82%, a KEPCO-é 18%. A finanszírozás kezdetben koreai exporthitelt, később EAE-bankokat használt. Ez csökkentette a finanszírozás bizonytalanságát, de a kockázatokat állami támogatású intézményeknél tartotta.",
+        "fairReading": "A Barakah erős bizonyíték arra, hogy a szabványos terv, az ismétlődő blokkok, a tapasztalt koreai szállító és a stabil programirányítás sokkal jobb teljesítést eredményezhet a közelmúlt nyugati első példányainál. Összehasonlítható végső költség nélkül nem támaszthat alá biztos állítást a költségvetés betartásáról."
+      },
+      "taishan-1-2": {
+        "schedule": "Az építés 2009-ben és 2010-ben kezdődött. A kereskedelmi üzem 2018 decemberében és 2019 szeptemberében indult el. A 2013-ra és 2014-re vonatkozó nyilvános korai célokat nem lehetett kellőképpen ellenőrizni az elérhető elsődleges forrásokban, ezért nem használjuk őket ütemezési adatként.",
+        "cost": "Nem érhető el világos bázisévvel és terjedelemmel rendelkező, hivatalos, összevont kezdeti és végső költség. Egy pontos túllépési százalék ezért nagyobb bizonyosságot sugallna, mint amit a bizonyítékok lehetővé tesznek.",
+        "financing": "A projektet az állami ellenőrzés alatt álló CGN-csoport vezette közös vállalat valósította meg az EDF-fel és egy regionális kínai partnerrel. Az államhoz kötődő tulajdon és a bejáratott kínai építési program alakította a finanszírozási és megvalósítási környezetet.",
+        "fairReading": "Taishan megmutatja, hogy egy EPR-pár gyorsabban befejezhető, mint Olkiluoto vagy Flamanville. A költségekről és az eredeti célokról rendelkezésre álló, nem kellően összehasonlítható bizonyítékok miatt nem állítható biztosan, hogy időben vagy költségvetésen belül készült el."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "A nukleáris és megújuló rendszerek méltányos összehasonlítása",
+    "metaDescription": "Szabályok a teljes alacsony kibocsátású villamosenergia-portfóliók azonos kereslet, határidő és megbízhatóság melletti összehasonlításához.",
+    "title": "Rendszereket hasonlítsunk össze, ne elszigetelt technológiákat",
+    "intro": "Egy reaktor és egy szélerőműpark nem ugyanazt a szolgáltatást nyújtja. A reaktor önmagában szintén nem teljes villamosenergia-rendszer. A méltányos vizsgálat olyan portfóliókat hasonlít össze, amelyek ugyanazt a keresletet, kibocsátási korlátot, célévet és megbízhatósági szintet teljesítik.",
+    "principleHeading": "A közös lehatárolás",
+    "principleText": "Az egyik portfólió energiahatékonyságot, szél-, nap- és vízenergiát, hálózatokat, energiatárolást, rugalmas keresletet és más, stabilan rendelkezésre álló alacsony kibocsátású forrásokat választhat. A másik ugyanezekkel a lehetőségekkel rendelkezik, kiegészítve az új atomenergiával mint választható, nem pedig kötelező elemmel. Mindkettő ugyanabból a hálózatból, keresletből, időjárásból, importkorlátokból, bázisévből és finanszírozási forgatókönyvekből indul ki.",
+    "decisionHeading": "Négy atomenergetikai döntést különítsünk el",
+    "decisions": [
+      {
+        "title": "Tovább üzemeltetni egy meglévő reaktort",
+        "text": "A biztonságos üzemidő-hosszabbítás meglévő eszközt hasznosít, és bármely új erőműnél olcsóbb és gyorsabb lehet. Ezt minden esetben külön kell megvizsgálni."
+      },
+      {
+        "title": "Egy új nagy reaktort építeni",
+        "text": "Egyetlen projekt már az áramtermelés megkezdése előtt helyszíni, tervezési, kivitelezési és finanszírozási kockázatokat hordoz."
+      },
+      {
+        "title": "Szabványosított sorozatot építeni",
+        "text": "Az ismételt kivitelezés javíthatja a teljesítményt, de az összehasonlításnak a teljes program finanszírozását és ütemezését kell figyelembe vennie."
+      },
+      {
+        "title": "SMR-program mellett elköteleződni",
+        "text": "A gyártásra és tanulásra vonatkozó állításokat több elkészült blokkon kell ellenőrizni, nem egy szállítói előrejelzésen vagy egyetlen kísérleti projekten."
+      }
+    ],
+    "testsHeading": "Két hasznos vizsgálat",
+    "tests": [
+      {
+        "title": "Szolgáltatási vizsgálat",
+        "text": "A keresletet, a kumulatív szén-dioxid-kibocsátást, a célévet és a megbízhatóságot állandóan tartva hasonlítsuk össze a teljes rendszerköltséget."
+      },
+      {
+        "title": "Költségvetési vizsgálat",
+        "text": "A költségvetést, a célévet és a megbízhatóságot állandóan tartva hasonlítsuk össze a leszállított alacsony kibocsátású villamos energiát és a kumulatívan elkerült kibocsátást."
+      }
+    ],
+    "includeHeading": "Mit kell tartalmaznia a teljes összegnek",
+    "includeItems": [
+      "A termelés építése és üzemeltetése, az üzemanyag, a leszerelés és a hulladék",
+      "Finanszírozás, építési késedelem és költségtúllépési kockázat",
+      "Hálózatok, összekötő vezetékek és hálózati szolgáltatások",
+      "Tárolás, keresleti rugalmasság és tartalékkapacitás",
+      "Leszabályozás, import és az importált villamos energia kibocsátása",
+      "Tervezett leállások, váratlan meghibásodások és a célév utáni átadás"
+    ],
+    "stressHeading": "Vizsgáljuk meg a nehéz éveket",
+    "stressText": "Több történelmi időjárási évet kell futtatni, és vizsgálni kell a tartósan alacsony szél- és napenergia-termelést, az aszályt, a hőséget, a nagy keresletet, a korlátozott importot, az üzemanyagár-sokkokat, az összefüggő reaktorleállásokat és az építési késedelmet. Tartományokat kell közzétenni, nem csak az átlagos esetet.",
+    "limitsHeading": "Mit állíthat ez az oldal",
+    "limitsText": "Ez összehasonlítási szabálygyűjtemény, nem saját villamosenergia-rendszermodell. Nem hirdet számszerű győztest. Eredményt csak akkor indokolt közzétenni, ha a bemeneti adatok, a bizonytalanság és a számítás ellenőrizhető.",
+    "sourcesHeading": "Hivatalos módszertani források"
+  },
+  "counterarguments": {
+    "metaTitle": "A legerősebb atomenergia-párti érvek méltányos megválaszolása",
+    "metaDescription": "Hét komoly érv az atomenergia mellett, mit bizonyítanak, mi marad nyitott, és milyen bizonyíték változtatná meg az álláspontunkat.",
+    "title": "A legerősebb ellenvetések az álláspontunkkal szemben",
+    "intro": "Az új reaktorok előnyben részesítése elleni hiteles érvelésnek foglalkoznia kell a másik oldal legerősebb bizonyítékaival. Minden válasz kimondja, mi igaz, mit nem dönt el, és mi változtatná meg az értékelésünket.",
+    "labels": {
+      "true": "Mi igaz",
+      "notDecisive": "Mit nem dönt el",
+      "changeAssessment": "Mi változtatná meg az értékelésünket"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Az atomenergia valóban alacsony kibocsátású",
+        "true": "Igen. Az IPCC az atomenergiát nagy léptékben alkalmazható, alacsony kibocsátású forrásként azonosítja. Életciklus-kibocsátása a szélenergiáéhoz hasonlóan alacsony tartományban van, és jóval a gáz vagy a szén értéke alatt marad.",
+        "notDecisive": "Ez erős érv a fosszilis termelés ellen, de nem dönti el az alacsony kibocsátású lehetőségek közötti választást. Az építési idő, a finanszírozás és a határidőig kumulatívan elkerült kibocsátás is számít.",
+        "changeAssessment": "Ott részesítenénk előnyben új reaktorokat, ahol átlátható regionális összehasonlítás igazolja, hogy azonos megbízhatóság mellett a céldátumig eurónként több kibocsátást kerülnek el."
+      },
+      {
+        "id": "firm-power",
+        "title": "Az atomenergia segít, amikor kevés a szél- és napenergia-termelés",
+        "true": "A reaktorok a széltől és a napfénytől függetlenül termelnek. A szabályozható, folyamatosan rendelkezésre álló alacsony kibocsátású energia értékes lehet egy időjárásfüggő rendszerben.",
+        "notDecisive": "A reaktoroknál is vannak tervezett és váratlan leállások. A szélcsendes időszak rendszerprobléma, amelyet a hálózatok, a tárolás, a rugalmas kereslet, a vízenergia és más stabil tiszta források eltérő kombinációkban kezelhetnek.",
+        "changeAssessment": "Az atomenergia nagyobb súlyt kap, ha az óránkénti, több időjárási évet lefedő modellek azt mutatják, hogy az összes tartalék- és hálózati költség beszámítása után olcsóbban és robusztusabban teljesíti ugyanazt a megbízhatóságot."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Franciaország, Svédország és Ontario megmutatja, hogy az atomenergia működik",
+        "true": "Megmutatják, hogy az atomenergia egy megbízható, nagyon alacsony kibocsátású villamosenergia-rendszer nagy részét adhatja. Hiba lenne figyelmen kívül hagyni ezeket az eredményeket.",
+        "notDecisive": "Ezeket a rendszereket évtizedek alatt építették ki, és vízenergiát, megújulókat, hálózatokat és kereskedelmet is használnak. Jelenlegi teljesítményük nem határozza meg egy új reaktor mai költségét vagy átadási idejét.",
+        "changeAssessment": "Erősebb bizonyíték lenne egy mai program, amely átlátható európai költségek, ütemtervek és kockázatmegosztás mellett megismétli ezeket az eredményeket."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, Kína és az EAE sikeresebben épít",
+        "true": "A közelmúlt koreai és kínai blokkjai nagyjából öt-hat éves építési időt mutatnak, míg az EAE egy szabványosított, négyblokkos programot fejezett be. Az atomenergia építése nem mindig tart tizenöt évig.",
+        "notDecisive": "A dátumok nem bizonyítják a költségek ellenőrzését. A kiforrott tervek, az ismételt megrendelések, a tapasztalt szállítók, a stabil szabályozás és az állami hátterű finanszírozás nem feltétlenül ültethető át egy új piacra.",
+        "changeAssessment": "Egy engedélyezett, ismételhető terv, egy tapasztalt megvalósító csapat, valamint a költségek, az ütemterv és a kockázatmegosztás független ellenőrzése sokkal erősebbé tenne egy javaslatot."
+      },
+      {
+        "id": "land-use",
+        "title": "Az atomenergia kevés területet használ",
+        "true": "Az atomenergia jól teljesít a villamosenergia-egységre jutó területfoglalás és tömeganyag-felhasználás tekintetében.",
+        "notDecisive": "Az összehasonlításoknak azonos lehatárolást kell használniuk. Egy szélerőműpark területének nagy része fizikailag nincs elfoglalva, a tetőre telepített napenergia alig növeli a területhasználatot, és az atomenergiának is van bányászati, hűtési és hulladékkezelési lábnyoma.",
+        "changeAssessment": "Az atomenergia értéke nő, ahol a terület vagy a biológiai sokféleség a kötelező korlát, és a közös területhasználat, a tetők, a tengeri termelés és a hálózatok nem oldják meg."
+      },
+      {
+        "id": "germany",
+        "title": "Németország atomerőműveket zárt be, miközben még szenet égetett",
+        "true": "Németország elérhető alacsony kibocsátású termelést szüntetett meg a szén kivezetése előtt. Ahol a reaktorok további termelése fosszilis termelést váltott volna ki, alacsonyabb lett volna a kibocsátás. A biztonságos üzemidő-hosszabbítás olcsó is lehet.",
+        "notDecisive": "Ez nem igazolja az új építést. A német szénalapú termelés és kibocsátás 2023-ban csökkent, így a megfigyelt adatok azt az egyszerű állítást sem támasztják alá, hogy a kivezetés automatikusan növelte a szénfelhasználást.",
+        "changeAssessment": "Támogatjuk a meglévő erőművek külön értékelését és az üzem meghosszabbítását, ha a szabályozó jóváhagyja, a költség alacsonyabb egy egyenértékű alternatívánál, és bizonyíthatóan fosszilis termelést vált ki."
+      },
+      {
+        "id": "smr",
+        "title": "Az SMR-ek megoldhatják a költség- és ütemezési problémát",
+        "true": "A kisebb projektek, a gyári termelés és az ismétlődő modulok csökkenthetik az egyedi finanszírozási kitettséget és az építési kockázatot. A műszaki és szabályozási előrelépés valós.",
+        "notDecisive": "A hihető terv nem azonos a bizonyított piaci árral. A megtakarításhoz sikeres első projektek, sok ismételt megrendelés, működő ellátási láncok és a méretgazdaságosság elvesztését ellensúlyozó tanulás szükséges.",
+        "changeAssessment": "Több, különböző ügyfeleknek átadott szabványosított erőmű, függetlenül ellenőrzött költségekkel, ütemtervekkel és üzemelési teljesítménnyel érdemben megváltoztatná az álláspontunkat."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "A projektről, a bizonyítási módszerről és a helyesbítésekről",
+    "metaDescription": "Ki felel a projektért, hogyan használ forrásokat és MI-t, valamint hol húzódnak a szakértelem és az ellenőrzés korlátai.",
+    "title": "A projektről",
+    "intro": "Ez egy független, nyilvános tájékoztatási projekt, amely szerint az új atomreaktorok nem lehetnek az éghajlatpolitika első számú prioritásai. Álláspontját nyíltan közli, hogy az olvasók maguk ítélhessék meg a bizonyítékokat és a keretezést.",
+    "scopeHeading": "Hatókör",
+    "scopeText": "Az oldal elsősorban az új európai reaktorokról szóló döntésekre összpontosít. A meglévő erőművek üzemidő-hosszabbítását külön kezeli. Nem állítja, hogy az atomenergia magas kibocsátású, vagy hogy minden reaktorprojekt kudarcot vall.",
+    "authorHeading": "Szerkesztői felelősség",
+    "authorText": "Jodie O. írja és tartja karban a projektet, és Environmental Governance területen szerzett MSc-fokozatot. A mesterdolgozat európai villamosenergia-stratégiákat hasonlított össze.",
+    "qualificationLimit": "Ez a háttér releváns az energiapolitikában, de nem jelent nukleáris mérnöki képesítést. Az oldal nem esett át tudományos lektoráláson.",
+    "sourceHeading": "Forráspolitika",
+    "sourceText": "Elsőbbséget élveznek az elsődleges és hivatalos források. Az állításoknak meg kell jelölniük a vonatkozó oldalt, táblázatot vagy szakaszt, meg kell őrizniük a költségek és dátumok lehatárolását, valamint el kell különíteniük a közölt tényeket a mi értelmezésünktől.",
+    "reviewHeading": "Ellenőrzési folyamat",
+    "reviewText": "A lényeges állításokat közzététel előtt ellenőrizzük a hivatkozott forrás alapján. Az ellentmondó bizonyítékokat és az atomenergia számára kedvező eseteket releváns helyeken megtartjuk. Az ellenőrzési dátumok szerkesztői vizsgálatot, nem külső tanúsítást jelentenek.",
+    "aiHeading": "A mesterséges intelligencia használata",
+    "aiText": "Az MI segítette a kutatást, a szövegvázlatok készítését, a fordítást, a kódolást és az illusztrációkat. Nem kezeljük forrásként. Jodie O. választja ki a bizonyítékokat, szerkeszti a szöveget, és vállalja a szerkesztői felelősséget a közzétett eredményért.",
+    "translationHeading": "Fordítások",
+    "translationText": "Az angol a forrásszöveg. A nem angol változatok gépi segítséggel készültek, és anyanyelvi beszélő még nem ellenőrizte őket, kivéve, ha állapotuk kifejezetten mást jelez.",
+    "fundingHeading": "Finanszírozás és érdekek",
+    "fundingText": "Külső finanszírozást vagy érdemi támogatást nem jelentettek be.",
+    "correctionsHeading": "Helyesbítések",
+    "correctionsText": "A hibák a nyilvános GitHub-adattárban jelenthetők. A lényegi helyesbítéseknek fel kell tüntetniük, mi változott, miért változott, és melyik forrás támasztja alá a módosítást.",
+    "changeLogHeading": "Változásnapló",
+    "changeLogText": "A források és a tartalom módosításait az adattár előzményei rögzítik. Az egyes oldalakon feltüntetett revízió az oldal előállításához használt szöveg- és adatváltozatot azonosítja."
+  }
+}

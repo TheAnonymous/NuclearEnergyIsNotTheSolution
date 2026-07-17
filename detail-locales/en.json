@@ -1,0 +1,239 @@
+{
+  "code": "en",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "master",
+  "nav": {
+    "home": "Home",
+    "projects": "Project record",
+    "systemComparison": "System comparison",
+    "counterarguments": "Strong objections",
+    "about": "About and method"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "primaryNavigation": "Primary navigation",
+    "evidenceReviewed": "Evidence reviewed",
+    "updated": "Updated",
+    "translationStatus": "Translation status",
+    "master": "Master text",
+    "machineAssisted": "Machine-assisted",
+    "editorReviewed": "Editorially reviewed",
+    "nativeReviewed": "Native-speaker reviewed",
+    "sources": "Sources",
+    "openSource": "Open source",
+    "dataDownloads": "Data downloads",
+    "downloadJson": "Download JSON",
+    "downloadCsv": "Download CSV",
+    "unknown": "Unknown",
+    "notComparable": "Not directly comparable",
+    "planned": "Planned",
+    "currentOrActual": "Current or actual",
+    "constructionStart": "Construction start",
+    "commercialOperation": "Commercial operation",
+    "costEvidence": "Cost evidence",
+    "financingRisk": "Financing and risk",
+    "fairReading": "Fair reading",
+    "method": "Method",
+    "limitations": "Limitations",
+    "corrections": "Corrections",
+    "github": "GitHub repository",
+    "backToTop": "Back to top"
+  },
+  "projects": {
+    "metaTitle": "Nuclear project record: promises and outcomes",
+    "metaDescription": "A source-based comparison of schedules, costs and financing for six recent nuclear construction programmes.",
+    "title": "Promises and outcomes",
+    "intro": "Six projects show a wide range of nuclear construction results. European and US first-of-a-kind projects ran far beyond their early schedules, while standardised programmes in Asia and the UAE performed better. The records do not support one universal build-time or cost claim.",
+    "leadFinding": "The strongest pattern is conditional: mature designs, repeat construction and experienced supply chains improve delivery. Financing structure and cost boundaries still make simple rankings unreliable.",
+    "methodHeading": "How the comparison works",
+    "methodText": [
+      "Dates use official construction-start and commercial-operation definitions where available. A grid connection is not treated as commercial operation.",
+      "Original and current costs are compared only when their price year, project scope, unit count and treatment of financing are sufficiently clear.",
+      "Owner cost, supplier loss, overnight construction cost and full financing cost are different measures. They are not merged into one headline figure.",
+      "Each case includes the strongest fair interpretation, including evidence that supports successful nuclear delivery."
+    ],
+    "chartHeading": "Schedule record",
+    "chartIntro": "The chart compares the earliest stated operating target with actual commercial operation, or the current target where construction continues.",
+    "chartCaveat": "Early targets and official construction dates use different project stages. The case notes preserve those distinctions.",
+    "caseHeading": "Case notes",
+    "caseIntro": "Cost statements below keep nominal and real prices, financing and ownership shares separate. Unknown values remain unknown.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Construction began in December 2007. Operation was initially expected in 2012. First grid connection followed in December 2024 and full power in December 2025. PRIS still records no commercial-operation date.",
+        "cost": "The initial estimate was about EUR 3.3 billion, with no clear price basis in the summary evidence. EDF's current construction estimate is EUR 13.2 billion in 2015 prices, excluding construction interest. In 2020 the French Court of Accounts estimated EUR 19.1 billion in 2015 prices on a wider basis that included financing, but used a completion assumption that is now outdated. The figures measure different boundaries.",
+        "financing": "EDF carried the project on its balance sheet. Its state-controlled ownership ultimately leaves a substantial share of construction and financing risk with the company and its public shareholder.",
+        "fairReading": "Flamanville was the first EPR built in France after a long construction gap. Design maturity, quality failures and lost industrial experience make it a warning about restarting a programme, not a universal law for every reactor."
+      },
+      "olkiluoto-3": {
+        "schedule": "Construction began in August 2005. Commercial operation was expected by the end of April 2009 and began in May 2023. Final handover to TVO followed in June 2025.",
+        "cost": "The original fixed-price turnkey contract was about EUR 3 billion. TVO estimated its total investment at EUR 5.5 billion in 2018; no final owner outturn has been published. Supplier losses must not simply be added to owner cost.",
+        "financing": "TVO financed its owner obligations through the Finnish Mankala model. A fixed-price turnkey contract transferred much of the construction overrun risk to the Areva-Siemens supplier consortium, followed by arbitration and settlement.",
+        "fairReading": "Olkiluoto 3 now supplies a large amount of low-carbon electricity. It generated 10.38 TWh in 2025 without an unplanned interruption. That does not erase the extreme construction delay, but it records the value of the operating plant."
+      },
+      "vogtle-3-4": {
+        "schedule": "Nuclear construction began in 2013. The units were then expected around 2016 and 2017; commercial operation began in July 2023 and April 2024.",
+        "cost": "For Georgia Power's 45.7% share, USD 4.418 billion of capital was certified in 2009. The current figure is about USD 10.7 billion of net capital after guarantees and refunds, plus about USD 3.53 billion of financing. There is no official consolidated final total for all owners, so this share should not be scaled up.",
+        "financing": "The project combined utility investment, regulated cost recovery and up to USD 12 billion in US federal loan guarantees. Westinghouse's bankruptcy moved further completion risk to the owners, with important consequences for customers and shareholders.",
+        "fairReading": "Vogtle completed two standardised AP1000 units and rebuilt US delivery capability, but only after long delay and major cost growth. Follow-on projects may learn from that effort, yet the first programme's actual record remains relevant."
+      },
+      "hinkley-point-c": {
+        "schedule": "Formal nuclear construction began in December 2018. The original programme targeted Unit 1 for the end of 2025. EDF now forecasts 2030. This remains a forecast, not an operating result.",
+        "cost": "EDF's estimate rose from GBP 18.1 billion to GBP 35 billion, both in 2015 pounds. Older EDF definitions excluded construction interest and foreign-exchange effects; the latest short update does not restate the full boundary. EDF says another twelve months would add about GBP 1 billion in 2015 pounds.",
+        "financing": "EDF and CGN finance construction. A 35-year, inflation-linked Contract for Difference supports revenue after generation begins, alongside a UK guarantee. The developer carries construction risk, while consumers carry part of the long-term price risk through the contract.",
+        "fairReading": "Hinkley offers a clearer revenue and risk structure than a simple public subsidy label suggests. It also remains another European EPR with a large schedule and construction-cost increase."
+      },
+      "barakah-1-4": {
+        "schedule": "Construction of the four APR-1400 units began between 2012 and 2015. They entered commercial operation from April 2021 to September 2024, after roughly nine construction years per unit.",
+        "cost": "The original KEPCO contract was reported at about KRW 20 trillion, but its price basis and exact scope are unclear and no official final outturn is available. A USD 2.42 billion figure reported in 2023 concerns refinancing, not construction cost.",
+        "financing": "ENEC owns 82% and KEPCO 18%. Financing initially used Korean export credit and later UAE banks. This lowered financing uncertainty but kept risks within government-supported institutions.",
+        "fairReading": "Barakah is strong evidence that a standard design, repeat units, an experienced Korean supplier and stable programme governance can deliver much better than recent Western first-of-a-kind projects. Without a comparable final cost, it cannot support a firm on-budget claim."
+      },
+      "taishan-1-2": {
+        "schedule": "Construction began in 2009 and 2010. Commercial operation followed in December 2018 and September 2019. Public early targets for 2013 and 2014 could not be verified well enough in accessible primary sources and are therefore not used as schedule data.",
+        "cost": "No official consolidated initial and final cost with a clear price year and scope is available. A precise overrun percentage would therefore imply more certainty than the evidence supports.",
+        "financing": "The project was delivered by a joint venture led by the state-controlled CGN group, with EDF and a regional Chinese partner. State-linked ownership and an established Chinese construction programme shaped its financing and delivery environment.",
+        "fairReading": "Taishan shows that an EPR pair can be completed faster than Olkiluoto or Flamanville. Insufficiently comparable cost and original-target evidence prevents a firm claim that it was on time or on budget."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "A fair nuclear and renewables system comparison",
+    "metaDescription": "Rules for comparing complete low-carbon electricity portfolios with the same demand, deadline and reliability.",
+    "title": "Compare systems, not isolated technologies",
+    "intro": "A reactor and a wind farm do not provide the same service. A reactor is not a complete electricity system either. A fair test compares portfolios that meet the same demand, carbon constraint, target year and reliability standard.",
+    "principleHeading": "The common boundary",
+    "principleText": "One portfolio may choose efficiency, wind, solar, hydro, grids, storage, flexible demand and other firm low-carbon resources. The second has the same choices plus new nuclear as an option, not a requirement. Both start with the same grid, demand, weather, import limits, price year and financing scenarios.",
+    "decisionHeading": "Keep four nuclear decisions separate",
+    "decisions": [
+      {
+        "title": "Continue an existing reactor",
+        "text": "A safe lifetime extension uses an existing asset and can be cheaper and faster than any new plant. It needs its own case-by-case test."
+      },
+      {
+        "title": "Build one new large reactor",
+        "text": "A single project carries site, design, delivery and financing risk before it produces electricity."
+      },
+      {
+        "title": "Build a standardised series",
+        "text": "Repeat construction can improve performance, but the comparison must fund and schedule the whole programme."
+      },
+      {
+        "title": "Commit to an SMR programme",
+        "text": "Factory and learning claims should be tested against several completed units, not a vendor forecast or one pilot."
+      }
+    ],
+    "testsHeading": "Two useful tests",
+    "tests": [
+      {
+        "title": "Service test",
+        "text": "Hold demand, cumulative carbon emissions, target year and reliability constant. Compare full system cost."
+      },
+      {
+        "title": "Budget test",
+        "text": "Hold budget, target year and reliability constant. Compare low-carbon electricity delivered and cumulative emissions avoided."
+      }
+    ],
+    "includeHeading": "What the total must include",
+    "includeItems": [
+      "Generation construction, operation, fuel, decommissioning and waste",
+      "Financing, construction delay and overrun risk",
+      "Networks, interconnectors and grid services",
+      "Storage, demand flexibility and reserve capacity",
+      "Curtailment, imports and imported-power emissions",
+      "Planned outages, unexpected failures and delivery after the target year"
+    ],
+    "stressHeading": "Test difficult years",
+    "stressText": "Run several historical weather years and test prolonged low wind and solar output, drought, heat, high demand, restricted imports, fuel-price shocks, correlated reactor outages and construction delay. Publish ranges, not only the average case.",
+    "limitsHeading": "What this page can claim",
+    "limitsText": "This is a comparison rulebook, not an original power-system model. It does not declare a numerical winner. Results should be published only when inputs, uncertainty and the calculation can be inspected.",
+    "sourcesHeading": "Official methodological sources"
+  },
+  "counterarguments": {
+    "metaTitle": "The strongest arguments for nuclear power, answered fairly",
+    "metaDescription": "Seven serious pro-nuclear arguments, what they establish, what remains open and what evidence would change our view.",
+    "title": "The strongest objections to our position",
+    "intro": "A credible case against prioritising new reactors must address the best evidence on the other side. Each answer states what is true, what it does not decide and what would change our assessment.",
+    "labels": {
+      "true": "What is true",
+      "notDecisive": "What it does not decide",
+      "changeAssessment": "What would change our assessment"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Nuclear power really is low carbon",
+        "true": "Yes. The IPCC identifies nuclear as a scalable low-carbon source. Lifecycle emissions are in the same low range as wind and far below gas or coal.",
+        "notDecisive": "That is a strong case against fossil generation, but it does not settle the choice among low-carbon options. Construction time, finance and cumulative emissions avoided by the deadline also matter.",
+        "changeAssessment": "We would prioritise new reactors where a transparent regional comparison shows that they avoid more emissions per euro by the target date at the same reliability."
+      },
+      {
+        "id": "firm-power",
+        "title": "Nuclear helps when wind and solar output are low",
+        "true": "Reactors generate independently of wind and sunlight. Dispatchable, around-the-clock low-carbon power can be valuable in a weather-dependent system.",
+        "notDecisive": "Reactors also have planned and unexpected outages. Low-wind periods are a system problem that grids, storage, flexible demand, hydro and other firm clean resources can address in different combinations.",
+        "changeAssessment": "Nuclear gains weight if hourly, multi-weather-year models show that it meets the same reliability more cheaply and robustly after all backup and network costs are counted."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "France, Sweden and Ontario show that nuclear works",
+        "true": "They show that nuclear can form a large part of a reliable, very low-carbon electricity system. Dismissing those records would be wrong.",
+        "notDecisive": "These systems were built over decades and also use hydro, renewables, networks and trade. Their current performance does not establish today's cost or delivery time for a new reactor.",
+        "changeAssessment": "The stronger case would be a current programme reproducing those results under transparent European costs, schedules and risk allocation."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, China and the UAE build more successfully",
+        "true": "Recent Korean and Chinese units demonstrate construction in roughly five to six years, while the UAE completed a four-unit standardised programme. Nuclear does not always take fifteen years.",
+        "notDecisive": "Dates do not prove cost control. Mature designs, repeat orders, experienced suppliers, stable regulation and state-backed finance may not transfer to a new market.",
+        "changeAssessment": "A licensed repeat design, an experienced delivery team and independently reviewed cost, schedule and risk allocation would make a proposal much stronger."
+      },
+      {
+        "id": "land-use",
+        "title": "Nuclear uses little land",
+        "true": "Nuclear performs well on land occupation and bulk material use per unit of electricity.",
+        "notDecisive": "Comparisons must use the same boundary. Most land within a wind project is not physically occupied, rooftop solar adds little land use, and nuclear also has mining, cooling and waste footprints.",
+        "changeAssessment": "Nuclear gains value where land or biodiversity is the binding constraint and co-use, rooftops, offshore generation and networks cannot resolve it."
+      },
+      {
+        "id": "germany",
+        "title": "Germany closed nuclear plants while still burning coal",
+        "true": "Germany removed available low-carbon generation before ending coal. Where continued reactor output would have displaced fossil generation, emissions would have been lower. Safe lifetime extensions can also be inexpensive.",
+        "notDecisive": "That does not establish the case for new construction. German coal generation and emissions fell in 2023, so the observed record also does not support a simple claim that the exit automatically increased coal use.",
+        "changeAssessment": "We support assessing existing plants separately and extending operation where the regulator approves it, the cost beats an equivalent alternative and fossil generation is demonstrably displaced."
+      },
+      {
+        "id": "smr",
+        "title": "SMRs could solve the cost and schedule problem",
+        "true": "Smaller projects, factory production and repeat modules could reduce individual financing exposure and construction risk. Technical and regulatory progress is real.",
+        "notDecisive": "A plausible design is not a demonstrated market price. Savings require successful first projects, many repeat orders, working supply chains and enough learning to offset lost economies of scale.",
+        "changeAssessment": "Several standardised plants delivered for different customers at independently verified costs, schedules and operating performance would materially change our view."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "About, evidence method and corrections",
+    "metaDescription": "Who is responsible for this project, how sources and AI are used, and where its expertise and review limits lie.",
+    "title": "About this project",
+    "intro": "This is an independent public information project arguing that new nuclear reactors should not be the first climate-policy priority. Its position is explicit so readers can judge the evidence and framing for themselves.",
+    "scopeHeading": "Scope",
+    "scopeText": "The site focuses mainly on decisions about new reactors in Europe. Existing-plant extensions are treated separately. It does not claim that nuclear power is high carbon or that every reactor project fails.",
+    "authorHeading": "Editorial responsibility",
+    "authorText": "Jodie O. writes and maintains the project and holds an MSc in Environmental Governance. The master's thesis compared European electricity strategies.",
+    "qualificationLimit": "That background is relevant to energy policy, but it is not a nuclear-engineering qualification. The site has not been peer reviewed.",
+    "sourceHeading": "Source policy",
+    "sourceText": "Primary and official sources are preferred. Claims should identify the relevant page, table or section, preserve cost and date boundaries, and distinguish reported facts from our interpretation.",
+    "reviewHeading": "Review process",
+    "reviewText": "Material claims are checked against the linked source before publication. Contradictory evidence and favourable nuclear cases are retained where relevant. Review dates record editorial checking, not external certification.",
+    "aiHeading": "Use of artificial intelligence",
+    "aiText": "AI assisted research, drafting, translation, code and illustrations. It is not treated as a source. Jodie O. selects the evidence, edits the text and accepts editorial responsibility for the published result.",
+    "translationHeading": "Translations",
+    "translationText": "English is the master text. Non-English versions are machine-assisted and have not yet been reviewed by native speakers unless their status explicitly says otherwise.",
+    "fundingHeading": "Funding and interests",
+    "fundingText": "No external funding or material support has been declared.",
+    "correctionsHeading": "Corrections",
+    "correctionsText": "Errors can be reported through the public GitHub repository. Substantive corrections should identify what changed, why it changed and which source supports the revision.",
+    "changeLogHeading": "Change log",
+    "changeLogText": "Source and content revisions are recorded in the repository history. The revision shown on each page identifies the text and data version used to generate it."
+  }
+}

@@ -1,13 +1,57 @@
 globalThis.SITE_CONTENT = {
-  schemaVersion: 3,
+  schemaVersion: 4,
+  publishedAt: "2026-07-16",
   reviewedAt: "2026-07-17",
+  revision: "2026-07-17.2",
   siteUrl: "https://nuclearenergyisnotthesolution.com",
   repository: {
     url: "https://github.com/TheAnonymous/NuclearEnergyIsNotTheSolution",
-    issuesUrl: "https://github.com/TheAnonymous/NuclearEnergyIsNotTheSolution/issues/new"
+    issuesUrl: "https://github.com/TheAnonymous/NuclearEnergyIsNotTheSolution/issues/new",
+    correctionUrl: "https://github.com/TheAnonymous/NuclearEnergyIsNotTheSolution/issues/new?template=fact-correction.yml"
+  },
+  pages: {
+    home: {
+      slug: "",
+      schemaType: "WebPage",
+      publishedAt: "2026-07-16",
+      modifiedAt: "2026-07-17",
+      socialCard: "fleet-outages"
+    },
+    projects: {
+      slug: "projects",
+      schemaType: "Article",
+      publishedAt: "2026-07-17",
+      modifiedAt: "2026-07-17",
+      socialCard: "construction-time"
+    },
+    "system-comparison": {
+      slug: "system-comparison",
+      schemaType: "Article",
+      publishedAt: "2026-07-17",
+      modifiedAt: "2026-07-17",
+      socialCard: "cost-and-finance"
+    },
+    counterarguments: {
+      slug: "counterarguments",
+      schemaType: "Article",
+      publishedAt: "2026-07-17",
+      modifiedAt: "2026-07-17",
+      socialCard: "grid-reserves"
+    },
+    about: {
+      slug: "about",
+      schemaType: "AboutPage",
+      publishedAt: "2026-07-17",
+      modifiedAt: "2026-07-17",
+      socialCard: "cost-and-finance"
+    }
   },
   sections: {
-    summaryTargets: ["cost-and-finance", "construction-time", "decision-test"],
+    summaryTargets: [
+      { id: "time", target: "construction-time" },
+      { id: "cost", target: "cost-and-finance" },
+      { id: "alternatives", page: "system-comparison" }
+    ],
     balanceSources: ["iea-new-era", "ipcc-ar6-nuclear"]
   },
   sources: {
@@ -23,7 +67,7 @@ globalThis.SITE_CONTENT = {
       title: "IEA, Nuclear Power and Secure Energy Transitions (2022)",
       url: "https://www.iea.org/reports/nuclear-power-and-secure-energy-transitions/executive-summary"
     },
-    "rte-france-2022": {
+    "rte-france-2025": {
       title: "RTE, French Annual Electricity Review 2025",
       url: "https://analysesetdonnees.rte-france.com/en/annual-review-2025/generation"
     },
@@ -111,7 +155,7 @@ globalThis.SITE_CONTENT = {
       title: "OECD/NEA, New treaties to strengthen rights of people affected by nuclear accidents (2022)",
       url: "https://www.oecd-nea.org/jcms/pl_63006/new-treaties-to-strengthen-rights-of-people-affected-by-nuclear-accidents"
     },
-    "bundestag-liability-2010": {
+    "bmj-liability-current": {
       title: "German Federal Ministry of Justice, Section 9 of the Nuclear Financial Security Ordinance",
       url: "https://www.gesetze-im-internet.de/atdeckv_1977/__9.html"
     },
@@ -151,7 +195,7 @@ globalThis.SITE_CONTENT = {
         width: 1600,
         height: 900
       },
-      sources: ["rte-france-2022", "rte-france-h1-2026", "iaea-pris"]
+      sources: ["rte-france-2025", "rte-france-h1-2026", "iaea-pris"]
     },
     {
       id: "grid-reserves",
@@ -221,7 +265,7 @@ globalThis.SITE_CONTENT = {
         width: 1600,
         height: 900
       },
-      sources: ["nea-liability-2022", "bundestag-liability-2010"]
+      sources: ["nea-liability-2022", "bmj-liability-current"]
     },
     {
       id: "waste-disposal",

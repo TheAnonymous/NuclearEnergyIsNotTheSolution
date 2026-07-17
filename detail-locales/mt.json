@@ -1,0 +1,239 @@
+{
+  "code": "mt",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Paġna ewlenija",
+    "projects": "Riżultati tal-proġetti",
+    "systemComparison": "Tqabbil tas-sistemi",
+    "counterarguments": "Oġġezzjonijiet b'saħħithom",
+    "about": "Dwar il-proġett u l-metodu"
+  },
+  "common": {
+    "skipToContent": "Aqbeż għall-kontenut",
+    "primaryNavigation": "Navigazzjoni ewlenija",
+    "evidenceReviewed": "Evidenza riveduta",
+    "updated": "Aġġornat",
+    "translationStatus": "Status tat-traduzzjoni",
+    "master": "Test ewlieni",
+    "machineAssisted": "Megħjun bil-magni",
+    "editorReviewed": "Rivedut editorjalment",
+    "nativeReviewed": "Rivedut minn kelliem nattiv",
+    "sources": "Sorsi",
+    "openSource": "Kodiċi miftuħ",
+    "dataDownloads": "Tniżżil tad-data",
+    "downloadJson": "Niżżel JSON",
+    "downloadCsv": "Niżżel CSV",
+    "unknown": "Mhux magħruf",
+    "notComparable": "Mhux direttament komparabbli",
+    "planned": "Ippjanat",
+    "currentOrActual": "Kurrenti jew attwali",
+    "constructionStart": "Bidu tal-kostruzzjoni",
+    "commercialOperation": "Operat kummerċjali",
+    "costEvidence": "Evidenza dwar l-ispejjeż",
+    "financingRisk": "Finanzjament u riskju",
+    "fairReading": "Interpretazzjoni ġusta",
+    "method": "Metodu",
+    "limitations": "Limitazzjonijiet",
+    "corrections": "Korrezzjonijiet",
+    "github": "Repożitorju GitHub",
+    "backToTop": "Lura fil-bidu"
+  },
+  "projects": {
+    "metaTitle": "Ir-riżultati tal-proġetti nukleari: wegħdiet u riżultati",
+    "metaDescription": "Tqabbil ibbażat fuq sorsi tal-iskedi, l-ispejjeż u l-finanzjament ta' sitt programmi reċenti ta' kostruzzjoni nukleari.",
+    "title": "Wegħdiet u riżultati",
+    "intro": "Sitt proġetti juru firxa wiesgħa ta' riżultati fil-kostruzzjoni nukleari. Il-proġetti tal-ewwel tax-xorta tagħhom fl-Ewropa u fl-Istati Uniti qabżu bil-kbir l-iskedi inizjali tagħhom, filwaqt li programmi standardizzati fl-Asja u fl-UAE marru aħjar. Dawn ir-riżultati ma jsostnux stqarrija universali waħda dwar iż-żmien jew l-ispiża tal-kostruzzjoni.",
+    "leadFinding": "L-aktar xejra qawwija tiddependi mill-kundizzjonijiet: disinji maturi, kostruzzjoni ripetuta u ktajjen tal-provvista b'esperjenza jtejbu t-twettiq. L-istruttura tal-finanzjament u l-konfini tal-ispejjeż xorta jagħmlu klassifikazzjonijiet sempliċi mhux affidabbli.",
+    "methodHeading": "Kif jaħdem it-tqabbil",
+    "methodText": [
+      "Id-dati jużaw id-definizzjonijiet uffiċjali tal-bidu tal-kostruzzjoni u tal-operat kummerċjali meta jkunu disponibbli. Konnessjoni mal-grilja ma titqiesx bħala operat kummerċjali.",
+      "L-ispejjeż oriġinali u kurrenti jitqabblu biss meta s-sena tal-prezzijiet, l-ambitu tal-proġett, l-għadd ta' unitajiet u t-trattament tal-finanzjament ikunu ċari biżżejjed.",
+      "L-ispiża tas-sid, it-telf tal-fornitur, l-ispiża tal-kostruzzjoni mingħajr finanzjament u l-ispiża sħiħa tal-finanzjament huma kejl differenti. Ma jingħaqdux f'ċifra ewlenija waħda.",
+      "Kull każ jinkludi l-aktar interpretazzjoni ġusta b'saħħitha, inkluża evidenza li ssostni twettiq nukleari b'suċċess."
+    ],
+    "chartHeading": "Riżultati tal-iskeda",
+    "chartIntro": "Il-grafika tqabbel l-ewwel mira ddikjarata għall-operat mal-operat kummerċjali attwali, jew mal-mira kurrenti fejn il-kostruzzjoni għadha għaddejja.",
+    "chartCaveat": "Il-miri bikrija u d-dati uffiċjali tal-kostruzzjoni jużaw stadji differenti tal-proġett. In-noti dwar il-każijiet iżommu dawn id-distinzjonijiet.",
+    "caseHeading": "Noti dwar il-każijiet",
+    "caseIntro": "L-istqarrijiet dwar l-ispejjeż hawn taħt iżommu separati l-prezzijiet nominali u reali, il-finanzjament u l-ishma tas-sjieda. Valuri mhux magħrufa jibqgħu mhux magħrufa.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "Il-kostruzzjoni bdiet f'Diċembru 2007. L-operat inizjalment kien mistenni fl-2012. L-ewwel konnessjoni mal-grilja seħħet f'Diċembru 2024 u l-qawwa sħiħa ntlaħqet f'Diċembru 2025. PRIS għadu ma jirreġistra l-ebda data ta' operat kummerċjali.",
+        "cost": "L-istima inizjali kienet madwar EUR 3.3 biljun, mingħajr bażi ċara tal-prezzijiet fl-evidenza fil-qosor. L-istima kurrenti tal-kostruzzjoni ta' EDF hija EUR 13.2 biljun fi prezzijiet tal-2015, mingħajr l-imgħax tal-kostruzzjoni. Fl-2020, il-Qorti tal-Awdituri Franċiża stmat EUR 19.1 biljun fi prezzijiet tal-2015 fuq bażi usa' li kienet tinkludi l-finanzjament, iżda użat suppożizzjoni dwar it-tlestija li issa għadda żmienha. Iċ-ċifri jkejlu konfini differenti.",
+        "financing": "EDF żammet il-proġett fil-karta tal-bilanċ tagħha. Is-sjieda tagħha kkontrollata mill-istat fl-aħħar mill-aħħar tħalli sehem sostanzjali mir-riskju tal-kostruzzjoni u tal-finanzjament fuq il-kumpanija u l-azzjonist pubbliku tagħha.",
+        "fairReading": "Flamanville kien l-ewwel EPR mibni fi Franza wara waqfa twila fil-kostruzzjoni. Il-maturità tad-disinn, in-nuqqasijiet fil-kwalità u t-telf tal-esperjenza industrijali jagħmluh twissija dwar il-bidu mill-ġdid ta' programm, mhux regola universali għal kull reattur."
+      },
+      "olkiluoto-3": {
+        "schedule": "Il-kostruzzjoni bdiet f'Awwissu 2005. L-operat kummerċjali kien mistenni sal-aħħar ta' April 2009 u beda f'Mejju 2023. It-trasferiment finali lil TVO seħħ f'Ġunju 2025.",
+        "cost": "Il-kuntratt oriġinali bi prezz fiss u proġett komplut kien ta' madwar EUR 3 biljun. TVO stmat l-investiment totali tagħha għal EUR 5.5 biljun fl-2018; ma ġiex ippubblikat riżultat finali għall-ispiża tas-sid. It-telf tal-fornitur ma għandux sempliċement jiżdied mal-ispiża tas-sid.",
+        "financing": "TVO ffinanzjat l-obbligi tagħha bħala sid permezz tal-mudell Finlandiż Mankala. Kuntratt bi prezz fiss u proġett komplut ittrasferixxa parti kbira mir-riskju tal-ispejjeż żejda tal-kostruzzjoni lill-konsorzju ta' fornituri Areva-Siemens, u wara seħħew arbitraġġ u ftehim.",
+        "fairReading": "Olkiluoto 3 issa jipprovdi ammont kbir ta' elettriku b'livell baxx ta' karbonju. Iġġenera 10.38 TWh fl-2025 mingħajr interruzzjoni mhux ippjanata. Dan ma jneħħix id-dewmien estrem fil-kostruzzjoni, iżda jirreġistra l-valur tal-impjant li qed jaħdem."
+      },
+      "vogtle-3-4": {
+        "schedule": "Il-kostruzzjoni nukleari bdiet fl-2013. Dak iż-żmien l-unitajiet kienu mistennija madwar l-2016 u l-2017; l-operat kummerċjali beda f'Lulju 2023 u f'April 2024.",
+        "cost": "Għas-sehem ta' 45.7% ta' Georgia Power, USD 4.418 biljun f'kapital ġew iċċertifikati fl-2009. Iċ-ċifra kurrenti hija madwar USD 10.7 biljun f'kapital nett wara garanziji u rifużjonijiet, flimkien ma' madwar USD 3.53 biljun f'finanzjament. Ma hemmx total finali kkonsolidat u uffiċjali għas-sidien kollha, għalhekk dan is-sehem ma għandux jiġi mmultiplikat biex jiġi stmat it-total.",
+        "financing": "Il-proġett għaqqad investiment mill-kumpanija tal-utilità, irkupru rregolat tal-ispejjeż u sa USD 12 biljun f'garanziji ta' self federali tal-Istati Uniti. Il-falliment ta' Westinghouse ittrasferixxa aktar riskju tat-tlestija lis-sidien, b'konsegwenzi importanti għall-klijenti u l-azzjonisti.",
+        "fairReading": "Vogtle lesta żewġ unitajiet standardizzati AP1000 u bniet mill-ġdid il-kapaċità tal-Istati Uniti li twettaq dawn il-proġetti, iżda biss wara dewmien twil u żieda kbira fl-ispejjeż. Proġetti sussegwenti jistgħu jitgħallmu minn dak l-isforz, iżda r-riżultati attwali tal-ewwel programm jibqgħu rilevanti."
+      },
+      "hinkley-point-c": {
+        "schedule": "Il-kostruzzjoni nukleari formali bdiet f'Diċembru 2018. Il-programm oriġinali kellu l-mira li Unit 1 tkun lesta sal-aħħar tal-2025. EDF issa tbassar l-2030. Din għadha tbassira, mhux riżultat ta' operat.",
+        "cost": "L-istima ta' EDF żdiedet minn GBP 18.1 biljun għal GBP 35 biljun, it-tnejn fi liri tal-2015. Definizzjonijiet aktar antiki ta' EDF kienu jeskludu l-imgħax tal-kostruzzjoni u l-effetti tal-kambju; l-aħħar aġġornament qasir ma jerġax jiddikjara l-konfini kollha. EDF tgħid li tnax-il xahar ieħor iżidu madwar GBP 1 biljun fi liri tal-2015.",
+        "financing": "EDF u CGN jiffinanzjaw il-kostruzzjoni. Contract for Difference ta' 35 sena, marbut mal-inflazzjoni, isostni d-dħul wara li tibda l-ġenerazzjoni, flimkien ma' garanzija tar-Renju Unit. L-iżviluppatur jerfa' r-riskju tal-kostruzzjoni, filwaqt li l-konsumaturi jerfgħu parti mir-riskju tal-prezz fit-tul permezz tal-kuntratt.",
+        "fairReading": "Hinkley joffri struttura tad-dħul u tar-riskju aktar ċara milli tissuġġerixxi t-tikketta sempliċi ta' sussidju pubbliku. Jibqa' wkoll EPR Ewropew ieħor b'żieda kbira fl-iskeda u fl-ispiża tal-kostruzzjoni."
+      },
+      "barakah-1-4": {
+        "schedule": "Il-kostruzzjoni tal-erba' unitajiet APR-1400 bdiet bejn l-2012 u l-2015. Daħlu f'operat kummerċjali minn April 2021 sa Settembru 2024, wara madwar disa' snin ta' kostruzzjoni għal kull unità.",
+        "cost": "Il-kuntratt oriġinali ta' KEPCO ġie rrappurtat li kien ta' madwar KRW 20 triljun, iżda l-bażi tal-prezzijiet u l-ambitu eżatt tiegħu mhumiex ċari u ma hemm l-ebda riżultat finali uffiċjali. Ċifra ta' USD 2.42 biljun irrappurtata fl-2023 tirrigwarda rifinanzjament, mhux l-ispiża tal-kostruzzjoni.",
+        "financing": "ENEC għandha 82% u KEPCO 18%. Inizjalment, il-finanzjament uża kreditu Korean għall-esportazzjoni u aktar tard banek tal-UAE. Dan naqqas l-inċertezza tal-finanzjament iżda żamm ir-riskji fi ħdan istituzzjonijiet appoġġati mill-gvern.",
+        "fairReading": "Barakah hija evidenza qawwija li disinn standard, unitajiet ripetuti, fornitur Korean b'esperjenza u governanza stabbli tal-programm jistgħu jagħtu riżultati ferm aħjar mill-proġetti reċenti tal-ewwel tax-xorta tagħhom fil-Punent. Mingħajr spiża finali komparabbli, ma tistax issostni stqarrija soda li l-proġett żamm mal-baġit."
+      },
+      "taishan-1-2": {
+        "schedule": "Il-kostruzzjoni bdiet fl-2009 u fl-2010. L-operat kummerċjali beda f'Diċembru 2018 u f'Settembru 2019. Il-miri pubbliċi bikrija għall-2013 u l-2014 ma setgħux jiġu vverifikati biżżejjed minn sorsi primarji aċċessibbli u għalhekk ma jintużawx bħala data dwar l-iskeda.",
+        "cost": "Ma hemmx spiża inizjali u finali uffiċjali kkonsolidata b'sena tal-prezzijiet u ambitu ċari. Għalhekk, perċentwal preċiż ta' qbiż tal-ispejjeż jagħti impressjoni ta' ċertezza akbar milli ssostni l-evidenza.",
+        "financing": "Il-proġett twettaq minn impriża konġunta mmexxija mill-grupp CGN ikkontrollat mill-istat, flimkien ma' EDF u sieħeb reġjonali Ċiniż. Is-sjieda marbuta mal-istat u programm ta' kostruzzjoni Ċiniż stabbilit sawru l-ambjent tal-finanzjament u t-twettiq tiegħu.",
+        "fairReading": "Taishan turi li par EPR jista' jitlesta aktar malajr minn Olkiluoto jew Flamanville. In-nuqqas ta' evidenza komparabbli biżżejjed dwar l-ispejjeż u l-miri oriġinali ma jippermettix stqarrija soda li tlesta fil-ħin jew skont il-baġit."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Tqabbil ġust bejn sistemi nukleari u rinnovabbli",
+    "metaDescription": "Regoli biex jitqabblu portafolli sħaħ ta' elettriku b'livell baxx ta' karbonju bl-istess domanda, skadenza u affidabbiltà.",
+    "title": "Qabbel is-sistemi, mhux teknoloġiji iżolati",
+    "intro": "Reattur u impjant tar-riħ ma jipprovdux l-istess servizz. Reattur lanqas mhu sistema sħiħa tal-elettriku. Test ġust iqabbel portafolli li jissodisfaw l-istess domanda, limitu tal-karbonju, sena fil-mira u standard ta' affidabbiltà.",
+    "principleHeading": "Il-konfini komuni",
+    "principleText": "Portafoll wieħed jista' jagħżel l-effiċjenza, ir-riħ, ix-xemx, l-idroelettriku, il-grilji, il-ħżin, domanda flessibbli u riżorsi oħra stabbli b'livell baxx ta' karbonju. It-tieni għandu l-istess għażliet flimkien ma' enerġija nukleari ġdida bħala possibbiltà, mhux bħala rekwiżit. It-tnejn jibdew bl-istess grilja, domanda, temp, limiti fuq l-importazzjoni, sena tal-prezzijiet u xenarji ta' finanzjament.",
+    "decisionHeading": "Żomm erba' deċiżjonijiet nukleari separati",
+    "decisions": [
+      {
+        "title": "Kompli ħaddem reattur eżistenti",
+        "text": "Estensjoni sikura tal-ħajja operattiva tuża assi eżistenti u tista' tkun irħas u aktar rapida minn kwalunkwe impjant ġdid. Teħtieġ valutazzjoni separata għal kull każ."
+      },
+      {
+        "title": "Ibni reattur kbir ġdid wieħed",
+        "text": "Proġett wieħed jerfa' r-riskji tas-sit, tad-disinn, tat-twettiq u tal-finanzjament qabel ma jipproduċi l-elettriku."
+      },
+      {
+        "title": "Ibni serje standardizzata",
+        "text": "Kostruzzjoni ripetuta tista' ttejjeb ir-riżultati, iżda t-tqabbil irid jiffinanzja u jippjana l-programm kollu."
+      },
+      {
+        "title": "Impenja ruħek għal programm SMR",
+        "text": "Stqarrijiet dwar il-produzzjoni fil-fabbrika u t-tagħlim għandhom jiġu ttestjati fuq diversi unitajiet lesti, mhux fuq tbassira ta' fornitur jew proġett pilota wieħed."
+      }
+    ],
+    "testsHeading": "Żewġ testijiet utli",
+    "tests": [
+      {
+        "title": "Test tas-servizz",
+        "text": "Żomm kostanti d-domanda, l-emissjonijiet kumulattivi tal-karbonju, is-sena fil-mira u l-affidabbiltà. Qabbel l-ispiża sħiħa tas-sistema."
+      },
+      {
+        "title": "Test tal-baġit",
+        "text": "Żomm kostanti l-baġit, is-sena fil-mira u l-affidabbiltà. Qabbel l-elettriku b'livell baxx ta' karbonju li ġie pprovdut u l-emissjonijiet kumulattivi evitati."
+      }
+    ],
+    "includeHeading": "X'għandu jinkludi t-total",
+    "includeItems": [
+      "Kostruzzjoni tal-ġenerazzjoni, operat, fjuwil, dekummissjonar u skart",
+      "Finanzjament, dewmien fil-kostruzzjoni u riskju ta' qbiż tal-ispejjeż",
+      "Netwerks, interkonnetturi u servizzi tal-grilja",
+      "Ħżin, flessibbiltà tad-domanda u kapaċità ta' riżerva",
+      "Tnaqqis tal-produzzjoni, importazzjonijiet u emissjonijiet mill-elettriku importat",
+      "Waqfiet ippjanati, ħsarat mhux mistennija u twettiq wara s-sena fil-mira"
+    ],
+    "stressHeading": "Ittestja snin diffiċli",
+    "stressText": "Uża diversi snin storiċi tat-temp u ttestja perjodi twal bi ftit riħ u produzzjoni solari, nixfa, sħana, domanda għolja, importazzjonijiet ristretti, xokkijiet fil-prezz tal-fjuwil, waqfiet korrelatati tar-reatturi u dewmien fil-kostruzzjoni. Ippubblika firxiet, mhux biss il-każ medju.",
+    "limitsHeading": "X'tista' ssostni din il-paġna",
+    "limitsText": "Dan huwa ġabra ta' regoli għat-tqabbil, mhux mudell oriġinali tas-sistema tal-enerġija. Ma jiddikjarax rebbieħ numeriku. Ir-riżultati għandhom jiġu ppubblikati biss meta l-inputs, l-inċertezza u l-kalkolu jkunu jistgħu jiġu eżaminati.",
+    "sourcesHeading": "Sorsi metodoloġiċi uffiċjali"
+  },
+  "counterarguments": {
+    "metaTitle": "L-aktar argumenti b'saħħithom favur l-enerġija nukleari, imwieġba b'mod ġust",
+    "metaDescription": "Seba' argumenti serji favur l-enerġija nukleari, x'jistabbilixxu, x'jibqa' miftuħ u liema evidenza tbiddel il-fehma tagħna.",
+    "title": "L-aktar oġġezzjonijiet b'saħħithom għall-pożizzjoni tagħna",
+    "intro": "Każ kredibbli kontra l-għoti ta' prijorità lil reatturi ġodda jrid jindirizza l-aħjar evidenza min-naħa l-oħra. Kull tweġiba tgħid x'inhu minnu, x'ma tiddeċidix u x'jibdel il-valutazzjoni tagħna.",
+    "labels": {
+      "true": "X'inhu minnu",
+      "notDecisive": "X'ma tiddeċidix",
+      "changeAssessment": "X'jibdel il-valutazzjoni tagħna"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "L-enerġija nukleari tassew għandha emissjonijiet baxxi tal-karbonju",
+        "true": "Iva. L-IPCC jidentifika l-enerġija nukleari bħala sors skalabbli b'livell baxx ta' karbonju. L-emissjonijiet tul iċ-ċiklu tal-ħajja jinsabu fl-istess firxa baxxa tar-riħ u ferm taħt il-gass jew il-faħam.",
+        "notDecisive": "Dan huwa argument qawwi kontra l-ġenerazzjoni mill-fjuwils fossili, iżda ma jiddeċidix l-għażla bejn alternattivi b'livell baxx ta' karbonju. Jgħoddu wkoll iż-żmien tal-kostruzzjoni, il-finanzjament u l-emissjonijiet kumulattivi evitati sal-iskadenza.",
+        "changeAssessment": "Nagħtu prijorità lil reatturi ġodda fejn tqabbil reġjonali trasparenti juri li jevitaw aktar emissjonijiet għal kull euro sad-data fil-mira bl-istess affidabbiltà."
+      },
+      {
+        "id": "firm-power",
+        "title": "L-enerġija nukleari tgħin meta l-produzzjoni mir-riħ u mix-xemx tkun baxxa",
+        "true": "Ir-reatturi jiġġeneraw indipendentement mir-riħ u mid-dawl tax-xemx. Enerġija b'livell baxx ta' karbonju li tista' tiġi kkontrollata u tkun disponibbli l-ħin kollu tista' tkun siewja f'sistema li tiddependi mit-temp.",
+        "notDecisive": "Ir-reatturi għandhom ukoll waqfiet ippjanati u mhux mistennija. Perjodi bi ftit riħ huma problema tas-sistema li l-grilji, il-ħżin, domanda flessibbli, l-idroelettriku u riżorsi nodfa stabbli oħra jistgħu jindirizzaw f'taħlitiet differenti.",
+        "changeAssessment": "L-enerġija nukleari tikseb aktar piż jekk mudelli ta' kull siegħa fuq diversi snin tat-temp juru li tilħaq l-istess affidabbiltà bi spiża aktar baxxa u b'mod aktar robust wara li jingħaddu l-ispejjeż kollha tar-riżerva u tan-netwerk."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Franza, l-Iżvezja u Ontario juru li l-enerġija nukleari taħdem",
+        "true": "Dawn juru li l-enerġija nukleari tista' tkun parti kbira minn sistema tal-elettriku affidabbli u b'livell baxx ħafna ta' karbonju. Ikun żbaljat li dawn ir-riżultati jiġu miċħuda.",
+        "notDecisive": "Dawn is-sistemi nbnew tul għexieren ta' snin u jużaw ukoll l-idroelettriku, sorsi rinnovabbli, netwerks u kummerċ. Il-prestazzjoni kurrenti tagħhom ma tistabbilixxix l-ispiża jew iż-żmien tat-twettiq ta' reattur ġdid illum.",
+        "changeAssessment": "Każ aktar b'saħħtu jkun programm kurrenti li jirrepeti dawk ir-riżultati bi spejjeż, skedi u allokazzjoni tar-riskju trasparenti fl-Ewropa."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Il-Korea, iċ-Ċina u l-UAE jibnu b'aktar suċċess",
+        "true": "Unitajiet reċenti Koreani u Ċiniżi juru kostruzzjoni f'madwar ħames sa sitt snin, filwaqt li l-UAE lestew programm standardizzat ta' erba' unitajiet. L-enerġija nukleari mhux dejjem tieħu ħmistax-il sena.",
+        "notDecisive": "Id-dati ma jurux li l-ispejjeż inżammu taħt kontroll. Disinji maturi, ordnijiet ripetuti, fornituri b'esperjenza, regolamentazzjoni stabbli u finanzjament appoġġat mill-istat jistgħu ma jiġux ittrasferiti għal suq ġdid.",
+        "changeAssessment": "Disinn ripetut liċenzjat, tim tat-twettiq b'esperjenza u spejjeż, skeda u allokazzjoni tar-riskju riveduti b'mod indipendenti jagħmlu proposta ferm aktar b'saħħitha."
+      },
+      {
+        "id": "land-use",
+        "title": "L-enerġija nukleari tuża ftit art",
+        "true": "L-enerġija nukleari tmur tajjeb fl-okkupazzjoni tal-art u fl-użu ta' materjali bl-ingrossa għal kull unità ta' elettriku.",
+        "notDecisive": "It-tqabbil irid juża l-istess konfini. Il-biċċa l-kbira tal-art fi proġett tar-riħ mhijiex okkupata fiżikament, l-enerġija solari fuq il-bjut iżżid ftit l-użu tal-art, u l-enerġija nukleari għandha wkoll l-impronta tat-tħaffir, it-tkessiħ u l-iskart.",
+        "changeAssessment": "L-enerġija nukleari tikseb valur fejn l-art jew il-bijodiversità hija l-limitu ewlieni u l-użu konġunt, il-bjut, il-ġenerazzjoni lil hinn mill-kosta u n-netwerks ma jistgħux isolvuh."
+      },
+      {
+        "id": "germany",
+        "title": "Il-Ġermanja għalqet impjanti nukleari waqt li baqgħet taħraq il-faħam",
+        "true": "Il-Ġermanja neħħiet ġenerazzjoni disponibbli b'livell baxx ta' karbonju qabel ma temmet il-faħam. Fejn il-produzzjoni kontinwa tar-reatturi kienet tissostitwixxi ġenerazzjoni fossili, l-emissjonijiet kienu jkunu aktar baxxi. Estensjonijiet sikuri tal-ħajja operattiva jistgħu jkunu rħas ukoll.",
+        "notDecisive": "Dan ma jistabbilixxix il-każ għal kostruzzjoni ġdida. Il-ġenerazzjoni mill-faħam u l-emissjonijiet tal-Ġermanja naqsu fl-2023, għalhekk ir-riżultati osservati lanqas ma jsostnu stqarrija sempliċi li l-ħruġ mill-enerġija nukleari awtomatikament żied l-użu tal-faħam.",
+        "changeAssessment": "Aħna nappoġġaw valutazzjoni separata tal-impjanti eżistenti u estensjoni tal-operat fejn ir-regolatur japprovaha, l-ispiża tkun aħjar minn alternattiva ekwivalenti u jkun jista' jintwera li l-ġenerazzjoni fossili tiġi sostitwita."
+      },
+      {
+        "id": "smr",
+        "title": "L-SMR jistgħu jsolvu l-problema tal-ispejjeż u tal-iskeda",
+        "true": "Proġetti iżgħar, produzzjoni fil-fabbrika u moduli ripetuti jistgħu jnaqqsu l-esponiment individwali għall-finanzjament u r-riskju tal-kostruzzjoni. Il-progress tekniku u regolatorju huwa reali.",
+        "notDecisive": "Disinn plawżibbli mhuwiex prezz tas-suq ippruvat. L-iffrankar jeħtieġ l-ewwel proġetti b'suċċess, ħafna ordnijiet ripetuti, ktajjen tal-provvista li jaħdmu u biżżejjed tagħlim biex jagħmel tajjeb għat-telf tal-ekonomiji ta' skala.",
+        "changeAssessment": "Diversi impjanti standardizzati mwettqa għal klijenti differenti bi spejjeż, skedi u prestazzjoni operattiva vverifikati b'mod indipendenti jibdlu l-fehma tagħna b'mod sostanzjali."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Dwar il-proġett, il-metodu tal-evidenza u l-korrezzjonijiet",
+    "metaDescription": "Min huwa responsabbli għal dan il-proġett, kif jintużaw is-sorsi u l-AI, u fejn jinsabu l-limiti tal-għarfien espert u tar-rieżami tiegħu.",
+    "title": "Dwar dan il-proġett",
+    "intro": "Dan huwa proġett pubbliku indipendenti ta' informazzjoni li jargumenta li reatturi nukleari ġodda ma għandhomx ikunu l-ewwel prijorità tal-politika dwar il-klima. Il-pożizzjoni tiegħu hija espliċita sabiex il-qarrejja jkunu jistgħu jiġġudikaw l-evidenza u l-mod kif hija ppreżentata.",
+    "scopeHeading": "Ambitu",
+    "scopeText": "Is-sit jiffoka l-aktar fuq deċiżjonijiet dwar reatturi ġodda fl-Ewropa. Estensjonijiet ta' impjanti eżistenti jiġu ttrattati separatament. Ma jsostnix li l-enerġija nukleari għandha emissjonijiet għoljin tal-karbonju jew li kull proġett ta' reattur ifalli.",
+    "authorHeading": "Responsabbiltà editorjali",
+    "authorText": "Jodie O. tikteb u żżomm il-proġett u għandha MSc in Environmental Governance. It-teżi tal-masters qabblet l-istrateġiji Ewropej tal-elettriku.",
+    "qualificationLimit": "Dan l-isfond huwa rilevanti għall-politika tal-enerġija, iżda mhuwiex kwalifika fl-inġinerija nukleari. Is-sit ma ġiex rivedut minn pari.",
+    "sourceHeading": "Politika dwar is-sorsi",
+    "sourceText": "Sorsi primarji u uffiċjali jingħataw preferenza. L-istqarrijiet għandhom jidentifikaw il-paġna, it-tabella jew it-taqsima rilevanti, iżommu l-konfini tal-ispejjeż u tad-dati, u jiddistingwu l-fatti rrappurtati mill-interpretazzjoni tagħna.",
+    "reviewHeading": "Proċess ta' rieżami",
+    "reviewText": "Stqarrijiet sostanzjali jiġu vverifikati mas-sors marbut qabel il-pubblikazzjoni. Evidenza kontradittorja u każijiet favorevoli għall-enerġija nukleari jinżammu fejn ikunu rilevanti. Id-dati tar-rieżami jirreġistraw verifika editorjali, mhux ċertifikazzjoni esterna.",
+    "aiHeading": "Użu tal-intelliġenza artifiċjali",
+    "aiText": "L-AI għenet fir-riċerka, l-abbozzar, it-traduzzjoni, il-kodiċi u l-illustrazzjonijiet. Ma titqiesx bħala sors. Jodie O. tagħżel l-evidenza, teditja t-test u taċċetta r-responsabbiltà editorjali għar-riżultat ippubblikat.",
+    "translationHeading": "Traduzzjonijiet",
+    "translationText": "L-Ingliż huwa t-test ewlieni. Il-verżjonijiet mhux bl-Ingliż huma megħjuna bil-magni u għadhom ma ġewx riveduti minn kelliema nattivi, sakemm l-istatus tagħhom ma jgħidx mod ieħor b'mod espliċitu.",
+    "fundingHeading": "Finanzjament u interessi",
+    "fundingText": "Ma ġie ddikjarat l-ebda finanzjament estern jew appoġġ materjali.",
+    "correctionsHeading": "Korrezzjonijiet",
+    "correctionsText": "L-iżbalji jistgħu jiġu rrappurtati permezz tar-repożitorju pubbliku ta' GitHub. Korrezzjonijiet sostanzjali għandhom jidentifikaw x'inbidel, għaliex inbidel u liema sors isostni r-reviżjoni.",
+    "changeLogHeading": "Reġistru tal-bidliet",
+    "changeLogText": "Ir-reviżjonijiet tas-sorsi u tal-kontenut jiġu rreġistrati fl-istorja tar-repożitorju. Ir-reviżjoni murija fuq kull paġna tidentifika l-verżjoni tat-test u tad-data użata biex tiġi ġġenerata."
+  }
+}

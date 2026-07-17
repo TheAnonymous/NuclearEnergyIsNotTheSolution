@@ -1,0 +1,83 @@
+name: Fact correction
+description: Report a factual error, outdated evidence, or missing context
+title: "[Fact correction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the evidence. Please identify the exact passage and provide a public source when possible.
+
+  - type: input
+    id: page
+    attributes:
+      label: Page or URL
+      description: Paste the page URL, including its language path.
+      placeholder: https://nuclearenergyisnotthesolution.com/de/
+    validations:
+      required: true
+
+  - type: input
+    id: argument
+    attributes:
+      label: Argument or section
+      description: Name the card, table, project, or section concerned.
+      placeholder: Construction time
+    validations:
+      required: true
+
+  - type: textarea
+    id: passage
+    attributes:
+      label: Passage to correct
+      description: Quote the shortest passage needed to locate the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What appears incorrect or incomplete?
+      description: Explain the factual problem, missing qualification, or outdated information.
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting evidence
+      description: Link to a primary source, official publication, or peer-reviewed research where possible. Include a page, section, or table locator.
+      placeholder: |
+        Source URL:
+        Relevant page or section:
+    validations:
+      required: true
+
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: Optional wording or data that would resolve the issue.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Likely impact
+      options:
+        - A number, date, or source needs correction
+        - Important context or a counterpoint is missing
+        - The conclusion may need to change
+        - A source link is unavailable
+        - Translation problem only
+        - Not sure
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have not included private personal information or copyrighted material beyond a short quotation.
+          required: true

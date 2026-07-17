@@ -1,0 +1,239 @@
+{
+  "code": "nl",
+  "sourceRevision": "2026-07-17.2",
+  "sourceDigest": "cd6d12e8ed0313dd775ef94c7f8ecb3105c30f93125473c2222dcc1a3e2c80d5",
+  "translationStatus": "machine-assisted",
+  "nav": {
+    "home": "Startpagina",
+    "projects": "Projectresultaten",
+    "systemComparison": "Systeemvergelijking",
+    "counterarguments": "Sterke tegenwerpingen",
+    "about": "Over het project en de methode"
+  },
+  "common": {
+    "skipToContent": "Ga naar de inhoud",
+    "primaryNavigation": "Hoofdnavigatie",
+    "evidenceReviewed": "Onderbouwing gecontroleerd",
+    "updated": "Bijgewerkt",
+    "translationStatus": "Vertaalstatus",
+    "master": "Brontekst",
+    "machineAssisted": "Machinaal ondersteund",
+    "editorReviewed": "Redactioneel gecontroleerd",
+    "nativeReviewed": "Gecontroleerd door een moedertaalspreker",
+    "sources": "Bronnen",
+    "openSource": "Open broncode",
+    "dataDownloads": "Gegevens downloaden",
+    "downloadJson": "JSON downloaden",
+    "downloadCsv": "CSV downloaden",
+    "unknown": "Onbekend",
+    "notComparable": "Niet rechtstreeks vergelijkbaar",
+    "planned": "Gepland",
+    "currentOrActual": "Huidig of werkelijk",
+    "constructionStart": "Start bouw",
+    "commercialOperation": "Commerciële exploitatie",
+    "costEvidence": "Kostenonderbouwing",
+    "financingRisk": "Financiering en risico",
+    "fairReading": "Evenwichtige duiding",
+    "method": "Methode",
+    "limitations": "Beperkingen",
+    "corrections": "Correcties",
+    "github": "GitHub-repository",
+    "backToTop": "Terug naar boven"
+  },
+  "projects": {
+    "metaTitle": "Resultaten van kernenergieprojecten: beloften en uitkomsten",
+    "metaDescription": "Een vergelijking op basis van bronnen van planningen, kosten en financiering van zes recente nucleaire bouwprogramma's.",
+    "title": "Beloften en uitkomsten",
+    "intro": "Zes projecten laten sterk uiteenlopende resultaten zien bij de bouw van kerncentrales. Europese en Amerikaanse projecten met een ontwerp dat daar voor het eerst werd gebouwd, liepen ver voorbij hun vroege planningen. Gestandaardiseerde programma's in Azië en de VAE presteerden beter. De resultaten ondersteunen geen universele bewering over bouwtijd of kosten.",
+    "leadFinding": "Het duidelijkste patroon is voorwaardelijk: rijpe ontwerpen, herhaalde bouw en ervaren toeleveringsketens verbeteren de uitvoering. Door de financieringsstructuur en de afbakening van kosten blijven eenvoudige ranglijsten echter onbetrouwbaar.",
+    "methodHeading": "Hoe de vergelijking werkt",
+    "methodText": [
+      "Datums volgen waar mogelijk de officiële definities van de start van de bouw en de commerciële exploitatie. Een netaansluiting geldt niet als commerciële exploitatie.",
+      "Oorspronkelijke en actuele kosten worden alleen vergeleken als het prijsjaar, de projectomvang, het aantal eenheden en de behandeling van financiering voldoende duidelijk zijn.",
+      "Kosten voor de eigenaar, verlies voor de leverancier, bouwkosten zonder financiering en volledige financieringskosten zijn verschillende maatstaven. Ze worden niet samengevoegd tot één opvallend cijfer.",
+      "Elke casus bevat de sterkste evenwichtige duiding, inclusief bewijs dat succesvolle oplevering van kernenergieprojecten ondersteunt."
+    ],
+    "chartHeading": "Resultaten van de planning",
+    "chartIntro": "De grafiek vergelijkt het vroegst genoemde doel voor ingebruikname met de werkelijke commerciële exploitatie, of met het huidige doel als de bouw nog doorgaat.",
+    "chartCaveat": "Vroege doelen en officiële bouwdatums hebben betrekking op verschillende projectfasen. De toelichtingen bij de casussen behouden dat onderscheid.",
+    "caseHeading": "Toelichting per casus",
+    "caseIntro": "De kostenverklaringen hieronder houden nominale en reële prijzen, financiering en eigendomspercentages gescheiden. Onbekende waarden blijven onbekend.",
+    "cases": {
+      "flamanville-3": {
+        "schedule": "De bouw begon in december 2007. Ingebruikname werd aanvankelijk in 2012 verwacht. De eerste netaansluiting volgde in december 2024 en het volledige vermogen werd in december 2025 bereikt. PRIS vermeldt nog altijd geen datum voor commerciële exploitatie.",
+        "cost": "De oorspronkelijke raming bedroeg ongeveer EUR 3.3 miljard, zonder duidelijke prijsbasis in de samengevatte onderbouwing. De huidige bouwraming van EDF is EUR 13.2 miljard in prijzen van 2015, exclusief bouwrente. In 2020 raamde de Franse Rekenkamer EUR 19.1 miljard in prijzen van 2015 op een bredere basis die financiering omvatte, maar met een inmiddels verouderde aanname over de voltooiing. De cijfers hanteren verschillende grenzen.",
+        "financing": "EDF droeg het project op zijn balans. Door het staatsgecontroleerde eigendom ligt uiteindelijk een aanzienlijk deel van het bouw- en financieringsrisico bij de onderneming en haar publieke aandeelhouder.",
+        "fairReading": "Flamanville was de eerste EPR die na een lange bouwpauze in Frankrijk werd gebouwd. Een onvoldoende uitgewerkt ontwerp, kwaliteitsproblemen en verloren industriële ervaring maken het project tot een waarschuwing voor het herstarten van een programma, niet tot een universele wet voor elke reactor."
+      },
+      "olkiluoto-3": {
+        "schedule": "De bouw begon in augustus 2005. Commerciële exploitatie werd uiterlijk eind april 2009 verwacht en begon in mei 2023. De definitieve overdracht aan TVO volgde in juni 2025.",
+        "cost": "Het oorspronkelijke sleutelklare contract tegen een vaste prijs bedroeg ongeveer EUR 3 miljard. TVO raamde zijn totale investering op EUR 5.5 miljard in 2018; er is geen definitieve uitkomst voor de eigenaar gepubliceerd. Verliezen van de leverancier mogen niet zomaar bij de kosten voor de eigenaar worden opgeteld.",
+        "financing": "TVO financierde zijn verplichtingen als eigenaar via het Finse Mankala-model. Een sleutelklare overeenkomst tegen een vaste prijs droeg een groot deel van het risico op bouwkostenoverschrijdingen over aan het leveranciersconsortium Areva-Siemens, waarna arbitrage en een schikking volgden.",
+        "fairReading": "Olkiluoto 3 levert nu veel koolstofarme elektriciteit. De centrale produceerde 10.38 TWh in 2025 zonder ongeplande onderbreking. Dat wist de extreme bouwvertraging niet uit, maar legt wel de waarde van de werkende centrale vast."
+      },
+      "vogtle-3-4": {
+        "schedule": "De nucleaire bouw begon in 2013. De eenheden werden toen rond 2016 en 2017 verwacht. De commerciële exploitatie begon in juli 2023 en april 2024.",
+        "cost": "Voor het belang van 45.7% van Georgia Power werd USD 4.418 miljard aan kapitaal goedgekeurd in 2009. Het huidige cijfer is ongeveer USD 10.7 miljard aan netto kapitaal na garanties en terugbetalingen, plus ongeveer USD 3.53 miljard aan financiering. Er is geen officieel geconsolideerd eindtotaal voor alle eigenaren, dus dit aandeel mag niet worden omgerekend naar het geheel.",
+        "financing": "Het project combineerde investeringen van nutsbedrijven, gereguleerde kostenterugwinning en maximaal USD 12 miljard aan federale leninggaranties van de VS. Het faillissement van Westinghouse verplaatste meer voltooiingsrisico naar de eigenaren, met belangrijke gevolgen voor klanten en aandeelhouders.",
+        "fairReading": "Vogtle voltooide twee gestandaardiseerde AP1000-eenheden en bouwde de Amerikaanse uitvoeringscapaciteit opnieuw op, maar pas na lange vertraging en sterke kostenstijgingen. Vervolgprojecten kunnen van die inspanning leren, maar de werkelijke resultaten van het eerste programma blijven relevant."
+      },
+      "hinkley-point-c": {
+        "schedule": "De formele nucleaire bouw begon in december 2018. Het oorspronkelijke programma mikte voor eenheid 1 op eind 2025. EDF verwacht nu 2030. Dit blijft een prognose, geen operationeel resultaat.",
+        "cost": "De raming van EDF steeg van GBP 18.1 miljard naar GBP 35 miljard, beide in ponden van 2015. Oudere definities van EDF sloten bouwrente en wisselkoerseffecten uit; de laatste korte update herhaalt de volledige grens niet. EDF zegt dat nog eens twaalf maanden ongeveer GBP 1 miljard in ponden van 2015 zouden toevoegen.",
+        "financing": "EDF en CGN financieren de bouw. Een 35-jarige, aan de inflatie gekoppelde Contract for Difference ondersteunt samen met een Britse garantie de inkomsten nadat de productie begint. De ontwikkelaar draagt het bouwrisico, terwijl consumenten via het contract een deel van het prijsrisico op lange termijn dragen.",
+        "fairReading": "Hinkley heeft een duidelijkere inkomsten- en risicostructuur dan het simpele etiket publieke subsidie doet vermoeden. Het blijft ook een Europese EPR met een sterke toename van de planning en bouwkosten."
+      },
+      "barakah-1-4": {
+        "schedule": "De bouw van de vier APR-1400-eenheden begon tussen 2012 en 2015. Ze gingen van april 2021 tot september 2024 commercieel in bedrijf, na ongeveer negen bouwjaren per eenheid.",
+        "cost": "Het oorspronkelijke contract met KEPCO bedroeg naar verluidt ongeveer KRW 20 biljoen, maar de prijsbasis en precieze omvang zijn onduidelijk en er is geen officiële definitieve uitkomst beschikbaar. Een bedrag van USD 2.42 miljard dat in 2023 werd gemeld, betreft herfinanciering en niet de bouwkosten.",
+        "financing": "ENEC bezit 82% en KEPCO 18%. De financiering maakte aanvankelijk gebruik van Koreaans exportkrediet en later van banken uit de VAE. Dit verminderde de financieringsonzekerheid, maar hield de risico's binnen door de staat gesteunde instellingen.",
+        "fairReading": "Barakah levert sterk bewijs dat een standaardontwerp, herhaalde eenheden, een ervaren Koreaanse leverancier en stabiel programmabestuur veel betere resultaten kunnen opleveren dan recente westerse eerstegangsprojecten. Zonder vergelijkbare definitieve kosten kan het geen stellige bewering ondersteunen dat het project binnen budget bleef."
+      },
+      "taishan-1-2": {
+        "schedule": "De bouw begon in 2009 en 2010. De commerciële exploitatie volgde in december 2018 en september 2019. Openbare vroege doelen voor 2013 en 2014 konden niet voldoende worden geverifieerd in toegankelijke primaire bronnen en worden daarom niet als planningsgegevens gebruikt.",
+        "cost": "Er is geen officiële geconsolideerde oorspronkelijke en definitieve kostprijs beschikbaar met een duidelijk prijsjaar en een heldere omvang. Een exact overschrijdingspercentage zou daarom meer zekerheid suggereren dan de onderbouwing toelaat.",
+        "financing": "Het project werd uitgevoerd door een joint venture onder leiding van de staatsgecontroleerde CGN-groep, samen met EDF en een regionale Chinese partner. Staatsgebonden eigendom en een gevestigd Chinees bouwprogramma bepaalden de financierings- en uitvoeringsomgeving.",
+        "fairReading": "Taishan laat zien dat een EPR-paar sneller kan worden voltooid dan Olkiluoto of Flamanville. Onvoldoende vergelijkbare onderbouwing voor de kosten en oorspronkelijke doelen verhindert een stellige bewering dat het op tijd of binnen budget was."
+      }
+    }
+  },
+  "systemComparison": {
+    "metaTitle": "Een eerlijke systeemvergelijking van kernenergie en hernieuwbare energie",
+    "metaDescription": "Regels om complete koolstofarme elektriciteitsportefeuilles met dezelfde vraag, deadline en betrouwbaarheid te vergelijken.",
+    "title": "Vergelijk systemen, geen losse technologieën",
+    "intro": "Een reactor en een windpark leveren niet dezelfde dienst. Een reactor vormt evenmin een compleet elektriciteitssysteem. Een eerlijke toets vergelijkt portefeuilles die aan dezelfde vraag, koolstofgrens, hetzelfde doeljaar en dezelfde betrouwbaarheidsnorm voldoen.",
+    "principleHeading": "De gemeenschappelijke afbakening",
+    "principleText": "Het ene portfolio kan kiezen voor efficiëntie, wind, zon, waterkracht, netten, opslag, flexibele vraag en andere regelbare koolstofarme bronnen. Het tweede heeft dezelfde keuzes, met nieuwe kernenergie als mogelijkheid en niet als verplichting. Beide gaan uit van hetzelfde net, dezelfde vraag, weersomstandigheden, importlimieten, hetzelfde prijsjaar en dezelfde financieringsscenario's.",
+    "decisionHeading": "Vier beslissingen over kernenergie apart houden",
+    "decisions": [
+      {
+        "title": "Een bestaande reactor in bedrijf houden",
+        "text": "Een veilige levensduurverlenging benut een bestaande installatie en kan goedkoper en sneller zijn dan welke nieuwe centrale ook. Hiervoor is per geval een afzonderlijke beoordeling nodig."
+      },
+      {
+        "title": "Eén nieuwe grote reactor bouwen",
+        "text": "Een enkel project draagt risico's rond locatie, ontwerp, uitvoering en financiering voordat het elektriciteit produceert."
+      },
+      {
+        "title": "Een gestandaardiseerde reeks bouwen",
+        "text": "Herhaalde bouw kan de prestaties verbeteren, maar de vergelijking moet de financiering en planning van het hele programma omvatten."
+      },
+      {
+        "title": "Zich vastleggen op een SMR-programma",
+        "text": "Aanspraken over fabrieksproductie en leereffecten moeten worden getoetst aan meerdere voltooide eenheden, niet aan een leveranciersprognose of één pilotproject."
+      }
+    ],
+    "testsHeading": "Twee nuttige toetsen",
+    "tests": [
+      {
+        "title": "Dienstentoets",
+        "text": "Houd vraag, cumulatieve koolstofuitstoot, doeljaar en betrouwbaarheid constant. Vergelijk de volledige systeemkosten."
+      },
+      {
+        "title": "Budgettoets",
+        "text": "Houd budget, doeljaar en betrouwbaarheid constant. Vergelijk de geleverde koolstofarme elektriciteit en de cumulatief vermeden uitstoot."
+      }
+    ],
+    "includeHeading": "Wat het totaal moet omvatten",
+    "includeItems": [
+      "Bouw en exploitatie van productie, brandstof, ontmanteling en afval",
+      "Financiering, bouwvertraging en risico op kostenoverschrijdingen",
+      "Netten, interconnectoren en netdiensten",
+      "Opslag, flexibele vraag en reservecapaciteit",
+      "Inperking, import en uitstoot van geïmporteerde elektriciteit",
+      "Geplande stilstand, onverwachte storingen en levering na het doeljaar"
+    ],
+    "stressHeading": "Toets moeilijke jaren",
+    "stressText": "Gebruik meerdere historische weerjaren en toets langdurig lage wind- en zonneproductie, droogte, hitte, hoge vraag, beperkte import, brandstofprijsschokken, samenhangende reactoruitval en bouwvertraging. Publiceer bandbreedtes, niet alleen het gemiddelde scenario.",
+    "limitsHeading": "Wat deze pagina kan beweren",
+    "limitsText": "Dit is een regelboek voor vergelijkingen, geen oorspronkelijk elektriciteitssysteemmodel. Het wijst geen cijfermatige winnaar aan. Resultaten mogen alleen worden gepubliceerd als invoer, onzekerheid en berekening kunnen worden gecontroleerd.",
+    "sourcesHeading": "Officiële methodologische bronnen"
+  },
+  "counterarguments": {
+    "metaTitle": "De sterkste argumenten voor kernenergie, eerlijk beantwoord",
+    "metaDescription": "Zeven serieuze argumenten voor kernenergie, wat ze aantonen, wat openblijft en welk bewijs onze visie zou veranderen.",
+    "title": "De sterkste tegenwerpingen tegen ons standpunt",
+    "intro": "Een geloofwaardig betoog tegen het voorrang geven aan nieuwe reactoren moet het beste bewijs van de andere kant behandelen. Elk antwoord vermeldt wat klopt, wat daarmee niet is beslist en wat onze beoordeling zou veranderen.",
+    "labels": {
+      "true": "Wat klopt",
+      "notDecisive": "Wat dit niet beslist",
+      "changeAssessment": "Wat onze beoordeling zou veranderen"
+    },
+    "items": [
+      {
+        "id": "low-carbon",
+        "title": "Kernenergie is werkelijk koolstofarm",
+        "true": "Ja. Het IPCC noemt kernenergie een schaalbare koolstofarme bron. De levenscyclusuitstoot ligt in dezelfde lage orde als die van windenergie en ver onder die van gas of kolen.",
+        "notDecisive": "Dat is een sterk argument tegen fossiele opwekking, maar het beslecht de keuze tussen koolstofarme opties niet. Bouwtijd, financiering en de cumulatief vermeden uitstoot vóór de deadline zijn eveneens van belang.",
+        "changeAssessment": "Wij zouden nieuwe reactoren voorrang geven waar een transparante regionale vergelijking laat zien dat ze tegen dezelfde betrouwbaarheid vóór de streefdatum meer uitstoot per euro vermijden."
+      },
+      {
+        "id": "firm-power",
+        "title": "Kernenergie helpt wanneer wind en zon weinig leveren",
+        "true": "Reactoren produceren onafhankelijk van wind en zonlicht. Regelbaar, continu beschikbaar koolstofarm vermogen kan waardevol zijn in een weersafhankelijk systeem.",
+        "notDecisive": "Reactoren hebben ook geplande en onverwachte stilstand. Perioden met weinig wind zijn een systeemprobleem dat netten, opslag, flexibele vraag, waterkracht en andere vaste schone bronnen in verschillende combinaties kunnen aanpakken.",
+        "changeAssessment": "Kernenergie krijgt meer gewicht als modellen per uur en over meerdere weerjaren aantonen dat ze dezelfde betrouwbaarheid goedkoper en robuuster levert nadat alle kosten voor reservevermogen en netten zijn meegeteld."
+      },
+      {
+        "id": "low-carbon-countries",
+        "title": "Frankrijk, Zweden en Ontario laten zien dat kernenergie werkt",
+        "true": "Ze tonen aan dat kernenergie een groot deel kan vormen van een betrouwbaar elektriciteitssysteem met zeer lage uitstoot. Het zou onjuist zijn deze resultaten terzijde te schuiven.",
+        "notDecisive": "Deze systemen zijn in de loop van tientallen jaren opgebouwd en gebruiken ook waterkracht, hernieuwbare energie, netten en handel. Hun huidige prestaties bepalen niet wat een nieuwe reactor nu kost of hoe lang de oplevering duurt.",
+        "changeAssessment": "Een sterker bewijs zou een actueel programma zijn dat deze resultaten herhaalt met transparante Europese kosten, planningen en risicoverdeling."
+      },
+      {
+        "id": "successful-builds",
+        "title": "Korea, China en de VAE bouwen met meer succes",
+        "true": "Recente Koreaanse en Chinese eenheden laten bouwtijden van ongeveer vijf tot zes jaar zien, terwijl de VAE een gestandaardiseerd programma van vier eenheden voltooiden. Kernenergie duurt niet altijd vijftien jaar.",
+        "notDecisive": "Datums bewijzen geen kostenbeheersing. Rijpe ontwerpen, herhaalbestellingen, ervaren leveranciers, stabiele regelgeving en staatsgesteunde financiering zijn mogelijk niet overdraagbaar naar een nieuwe markt.",
+        "changeAssessment": "Een vergund herhaalontwerp, een ervaren uitvoeringsteam en onafhankelijk beoordeelde kosten, planning en risicoverdeling zouden een voorstel veel sterker maken."
+      },
+      {
+        "id": "land-use",
+        "title": "Kernenergie gebruikt weinig land",
+        "true": "Kernenergie scoort goed op ruimtebeslag en het gebruik van bulkmaterialen per eenheid elektriciteit.",
+        "notDecisive": "Vergelijkingen moeten dezelfde afbakening gebruiken. Het grootste deel van het terrein van een windproject is niet fysiek bezet, zonnepanelen op daken voegen weinig landgebruik toe, en kernenergie heeft ook een voetafdruk door mijnbouw, koeling en afval.",
+        "changeAssessment": "Kernenergie wint aan waarde waar ruimte of biodiversiteit de bindende beperking is en medegebruik, daken, opwekking op zee en netten dit niet kunnen oplossen."
+      },
+      {
+        "id": "germany",
+        "title": "Duitsland sloot kerncentrales terwijl het nog kolen verbrandde",
+        "true": "Duitsland haalde beschikbare koolstofarme opwekking weg voordat het met kolen stopte. Waar voortgezette reactorproductie fossiele opwekking zou hebben verdrongen, zou de uitstoot lager zijn geweest. Veilige levensduurverlenging kan ook goedkoop zijn.",
+        "notDecisive": "Dat toont de noodzaak van nieuwbouw niet aan. De Duitse kolenopwekking en uitstoot daalden in 2023. De waargenomen resultaten ondersteunen dus evenmin de simpele bewering dat de uitstap automatisch meer kolenverbruik veroorzaakte.",
+        "changeAssessment": "Wij steunen een afzonderlijke beoordeling van bestaande centrales en een langere exploitatie wanneer de toezichthouder die goedkeurt, de kosten lager zijn dan die van een gelijkwaardig alternatief en fossiele opwekking aantoonbaar wordt verdrongen."
+      },
+      {
+        "id": "smr",
+        "title": "SMR's kunnen het kosten- en planningsprobleem oplossen",
+        "true": "Kleinere projecten, fabrieksproductie en herhaalde modules kunnen de afzonderlijke financieringsblootstelling en het bouwrisico beperken. De technische en regelgevende vooruitgang is reëel.",
+        "notDecisive": "Een aannemelijk ontwerp is nog geen aangetoonde marktprijs. Besparingen vereisen succesvolle eerste projecten, veel herhaalbestellingen, werkende toeleveringsketens en genoeg leereffect om het verlies aan schaalvoordelen te compenseren.",
+        "changeAssessment": "Meerdere gestandaardiseerde centrales die voor verschillende klanten worden geleverd met onafhankelijk geverifieerde kosten, planningen en operationele prestaties zouden onze visie wezenlijk veranderen."
+      }
+    ]
+  },
+  "about": {
+    "metaTitle": "Over het project, de bewijsmethode en correcties",
+    "metaDescription": "Wie verantwoordelijk is voor dit project, hoe bronnen en AI worden gebruikt en waar de grenzen van expertise en controle liggen.",
+    "title": "Over dit project",
+    "intro": "Dit is een onafhankelijk openbaar informatieproject dat betoogt dat nieuwe kernreactoren niet de eerste prioriteit van het klimaatbeleid moeten zijn. Het standpunt wordt expliciet genoemd, zodat lezers het bewijs en de gekozen invalshoek zelf kunnen beoordelen.",
+    "scopeHeading": "Reikwijdte",
+    "scopeText": "De site richt zich vooral op beslissingen over nieuwe reactoren in Europa. Levensduurverlenging van bestaande centrales wordt afzonderlijk behandeld. De site beweert niet dat kernenergie koolstofintensief is of dat elk reactorproject mislukt.",
+    "authorHeading": "Redactionele verantwoordelijkheid",
+    "authorText": "Jodie O. schrijft en onderhoudt het project en heeft een MSc in Environmental Governance. De masterscriptie vergeleek Europese elektriciteitsstrategieën.",
+    "qualificationLimit": "Die achtergrond is relevant voor energiebeleid, maar is geen kwalificatie in nucleaire techniek. De site is niet collegiaal getoetst.",
+    "sourceHeading": "Bronnenbeleid",
+    "sourceText": "Primaire en officiële bronnen hebben de voorkeur. Beweringen moeten de relevante pagina, tabel of paragraaf noemen, de grenzen van kosten en datums behouden en gerapporteerde feiten onderscheiden van onze interpretatie.",
+    "reviewHeading": "Controleproces",
+    "reviewText": "Belangrijke beweringen worden vóór publicatie aan de gekoppelde bron getoetst. Tegenstrijdig bewijs en gunstige nucleaire casussen blijven staan waar ze relevant zijn. Controledatums vermelden redactionele controle, geen externe certificering.",
+    "aiHeading": "Gebruik van kunstmatige intelligentie",
+    "aiText": "AI hielp bij onderzoek, conceptteksten, vertaling, code en illustraties. AI geldt niet als bron. Jodie O. selecteert het bewijs, redigeert de tekst en aanvaardt de redactionele verantwoordelijkheid voor het gepubliceerde resultaat.",
+    "translationHeading": "Vertalingen",
+    "translationText": "Engels is de brontekst. Niet-Engelse versies zijn machinaal ondersteund en nog niet door moedertaalsprekers gecontroleerd, tenzij hun status uitdrukkelijk anders vermeldt.",
+    "fundingHeading": "Financiering en belangen",
+    "fundingText": "Er is geen externe financiering of materiële ondersteuning gemeld.",
+    "correctionsHeading": "Correcties",
+    "correctionsText": "Fouten kunnen via de openbare GitHub-repository worden gemeld. Inhoudelijke correcties moeten aangeven wat is gewijzigd, waarom en welke bron de wijziging ondersteunt.",
+    "changeLogHeading": "Wijzigingslogboek",
+    "changeLogText": "Herzieningen van bronnen en inhoud worden vastgelegd in de repositorygeschiedenis. De revisie op elke pagina geeft aan met welke tekst- en gegevensversie die pagina is gegenereerd."
+  }
+}
