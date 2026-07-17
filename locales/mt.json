@@ -4,8 +4,8 @@
   "name": "Malti",
   "meta": {
     "title": "L-enerġija nukleari mhijiex is-soluzzjoni",
-    "description": "Raġunijiet ibbażati fuq sorsi għaliex l-investiment f'enerġija nukleari ġdida m'għandux ikun l-għażla standard għall-klima.",
-    "ogDescription": "Argument ibbażat fuq sorsi kontra li l-investiment f'enerġija nukleari ġdida jsir l-għażla standard għall-klima."
+    "description": "Analiżi bbażata fuq sorsi taż-żmien tal-kostruzzjoni, l-ispiża, il-valur għas-sistema u r-riskji ta' reatturi ġodda fl-Ewropa u fl-Amerika ta' Fuq.",
+    "ogDescription": "Għandhom reatturi ġodda jingħataw prijorità fil-politika dwar il-klima? Analiżi ġusta taż-żmien tal-kostruzzjoni, l-ispiża, il-valur għas-sistema u r-riskji."
   },
   "ui": {
     "skipToContent": "Aqbeż għall-kontenut ewlieni",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "It-test sħiħ rivedut u s-sorsi kollha huma disponibbli fid-dokument tal-verifika tal-fatti.",
     "factCheckLink": "Iftaħ id-dokument tal-verifika tal-fatti",
     "scopeHeading": "Ambitu",
-    "argumentsHeading": "Problemi b'impjanti nukleari ġodda",
-    "argumentsIntroduction": "Il-fatti l-ewwel. Imbagħad kull kard tagħti l-konklużjoni tagħna u l-aktar punt importanti li wieħed għandu jżomm f'moħħu.",
-    "claim": "L-istqarrija",
+    "argumentsHeading": "Id-dossier sħiħ tal-evidenza",
+    "argumentsIntroduction": "Iż-żmien tal-kostruzzjoni u l-finanzjament huma l-qalba tal-każ. Il-kards l-oħra jeżaminaw kwistjonijiet tas-sistema, obbligi fit-tul u riskji addizzjonali.",
+    "claim": "Fattur tad-deċiżjoni",
+    "coreArgument": "Argument ewlieni",
     "why": "Għaliex dan huwa importanti għall-bini ta' impjanti ġodda",
     "context": "X'għandu jinżamm f'moħħna",
     "sources": "Sorsi",
@@ -49,10 +50,42 @@
     "correctionSource": "Sors jew korrezzjoni ssuġġerita:"
   },
   "page": {
-    "title": "L-enerġija nukleari mhijiex is-soluzzjoni.",
-    "introduction": "L-enerġija nukleari tipproduċi elettriku b'livell baxx ta' karbonju. F'xi każijiet, jagħmel sens ekonomiku li reattur eżistenti jinżamm jaħdem. Il-bini ta' impjant ġdid huwa kwistjoni oħra. Irridu nkunu nafu meta se jibda jipproduċi l-elettriku, kemm se jiswa, min se jerfa' r-riskju finanzjarju u kif se jiġu ġestiti l-provvista tal-fjuwil, l-iskart u l-ħtiġijiet tas-sigurtà. Skont dawn il-kriterji, l-enerġija nukleari ġdida m'għandhiex tkun l-għażla ewlenija tal-politika dwar il-klima. Dawn huma r-raġunijiet tagħna.",
+    "title": "Reatturi ġodda m'għandhomx jiġu l-ewwel fil-politika dwar il-klima.",
+    "introduction": "L-enerġija nukleari tipproduċi elettriku b'livell baxx ta' karbonju. Jista' jagħmel sens ukoll li reattur eżistenti u sikur jinżamm jaħdem. Bini ġdid huwa deċiżjoni differenti: Meta se jasal l-elettriku, kemm se jiswa sa dak iż-żmien, u min jerfa' r-riskju jekk il-proġett jittardja jew jaqbeż il-baġit? Dan is-sit jispjega għaliex l-evidenza disponibbli ma tiġġustifikax prijorità awtomatika għal reatturi ġodda fl-Ewropa u fl-Amerika ta' Fuq.",
     "scope": "Hawnhekk qed nindirizzaw l-espansjoni, b'mod partikolari reatturi ġodda fl-Ewropa u fl-Amerika ta' Fuq. M'aħniex qed ngħidu li l-enerġija nukleari għandha emissjonijiet għoljin tal-karbonju jew li kull reattur eżistenti għandu jagħlaq issa. It-tħaddim kontinwu u l-estensjonijiet tal-ħajja operattiva jeħtieġu rieżami separat għal kull każ.",
-    "method": "Il-pożizzjoni tagħna hija li l-Ewropa m'għandhiex tagħmel reatturi ġodda prijorità klimatika. Naċċettaw li l-enerġija nukleari għandha emissjonijiet baxxi tul iċ-ċiklu tal-ħajja u li ta' min iżomm xi impjanti eżistenti jaħdmu. Kull argument jorbot mal-evidenza li fuqu huwa bbażat, jgħid fejn u meta japplika, u jispjega l-konklużjoni tagħna. Ninkludu wkoll fatti li jmorru kontra l-pożizzjoni tagħna. Jekk sors fih żball jew huwa skadut, jekk jogħġbok għidilna."
+    "method": "Il-pożizzjoni tagħna hija li l-Ewropa m'għandhiex tagħmel reatturi ġodda prijorità klimatika. Naċċettaw li l-enerġija nukleari għandha emissjonijiet baxxi tul iċ-ċiklu tal-ħajja u li ta' min iżomm xi impjanti eżistenti jaħdmu. Kull argument jorbot mal-evidenza li fuqu huwa bbażat, jgħid fejn u meta japplika, u jispjega l-konklużjoni tagħna. Ninkludu wkoll fatti li jmorru kontra l-pożizzjoni tagħna. Jekk sors fih żball jew huwa skadut, jekk jogħġbok għidilna.",
+    "summary": {
+      "heading": "Il-każ f'60 sekonda",
+      "introduction": "L-enerġija nukleari tista' tkun parti minn sistema tal-elettriku b'livell baxx ta' karbonju. Dan ma jfissirx li reattur ġdid huwa l-aħjar investiment li jmiss. Tliet mistoqsijiet huma l-aktar importanti.",
+      "points": [
+        "Żmien: Reattur jibda jnaqqas l-emissjonijiet biss wara li jipprovdi l-elettriku lill-grilja. Għalhekk id-data tat-tlestija hija importanti għall-miri klimatiċi.",
+        "Spiża u riskju: Impjanti ġodda jeħtieġu ammonti kbar ta' kapital ħafna qabel ma jiġġeneraw dħul. Id-dewmien iżid l-ispejjeż tal-finanzjament u jġiegħel deċiżjoni dwar min iħallas l-ispejjeż żejda.",
+        "Alternattivi: Tqabbil ġust irid juża l-istess baġit, sena fil-mira u standard ta' affidabbiltà biex iqabbel sistemi sħaħ tal-elettriku."
+      ]
+    },
+    "balance": {
+      "heading": "Il-każ favur l-enerġija nukleari",
+      "text": "L-enerġija nukleari għandha vantaġġi reali li valutazzjoni ġusta trid tinkludi.",
+      "strengths": [
+        "L-emissjonijiet tagħha ta' gassijiet serra tul iċ-ċiklu kollu tal-ħajja huma baxxi.",
+        "Ir-reatturi jipprovdu elettriku fil-biċċa l-kbira indipendenti mit-temp u spiss jilħqu disponibbiltà annwali għolja.",
+        "L-użu tal-art tagħhom huwa relattivament baxx għall-ammont ta' elettriku ġġenerat.",
+        "L-uranju huwa kompatt u aktar faċli biex jinħażen mill-gass naturali."
+      ],
+      "position": "Aħna ma niċħdux dawn il-vantaġġi. Il-mistoqsija hija jekk jegħlbux iż-żmien tal-kostruzzjoni, ir-riskju tal-finanzjament u l-obbligi fit-tul ta' proġett ġdid partikolari, u jekk dak il-proġett jagħtix riżultati aħjar minn alternattivi realistiċi."
+    },
+    "test": {
+      "heading": "Meta l-enerġija nukleari tista' tagħmel sens",
+      "text": "L-enerġija nukleari tista' tkun għażla raġonevoli meta l-kundizzjonijiet f'sit partikolari jkunu xierqa.",
+      "criteria": [
+        "Impjant eżistenti u sikur jista' jibqa' jaħdem bi spiża aċċettabbli.",
+        "Pajjiż jibni ripetutament l-istess disinn ippruvat b'ħaddiema tas-sengħa, fornituri stabbiliti u regolatur b'esperjenza.",
+        "Tqabbil indipendenti tas-sistema kollha juri li r-reattur jista' jilħaq il-mira klimatika fil-ħin u bi spiża totali kompetittiva.",
+        "Il-finanzjament, ir-responsabbiltà, il-provvista tal-fjuwil, id-dekummissjonar u r-rimi tal-iskart huma rranġati b'mod trasparenti għat-tul kollu tal-ħajja."
+      ],
+      "changeHeading": "X'jibdel il-fehma tagħna?",
+      "changeText": "Nerġgħu nivvalutaw jekk serje ripetibbli ta' proġetti ġodda komparabbli fl-Ewropa jew fl-Amerika ta' Fuq titlestiex fil-biċċa l-kbira skont il-baġits u l-iskedi ppubblikati, u tqabbil ġust tas-sistemi jurix vantaġġ fiż-żmien. L-SMR għandhom bl-istess mod jiġu ġġudikati minn diversi proġetti lesti bi spejjeż verifikabbli. Avviż jew proġett pilota wieħed mhuwiex biżżejjed."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "F'Ġunju u Lulju 2026, is-sħana ħolqot limitazzjoni komuni ta' xorta oħra. Regoli dwar it-tisħin tax-xmajjar u r-rilaxxi termali kkawżaw indisponibbiltà totali jew parzjali f'reatturi Franċiżi maġenb ix-xmajjar. RTE kejjel telf ta' disponibbiltà effettiva sa madwar 8 GW lejn l-aħħar ta' Ġunju u madwar 9 GW lejn nofs Lulju."
       ],
       "why": "Grilja b'ħafna reatturi kbar simili teħtieġ biżżejjed riżervi, interkonnessjonijiet u kapaċità ta' sostituzzjoni biex tkopri interruzzjonijiet rari iżda kbar.",
-      "context": "Franza żammet il-provvista tal-elettriku fl-2022, u d-disponibbiltà nukleari rkuprat aktar tard. RTE jgħid li t-telf fil-produzzjoni relatat mas-sħana fl-2026 baqa' limitat meta mqabbel mal-produzzjoni totali tal-flotta, u Franza żammet marġnijiet ta' riżerva pożittivi. L-effett ivarja skont is-sit u s-sistema tat-tkessiħ."
+      "context": "Franza żammet il-provvista tal-elettriku fl-2022, u l-flotta rkuprat. RTE jirrapporta disponibbiltà ta' 74.0% u produzzjoni nukleari ta' 373.0 TWh fl-2025, qrib il-livelli ta' qabel il-kriżi. RTE jgħid li t-telf fil-produzzjoni relatat mas-sħana fl-2026 baqa' limitat meta mqabbel mal-produzzjoni totali tal-flotta, u Franza żammet marġnijiet ta' riżerva pożittivi. L-effett ivarja skont is-sit u s-sistema tat-tkessiħ."
     },
     "grid-reserves": {
       "navTitle": "Riżervi tal-grilja",
@@ -153,7 +186,7 @@
       "title": "Ir-riskju sħiħ ta' inċident mhuwiex fil-polza tal-assigurazzjoni",
       "claim": "L-operatur jew l-assiguratur tiegħu jħallas kull spiża ta' inċident.",
       "evidence": [
-        "Il-Konvenzjoni riveduta ta' Pariġi tistabbilixxi r-responsabbiltà tal-operatur għal minimu ta' €700 miljun. Taħt is-sistema ta' Brussell, fondi pubbliċi jżidu l-kumpens disponibbli għal mill-inqas €1.5 biljun. Il-Ġermanja hija aktar stretta: ir-responsabbiltà tal-operatur fil-prinċipju hija bla limitu, iżda s-sigurtà finanzjarja obbligatorja hija limitata għal €2.5 biljun."
+        "Il-Konvenzjoni riveduta ta' Pariġi tistabbilixxi r-responsabbiltà tal-operatur għal minimu ta' €700 miljun. Taħt is-sistema ta' Brussell, fondi pubbliċi jżidu l-kumpens disponibbli għal mill-inqas €1.5 biljun. Ir-regoli attwali tal-Ġermanja jeħtieġu sigurtà finanzjarja sa €2.5 biljun."
       ],
       "why": "L-ammont garantit bil-quddiem mhuwiex l-istess bħat-telf finanzjarju li jista' joħloq inċident reġjonali serju; il-gvern u s-soċjetà jżommu parti mir-riskju.",
       "context": "Ir-regoli nazzjonali jvarjaw, u €700 miljun huwa minimu aktar milli massimu universali. Responsabbiltà stretta u diretta lejn l-operatur tagħti lil min jagħmel talba operatur wieħed responsabbli, u l-istati jistgħu jeħtieġu kopertura akbar."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "It-Taqsima 6.4.2.4 tkopri ż-żminijiet tal-kostruzzjoni, il-qbiż tal-ispejjeż tal-proġetti, l-investiment bil-quddiem u l-kontroeżempji reġjonali.",
     "iea-new-era": "Is-sommarju eżekuttiv ikopri l-finanzjament, ir-riskju tat-twettiq, il-konċentrazzjoni taċ-ċiklu tal-fjuwil u xenarji SMR kundizzjonali.",
     "iea-secure-transitions": "Is-sommarju eżekuttiv jivvaluta l-vijabbiltà ekonomika tal-estensjoni tal-ħajja ta' reatturi eżistenti separatament minn kostruzzjoni ġdida.",
-    "rte-france-2022": "It-taqsima nukleari tagħti disponibbiltà tal-flotta ta' 54%, it-tqabbil tal-2015–2019, il-kawżi u r-riżultat għas-sistema.",
+    "rte-france-2022": "It-taqsima nukleari tagħti disponibbiltà tal-flotta ta' 54% fl-2022, 74.0% fl-2025, produzzjoni ta' 373.0 TWh fl-2025, il-kawżi u l-effetti fuq is-sistema.",
     "rte-france-h1-2026": "Il-pp. 22–23 tal-PDF, wara l-Figura 10, ikopru t-telf fid-disponibbiltà nukleari effettiva relatat mas-sħana ta' Ġunju–Lulju, il-limiti tar-rilaxxi termali u l-marġnijiet ta' riżerva tas-sistema.",
     "iaea-pris": "Dejta globali dwar id-disponibbiltà tar-reatturi. Aċċessata fis-16 ta' Lulju 2026.",
     "euratom-market-2025": "L-oriġini tal-uranju tal-UE, il-vulnerabbiltajiet fil-konverżjoni, l-arrikkiment u l-manifattura tal-fjuwil, u l-inventarji tal-kumpaniji tal-utilitajiet. Aċċessata fis-16 ta' Lulju 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "L-Anness Xjentifiku A, paragrafu 76, jirreġistra evakwazzjoni prekawzjonarja u deliberata u jispjega t-total approssimattiv.",
     "who-fukushima-health-2016": "It-taqsima tas-saħħa pubblika tiddistingwi l-effetti tar-radjazzjoni mill-konsegwenzi soċjali u tas-saħħa tal-evakwazzjoni u r-rilokazzjoni.",
     "nea-liability-2022": "Jispjega l-minimu ta' €700 miljun tal-operatur u l-livelli pubbliċi li jwasslu l-kumpens disponibbli għal mill-inqas €1.5 biljun.",
-    "bundestag-liability-2010": "Il-pp. 8–10 tal-PDF jispjegaw ir-responsabbiltà legali bla limitu tal-Ġermanja, is-sigurtà finanzjarja ta' €2.5 biljun u n-nuqqas f'każ ta' insolvenza.",
+    "bundestag-liability-2010": "It-Taqsima 9 tistabbilixxi sigurtà finanzjarja obbligatorja għar-reatturi sa €2.5 biljun.",
     "eca-decommissioning-2016": "Il-paragrafi 72–85 u 113–115 jiddokumentaw l-istimi riveduti tal-ispejjeż u n-nuqqas ta' finanzjament, mingħajr ir-rimi finali."
   }
 }

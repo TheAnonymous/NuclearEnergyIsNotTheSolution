@@ -4,8 +4,8 @@
   "name": "Svenska",
   "meta": {
     "title": "Kärnkraft är inte lösningen",
-    "description": "Källbelagda skäl till att ny kärnkraft inte bör vara förstahandsvalet för klimatinvesteringar.",
-    "ogDescription": "Ett källbelagt argument mot ny kärnkraft som förstahandsval för klimatinvesteringar."
+    "description": "En källbaserad granskning av byggtid, kostnad, systemvärde och risker för nya reaktorer i Europa och Nordamerika.",
+    "ogDescription": "Bör nya reaktorer prioriteras i klimatpolitiken? En rättvis granskning av byggtid, kostnad, systemvärde och risker."
   },
   "ui": {
     "skipToContent": "Gå till huvudinnehållet",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Faktagranskningsdokumentet innehåller den fullständiga granskade texten och alla källor.",
     "factCheckLink": "Öppna faktagranskningsdokumentet",
     "scopeHeading": "Avgränsning",
-    "argumentsHeading": "Problem med ny kärnkraft",
-    "argumentsIntroduction": "Först fakta. Därefter ger varje kort vår slutsats och det viktigaste förbehållet.",
-    "claim": "Påståendet",
+    "argumentsHeading": "Det fullständiga evidensunderlaget",
+    "argumentsIntroduction": "Byggtid och finansiering är kärnan i argumentet. De återstående korten granskar systemfrågor, långsiktiga åtaganden och ytterligare risker.",
+    "claim": "Beslutsfaktor",
+    "coreArgument": "Huvudargument",
     "why": "Varför det är viktigt för nybyggen",
     "context": "Vad man bör tänka på",
     "sources": "Källor",
@@ -49,10 +50,42 @@
     "correctionSource": "Föreslagen källa eller rättelse:"
   },
   "page": {
-    "title": "Kärnkraft är inte lösningen.",
-    "introduction": "Kärnkraft producerar el med låga koldioxidutsläpp. I vissa fall är det ekonomiskt motiverat att hålla en befintlig reaktor i drift. Att bygga ett nytt kraftverk väcker andra frågor. När börjar det producera? Vad kommer det att kosta? Vem bär den ekonomiska risken? Och hur ska bränsleförsörjningen, avfallet och säkerhetskraven hanteras? Utifrån den bedömningen bör ny kärnkraft inte vara förstahandsvalet för klimatet. Här är våra skäl.",
+    "title": "Nya reaktorer bör inte komma först i klimatpolitiken.",
+    "introduction": "Kärnkraft producerar el med låga koldioxidutsläpp. Det kan också vara rimligt att hålla en säker befintlig reaktor i drift. Ett nybygge är ett annat beslut: När kommer elen, vad kommer den att kosta då och vem bär risken om projektet blir försenat eller överskrider budgeten? Den här webbplatsen förklarar varför tillgängliga belägg inte stöder att nya reaktorer automatiskt prioriteras i Europa och Nordamerika.",
     "scope": "Här behandlar vi utbyggnad, särskilt nya reaktorer i Europa och Nordamerika. Vi hävdar inte att kärnkraft har höga koldioxidutsläpp eller att alla befintliga reaktorer bör stängas nu. Fortsatt drift och livstidsförlängningar behöver prövas från fall till fall.",
-    "method": "Vi anser att Europa inte bör göra nya reaktorer till en klimatprioritering. Vi medger att kärnkraft har låga utsläpp under hela livscykeln och att vissa befintliga kraftverk bör hållas i drift. Varje argument länkar till det underliggande underlaget, anger var och när det gäller och förklarar vår slutsats. Vi tar också med fakta som talar emot vår ståndpunkt. Meddela oss om en källa är felaktig eller inaktuell."
+    "method": "Vi anser att Europa inte bör göra nya reaktorer till en klimatprioritering. Vi medger att kärnkraft har låga utsläpp under hela livscykeln och att vissa befintliga kraftverk bör hållas i drift. Varje argument länkar till det underliggande underlaget, anger var och när det gäller och förklarar vår slutsats. Vi tar också med fakta som talar emot vår ståndpunkt. Meddela oss om en källa är felaktig eller inaktuell.",
+    "summary": {
+      "heading": "Argumentet på 60 sekunder",
+      "introduction": "Kärnkraft kan ingå i ett elsystem med låga koldioxidutsläpp. Det betyder inte att en ny reaktor är den bästa nästa investeringen. Tre frågor är viktigast.",
+      "points": [
+        "Tid: En reaktor minskar utsläppen först när den levererar el till nätet. Datumet för färdigställande är därför viktigt för klimatmålen.",
+        "Kostnad och risk: Nya anläggningar behöver stora mängder kapital långt innan de ger intäkter. Förseningar ökar finansieringskostnaderna och tvingar fram ett beslut om vem som betalar överskridandena.",
+        "Alternativ: En rättvis jämförelse måste använda samma budget, målår och tillförlitlighetskrav för att jämföra kompletta elsystem."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenten för kärnkraft",
+      "text": "Kärnkraft har verkliga fördelar som måste ingå i en rättvis bedömning.",
+      "strengths": [
+        "Utsläppen av växthusgaser under hela livscykeln är låga.",
+        "Reaktorer ger till stor del väderoberoende el och har ofta hög årlig tillgänglighet.",
+        "Deras markanvändning är relativt liten i förhållande till mängden producerad el.",
+        "Uran är kompakt och enklare att lagra än naturgas."
+      ],
+      "position": "Vi bestrider inte dessa fördelar. Frågan är om de uppväger byggtiden, finansieringsrisken och de långsiktiga åtagandena för ett visst nytt projekt, och om projektet presterar bättre än realistiska alternativ."
+    },
+    "test": {
+      "heading": "När kärnkraft kan vara rimlig",
+      "text": "Kärnkraft kan vara ett rimligt val när förutsättningarna på en viss plats är de rätta.",
+      "criteria": [
+        "En säker befintlig anläggning kan fortsätta drivas till en acceptabel kostnad.",
+        "Ett land bygger upprepade gånger samma beprövade konstruktion med kvalificerad arbetskraft, etablerade leverantörer och en erfaren tillsynsmyndighet.",
+        "En oberoende jämförelse av hela systemet visar att reaktorn kan nå klimatmålet i tid och till en konkurrenskraftig totalkostnad.",
+        "Finansiering, ansvar, bränsleförsörjning, avveckling och avfallshantering är transparent ordnade för hela livslängden."
+      ],
+      "changeHeading": "Vad skulle ändra vår uppfattning?",
+      "changeText": "Vi skulle ompröva vår bedömning om en upprepningsbar serie jämförbara nybyggnadsprojekt i Europa eller Nordamerika i huvudsak slutfördes inom sina offentliggjorda budgetar och tidsplaner, och rättvisa systemjämförelser visade en tidsmässig fördel. SMR-reaktorer bör på samma sätt bedömas utifrån flera slutförda projekt med verifierbara kostnader. Ett tillkännagivande eller ett enskilt pilotprojekt räcker inte."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Värmen skapade en annan gemensam begränsning i juni och juli 2026. Gränsvärden för uppvärmning av floder och termiska utsläpp gjorde franska reaktorer vid floder helt eller delvis otillgängliga. RTE mätte en effektiv tillgänglighetsförlust på upp till cirka 8 GW i slutet av juni och cirka 9 GW omkring mitten av juli."
       ],
       "why": "Ett elnät med många likartade stora reaktorer behöver tillräckliga reserver, överföringsförbindelser och ersättningskraft för att täcka sällsynta men omfattande bortfall.",
-      "context": "Frankrike upprätthöll elförsörjningen 2022 och reaktorparkens tillgänglighet återhämtade sig senare. Enligt RTE förblev den värmerelaterade produktionsförlusten 2026 begränsad i förhållande till parkens totala produktion, och Frankrike hade fortsatt positiva marginaler. Hur utsatt en anläggning är varierar med plats och kylsystem."
+      "context": "Frankrike upprätthöll elförsörjningen 2022 och reaktorparken återhämtade sig. RTE rapporterar 74,0 % tillgänglighet och 373,0 TWh kärnkraftsproduktion 2025, nära nivåerna före krisen. Enligt RTE förblev den värmerelaterade produktionsförlusten 2026 begränsad i förhållande till parkens totala produktion, och Frankrike hade fortsatt positiva marginaler. Hur utsatt en anläggning är varierar med plats och kylsystem."
     },
     "grid-reserves": {
       "navTitle": "Nätreserver",
@@ -153,7 +186,7 @@
       "title": "Försäkringen täcker inte hela olycksrisken",
       "claim": "Operatören eller dess försäkringsgivare bär alla kostnader för en olycka.",
       "evidence": [
-        "Den reviderade Pariskonventionen fastställer operatörens ansvar till minst 700 miljoner euro. Inom Brysselsystemet kompletterar offentliga medel den tillgängliga ersättningen till minst 1,5 miljarder euro. Tyskland har strängare regler: Operatörens ansvar är i princip obegränsat, men den obligatoriska finansiella säkerheten är begränsad till 2,5 miljarder euro."
+        "Den reviderade Pariskonventionen fastställer operatörens ansvar till minst 700 miljoner euro. Inom Brysselsystemet kompletterar offentliga medel den tillgängliga ersättningen till minst 1,5 miljarder euro. Tysklands nuvarande regler kräver finansiell säkerhet på upp till 2,5 miljarder euro."
       ],
       "why": "Beloppet som säkras i förväg är inte detsamma som den ekonomiska förlust som en allvarlig regional olycka kan skapa; staten och samhället behåller en del av risken.",
       "context": "Nationella regler varierar, och 700 miljoner euro är ett minimum, inte ett allmänt maximum. Strikt och kanaliserat ansvar ger skadelidande en enda ansvarig operatör, och stater kan kräva större täckning."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Avsnitt 6.4.2.4 behandlar byggtider, projektöverskridanden, initiala investeringar och regionala motexempel.",
     "iea-new-era": "Sammanfattningen behandlar finansiering, genomföranderisk, koncentration i bränslecykeln och villkorade SMR-scenarier.",
     "iea-secure-transitions": "Sammanfattningen bedömer ekonomin i att förlänga befintliga reaktorers livslängd separat från nybyggnation.",
-    "rte-france-2022": "Avsnittet om kärnkraft anger en tillgänglighet i reaktorparken på 54 %, jämförelsen med 2015–2019, orsakerna och utfallet för elsystemet.",
+    "rte-france-2022": "Avsnittet om kärnkraft anger 54 % tillgänglighet i reaktorparken 2022, 74,0 % 2025, 373,0 TWh produktion 2025, orsakerna och effekterna på elsystemet.",
     "rte-france-h1-2026": "PDF s. 22–23, efter figur 10, behandlar den värmerelaterade förlusten av effektiv tillgänglighet för kärnkraft i juni och juli, gränser för termiska utsläpp och systemmarginaler.",
     "iaea-pris": "Globala data om reaktortillgänglighet. Hämtat 16 juli 2026.",
     "euratom-market-2025": "Ursprunget för EU:s uran, sårbarheter inom konvertering, anrikning och bränsletillverkning samt energibolagens lager. Hämtat 16 juli 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Vetenskaplig bilaga A, punkt 76, dokumenterar förebyggande och avsiktlig evakuering och förklarar det ungefärliga antalet.",
     "who-fukushima-health-2016": "Avsnittet om folkhälsa skiljer strålningseffekter från de sociala och hälsomässiga följderna av evakuering och omflyttning.",
     "nea-liability-2022": "Förklarar operatörens miniminivå på 700 miljoner euro och de offentliga nivåer som höjer den tillgängliga ersättningen till minst 1,5 miljarder euro.",
-    "bundestag-liability-2010": "PDF s. 8–10 förklarar Tysklands obegränsade rättsliga ansvar, den finansiella säkerheten på 2,5 miljarder euro och bristen vid insolvens.",
+    "bundestag-liability-2010": "Paragraf 9 fastställer obligatorisk finansiell säkerhet för reaktorer på upp till 2,5 miljarder euro.",
     "eca-decommissioning-2016": "Punkterna 72–85 och 113–115 dokumenterar reviderade kostnadsberäkningar och finansieringsunderskottet, exklusive slutlig slutförvaring."
   }
 }

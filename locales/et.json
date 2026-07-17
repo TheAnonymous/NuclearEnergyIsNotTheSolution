@@ -4,8 +4,8 @@
   "name": "Eesti",
   "meta": {
     "title": "Tuumaenergia ei ole lahendus",
-    "description": "Allikatele tuginevad põhjused, miks uue tuumaenergia rajamine ei peaks olema kliimainvesteeringute põhivalik.",
-    "ogDescription": "Allikatele tuginev seisukoht selle vastu, et uue tuumaenergia rajamine oleks kliimainvesteeringute põhivalik."
+    "description": "Allikapõhine ülevaade Euroopa ja Põhja-Ameerika uute reaktorite ehitusajast, maksumusest, väärtusest elektrisüsteemile ja riskidest.",
+    "ogDescription": "Kas uued reaktorid peaksid olema kliimapoliitika prioriteet? Tasakaalustatud ülevaade ehitusajast, maksumusest, süsteemiväärtusest ja riskidest."
   },
   "ui": {
     "skipToContent": "Liigu põhisisu juurde",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Kogu kontrollitud tekst ja kõik allikad on esitatud faktikontrolli dokumendis.",
     "factCheckLink": "Ava faktikontrolli dokument",
     "scopeHeading": "Käsitlusala",
-    "argumentsHeading": "Uute tuumajaamade probleemid",
-    "argumentsIntroduction": "Kõigepealt faktid. Seejärel esitab iga kaart meie järelduse ja kõige olulisema möönduse.",
-    "claim": "Väide",
+    "argumentsHeading": "Tõendite täielik ülevaade",
+    "argumentsIntroduction": "Põhiargumendid on ehitusaeg ja rahastamine. Ülejäänud kaardid käsitlevad süsteemiküsimusi, pikaajalisi kohustusi ja lisariske.",
+    "claim": "Otsustegur",
+    "coreArgument": "Põhiargument",
     "why": "Miks see on uute jaamade puhul oluline",
     "context": "Mida silmas pidada",
     "sources": "Allikad",
@@ -49,10 +50,42 @@
     "correctionSource": "Soovitatud allikas või parandus:"
   },
   "page": {
-    "title": "Tuumaenergia ei ole lahendus.",
-    "introduction": "Tuumaenergia toodab väikese süsinikuheitega elektrit. Mõnel juhul on olemasoleva reaktori töös hoidmine majanduslikult mõistlik. Uue jaama ehitamist tuleb aga hinnata teisiti. Peame teadma, millal see elektrit tootma hakkab, kui palju see maksab, kes võtab finantsriski enda kanda ning kuidas tagatakse kütusevarustus ja lahendatakse jäätmete ning julgeolekuga seotud küsimused. Selle mõõdupuu järgi ei peaks uue tuumaenergia rajamine olema kliimapoliitika põhivalik. Siin on meie põhjendused.",
+    "title": "Uued reaktorid ei peaks olema kliimapoliitikas esikohal.",
+    "introduction": "Tuumaenergia toodab väikese süsinikuheitega elektrit. Mõistlik võib olla ka ohutu olemasoleva reaktori töös hoidmine. Uusehitis on teistsugune otsus: Millal elekter võrku jõuab, kui palju see selleks ajaks maksma läheb ja kes kannab riski, kui projekt hilineb või ületab eelarve? See veebisait selgitab, miks olemasolevad tõendid ei toeta uute reaktorite automaatset eelistamist Euroopas ja Põhja-Ameerikas.",
     "scope": "Keskendume siin tuumaenergia laiendamisele, eelkõige uutele reaktoritele Euroopas ja Põhja-Ameerikas. Me ei väida, et tuumaenergia oleks suure süsinikuheitega või et kõik olemasolevad reaktorid tuleks kohe sulgeda. Töö jätkamist ja kasutusea pikendamist tuleb hinnata juhtumipõhiselt.",
-    "method": "Leiame, et Euroopa ei peaks seadma uusi reaktoreid kliimapoliitika prioriteediks. Mööname, et tuumaenergia olelusringi heitkogused on väikesed ja et mõne olemasoleva jaama töös hoidmine on põhjendatud. Iga argument viitab selle aluseks olevatele tõenditele, täpsustab, kus ja millal see kehtib, ning selgitab meie järeldust. Esitame ka meie seisukoha vastu rääkivad faktid. Kui mõni allikas on ekslik või aegunud, andke meile teada."
+    "method": "Leiame, et Euroopa ei peaks seadma uusi reaktoreid kliimapoliitika prioriteediks. Mööname, et tuumaenergia olelusringi heitkogused on väikesed ja et mõne olemasoleva jaama töös hoidmine on põhjendatud. Iga argument viitab selle aluseks olevatele tõenditele, täpsustab, kus ja millal see kehtib, ning selgitab meie järeldust. Esitame ka meie seisukoha vastu rääkivad faktid. Kui mõni allikas on ekslik või aegunud, andke meile teada.",
+    "summary": {
+      "heading": "Põhjendus 60 sekundiga",
+      "introduction": "Tuumaenergia võib kuuluda väikese süsinikuheitega elektrisüsteemi. See ei tähenda, et uus reaktor oleks parim järgmine investeering. Kõige tähtsamad on kolm küsimust.",
+      "points": [
+        "Aeg: Reaktor vähendab heitkoguseid alles siis, kui see hakkab võrku elektrit andma. Seetõttu on valmimisaeg kliimaeesmärkide jaoks oluline.",
+        "Maksumus ja risk: Uued jaamad vajavad suurt kapitali ammu enne tulu teenimist. Viivitused suurendavad rahastamiskulusid ja sunnivad otsustama, kes maksab eelarveületuse eest.",
+        "Alternatiivid: Õiglane võrdlus peab kõrvutama terviklikke elektrisüsteeme sama eelarve, sihtaasta ja töökindluse nõudega."
+      ]
+    },
+    "balance": {
+      "heading": "Tuumaenergia poolt rääkivad argumendid",
+      "text": "Tuumaenergial on tegelikke eeliseid, mida tasakaalustatud hinnang peab arvestama.",
+      "strengths": [
+        "Selle kasvuhoonegaaside heitkogused kogu olelusringi jooksul on väikesed.",
+        "Reaktorid toodavad suuresti ilmast sõltumatut elektrit ja saavutavad sageli suure aastase käideldavuse.",
+        "Nende maakasutus on toodetud elektrienergia koguse suhtes võrdlemisi väike.",
+        "Uraan on kompaktne ja seda on lihtsam varuda kui maagaasi."
+      ],
+      "position": "Me ei vaidlusta neid eeliseid. Küsimus on selles, kas need kaaluvad konkreetse uue projekti puhul üles ehitusaja, rahastamisriski ja pikaajalised kohustused ning kas projekt toimib paremini kui realistlikud alternatiivid."
+    },
+    "test": {
+      "heading": "Millal võib tuumaenergial olla mõtet",
+      "text": "Tuumaenergia võib olla mõistlik valik, kui konkreetse asukoha tingimused on sobivad.",
+      "criteria": [
+        "Ohutu olemasolev jaam saab vastuvõetava kuluga tööd jätkata.",
+        "Riik ehitab korduvalt sama järeleproovitud projekti kvalifitseeritud töötajate, väljakujunenud tarnijate ja kogenud regulaatori toel.",
+        "Sõltumatu kogu süsteemi võrdlus näitab, et reaktor suudab kliimaeesmärgi õigeks ajaks ja konkurentsivõimelise kogukuluga täita.",
+        "Rahastamine, vastutus, kütusevarustus, dekomisjoneerimine ja jäätmete lõppladestamine on kogu elueaks läbipaistvalt korraldatud."
+      ],
+      "changeHeading": "Mis muudaks meie hinnangut?",
+      "changeText": "Hindaksime oma seisukohta uuesti, kui Euroopas või Põhja-Ameerikas valmiks korratav sari võrreldavaid uusi projekte üldjoontes avaldatud eelarvete ja ajakavade piires ning õiglased süsteemivõrdlused näitaksid õigeaegset eelist. Ka SMR-e tuleks hinnata mitme valminud ja kontrollitavate kuludega projekti järgi. Teatest või ühest katseprojektist ei piisa."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "2026. aasta juuni ja juuli kuumus piiras mitut reaktorit teisel ühisel põhjusel. Jõgede soojenemise ja soojusheidete piirnormid tõid Prantsusmaa jõeäärsetes reaktorites kaasa täieliku või osalise käideldamatuse. RTE mõõdetud tegeliku käideldavuse kadu ulatus juuni lõpus kuni umbes 8 GW-ni ja juuli keskpaiku umbes 9 GW-ni."
       ],
       "why": "Elektrivõrk, kus on palju sarnaseid suuri reaktoreid, vajab harvade, kuid ulatuslike seisakute katmiseks piisavalt reserve, võrguühendusi ja asendusvõimsust.",
-      "context": "Prantsusmaa elektrivarustus toimis 2022. aastal ja tuumaenergia käideldavus hiljem taastus. RTE sõnul jäi kuumusest tingitud tootmiskadu 2026. aastal kogu reaktoripargi toodanguga võrreldes piiratuks ning Prantsusmaa võimsusvarud jäid positiivseks. Mõju ulatus sõltub asukohast ja jahutussüsteemist."
+      "context": "Prantsusmaa elektrivarustus toimis 2022. aastal ja reaktoripark taastus. RTE andmetel oli 2025. aastal käideldavus 74,0% ja tuumaelektri toodang 373,0 TWh, mis on kriisieelse taseme lähedal. RTE sõnul jäi kuumusest tingitud tootmiskadu 2026. aastal kogu reaktoripargi toodanguga võrreldes piiratuks ning Prantsusmaa võimsusvarud jäid positiivseks. Mõju ulatus sõltub asukohast ja jahutussüsteemist."
     },
     "grid-reserves": {
       "navTitle": "Võrgureservid",
@@ -153,7 +186,7 @@
       "title": "Kindlustuspoliis ei kata õnnetuse kogu riski",
       "claim": "Kõik õnnetuse kulud kannab käitaja või tema kindlustusandja.",
       "evidence": [
-        "Muudetud Pariisi konventsioon kehtestab käitaja vastutuse alampiiriks 700 miljonit eurot. Brüsseli süsteemi alusel täiendavad avalikud vahendid saadaolevat hüvitist vähemalt 1,5 miljardi euroni. Saksamaal on kord rangem: käitaja vastutus on põhimõtteliselt piiramatu, kuid kohustuslik finantstagatis on piiratud 2,5 miljardi euroga."
+        "Muudetud Pariisi konventsioon kehtestab käitaja vastutuse alampiiriks 700 miljonit eurot. Brüsseli süsteemi alusel täiendavad avalikud vahendid saadaolevat hüvitist vähemalt 1,5 miljardi euroni. Saksamaa kehtivad reeglid nõuavad kuni 2,5 miljardi euro suurust finantstagatist."
       ],
       "why": "Ette tagatud summa ei ole sama mis raske piirkondliku õnnetuse võimalik rahaline kahju; osa riskist jääb riigi ja ühiskonna kanda.",
       "context": "Riikide reeglid erinevad ning 700 miljonit eurot on alampiir, mitte üldine ülempiir. Range ja käitajale suunatud vastutus annab nõude esitajatele ühe vastutava käitaja ning riigid võivad nõuda suuremat katet."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Jaotis 6.4.2.4 käsitleb ehitusaegu, projektide kulude ületamist, alginvesteeringuid ja piirkondlikke vastunäiteid.",
     "iea-new-era": "Kokkuvõte käsitleb rahastamist, projektide elluviimise riski, kütusetsükli koondumist ja tingimuslikke SMRi stsenaariume.",
     "iea-secure-transitions": "Kokkuvõttes hinnatakse olemasolevate reaktorite kasutusea pikendamise majanduslikku külge uutest ehitistest eraldi.",
-    "rte-france-2022": "Tuumaenergia jaotises esitatakse reaktoripargi 54% käideldavus, võrdlus aastatega 2015–2019, põhjused ja mõju süsteemile.",
+    "rte-france-2022": "Tuumaenergia jaotises esitatakse reaktoripargi käideldavus 54% 2022. aastal ja 74,0% 2025. aastal, 373,0 TWh toodang 2025. aastal, põhjused ja mõju süsteemile.",
     "rte-france-h1-2026": "PDFi lk 22–23, pärast joonist 10, käsitlevad juuni–juuli kuumusest tingitud tuumaenergia tegeliku käideldavuse vähenemist, soojusheite piiranguid ja süsteemi varumarginaale.",
     "iaea-pris": "Reaktorite üleilmse käideldavuse andmed. Vaadatud 16. juulil 2026.",
     "euratom-market-2025": "ELi uraani päritolu, konversiooni, rikastamise ja kütuse valmistamise haavatavused ning energiaettevõtete varud. Vaadatud 16. juulil 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Teadusliku lisa A lõigus 76 registreeritakse ettevaatusabinõuna ja kavakohaselt tehtud evakueerimised ning selgitatakse ligikaudset koguarvu.",
     "who-fukushima-health-2016": "Rahvatervise jaotises eristatakse kiirgusmõjusid evakueerimise ja ümberasustamise sotsiaalsetest ning tervisemõjudest.",
     "nea-liability-2022": "Selgitab käitaja vastutuse 700 miljoni euro suurust alampiiri ja avaliku rahastamise tasandeid, mis suurendavad saadaoleva hüvitise vähemalt 1,5 miljardi euroni.",
-    "bundestag-liability-2010": "PDFi lk 8–10 selgitavad Saksamaa piiramatut õiguslikku vastutust, 2,5 miljardi euro suurust finantstagatist ja maksejõuetusest tekkivat puudujääki.",
+    "bundestag-liability-2010": "§ 9 sätestab reaktoritele kohustusliku finantstagatise kuni 2,5 miljardi euro ulatuses.",
     "eca-decommissioning-2016": "Lõigud 72–85 ja 113–115 dokumenteerivad muudetud kuluhinnangud ja rahastamispuudujäägi, arvestamata lõppladustamist."
   }
 }

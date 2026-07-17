@@ -16,6 +16,8 @@ const englishLocale = JSON.parse(await readFile(path.join(root, "locales", "en.j
 const technicalTokens = ["IPCC", "RTE", "IAEA", "IEA", "SMR", "GW", "PDF"];
 
 expect(content.cards.length === 12, "the evidence set must contain 12 cards");
+expect(content.schemaVersion === 3, "content schema version must be 3");
+expect(content.cards.filter((card) => card.core).length === 2, "exactly two cards must be core arguments");
 
 for (const language of languages) {
   const locale = JSON.parse(await readFile(path.join(root, "locales", `${language.code}.json`), "utf8"));
@@ -29,19 +31,41 @@ for (const language of languages) {
   expect(html.includes(`<html lang="${locale.languageTag}">`), `${language.code}: wrong html lang`);
   expect(html.includes(`<link rel="canonical" href="${canonical}">`), `${language.code}: wrong canonical`);
   expect(count(html, 'rel="alternate" hreflang=') === languages.length + 1, `${language.code}: incomplete hreflang set`);
-  expect(count(html, 'class="argument-item"') === content.cards.length, `${language.code}: wrong card count`);
+  expect(count(html, 'class="argument-item') === content.cards.length, `${language.code}: wrong card count`);
   expect(count(html, 'class="sources"') === content.cards.length, `${language.code}: wrong source-section count`);
+  expect(count(html, 'class="argument-item argument-item-core"') === 2, `${language.code}: wrong core-argument count`);
+  expect(count(html, 'class="summary-number"') === 3, `${language.code}: summary must contain three points`);
+  expect(!html.includes('<q class="claim-copy">'), `${language.code}: old quoted claim pattern remains`);
+  expect(html.includes('id="overview"'), `${language.code}: summary section missing`);
+  expect(html.includes('id="balanced-case"'), `${language.code}: balanced-case section missing`);
+  expect(html.includes('id="decision-test"'), `${language.code}: decision-test section missing`);
   expect(count(html, 'type="image/avif"') === content.cards.length, `${language.code}: AVIF sources missing`);
   expect(count(html, 'class="argument-image"') === content.cards.length, `${language.code}: image fallbacks missing`);
   expect(count(html, "<h1>") === 1, `${language.code}: page must have one h1`);
   expect(html.includes(escapeHtml(locale.meta.description)), `${language.code}: localized metadata missing`);
   expect(html.includes(escapeHtml(locale.cards["fleet-outages"].title)), `${language.code}: localized France card missing`);
+  const sectionText = [
+    locale.page.summary.heading,
+    locale.page.summary.introduction,
+    ...locale.page.summary.points,
+    locale.page.balance.heading,
+    locale.page.balance.text,
+    ...locale.page.balance.strengths,
+    locale.page.balance.position,
+    locale.page.test.heading,
+    locale.page.test.text,
+    ...locale.page.test.criteria,
+    locale.page.test.changeHeading,
+    locale.page.test.changeText
+  ];
+  for (const value of sectionText) {
+    expect(html.includes(escapeHtml(value)), `${language.code}: localized editorial section is stale or missing`);
+  }
   for (const card of content.cards) {
     const localizedCard = locale.cards[card.id];
     const renderedCardText = [
       localizedCard.navTitle,
       localizedCard.title,
-      localizedCard.claim,
       ...localizedCard.evidence,
       localizedCard.why,
       localizedCard.context
@@ -61,7 +85,11 @@ for (const language of languages) {
   compareLocale(englishLocale, locale, language.code);
 
   const ids = Array.from(html.matchAll(/\sid="([^"]+)"/g), (match) => match[1]);
-  expect(new Set(ids).size === ids.length, `${language.code}: duplicate HTML id`);
+  const idSet = new Set(ids);
+  expect(idSet.size === ids.length, `${language.code}: duplicate HTML id`);
+  for (const match of html.matchAll(/<a\b[^>]*\shref="#([^"]+)"/g)) {
+    expect(idSet.has(match[1]), `${language.code}: broken fragment link '#${match[1]}'`);
+  }
 
   const structured = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   if (!structured) {

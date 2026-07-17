@@ -11,8 +11,8 @@ vm.runInContext(contentSource, sandbox, { filename: "content.js" });
 const content = sandbox.SITE_CONTENT;
 const languages = JSON.parse(await readFile(path.join(root, "languages.json"), "utf8"));
 
-if (!content || content.schemaVersion !== 2) {
-  throw new Error("content.js does not expose schema version 2.");
+if (!content || content.schemaVersion !== 3) {
+  throw new Error("content.js does not expose schema version 3.");
 }
 
 validateConfiguration();
@@ -72,6 +72,7 @@ function validateLocale(language, locale) {
     "argumentsHeading",
     "argumentsIntroduction",
     "claim",
+    "coreArgument",
     "why",
     "context",
     "sources",
@@ -100,6 +101,21 @@ function validateLocale(language, locale) {
   for (const key of ["title", "introduction", "scope", "method"]) {
     requireString(locale.page?.[key], `${language.code}.page.${key}`);
   }
+
+  requireString(locale.page?.summary?.heading, `${language.code}.page.summary.heading`);
+  requireString(locale.page?.summary?.introduction, `${language.code}.page.summary.introduction`);
+  requireStringArray(locale.page?.summary?.points, 3, `${language.code}.page.summary.points`);
+
+  requireString(locale.page?.balance?.heading, `${language.code}.page.balance.heading`);
+  requireString(locale.page?.balance?.text, `${language.code}.page.balance.text`);
+  requireStringArray(locale.page?.balance?.strengths, 4, `${language.code}.page.balance.strengths`);
+  requireString(locale.page?.balance?.position, `${language.code}.page.balance.position`);
+
+  requireString(locale.page?.test?.heading, `${language.code}.page.test.heading`);
+  requireString(locale.page?.test?.text, `${language.code}.page.test.text`);
+  requireStringArray(locale.page?.test?.criteria, 4, `${language.code}.page.test.criteria`);
+  requireString(locale.page?.test?.changeHeading, `${language.code}.page.test.changeHeading`);
+  requireString(locale.page?.test?.changeText, `${language.code}.page.test.changeText`);
 
   for (const card of content.cards) {
     const copy = locale.cards?.[card.id];
@@ -150,10 +166,39 @@ function validateConfiguration() {
       throw new Error(`Invalid or duplicate card ID '${card.id}'.`);
     }
     cardIds.add(card.id);
+    if (card.core !== undefined && typeof card.core !== "boolean") {
+      throw new Error(`Card '${card.id}' has an invalid core marker.`);
+    }
+    for (const sourceId of card.sources) {
+      if (!content.sources[sourceId]) {
+        throw new Error(`Card '${card.id}' references unknown source '${sourceId}'.`);
+      }
+    }
     for (const imagePath of [card.image.src, card.image.fallback]) {
       if (!/^\/assets\/[a-zA-Z0-9_./-]+$/.test(imagePath) || imagePath.includes("..")) {
         throw new Error(`Unsafe image path '${imagePath}'.`);
       }
+    }
+  }
+
+  if (content.cards.filter((card) => card.core).length !== 2) {
+    throw new Error("Exactly two evidence cards must be marked as core arguments.");
+  }
+
+  if (!Array.isArray(content.sections?.summaryTargets) || content.sections.summaryTargets.length !== 3) {
+    throw new Error("The summary must define exactly three targets.");
+  }
+  for (const targetId of content.sections.summaryTargets) {
+    if (targetId !== "decision-test" && !cardIds.has(targetId)) {
+      throw new Error(`Summary target '${targetId}' does not exist.`);
+    }
+  }
+  if (!Array.isArray(content.sections?.balanceSources) || content.sections.balanceSources.length === 0) {
+    throw new Error("The balanced case must define at least one source.");
+  }
+  for (const sourceId of content.sections.balanceSources) {
+    if (!content.sources[sourceId]) {
+      throw new Error(`The balanced case references unknown source '${sourceId}'.`);
     }
   }
 
@@ -172,6 +217,13 @@ function requireString(value, pathLabel) {
   if (typeof value !== "string" || value.trim() === "") {
     throw new Error(`Missing string '${pathLabel}'.`);
   }
+}
+
+function requireStringArray(value, expectedLength, pathLabel) {
+  if (!Array.isArray(value) || value.length !== expectedLength) {
+    throw new Error(`'${pathLabel}' must contain exactly ${expectedLength} strings.`);
+  }
+  value.forEach((item, index) => requireString(item, `${pathLabel}[${index}]`));
 }
 
 function escapeHtml(value) {
@@ -267,6 +319,85 @@ function argumentNavigation(locale) {
   }).join("\n");
 }
 
+function summarySection(locale) {
+  const points = locale.page.summary.points.map((point, index) => {
+    const targetId = content.sections.summaryTargets[index];
+    return `          <li>
+            <a href="#${targetId}">
+              <span class="summary-number" aria-hidden="true">${String(index + 1).padStart(2, "0")}</span>
+              <span>${escapeHtml(point)}</span>
+            </a>
+          </li>`;
+  }).join("\n");
+
+  return `      <section class="summary-section" id="overview" aria-labelledby="summary-heading">
+        <div class="container summary-layout">
+          <div class="summary-heading">
+            <h2 id="summary-heading">${escapeHtml(locale.page.summary.heading)}</h2>
+            <p>${escapeHtml(locale.page.summary.introduction)}</p>
+          </div>
+          <ol class="summary-list">
+${points}
+          </ol>
+        </div>
+      </section>`;
+}
+
+function balanceSection(locale) {
+  const strengths = locale.page.balance.strengths.map((strength) => (
+    `            <li>${escapeHtml(strength)}</li>`
+  )).join("\n");
+  const sources = content.sections.balanceSources.map((sourceId) => {
+    const source = content.sources[sourceId];
+    return `              <li><a href="${escapeHtml(source.url)}">${escapeHtml(source.title)}</a></li>`;
+  }).join("\n");
+
+  return `      <section class="balance-section" id="balanced-case" aria-labelledby="balance-heading">
+        <div class="container balance-layout">
+          <div class="balance-copy">
+            <h2 id="balance-heading">${escapeHtml(locale.page.balance.heading)}</h2>
+            <p>${escapeHtml(locale.page.balance.text)}</p>
+            <p class="balance-position">${escapeHtml(locale.page.balance.position)}</p>
+          </div>
+          <div>
+            <ul class="strength-list">
+${strengths}
+            </ul>
+            <div class="section-sources">
+              <p>${escapeHtml(locale.ui.sources)}</p>
+              <ul>
+${sources}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>`;
+}
+
+function decisionTestSection(locale) {
+  const criteria = locale.page.test.criteria.map((criterion, index) => (
+    `            <li><span aria-hidden="true">${String(index + 1).padStart(2, "0")}</span><p>${escapeHtml(criterion)}</p></li>`
+  )).join("\n");
+
+  return `      <section class="decision-section" id="decision-test" aria-labelledby="decision-heading">
+        <div class="container decision-layout">
+          <div class="decision-copy">
+            <h2 id="decision-heading">${escapeHtml(locale.page.test.heading)}</h2>
+            <p>${escapeHtml(locale.page.test.text)}</p>
+          </div>
+          <div>
+            <ol class="decision-list">
+${criteria}
+            </ol>
+            <aside class="change-panel" aria-labelledby="change-heading">
+              <h3 id="change-heading">${escapeHtml(locale.page.test.changeHeading)}</h3>
+              <p>${escapeHtml(locale.page.test.changeText)}</p>
+            </aside>
+          </div>
+        </div>
+      </section>`;
+}
+
 function argumentCards(locale, formattedDate) {
   return content.cards.map((card, index) => {
     const copy = locale.cards[card.id];
@@ -275,7 +406,12 @@ function argumentCards(locale, formattedDate) {
     )).join("\n");
     const count = `${String(index + 1).padStart(2, "0")} / ${String(content.cards.length).padStart(2, "0")}`;
 
-    return `        <li class="argument-item" id="${card.id}">
+    const coreClass = card.core ? " argument-item-core" : "";
+    const coreLabel = card.core
+      ? `              <p class="argument-tier">${escapeHtml(locale.ui.coreArgument)}</p>\n`
+      : "";
+
+    return `        <li class="argument-item${coreClass}" id="${card.id}">
           <article class="argument-card" aria-labelledby="${card.id}-title">
             <div class="argument-image-frame" aria-hidden="true">
               <picture class="argument-picture">
@@ -285,9 +421,10 @@ function argumentCards(locale, formattedDate) {
               <span class="argument-number">${count}</span>
             </div>
             <div class="argument-content">
+${coreLabel}
               <p class="claim-line">
                 <span class="claim-label">${escapeHtml(locale.ui.claim)}</span>
-                <q class="claim-copy">${escapeHtml(copy.claim)}</q>
+                <span class="claim-copy">${escapeHtml(copy.navTitle)}</span>
               </p>
               <h3 class="argument-title" id="${card.id}-title">${escapeHtml(copy.title)}</h3>
               <div class="evidence-copy">
@@ -356,7 +493,7 @@ function renderPage(language, locale) {
   const tools = `
         <div class="site-tools">
           <nav aria-label="${escapeHtml(locale.ui.primaryNavigation)}">
-            <a href="#evidence">${escapeHtml(locale.ui.argumentsNav)}</a>
+            <a href="#overview">${escapeHtml(locale.ui.argumentsNav)}</a>
             <a href="#method">${escapeHtml(locale.ui.methodNav)}</a>
             <a href="${content.repository.url}">${escapeHtml(locale.ui.githubNav)}</a>
           </nav>${languageMenu(language, locale)}
@@ -421,6 +558,12 @@ ${alternateLinks()}
           <p>${escapeHtml(locale.page.scope)}</p>
         </div>
       </section>
+
+${summarySection(locale)}
+
+${balanceSection(locale)}
+
+${decisionTestSection(locale)}
 
       <section class="evidence-section container" id="evidence" aria-labelledby="arguments-heading">
         <div class="section-heading-row">

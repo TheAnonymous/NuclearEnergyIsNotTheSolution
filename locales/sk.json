@@ -4,8 +4,8 @@
   "name": "Slovenčina",
   "meta": {
     "title": "Jadrová energetika nie je riešením",
-    "description": "Dôvody podložené zdrojmi, prečo by nové jadrové elektrárne nemali byť prvou voľbou pri investíciách na ochranu klímy.",
-    "ogDescription": "Argumenty podložené zdrojmi proti tomu, aby sa nové jadrové elektrárne stali prvou voľbou pri investíciách na ochranu klímy."
+    "description": "Prehľad podložený zdrojmi o čase výstavby, nákladoch, systémovej hodnote a rizikách nových reaktorov v Európe a Severnej Amerike.",
+    "ogDescription": "Mali by mať nové reaktory prednosť v klimatickej politike? Nestranný prehľad času výstavby, nákladov, systémovej hodnoty a rizík."
   },
   "ui": {
     "skipToContent": "Prejsť na hlavný obsah",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Úplný overený text a všetky zdroje sú k dispozícii v dokumente s kontrolou faktov.",
     "factCheckLink": "Otvoriť dokument s kontrolou faktov",
     "scopeHeading": "Rozsah",
-    "argumentsHeading": "Problémy nových jadrových elektrární",
-    "argumentsIntroduction": "Fakty sú na prvom mieste. Každá karta potom uvádza náš záver a najdôležitejšiu výhradu.",
-    "claim": "Tvrdenie",
+    "argumentsHeading": "Úplný súbor dôkazov",
+    "argumentsIntroduction": "Čas výstavby a financovanie sú jadrom argumentácie. Ostatné karty skúmajú systémové otázky, dlhodobé záväzky a ďalšie riziká.",
+    "claim": "Rozhodovací faktor",
+    "coreArgument": "Hlavný argument",
     "why": "Význam pre nové projekty",
     "context": "Čo treba mať na pamäti",
     "sources": "Zdroje",
@@ -49,10 +50,42 @@
     "correctionSource": "Navrhovaný zdroj alebo oprava:"
   },
   "page": {
-    "title": "Jadrová energetika nie je riešením.",
-    "introduction": "Jadrová energetika vyrába nízkouhlíkovú elektrinu. V niektorých prípadoch má ďalšia prevádzka existujúceho reaktora ekonomický zmysel. Výstavba novej elektrárne je iná otázka. Potrebujeme vedieť, kedy začne vyrábať, koľko bude stáť, kto ponesie finančné riziko a ako sa zabezpečia dodávky paliva, nakladanie s odpadom a bezpečnosť. Podľa týchto kritérií by nové jadrové elektrárne nemali byť prvou voľbou pri ochrane klímy. Tu sú naše dôvody.",
+    "title": "Nové reaktory by nemali byť prvou voľbou v klimatickej politike.",
+    "introduction": "Jadrová energetika vyrába nízkouhlíkovú elektrinu. Zmysel môže mať aj ďalšia prevádzka bezpečného existujúceho reaktora. Nová výstavba je iné rozhodnutie: Kedy bude elektrina k dispozícii, koľko bude dovtedy stáť a kto ponesie riziko, ak sa projekt oneskorí alebo prekročí rozpočet? Táto stránka vysvetľuje, prečo dostupné dôkazy nepodporujú automatické uprednostňovanie nových reaktorov v Európe a Severnej Amerike.",
     "scope": "Zaoberáme sa tu rozširovaním jadrovej energetiky, najmä novými reaktormi v Európe a Severnej Amerike. Netvrdíme, že jadrová energetika má vysoké emisie uhlíka ani že by sa teraz mal odstaviť každý existujúci reaktor. Pokračovanie prevádzky a predlžovanie životnosti si vyžadujú samostatné posúdenie každého prípadu.",
-    "method": "Tvrdíme, že Európa by nemala z nových reaktorov robiť klimatickú prioritu. Uznávame, že jadrová energetika má nízke emisie počas celého životného cyklu a že niektoré existujúce elektrárne sa oplatí ponechať v prevádzke. Každý argument odkazuje na podkladové dôkazy, uvádza, kde a kedy platí, a vysvetľuje náš záver. Zahŕňame aj fakty, ktoré hovoria proti nášmu stanovisku. Ak je niektorý zdroj chybný alebo zastaraný, dajte nám prosím vedieť."
+    "method": "Tvrdíme, že Európa by nemala z nových reaktorov robiť klimatickú prioritu. Uznávame, že jadrová energetika má nízke emisie počas celého životného cyklu a že niektoré existujúce elektrárne sa oplatí ponechať v prevádzke. Každý argument odkazuje na podkladové dôkazy, uvádza, kde a kedy platí, a vysvetľuje náš záver. Zahŕňame aj fakty, ktoré hovoria proti nášmu stanovisku. Ak je niektorý zdroj chybný alebo zastaraný, dajte nám prosím vedieť.",
+    "summary": {
+      "heading": "Argumentácia za 60 sekúnd",
+      "introduction": "Jadrová energetika môže byť súčasťou nízkouhlíkovej elektrizačnej sústavy. To neznamená, že nový reaktor je najlepšou ďalšou investíciou. Najdôležitejšie sú tri otázky.",
+      "points": [
+        "Čas: Reaktor začne znižovať emisie až po dodaní elektriny do siete. Dátum dokončenia je preto dôležitý pre klimatické ciele.",
+        "Náklady a riziko: Nové elektrárne potrebujú veľké množstvo kapitálu dlho predtým, ako začnú prinášať príjmy. Oneskorenia zvyšujú náklady na financovanie a vyžadujú rozhodnutie, kto zaplatí prekročenie nákladov.",
+        "Alternatívy: Nestranné porovnanie musí používať rovnaký rozpočet, cieľový rok a štandard spoľahlivosti pri porovnávaní celých elektrizačných sústav."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenty v prospech jadrovej energetiky",
+      "text": "Jadrová energetika má skutočné výhody, ktoré musí nestranné hodnotenie zohľadniť.",
+      "strengths": [
+        "Jej emisie skleníkových plynov počas celého životného cyklu sú nízke.",
+        "Reaktory dodávajú elektrinu do veľkej miery nezávisle od počasia a často dosahujú vysokú ročnú disponibilitu.",
+        "Ich využitie pôdy je vzhľadom na množstvo vyrobenej elektriny pomerne nízke.",
+        "Urán je kompaktný a ľahšie sa skladuje ako zemný plyn."
+      ],
+      "position": "Tieto výhody nespochybňujeme. Otázkou je, či prevážia čas výstavby, finančné riziko a dlhodobé záväzky konkrétneho nového projektu a či tento projekt dosahuje lepšie výsledky ako realistické alternatívy."
+    },
+    "test": {
+      "heading": "Kedy môže mať jadrová energetika zmysel",
+      "text": "Jadrová energetika môže byť rozumnou voľbou, ak sú podmienky na konkrétnom mieste vhodné.",
+      "criteria": [
+        "Bezpečná existujúca elektráreň môže pokračovať v prevádzke za prijateľné náklady.",
+        "Krajina opakovane stavia rovnaký overený projekt s kvalifikovanými pracovníkmi, etablovanými dodávateľmi a skúseným regulačným orgánom.",
+        "Nezávislé porovnanie celej sústavy ukazuje, že reaktor dokáže splniť klimatický cieľ včas a pri konkurencieschopných celkových nákladoch.",
+        "Financovanie, zodpovednosť, dodávky paliva, vyraďovanie z prevádzky a ukladanie odpadu sú transparentne zabezpečené na celú životnosť."
+      ],
+      "changeHeading": "Čo by zmenilo náš názor?",
+      "changeText": "Svoje hodnotenie by sme prehodnotili, keby sa opakovateľná séria porovnateľných nových projektov v Európe alebo Severnej Amerike dokončila prevažne v rámci zverejnených rozpočtov a harmonogramov a nestranné porovnania sústav by preukázali časovú výhodu. Aj SMR by sa mali posudzovať podľa viacerých dokončených projektov s overiteľnými nákladmi. Oznámenie alebo jediný pilotný projekt nestačia."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Horúčavy priniesli v júni a júli 2026 iné spoločné obmedzenie. Pravidlá pre otepľovanie riek a tepelné výpuste spôsobili úplnú alebo čiastočnú nedostupnosť francúzskych reaktorov pri riekach. Podľa merania RTE dosiahol úbytok disponibilného výkonu približne 8 GW koncom júna a približne 9 GW okolo polovice júla."
       ],
       "why": "Sieť s mnohými podobnými veľkými reaktormi potrebuje dostatočné rezervy, prepojenia a náhradné zdroje na pokrytie zriedkavých, ale rozsiahlych výpadkov.",
-      "context": "Francúzsko v roku 2022 udržalo dodávky elektriny a disponibilita jadrových zdrojov sa neskôr obnovila. RTE uvádza, že strata výroby spôsobená horúčavami v roku 2026 zostala v porovnaní s celkovou výrobou flotily obmedzená a Francúzsko si zachovalo kladnú výkonovú rezervu. Rozsah obmedzení sa líši podľa lokality a chladiaceho systému."
+      "context": "Francúzsko v roku 2022 udržalo dodávky elektriny a jadrová flotila sa zotavila. RTE uvádza disponibilitu 74,0 % a výrobu jadrovej energie 373,0 TWh v roku 2025, teda blízko úrovne pred krízou. RTE uvádza, že strata výroby spôsobená horúčavami v roku 2026 zostala v porovnaní s celkovou výrobou flotily obmedzená a Francúzsko si zachovalo kladnú výkonovú rezervu. Rozsah obmedzení sa líši podľa lokality a chladiaceho systému."
     },
     "grid-reserves": {
       "navTitle": "Sieťové rezervy",
@@ -153,7 +186,7 @@
       "title": "Poistka nekryje celé riziko havárie",
       "claim": "Všetky náklady havárie nesie prevádzkovateľ alebo jeho poisťovňa.",
       "evidence": [
-        "Revidovaný Parížsky dohovor stanovuje minimálnu zodpovednosť prevádzkovateľa na 700 miliónov eur. V bruselskom systéme dopĺňajú verejné prostriedky dostupné odškodnenie najmenej na 1,5 miliardy eur. Nemecko má prísnejšie pravidlá: zodpovednosť prevádzkovateľa je v zásade neobmedzená, ale povinné finančné zabezpečenie je obmedzené na 2,5 miliardy eur."
+        "Revidovaný Parížsky dohovor stanovuje minimálnu zodpovednosť prevádzkovateľa na 700 miliónov eur. V bruselskom systéme dopĺňajú verejné prostriedky dostupné odškodnenie najmenej na 1,5 miliardy eur. Súčasné nemecké pravidlá vyžadujú finančné zabezpečenie až do 2,5 miliardy eur."
       ],
       "why": "Vopred zabezpečená suma nie je to isté ako finančná strata, ktorú môže spôsobiť závažná regionálna havária; časť rizika zostáva štátu a spoločnosti.",
       "context": "Vnútroštátne pravidlá sa líšia a 700 miliónov eur je minimum, nie univerzálne maximum. Prísna zodpovednosť sústredená na prevádzkovateľa dáva poškodeným jediného zodpovedného prevádzkovateľa a štáty môžu požadovať vyššie krytie."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Oddiel 6.4.2.4 sa zaoberá časom výstavby, prekračovaním rozpočtov a harmonogramov, počiatočnými investíciami a regionálnymi protipríkladmi.",
     "iea-new-era": "Zhrnutie sa zaoberá financovaním, rizikom realizácie, koncentráciou palivového cyklu a podmienenými scenármi SMR.",
     "iea-secure-transitions": "Zhrnutie posudzuje ekonomiku predlžovania prevádzky existujúcich reaktorov oddelene od novej výstavby.",
-    "rte-france-2022": "Oddiel o jadrovej energetike uvádza disponibilitu flotily 54 %, porovnanie s rokmi 2015–2019, príčiny a výsledok pre sústavu.",
+    "rte-france-2022": "Oddiel o jadrovej energetike uvádza disponibilitu flotily 54 % v roku 2022, 74,0 % v roku 2025, výrobu 373,0 TWh v roku 2025, príčiny a vplyvy na sústavu.",
     "rte-france-h1-2026": "PDF s. 22–23 za obrázkom 10 opisuje júnový a júlový úbytok disponibilného výkonu jadrových zdrojov spôsobený horúčavami, obmedzenia tepelných výpustí a rezervy sústavy.",
     "iaea-pris": "Globálne údaje o disponibilite reaktorov. Navštívené 16. júla 2026.",
     "euratom-market-2025": "Pôvod uránu v EÚ, konverzia, obohacovanie, zraniteľnosť výroby paliva a zásoby energetických spoločností. Navštívené 16. júla 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Vedecká príloha A, odsek 76, zaznamenáva preventívnu a plánovanú evakuáciu a vysvetľuje približný celkový počet.",
     "who-fukushima-health-2016": "Oddiel o verejnom zdraví rozlišuje účinky žiarenia od sociálnych a zdravotných následkov evakuácie a presídlenia.",
     "nea-liability-2022": "Vysvetľuje minimálnu zodpovednosť prevádzkovateľa vo výške 700 miliónov eur a verejné úrovne financovania, ktoré zvyšujú dostupnú náhradu najmenej na 1,5 miliardy eur.",
-    "bundestag-liability-2010": "Strany 8–10 súboru PDF vysvetľujú neobmedzenú právnu zodpovednosť v Nemecku, finančné zabezpečenie vo výške 2,5 miliardy eur a medzeru pri platobnej neschopnosti.",
+    "bundestag-liability-2010": "Oddiel 9 stanovuje povinné finančné zabezpečenie reaktorov až do 2,5 miliardy eur.",
     "eca-decommissioning-2016": "Odseky 72–85 a 113–115 dokumentujú revidované odhady nákladov a medzeru vo financovaní bez konečného uloženia."
   }
 }

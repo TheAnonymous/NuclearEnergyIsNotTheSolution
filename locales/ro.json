@@ -4,8 +4,8 @@
   "name": "Română",
   "meta": {
     "title": "Energia nucleară nu este soluția",
-    "description": "Motive susținute de surse pentru care noile centrale nucleare nu ar trebui să fie opțiunea implicită pentru investițiile climatice.",
-    "ogDescription": "Argumente susținute de surse împotriva alegerii noilor centrale nucleare ca opțiune implicită pentru investițiile climatice."
+    "description": "O analiză bazată pe surse a duratei de construcție, costului, valorii pentru sistem și riscurilor reactoarelor noi în Europa și America de Nord.",
+    "ogDescription": "Ar trebui reactoarele noi să aibă prioritate în politica climatică? O analiză echitabilă a duratei de construcție, costului, valorii pentru sistem și riscurilor."
   },
   "ui": {
     "skipToContent": "Sari la conținutul principal",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Textul verificat integral și toate sursele sunt disponibile în documentul de verificare a faptelor.",
     "factCheckLink": "Deschide documentul de verificare a faptelor",
     "scopeHeading": "Aria analizei",
-    "argumentsHeading": "Problemele noilor centrale nucleare",
-    "argumentsIntroduction": "Faptele sunt pe primul loc. Fiecare card prezintă apoi concluzia noastră și cea mai importantă rezervă.",
-    "claim": "Afirmația",
+    "argumentsHeading": "Dosarul complet al dovezilor",
+    "argumentsIntroduction": "Durata construcției și finanțarea reprezintă argumentele centrale. Celelalte carduri analizează aspecte de sistem, obligații pe termen lung și riscuri suplimentare.",
+    "claim": "Factor de decizie",
+    "coreArgument": "Argument principal",
     "why": "Importanța pentru proiectele noi",
     "context": "Ce trebuie avut în vedere",
     "sources": "Surse",
@@ -49,10 +50,42 @@
     "correctionSource": "Sursă sau corectură sugerată:"
   },
   "page": {
-    "title": "Energia nucleară nu este soluția.",
-    "introduction": "Energia nucleară produce electricitate cu emisii reduse de carbon. În unele cazuri, menținerea în funcțiune a unui reactor existent are sens economic. Construirea unei centrale noi este o chestiune diferită. Trebuie să știm când va începe să producă, cât va costa, cine va suporta riscul financiar și cum vor fi gestionate aprovizionarea cu combustibil, deșeurile și cerințele de securitate. După aceste criterii, noile centrale nucleare nu ar trebui să fie alegerea implicită pentru protecția climei. Iată motivele noastre.",
+    "title": "Reactoarele noi nu ar trebui să fie prima opțiune în politica climatică.",
+    "introduction": "Energia nucleară produce electricitate cu emisii reduse de carbon. Menținerea în funcțiune a unui reactor existent și sigur poate fi, de asemenea, justificată. O construcție nouă este o decizie diferită: Când va fi disponibilă electricitatea, cât va costa până atunci și cine își asumă riscul dacă proiectul întârzie sau depășește bugetul? Acest site explică de ce dovezile disponibile nu justifică acordarea automată a priorității reactoarelor noi în Europa și America de Nord.",
     "scope": "Ne preocupă aici extinderea energiei nucleare, în special reactoarele noi din Europa și America de Nord. Nu afirmăm că energia nucleară are emisii ridicate de carbon sau că fiecare reactor existent ar trebui oprit acum. Continuarea funcționării și prelungirea duratei de viață necesită o evaluare separată, de la caz la caz.",
-    "method": "Susținem că Europa nu ar trebui să transforme reactoarele noi într-o prioritate climatică. Acceptăm că energia nucleară are emisii reduse pe întregul ciclu de viață și că unele centrale existente merită păstrate în funcțiune. Fiecare argument trimite la dovezile pe care se bazează, precizează unde și când se aplică și explică concluzia noastră. Includem și fapte care nu ne susțin poziția. Dacă o sursă este greșită sau depășită, vă rugăm să ne spuneți."
+    "method": "Susținem că Europa nu ar trebui să transforme reactoarele noi într-o prioritate climatică. Acceptăm că energia nucleară are emisii reduse pe întregul ciclu de viață și că unele centrale existente merită păstrate în funcțiune. Fiecare argument trimite la dovezile pe care se bazează, precizează unde și când se aplică și explică concluzia noastră. Includem și fapte care nu ne susțin poziția. Dacă o sursă este greșită sau depășită, vă rugăm să ne spuneți.",
+    "summary": {
+      "heading": "Argumentele în 60 de secunde",
+      "introduction": "Energia nucleară poate face parte dintr-un sistem electric cu emisii reduse de carbon. Aceasta nu înseamnă că un reactor nou este cea mai bună investiție următoare. Trei întrebări sunt cele mai importante.",
+      "points": [
+        "Timp: Un reactor reduce emisiile abia după ce furnizează electricitate rețelei. Prin urmare, data finalizării contează pentru obiectivele climatice.",
+        "Cost și risc: Centralele noi au nevoie de capital substanțial cu mult înainte de a produce venituri. Întârzierile cresc costurile de finanțare și impun o decizie privind cine plătește depășirile de costuri.",
+        "Alternative: O comparație echitabilă trebuie să folosească același buget, același an-țintă și același standard de fiabilitate pentru a compara sisteme electrice complete."
+      ]
+    },
+    "balance": {
+      "heading": "Argumentele în favoarea energiei nucleare",
+      "text": "Energia nucleară are avantaje reale pe care o evaluare echitabilă trebuie să le includă.",
+      "strengths": [
+        "Emisiile sale de gaze cu efect de seră pe întregul ciclu de viață sunt reduse.",
+        "Reactoarele furnizează electricitate în mare măsură independentă de vreme și ating adesea o disponibilitate anuală ridicată.",
+        "Suprafața ocupată este relativ redusă în raport cu cantitatea de electricitate produsă.",
+        "Uraniul este compact și mai ușor de stocat decât gazele naturale."
+      ],
+      "position": "Nu contestăm aceste avantaje. Întrebarea este dacă ele compensează durata construcției, riscul de finanțare și obligațiile pe termen lung ale unui anumit proiect nou și dacă proiectul respectiv are rezultate mai bune decât alternativele realiste."
+    },
+    "test": {
+      "heading": "Când energia nucleară poate fi justificată",
+      "text": "Energia nucleară poate fi o alegere rezonabilă atunci când condițiile unui anumit amplasament sunt potrivite.",
+      "criteria": [
+        "O centrală existentă și sigură poate continua să funcționeze la un cost acceptabil.",
+        "O țară construiește în mod repetat același proiect verificat, cu lucrători calificați, furnizori consacrați și o autoritate de reglementare cu experiență.",
+        "O comparație independentă a întregului sistem arată că reactorul poate îndeplini obiectivul climatic la timp și la un cost total competitiv.",
+        "Finanțarea, răspunderea, aprovizionarea cu combustibil, dezafectarea și eliminarea deșeurilor sunt organizate transparent pentru întreaga durată de viață."
+      ],
+      "changeHeading": "Ce ne-ar schimba opinia?",
+      "changeText": "Ne-am reevalua poziția dacă o serie repetabilă de proiecte noi comparabile din Europa sau America de Nord ar fi finalizată, în linii mari, în limitele bugetelor și calendarelor publicate, iar comparațiile echitabile ale sistemelor ar demonstra un avantaj de timp. SMR-urile ar trebui evaluate în același mod, pe baza mai multor proiecte finalizate cu costuri verificabile. Un anunț sau un singur proiect-pilot nu sunt suficiente."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Căldura a adus o altă constrângere comună în iunie și iulie 2026. Normele privind încălzirea râurilor și evacuările termice au cauzat indisponibilitatea totală sau parțială a reactoarelor franceze amplasate pe râuri. RTE a măsurat o pierdere efectivă de putere disponibilă de până la aproximativ 8 GW la sfârșitul lunii iunie și aproximativ 9 GW în jurul jumătății lunii iulie."
       ],
       "why": "O rețea cu multe reactoare mari și similare are nevoie de suficiente rezerve, interconexiuni și surse de înlocuire pentru a acoperi întreruperile rare, dar extinse.",
-      "context": "Franța a menținut alimentarea cu electricitate în 2022, iar disponibilitatea centralelor nucleare și-a revenit ulterior. RTE afirmă că pierderea de producție cauzată de căldură în 2026 a rămas limitată în raport cu producția totală a flotei și că Franța și-a menținut marjele de putere pozitive. Amploarea restricțiilor diferă în funcție de amplasament și de sistemul de răcire."
+      "context": "Franța a menținut alimentarea cu electricitate în 2022, iar flota de reactoare și-a revenit. RTE raportează o disponibilitate de 74,0% și o producție nucleară de 373,0 TWh în 2025, aproape de nivelurile anterioare crizei. RTE afirmă că pierderea de producție cauzată de căldură în 2026 a rămas limitată în raport cu producția totală a flotei și că Franța și-a menținut marjele de putere pozitive. Amploarea restricțiilor diferă în funcție de amplasament și de sistemul de răcire."
     },
     "grid-reserves": {
       "navTitle": "Rezerve de rețea",
@@ -153,7 +186,7 @@
       "title": "Riscul integral al unui accident nu este inclus în polița de asigurare",
       "claim": "Operatorul sau asigurătorul său suportă fiecare cost al accidentului.",
       "evidence": [
-        "Convenția de la Paris revizuită stabilește răspunderea operatorului la minimum €700 de milioane. În cadrul sistemului de la Bruxelles, fondurile publice completează despăgubirile disponibile până la cel puțin €1.5 miliarde. Germania este mai strictă: răspunderea operatorului este în principiu nelimitată, dar garanția financiară obligatorie este plafonată la €2.5 miliarde."
+        "Convenția de la Paris revizuită stabilește răspunderea operatorului la minimum €700 de milioane. În cadrul sistemului de la Bruxelles, fondurile publice completează despăgubirile disponibile până la cel puțin €1.5 miliarde. Normele actuale din Germania impun o garanție financiară de până la €2.5 miliarde."
       ],
       "why": "Suma garantată în avans nu este identică cu pierderea financiară pe care o poate produce un accident regional grav; guvernul și societatea păstrează o parte din risc.",
       "context": "Normele naționale diferă, iar €700 de milioane reprezintă un minim, nu un maxim universal. Răspunderea strictă și canalizată către operator le oferă solicitanților un singur operator răspunzător, iar statele pot cere o acoperire mai mare."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Secțiunea 6.4.2.4 tratează duratele de construcție, depășirile de cost și de termen, investițiile inițiale și contraexemplele regionale.",
     "iea-new-era": "Rezumatul executiv tratează finanțarea, riscul de realizare, concentrarea ciclului combustibilului și scenariile SMR condiționate.",
     "iea-secure-transitions": "Rezumatul executiv evaluează separat de construcțiile noi rentabilitatea prelungirii exploatării reactoarelor existente.",
-    "rte-france-2022": "Secțiunea nucleară indică o disponibilitate a flotei de 54%, comparația cu perioada 2015–2019, cauzele și rezultatul pentru sistem.",
+    "rte-france-2022": "Secțiunea nucleară indică o disponibilitate a flotei de 54% în 2022, 74,0% în 2025, o producție de 373,0 TWh în 2025, cauzele și efectele asupra sistemului.",
     "rte-france-h1-2026": "PDF p. 22–23, după figura 10, tratează pierderea efectivă de putere nucleară disponibilă cauzată de căldură în iunie și iulie, limitele evacuărilor termice și marjele sistemului.",
     "iaea-pris": "Date globale privind disponibilitatea reactoarelor. Accesat la 16 iulie 2026.",
     "euratom-market-2025": "Originea uraniului din UE, conversia, îmbogățirea, vulnerabilitățile fabricării combustibilului și stocurile companiilor energetice. Accesat la 16 iulie 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Anexa științifică A, paragraful 76, consemnează evacuarea preventivă și deliberată și explică totalul aproximativ.",
     "who-fukushima-health-2016": "Secțiunea de sănătate publică distinge efectele radiațiilor de consecințele sociale și de sănătate ale evacuării și relocării.",
     "nea-liability-2022": "Explică minimul de €700 de milioane pentru răspunderea operatorului și nivelurile publice care ridică despăgubirea disponibilă la cel puțin €1.5 miliarde.",
-    "bundestag-liability-2010": "Paginile 8–10 din PDF explică răspunderea juridică nelimitată a Germaniei, garanția financiară de €2.5 miliarde și deficitul în caz de insolvență.",
+    "bundestag-liability-2010": "Secțiunea 9 stabilește o garanție financiară obligatorie pentru reactoare de până la €2.5 miliarde.",
     "eca-decommissioning-2016": "Paragrafele 72–85 și 113–115 documentează estimările de cost revizuite și deficitul de finanțare, excluzând depozitarea finală."
   }
 }

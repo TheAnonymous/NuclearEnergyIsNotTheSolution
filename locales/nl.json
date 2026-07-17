@@ -4,8 +4,8 @@
   "name": "Nederlands",
   "meta": {
     "title": "Kernenergie is niet de oplossing",
-    "description": "Met bronnen onderbouwde redenen waarom nieuwbouw van kerncentrales niet de standaardkeuze voor klimaatinvesteringen zou moeten zijn.",
-    "ogDescription": "Een onderbouwd betoog tegen nieuwbouw van kerncentrales als standaardkeuze voor klimaatinvesteringen."
+    "description": "Een onderbouwde beoordeling van bouwtijd, kosten, systeemwaarde en risico's van nieuwe reactoren in Europa en Noord-Amerika.",
+    "ogDescription": "Moeten nieuwe reactoren voorrang krijgen in het klimaatbeleid? Een eerlijke beoordeling van bouwtijd, kosten, systeemwaarde en risico's."
   },
   "ui": {
     "skipToContent": "Ga naar de hoofdinhoud",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "De volledige gecontroleerde tekst en alle bronnen staan in het factcheckdocument.",
     "factCheckLink": "Factcheckdocument openen",
     "scopeHeading": "Reikwijdte",
-    "argumentsHeading": "Problemen met nieuwe kernenergie",
-    "argumentsIntroduction": "Eerst de feiten. Daarna geeft elke kaart onze conclusie en het belangrijkste voorbehoud.",
-    "claim": "De bewering",
+    "argumentsHeading": "Het volledige bewijzendossier",
+    "argumentsIntroduction": "Bouwtijd en financiering vormen de kern van het betoog. De overige kaarten behandelen systeemvraagstukken, langlopende verplichtingen en aanvullende risico's.",
+    "claim": "Beslissingsfactor",
+    "coreArgument": "Kernargument",
     "why": "Waarom dit van belang is voor nieuwbouw",
     "context": "Wat u in gedachten moet houden",
     "sources": "Bronnen",
@@ -49,10 +50,42 @@
     "correctionSource": "Voorgestelde bron of correctie:"
   },
   "page": {
-    "title": "Kernenergie is niet de oplossing.",
-    "introduction": "Kernenergie produceert CO₂-arme elektriciteit. In sommige gevallen is het economisch zinvol om een bestaande reactor in bedrijf te houden. Bij de bouw van een nieuwe centrale spelen andere vragen. Wanneer gaat die elektriciteit leveren? Wat gaat de centrale kosten? Wie draagt het financiële risico? En hoe worden de brandstofvoorziening, het afval en de veiligheidsvereisten geregeld? Op basis van die toets zou nieuwbouw van kerncentrales niet de standaardkeuze voor het klimaat moeten zijn. Dit zijn onze redenen.",
+    "title": "Nieuwe reactoren horen niet voorop te staan in het klimaatbeleid.",
+    "introduction": "Kernenergie produceert CO₂-arme elektriciteit. Ook kan het zinvol zijn een veilige bestaande reactor in bedrijf te houden. Nieuwbouw is een andere beslissing: Wanneer komt de elektriciteit beschikbaar, wat zal die tegen die tijd kosten en wie draagt het risico als het project vertraging oploopt of het budget overschrijdt? Deze site legt uit waarom het beschikbare bewijs geen automatische voorrang voor nieuwe reactoren in Europa en Noord-Amerika rechtvaardigt.",
     "scope": "Het gaat ons hier om uitbreiding, met name om nieuwe reactoren in Europa en Noord-Amerika. We stellen niet dat kernenergie veel CO₂ uitstoot of dat elke bestaande reactor nu moet sluiten. Voortzetting van de bedrijfsvoering en levensduurverlengingen moeten per geval worden beoordeeld.",
-    "method": "Wij vinden dat Europa nieuwe reactoren niet tot klimaatprioriteit moet maken. We erkennen dat kernenergie over de hele levenscyclus weinig uitstoot veroorzaakt en dat het de moeite waard kan zijn sommige bestaande centrales in bedrijf te houden. Elk argument verwijst naar de onderliggende bronnen, vermeldt waar en wanneer het van toepassing is en licht onze conclusie toe. We nemen ook feiten op die tegen ons standpunt pleiten. Laat het ons weten als een bron onjuist of verouderd is."
+    "method": "Wij vinden dat Europa nieuwe reactoren niet tot klimaatprioriteit moet maken. We erkennen dat kernenergie over de hele levenscyclus weinig uitstoot veroorzaakt en dat het de moeite waard kan zijn sommige bestaande centrales in bedrijf te houden. Elk argument verwijst naar de onderliggende bronnen, vermeldt waar en wanneer het van toepassing is en licht onze conclusie toe. We nemen ook feiten op die tegen ons standpunt pleiten. Laat het ons weten als een bron onjuist of verouderd is.",
+    "summary": {
+      "heading": "De kern in 60 seconden",
+      "introduction": "Kernenergie kan deel uitmaken van een CO₂-arm elektriciteitssysteem. Dat betekent niet dat een nieuwe reactor de beste volgende investering is. Drie vragen zijn het belangrijkst.",
+      "points": [
+        "Tijd: Een reactor vermindert pas uitstoot nadat hij elektriciteit aan het net levert. De opleverdatum is daarom van belang voor klimaatdoelen.",
+        "Kosten en risico: Nieuwe centrales hebben veel kapitaal nodig, lang voordat ze inkomsten opleveren. Vertragingen verhogen de financieringskosten en dwingen tot een besluit over wie de overschrijdingen betaalt.",
+        "Alternatieven: Een eerlijke vergelijking moet hetzelfde budget, hetzelfde doeljaar en dezelfde betrouwbaarheidsnorm hanteren om volledige elektriciteitssystemen te vergelijken."
+      ]
+    },
+    "balance": {
+      "heading": "Het pleidooi voor kernenergie",
+      "text": "Kernenergie heeft werkelijke voordelen die in een eerlijke beoordeling moeten worden meegenomen.",
+      "strengths": [
+        "De uitstoot van broeikasgassen over de volledige levenscyclus is laag.",
+        "Reactoren leveren grotendeels weersonafhankelijke elektriciteit en bereiken vaak een hoge jaarlijkse beschikbaarheid.",
+        "Hun ruimtebeslag is relatief klein voor de hoeveelheid opgewekte elektriciteit.",
+        "Uranium is compact en gemakkelijker op te slaan dan aardgas."
+      ],
+      "position": "Wij betwisten deze voordelen niet. De vraag is of ze opwegen tegen de bouwtijd, het financieringsrisico en de langlopende verplichtingen van een specifiek nieuw project, en of dat project beter presteert dan realistische alternatieven."
+    },
+    "test": {
+      "heading": "Wanneer kernenergie zinvol kan zijn",
+      "text": "Kernenergie kan een redelijke keuze zijn wanneer de omstandigheden op een bepaalde locatie geschikt zijn.",
+      "criteria": [
+        "Een veilige bestaande centrale kan tegen aanvaardbare kosten in bedrijf blijven.",
+        "Een land bouwt herhaaldelijk hetzelfde bewezen ontwerp met vakbekwame werknemers, gevestigde leveranciers en een ervaren toezichthouder.",
+        "Een onafhankelijke vergelijking van volledige systemen toont aan dat de reactor het klimaatdoel tijdig en tegen concurrerende totale kosten kan halen.",
+        "Financiering, aansprakelijkheid, brandstofvoorziening, ontmanteling en afvalverwerking zijn voor de volledige levensduur transparant geregeld."
+      ],
+      "changeHeading": "Wat zou ons standpunt veranderen?",
+      "changeText": "Wij zouden ons oordeel herzien als een herhaalbare reeks vergelijkbare nieuwbouwprojecten in Europa of Noord-Amerika grotendeels binnen de gepubliceerde budgetten en planningen werd voltooid, en eerlijke systeemvergelijkingen een tijdsvoordeel aantoonden. Ook SMR's moeten worden beoordeeld aan de hand van meerdere voltooide projecten met controleerbare kosten. Een aankondiging of één proefproject volstaat niet."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Hitte vormde in juni en juli 2026 een andere gemeenschappelijke beperking. Normen voor de opwarming van rivieren en thermische lozingen maakten Franse reactoren aan rivieren geheel of gedeeltelijk onbeschikbaar. RTE mat eind juni een effectief beschikbaarheidsverlies van maximaal ongeveer 8 GW en rond half juli van ongeveer 9 GW."
       ],
       "why": "Een elektriciteitsnet met veel vergelijkbare grote reactoren heeft voldoende reserves, interconnecties en vervangende productiecapaciteit nodig om zeldzame maar omvangrijke uitval op te vangen.",
-      "context": "Frankrijk hield in 2022 de stroomvoorziening in stand en de beschikbaarheid van het reactorpark herstelde zich later. Volgens RTE bleef het hittegerelateerde productieverlies in 2026 beperkt ten opzichte van de totale productie van het park en behield Frankrijk positieve marges. De mate van blootstelling verschilt per locatie en koelsysteem."
+      "context": "Frankrijk hield in 2022 de stroomvoorziening in stand en het reactorpark herstelde zich. RTE meldt een beschikbaarheid van 74,0 % en 373,0 TWh aan kernenergieproductie in 2025, dicht bij het niveau van voor de crisis. Volgens RTE bleef het hittegerelateerde productieverlies in 2026 beperkt ten opzichte van de totale productie van het park en behield Frankrijk positieve marges. De mate van blootstelling verschilt per locatie en koelsysteem."
     },
     "grid-reserves": {
       "navTitle": "Netreserves",
@@ -153,7 +186,7 @@
       "title": "De verzekering dekt niet het volledige ongevalsrisico",
       "claim": "De exploitant of zijn verzekeraar draagt alle kosten van een ongeval.",
       "evidence": [
-        "Het herziene Verdrag van Parijs stelt de aansprakelijkheid van de exploitant vast op minimaal 700 miljoen euro. Binnen het Brusselse stelsel vullen publieke middelen de beschikbare schadevergoeding aan tot ten minste 1,5 miljard euro. Duitsland is strenger: de aansprakelijkheid van de exploitant is in beginsel onbeperkt, maar de verplichte financiële zekerheid is begrensd op 2,5 miljard euro."
+        "Het herziene Verdrag van Parijs stelt de aansprakelijkheid van de exploitant vast op minimaal 700 miljoen euro. Binnen het Brusselse stelsel vullen publieke middelen de beschikbare schadevergoeding aan tot ten minste 1,5 miljard euro. De huidige Duitse regels vereisen financiële zekerheid tot 2,5 miljard euro."
       ],
       "why": "Het vooraf gedekte bedrag is niet hetzelfde als het financiële verlies dat een ernstig regionaal ongeval kan veroorzaken; de overheid en de samenleving blijven een deel van het risico dragen.",
       "context": "Nationale regels verschillen en 700 miljoen euro is een minimum, geen universeel maximum. Strikte, gekanaliseerde aansprakelijkheid geeft benadeelden één aansprakelijke exploitant, en staten kunnen meer dekking eisen."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Paragraaf 6.4.2.4 behandelt bouwtijden, projectoverschrijdingen, investeringen vooraf en regionale tegenvoorbeelden.",
     "iea-new-era": "De samenvatting behandelt financiering, uitvoeringsrisico, concentratie in de splijtstofcyclus en voorwaardelijke SMR-scenario’s.",
     "iea-secure-transitions": "De samenvatting beoordeelt de economische aspecten van levensduurverlenging van bestaande reactoren afzonderlijk van nieuwbouw.",
-    "rte-france-2022": "Het deel over kernenergie vermeldt een beschikbaarheid van het reactorpark van 54 %, de vergelijking met 2015–2019, de oorzaken en het resultaat voor het elektriciteitssysteem.",
+    "rte-france-2022": "Het deel over kernenergie vermeldt een beschikbaarheid van het reactorpark van 54 % in 2022, 74,0 % in 2025, 373,0 TWh productie in 2025, de oorzaken en de gevolgen voor het elektriciteitssysteem.",
     "rte-france-h1-2026": "PDF pp. 22–23, na figuur 10, behandelt het hittegerelateerde verlies van effectieve nucleaire beschikbaarheid in juni en juli, grenzen aan thermische lozingen en systeemmarges.",
     "iaea-pris": "Wereldwijde gegevens over reactorbeschikbaarheid. Geraadpleegd op 16 juli 2026.",
     "euratom-market-2025": "Herkomst van uranium in de EU, kwetsbaarheden bij conversie, verrijking en brandstoffabricage en voorraden van nutsbedrijven. Geraadpleegd op 16 juli 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Wetenschappelijke bijlage A, alinea 76, registreert preventieve en doelbewuste evacuatie en licht het geschatte totaal toe.",
     "who-fukushima-health-2016": "Het deel over volksgezondheid onderscheidt stralingseffecten van de sociale en gezondheidseffecten van evacuatie en verhuizing.",
     "nea-liability-2022": "Licht het minimum van 700 miljoen euro voor de exploitant toe en de publieke tranches die de beschikbare schadevergoeding op ten minste 1,5 miljard euro brengen.",
-    "bundestag-liability-2010": "PDF pp. 8–10 lichten de onbeperkte wettelijke aansprakelijkheid in Duitsland, de financiële zekerheid van 2,5 miljard euro en het tekort bij insolventie toe.",
+    "bundestag-liability-2010": "Paragraaf 9 stelt de verplichte financiële zekerheid voor reactoren vast op maximaal 2,5 miljard euro.",
     "eca-decommissioning-2016": "Alinea’s 72–85 en 113–115 documenteren herziene kostenramingen en het financieringstekort, zonder definitieve berging."
   }
 }

@@ -4,8 +4,8 @@
   "name": "Magyar",
   "meta": {
     "title": "Az atomenergia nem a megoldás",
-    "description": "Forrásokkal alátámasztott okok arra, hogy az új atomerőművek miért ne jelentsenek magától értetődő éghajlatvédelmi beruházást.",
-    "ogDescription": "Forrásokkal alátámasztott érvek az ellen, hogy az új atomerőművek magától értetődő éghajlatvédelmi beruházássá váljanak."
+    "description": "Forrásokra támaszkodó áttekintés az új reaktorok építési idejéről, költségeiről, rendszerértékéről és kockázatairól Európában és Észak-Amerikában.",
+    "ogDescription": "Elsőbbséget kell-e kapniuk az új reaktoroknak a klímapolitikában? Méltányos áttekintés az építési időről, a költségekről, a rendszerértékről és a kockázatokról."
   },
   "ui": {
     "skipToContent": "Ugrás a fő tartalomhoz",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "A teljes ellenőrzött szöveg és minden forrás elérhető a tényellenőrzési dokumentumban.",
     "factCheckLink": "A tényellenőrzési dokumentum megnyitása",
     "scopeHeading": "Hatókör",
-    "argumentsHeading": "Az új atomerőművek problémái",
-    "argumentsIntroduction": "A tényekkel kezdünk. Ezután minden kártya bemutatja a következtetésünket és a legfontosabb fenntartást.",
-    "claim": "Az állítás",
+    "argumentsHeading": "A teljes bizonyítékanyag",
+    "argumentsIntroduction": "Az építési idő és a finanszírozás az érvelés magja. A többi kártya rendszerkérdéseket, hosszú távú kötelezettségeket és további kockázatokat vizsgál.",
+    "claim": "Döntési szempont",
+    "coreArgument": "Fő érv",
     "why": "Miért számít az új beruházásoknál",
     "context": "Amit érdemes szem előtt tartani",
     "sources": "Források",
@@ -49,10 +50,42 @@
     "correctionSource": "Javasolt forrás vagy helyesbítés:"
   },
   "page": {
-    "title": "Az atomenergia nem a megoldás.",
-    "introduction": "Az atomerőművek alacsony szén-dioxid-kibocsátású villamos energiát termelnek. Bizonyos esetekben gazdaságilag indokolt egy meglévő reaktor további üzemeltetése. Egy új erőmű építése más kérdés. Tudnunk kell, mikor kezd termelni, mennyibe kerül majd, ki viseli a pénzügyi kockázatot, valamint hogyan kezelik az üzemanyag-ellátást, a hulladékot és a biztonsági követelményeket. E szempontok alapján az új atomerőművek ne legyenek magától értetődő éghajlatvédelmi választás. Íme az okaink.",
+    "title": "Az új reaktorok nem kaphatnak elsőbbséget a klímapolitikában.",
+    "introduction": "Az atomenergia alacsony szén-dioxid-kibocsátású villamos energiát termel. Egy biztonságos, meglévő reaktor üzemben tartása is indokolt lehet. Egy új beruházás azonban más döntés: Mikor érkezik meg az áram, mennyibe kerül addigra, és ki viseli a kockázatot, ha a projekt késik vagy túllépi a költségvetést? Ez az oldal bemutatja, miért nem támasztják alá a rendelkezésre álló bizonyítékok, hogy Európában és Észak-Amerikában az új reaktorok automatikusan elsőbbséget kapjanak.",
     "scope": "Itt az atomenergia bővítésével, különösen az európai és észak-amerikai új reaktorokkal foglalkozunk. Nem állítjuk, hogy az atomenergia nagy szén-dioxid-kibocsátással jár, vagy hogy most minden meglévő reaktort le kell állítani. A további üzemeltetést és az üzemidő-hosszabbítást minden esetben külön kell megvizsgálni.",
-    "method": "Amellett érvelünk, hogy Európa ne tegye éghajlatvédelmi prioritássá az új reaktorokat. Elfogadjuk, hogy az atomenergia életciklusra vetített kibocsátása alacsony, és hogy egyes meglévő erőműveket érdemes üzemben tartani. Minden érv a mögöttes bizonyítékokra hivatkozik, megjelöli, hogy hol és mikor érvényes, és ismerteti a következtetésünket. Az álláspontunknak ellentmondó tényeket is közöljük. Ha egy forrás hibás vagy elavult, kérjük, jelezze."
+    "method": "Amellett érvelünk, hogy Európa ne tegye éghajlatvédelmi prioritássá az új reaktorokat. Elfogadjuk, hogy az atomenergia életciklusra vetített kibocsátása alacsony, és hogy egyes meglévő erőműveket érdemes üzemben tartani. Minden érv a mögöttes bizonyítékokra hivatkozik, megjelöli, hogy hol és mikor érvényes, és ismerteti a következtetésünket. Az álláspontunknak ellentmondó tényeket is közöljük. Ha egy forrás hibás vagy elavult, kérjük, jelezze.",
+    "summary": {
+      "heading": "Az érvelés 60 másodpercben",
+      "introduction": "Az atomenergia része lehet egy alacsony szén-dioxid-kibocsátású villamosenergia-rendszernek. Ez nem jelenti azt, hogy egy új reaktor a legjobb következő beruházás. Három kérdés a legfontosabb.",
+      "points": [
+        "Idő: Egy reaktor csak attól kezdve csökkenti a kibocsátást, hogy áramot táplál a hálózatba. Ezért az átadás időpontja számít a klímacélok szempontjából.",
+        "Költség és kockázat: Az új erőműveknek jóval a bevételszerzés előtt nagy mennyiségű tőkére van szükségük. A késések növelik a finanszírozási költségeket, és döntést kényszerítenek ki arról, ki fizeti a túllépéseket.",
+        "Alternatívák: A méltányos összehasonlításnak azonos költségvetés, célidőpont és megbízhatósági követelmény mellett kell teljes villamosenergia-rendszereket összevetnie."
+      ]
+    },
+    "balance": {
+      "heading": "Az atomenergia melletti érvek",
+      "text": "Az atomenergiának valódi előnyei vannak, amelyeket egy méltányos értékelésnek figyelembe kell vennie.",
+      "strengths": [
+        "A teljes életciklusra vetített üvegházhatásúgáz-kibocsátása alacsony.",
+        "A reaktorok nagyrészt időjárástól független áramot biztosítanak, és gyakran magas éves rendelkezésre állást érnek el.",
+        "A megtermelt villamos energia mennyiségéhez képest viszonylag kicsi a területigényük.",
+        "Az urán kis térfogatú, és könnyebben készletezhető, mint a földgáz."
+      ],
+      "position": "Nem vitatjuk ezeket az előnyöket. A kérdés az, hogy felülmúlják-e egy adott új projekt építési idejét, finanszírozási kockázatát és hosszú távú kötelezettségeit, illetve hogy a projekt jobban teljesít-e a reális alternatíváknál."
+    },
+    "test": {
+      "heading": "Mikor lehet értelme az atomenergiának",
+      "text": "Az atomenergia észszerű választás lehet, ha egy adott helyszínen megfelelőek a feltételek.",
+      "criteria": [
+        "Egy biztonságos, meglévő erőmű elfogadható költséggel tovább üzemelhet.",
+        "Egy ország képzett munkaerővel, bejáratott beszállítókkal és tapasztalt szabályozó hatósággal ismételten ugyanazt a bevált konstrukciót építi.",
+        "Egy független, teljes rendszerre kiterjedő összehasonlítás azt mutatja, hogy a reaktor időben és versenyképes összköltséggel teljesítheti a klímacélt.",
+        "A finanszírozást, a felelősséget, az üzemanyag-ellátást, a leszerelést és a hulladék elhelyezését a teljes élettartamra átláthatóan rendezik."
+      ],
+      "changeHeading": "Mi változtatná meg az álláspontunkat?",
+      "changeText": "Újraértékelnénk az álláspontunkat, ha Európában vagy Észak-Amerikában összehasonlítható új projektek megismételhető sorozata nagyjából a közzétett költségvetésen és ütemterven belül készülne el, és méltányos rendszer-összehasonlítások időbeli előnyt mutatnának. Az SMR-eket szintén több, igazolható költségű befejezett projekt alapján kell megítélni. Egy bejelentés vagy egyetlen kísérleti projekt nem elegendő."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "A hőség 2026 júniusában és júliusában másfajta közös korlátot okozott. A folyók felmelegedésére és a hőkibocsátásra vonatkozó szabályok a folyóparti francia reaktorok teljes vagy részleges kieséséhez vezettek. Az RTE június végén mintegy 8 GW, július közepe körül pedig mintegy 9 GW tényleges csökkenést mért a rendelkezésre álló teljesítményben."
       ],
       "why": "A sok hasonló nagy reaktorral működő hálózatnak elegendő tartalékra, rendszerösszeköttetésre és helyettesítő kapacitásra van szüksége a ritka, de nagy kiesések fedezésére.",
-      "context": "Franciaországban 2022-ben nem szakadt meg a villamosenergia-ellátás, az atomerőművek rendelkezésre állása pedig később helyreállt. Az RTE szerint a hőség miatti 2026-os termeléskiesés a flotta teljes termeléséhez képest korlátozott maradt, és Franciaország megőrizte pozitív tartalékait. A kitettség telephelyenként és hűtőrendszerenként eltér."
+      "context": "Franciaországban 2022-ben nem szakadt meg a villamosenergia-ellátás, és a reaktorflotta helyreállt. Az RTE 2025-re 74,0%-os rendelkezésre állást és 373,0 TWh atomenergia-termelést közöl, ami közel van a válság előtti szinthez. Az RTE szerint a hőség miatti 2026-os termeléskiesés a flotta teljes termeléséhez képest korlátozott maradt, és Franciaország megőrizte pozitív tartalékait. A kitettség telephelyenként és hűtőrendszerenként eltér."
     },
     "grid-reserves": {
       "navTitle": "Hálózati tartalék",
@@ -153,7 +186,7 @@
       "title": "A teljes baleseti kockázat nem szerepel a biztosításban",
       "claim": "A baleset minden költségét az üzemeltető vagy a biztosítója viseli.",
       "evidence": [
-        "A módosított Párizsi Egyezmény legalább €700 millióban határozza meg az üzemeltető felelősségét. A brüsszeli rendszerben közpénzek egészítik ki az elérhető kártérítést legalább €1.5 milliárdra. Németország szigorúbb: az üzemeltető felelőssége elvben korlátlan, de a kötelező pénzügyi fedezet felső határa €2.5 milliárd."
+        "A módosított Párizsi Egyezmény legalább €700 millióban határozza meg az üzemeltető felelősségét. A brüsszeli rendszerben közpénzek egészítik ki az elérhető kártérítést legalább €1.5 milliárdra. A jelenlegi német szabályok legfeljebb €2.5 milliárd összegű pénzügyi biztosítékot írnak elő."
       ],
       "why": "Az előre biztosított összeg nem azonos egy súlyos regionális baleset lehetséges pénzügyi veszteségével; a kockázat egy részét az állam és a társadalom viseli.",
       "context": "A nemzeti szabályok eltérnek, és a €700 millió minimum, nem általános maximum. A szigorú, az üzemeltetőre összpontosított felelősségi rendszer egyetlen felelős üzemeltetőt jelöl ki az igénylők számára, az államok pedig nagyobb fedezetet is előírhatnak."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "A 6.4.2.4. szakasz az építési időket, a projektek költség- és határidő-túllépéseit, a kezdeti beruházást és a regionális ellenpéldákat tárgyalja.",
     "iea-new-era": "A vezetői összefoglaló a finanszírozást, a megvalósítási kockázatot, az üzemanyagciklus koncentrációját és a feltételekhez kötött SMR-forgatókönyveket tárgyalja.",
     "iea-secure-transitions": "A vezetői összefoglaló az új építésektől elkülönítve értékeli a meglévő reaktorok üzemidő-hosszabbításának gazdaságosságát.",
-    "rte-france-2022": "Az atomenergiáról szóló szakasz megadja a flotta 54%-os rendelkezésre állását, a 2015–2019 közötti összehasonlítást, az okokat és a rendszerszintű eredményt.",
+    "rte-france-2022": "Az atomenergiáról szóló szakasz 2022-re 54%-os, 2025-re 74,0%-os rendelkezésre állást, 2025-re 373,0 TWh termelést, valamint az okokat és a rendszerszintű hatásokat ismerteti.",
     "rte-france-h1-2026": "A PDF 22–23. oldalán, a 10. ábra után szerepel a hőség okozta tényleges csökkenés a rendelkezésre álló atomerőművi teljesítményben júniusban és júliusban, továbbá a hőkibocsátási korlátok és a rendszer tartalékai.",
     "iaea-pris": "A reaktorok rendelkezésre állására vonatkozó globális adatok. Hozzáférés: 2026. július 16.",
     "euratom-market-2025": "Az uniós urán eredete, konverzió, dúsítás, az üzemanyaggyártás sérülékenységei és az energetikai vállalatok készletei. Hozzáférés: 2026. július 16.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Az A tudományos melléklet 76. bekezdése rögzíti az elővigyázatossági és szándékos kitelepítést, és megmagyarázza a hozzávetőleges teljes számot.",
     "who-fukushima-health-2016": "A közegészségügyi szakasz elkülöníti a sugárzás hatásait a kitelepítés és áttelepítés társadalmi és egészségügyi következményeitől.",
     "nea-liability-2022": "Ismerteti az üzemeltető €700 milliós minimumát és az elérhető kártérítést legalább €1.5 milliárdra emelő közfinanszírozási szinteket.",
-    "bundestag-liability-2010": "A PDF 8–10. oldala ismerteti Németország korlátlan jogi felelősségét, a €2.5 milliárdos pénzügyi fedezetet és a fizetésképtelenségi hiányt.",
+    "bundestag-liability-2010": "A 9. § a reaktorok kötelező pénzügyi biztosítékát legfeljebb €2.5 milliárdban határozza meg.",
     "eca-decommissioning-2016": "A 72–85. és 113–115. bekezdés dokumentálja a felülvizsgált költségbecsléseket és a finanszírozási hiányt, a végleges elhelyezés nélkül."
   }
 }

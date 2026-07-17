@@ -4,8 +4,8 @@
   "name": "English",
   "meta": {
     "title": "Nuclear energy is not the solution",
-    "description": "Sourced reasons why new nuclear should not be the default climate investment.",
-    "ogDescription": "A sourced case against making new nuclear power the default climate investment."
+    "description": "A sourced review of the build time, cost, system value and risks of new reactors in Europe and North America.",
+    "ogDescription": "Should new reactors take priority in climate policy? A fair review of build time, cost, system value and risks."
   },
   "ui": {
     "skipToContent": "Skip to main content",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "The complete reviewed text and all sources are available in the fact-check document.",
     "factCheckLink": "Open the fact-check document",
     "scopeHeading": "Scope",
-    "argumentsHeading": "Problems with new nuclear",
-    "argumentsIntroduction": "The facts come first. Each card then gives our conclusion and the caveat that matters most.",
-    "claim": "The claim",
+    "argumentsHeading": "The complete evidence dossier",
+    "argumentsIntroduction": "Build time and financing are the core case. The remaining cards examine system questions, long-term obligations and additional risks.",
+    "claim": "Decision factor",
+    "coreArgument": "Core argument",
     "why": "Why it matters for new builds",
     "context": "What to keep in mind",
     "sources": "Sources",
@@ -49,10 +50,42 @@
     "correctionSource": "Suggested source or correction:"
   },
   "page": {
-    "title": "Nuclear energy is not the solution.",
-    "introduction": "Nuclear power produces low-carbon electricity. In some cases, keeping an existing reactor open makes economic sense. Building a new plant is a different question. We need to know when it will start generating, what it will cost, who will carry the financial risk and how its fuel supply, waste and security needs will be handled. On that test, new nuclear should not be the default climate choice. Here are our reasons.",
+    "title": "New reactors should not come first in climate policy.",
+    "introduction": "Nuclear power produces low-carbon electricity. Keeping a safe existing reactor open can also make sense. A new build is a different decision: When will the power arrive, what will it cost by then, and who carries the risk if the project is late or over budget? This site explains why the available evidence does not support giving new reactors automatic priority in Europe and North America.",
     "scope": "We are concerned here with expansion, particularly new reactors in Europe and North America. We are not claiming that nuclear power is high-carbon, or that every existing reactor should shut now. Continued operation and lifetime extensions need their own case-by-case review.",
-    "method": "We argue that Europe should not make new reactors a climate priority. We accept that nuclear power has low life-cycle emissions and that some existing plants are worth keeping open. Each argument links to the underlying evidence, says where and when it applies, and explains our conclusion. We also include facts that count against our case. If a source is wrong or out of date, please tell us."
+    "method": "We argue that Europe should not make new reactors a climate priority. We accept that nuclear power has low life-cycle emissions and that some existing plants are worth keeping open. Each argument links to the underlying evidence, says where and when it applies, and explains our conclusion. We also include facts that count against our case. If a source is wrong or out of date, please tell us.",
+    "summary": {
+      "heading": "The case in 60 seconds",
+      "introduction": "Nuclear power can be part of a low-carbon electricity system. That does not mean a new reactor is the best next investment. Three questions matter most.",
+      "points": [
+        "Time: A reactor only cuts emissions after it supplies the grid. The completion date therefore matters for climate targets.",
+        "Cost and risk: New plants need large amounts of capital long before they earn revenue. Delays raise financing costs and force a decision about who pays the overruns.",
+        "Alternatives: A fair comparison must use the same budget, target year and reliability standard to compare complete electricity systems."
+      ]
+    },
+    "balance": {
+      "heading": "The case for nuclear power",
+      "text": "Nuclear power has genuine advantages that a fair assessment must include.",
+      "strengths": [
+        "Its greenhouse-gas emissions over the full life cycle are low.",
+        "Reactors provide largely weather-independent power and often achieve high annual availability.",
+        "Their land use is relatively low for the amount of electricity generated.",
+        "Uranium is compact and easier to stockpile than natural gas."
+      ],
+      "position": "We do not dispute these advantages. The question is whether they outweigh the build time, financing risk and long-term obligations of a particular new project, and whether that project performs better than realistic alternatives."
+    },
+    "test": {
+      "heading": "When nuclear power can make sense",
+      "text": "Nuclear power can be a reasonable choice when the conditions at a particular site are right.",
+      "criteria": [
+        "A safe existing plant can continue operating at an acceptable cost.",
+        "A country repeatedly builds the same proven design with skilled workers, established suppliers and an experienced regulator.",
+        "An independent whole-system comparison shows that the reactor can meet the climate target on time and at competitive total cost.",
+        "Financing, liability, fuel supply, decommissioning and waste disposal are transparently arranged for the full lifetime."
+      ],
+      "changeHeading": "What would change our view?",
+      "changeText": "We would reassess if a repeatable series of comparable new projects in Europe or North America were completed broadly within their published budgets and schedules, and fair system comparisons showed a timely advantage. SMRs should likewise be judged by several completed projects with verifiable costs. An announcement or a single pilot is not enough."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Heat brought a different shared constraint in June and July 2026. Rules on river warming and thermal discharges caused total or partial unavailability at French riverside reactors. RTE measured an effective availability loss of up to about 8 GW in late June and about 9 GW around mid-July."
       ],
       "why": "A grid with many similar large reactors needs enough reserves, interconnection and replacement power to cover rare but large outages.",
-      "context": "France kept the lights on in 2022, and nuclear availability later recovered. RTE says the 2026 heat-related production loss stayed limited relative to total fleet output, and France maintained positive margins. Exposure differs by site and cooling system."
+      "context": "France kept the lights on in 2022, and the fleet recovered. RTE reports 74.0% availability and 373.0 TWh of nuclear generation in 2025, close to pre-crisis levels. RTE says the 2026 heat-related production loss stayed limited relative to total fleet output, and France maintained positive margins. Exposure differs by site and cooling system."
     },
     "grid-reserves": {
       "navTitle": "Grid reserves",
@@ -153,7 +186,7 @@
       "title": "The full accident risk is not in the insurance policy",
       "claim": "The operator or its insurer bears every accident cost.",
       "evidence": [
-        "The revised Paris Convention sets operator liability at a minimum of €700 million. Under the Brussels system, public funds complement the available compensation to at least €1.5 billion. Germany is stricter: operator liability is unlimited in principle, but mandatory financial security is capped at €2.5 billion."
+        "The revised Paris Convention sets operator liability at a minimum of €700 million. Under the Brussels system, public funds complement the available compensation to at least €1.5 billion. Germany’s current rules require financial security of up to €2.5 billion."
       ],
       "why": "The amount secured in advance is not the same as the financial loss a severe regional accident could create; government and society retain part of the risk.",
       "context": "National rules vary, and €700 million is a minimum rather than a universal maximum. Strict, channelled liability gives claimants a single liable operator, and states can require more cover."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Section 6.4.2.4 covers construction times, project overruns, upfront investment and regional counterexamples.",
     "iea-new-era": "The executive summary covers financing, delivery risk, fuel-cycle concentration and conditional SMR scenarios.",
     "iea-secure-transitions": "The executive summary assesses the economics of extending existing reactors separately from new construction.",
-    "rte-france-2022": "The nuclear section gives 54% fleet availability, the 2015–2019 comparison, the causes and the system outcome.",
+    "rte-france-2022": "The nuclear section gives 54% fleet availability in 2022, 74.0% in 2025, 373.0 TWh of generation in 2025, the causes and the system effects.",
     "rte-france-h1-2026": "PDF pp. 22–23, following Figure 10, covers the June–July heat-related loss of effective nuclear availability, thermal-discharge limits and system margins.",
     "iaea-pris": "Global reactor availability data. Accessed 16 July 2026.",
     "euratom-market-2025": "EU uranium origin, conversion, enrichment, fuel-fabrication vulnerabilities and utility inventories. Accessed 16 July 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Scientific Annex A, paragraph 76, records precautionary and deliberate evacuation and explains the approximate total.",
     "who-fukushima-health-2016": "The public-health section distinguishes radiation effects from the social and health consequences of evacuation and relocation.",
     "nea-liability-2022": "Explains the €700 million operator minimum and the public tiers that bring available compensation to at least €1.5 billion.",
-    "bundestag-liability-2010": "PDF pp. 8–10 explains Germany’s unlimited legal liability, €2.5 billion financial security and insolvency gap.",
+    "bundestag-liability-2010": "Section 9 sets mandatory financial security for reactors at up to €2.5 billion.",
     "eca-decommissioning-2016": "Paragraphs 72–85 and 113–115 document revised cost estimates and the funding gap, excluding final disposal."
   }
 }

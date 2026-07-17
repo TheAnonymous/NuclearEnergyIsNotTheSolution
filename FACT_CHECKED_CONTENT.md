@@ -2,7 +2,7 @@
 
 **Status:** Live English master copy
 
-**Evidence reviewed:** 16 July 2026
+**Evidence reviewed:** 17 July 2026
 
 **Scope:** The case against treating **new nuclear power plants** as a priority climate solution, especially in Europe and North America.
 
@@ -10,11 +10,47 @@ The English text is the factual master for every language page. The non-English 
 
 ## Page introduction
 
-Nuclear power produces low-carbon electricity, and it can make economic sense to keep some existing reactors open. Building a new plant is a different question. We need to know when it will start generating, what it will cost, who will carry the financial risk and how its fuel supply, waste and security needs will be handled. On that test, new nuclear should not be the default climate choice. Here are our reasons.
+Nuclear power produces low-carbon electricity. Keeping a safe existing reactor open can also make sense. A new build is a different decision: When will the power arrive, what will it cost by then, and who carries the risk if the project is late or over budget? The available evidence does not support giving new reactors automatic priority in Europe and North America.
+
+## The case in 60 seconds
+
+Nuclear power can be part of a low-carbon electricity system. That does not mean a new reactor is the best next investment. Three questions matter most.
+
+1. **Time:** A reactor only cuts emissions after it supplies the grid. The completion date therefore matters for climate targets.
+2. **Cost and risk:** New plants need large amounts of capital long before they earn revenue. Delays raise financing costs and force a decision about who pays the overruns.
+3. **Alternatives:** A fair comparison must use the same budget, target year and reliability standard to compare complete electricity systems.
+
+## The case for nuclear power
+
+Nuclear power has genuine advantages that a fair assessment must include:
+
+- its greenhouse-gas emissions over the full life cycle are low;
+- reactors provide largely weather-independent power and often achieve high annual availability;
+- their land use is relatively low for the amount of electricity generated;
+- uranium is compact and easier to stockpile than natural gas.
+
+Poor project outcomes are not inevitable. Standardised programmes with experienced suppliers have performed better than many first-of-a-kind projects in Europe and North America. Keeping a safe existing reactor open can also be a sound climate choice.
+
+We do not dispute these advantages. The question is whether they outweigh the build time, financing risk and long-term obligations of a particular new project, and whether that project performs better than realistic alternatives.
+
+Sources: [IEA, *The Path to a New Era for Nuclear Energy* (2025)](https://www.iea.org/reports/the-path-to-a-new-era-for-nuclear-energy/executive-summary) and [IPCC AR6 WGIII, Chapter 6](https://www.ipcc.ch/report/ar6/wg3/chapter/chapter-6/).
+
+## When nuclear power can make sense
+
+Nuclear power can be a reasonable choice when the conditions at a particular site are right:
+
+- a safe existing plant can continue operating at an acceptable cost;
+- a country repeatedly builds the same proven design with skilled workers, established suppliers and an experienced regulator;
+- an independent whole-system comparison shows that the reactor can meet the climate target on time and at competitive total cost;
+- financing, liability, fuel supply, decommissioning and waste disposal are transparently arranged for the full lifetime.
+
+### What would change our view?
+
+We would reassess if a repeatable series of comparable new projects in Europe or North America were completed broadly within their published budgets and schedules, and fair system comparisons showed a timely advantage. SMRs should likewise be judged by several completed projects with verifiable costs. An announcement or a single pilot is not enough.
 
 ## 1. New reactors put taxpayers and investors on the hook
 
-**The claim:** “Nuclear power is cheap.”
+**Decision factor:** Cost and financing
 
 New large reactors need huge sums upfront, then years of financing before they sell any power. The IPCC found that first-of-a-kind projects in North America and Europe took more than 13 years to build and cost three to four times their original budgets.
 
@@ -33,7 +69,7 @@ Modern reactors can technically follow changes in demand. The OECD/NEA neverthel
 
 ## 2. Build time matters for the climate
 
-**The claim:** “New reactors are a quick climate fix.”
+**Decision factor:** Delivery time
 
 A reactor only starts avoiding emissions after it connects to the grid. The IPCC reports five to six years for many recent East Asian builds, but more than 13 years for first-of-a-kind projects in North America and Europe.
 
@@ -51,7 +87,7 @@ Delivery also depends on specialist workers and suppliers that cannot be expande
 
 ## 3. Nuclear fleets can lose several reactors at once
 
-**The claim:** “Baseload means nuclear power is always reliable.”
+**Decision factor:** Fleet reliability
 
 Reactors often run at high annual availability. They are not immune to common failures. In 2022, stress-corrosion inspections, repairs and a maintenance backlog cut average availability across France’s fleet to 54%, down from 73% in 2015–2019.
 
@@ -59,17 +95,17 @@ Heat brought a different shared constraint in June and July 2026. Rules on river
 
 **Why it matters:** A grid with many similar large reactors needs enough reserves, interconnection and replacement power to cover rare but large outages.
 
-**What to keep in mind:** France kept the lights on in 2022, and availability later recovered. RTE says the 2026 heat-related production loss stayed limited relative to total fleet output, and France maintained positive margins. Exposure differs by site and cooling system. The restrictions followed environmental discharge rules, not a nuclear safety emergency.
+**What to keep in mind:** France kept the lights on in 2022, and the fleet recovered. RTE reports 74.0% availability and 373.0 TWh of nuclear generation in 2025, close to pre-crisis levels. RTE says the 2026 heat-related production loss stayed limited relative to total fleet output, and France maintained positive margins. Exposure differs by site and cooling system. The restrictions followed environmental discharge rules, not a nuclear safety emergency.
 
 **Sources**
 
-- [RTE, *French Annual Electricity Review 2022*](https://analysesetdonnees.rte-france.com/en/electricity-review-keyfindings): causes, fleet availability and the system outcome.
+- [RTE, *French Annual Electricity Review 2025*](https://analysesetdonnees.rte-france.com/en/annual-review-2025/generation): the 2022 crisis, subsequent recovery, fleet availability and the system outcome.
 - [RTE, *Bilan du système électrique: premier semestre 2026*](https://assets.rte-france.com/prod/public/2026-07/2026-07-16-bilan-semestre1.pdf), PDF pp. 22–23: heat-related unavailability, thermal-discharge limits and system margins.
 - [IAEA PRIS, world trend in energy availability factor](https://pris.iaea.org/pris/worldstatistics/worldtrendinenergyavailabilityfactor.aspx): global reactor availability data.
 
 ## 4. One large reactor failure becomes a system-wide event
 
-**The claim:** “A large reactor is simply more power on the grid.”
+**Decision factor:** Grid reserves
 
 Power systems keep fast reserves for their largest credible sudden loss. In its 2013 supporting document, ENTSO-E based Continental Europe’s 3,000 MW reference incident on two 1,500 MW nuclear units. A 2025 British study found that Hinkley Point C can create a contingency of up to 1.8 GW, compared with 1.32 GW for Sizewell B.
 
@@ -84,7 +120,7 @@ Power systems keep fast reserves for their largest credible sudden loss. In its 
 
 ## 5. Cooling a reactor puts pressure on rivers and aquatic life
 
-**The claim:** “Once built, a nuclear plant has little local environmental impact.”
+**Decision factor:** Cooling water
 
 An NREL review found that cooling design can matter more than fuel type. Once-through systems withdraw 10 to 100 times more water per unit of electricity than recirculating systems, while recirculating systems consume at least twice as much. The U.S. EPA says intake structures can kill or injure fish, shellfish and their eggs.
 
@@ -99,7 +135,7 @@ An NREL review found that cooling design can matter more than fuel type. Once-th
 
 ## 6. Nuclear power does not end import dependence
 
-**The claim:** “Nuclear power guarantees energy independence.”
+**Decision factor:** Fuel imports
 
 A reactor does not need a gas pipeline, but it still needs uranium and services for conversion, enrichment and fuel fabrication. In 2025, Russia supplied about 16% of uranium, 24% of conversion services and 23% of enrichment services delivered to EU utilities.
 
@@ -114,7 +150,7 @@ A reactor does not need a gas pipeline, but it still needs uranium and services 
 
 ## 7. Uranium mining leaves a long-lived waste stream
 
-**The claim:** “Nuclear power’s environmental footprint starts and ends at the reactor.”
+**Decision factor:** Uranium mining
 
 The IAEA says uranium tailings can retain up to 85% of the ore’s initial radioactivity and also contain heavy metals and other potentially harmful compounds. A pooled study of uranium miners in North America and Europe found elevated lung-cancer mortality, with a smaller excess among workers hired in 1965 or later.
 
@@ -129,7 +165,7 @@ The IAEA says uranium tailings can retain up to 85% of the ore’s initial radio
 
 ## 8. War creates hazards that last for decades
 
-**The claim:** “Civil nuclear power is insulated from geopolitical conflict.”
+**Decision factor:** War and security
 
 War can damage power lines, interrupt access to electricity and cooling, restrict maintenance and put staff under severe pressure. In February 2026, the IAEA reported two more total losses of off-site power at Zaporizhzhia. Enrichment and reprocessing raise a separate concern because both are proliferation-sensitive.
 
@@ -145,7 +181,7 @@ War can damage power lines, interrupt access to electricity and cooling, restric
 
 ## 9. Rare accidents can disrupt whole regions
 
-**The claim:** “Severe reactor accidents are too unlikely to matter in planning.”
+**Decision factor:** Severe accidents
 
 UNSCEAR recorded about 118 thousand evacuees after Fukushima, including people evacuated for reasons other than the nuclear emergency. The WHO reports no acute radiation injuries or deaths from radiation exposure, while evacuation and relocation caused broad social, economic and public-health harm.
 
@@ -160,9 +196,9 @@ UNSCEAR recorded about 118 thousand evacuees after Fukushima, including people e
 
 ## 10. The full accident risk is not in the insurance policy
 
-**The claim:** “The operator or its insurer bears every accident cost.”
+**Decision factor:** Liability coverage
 
-The revised Paris Convention sets operator liability at a minimum of €700 million. Under the Brussels system, public funds complement the available compensation to at least €1.5 billion. Germany is stricter: operator liability is unlimited in principle, but mandatory financial security is capped at €2.5 billion.
+The revised Paris Convention sets operator liability at a minimum of €700 million. Under the Brussels system, public funds complement the available compensation to at least €1.5 billion. Germany’s current rules require financial security of up to €2.5 billion.
 
 **Why it matters:** The amount secured in advance is not the same as the financial loss a severe regional accident could create; government and society retain part of the risk.
 
@@ -171,11 +207,11 @@ The revised Paris Convention sets operator liability at a minimum of €700 mill
 **Sources**
 
 - [OECD/NEA, New treaties to strengthen rights of people affected by nuclear accidents](https://www.oecd-nea.org/jcms/pl_63006/new-treaties-to-strengthen-rights-of-people-affected-by-nuclear-accidents): operator minimum and public compensation tiers.
-- [German Bundestag Research Services, nuclear liability and financial security](https://www.bundestag.de/resource/blob/412752/5782d652a8e25945c65d84744d314b88/WD-3-330-10-pdf.pdf), PDF pp. 8–10: Germany’s legal liability, financial security and insolvency gap.
+- [German Federal Ministry of Justice, section 9 of the Nuclear Financial Security Ordinance](https://www.gesetze-im-internet.de/atdeckv_1977/__9.html): mandatory financial security for reactors of up to €2.5 billion.
 
 ## 11. Waste and dismantling outlast the reactor
 
-**The claim:** “Waste and dismantling are solved and fully funded.”
+**Decision factor:** Waste and dismantling
 
 The IAEA reported in 2024 that no geological repository for high-level waste or spent fuel was operating. In March 2026, Finland’s Posiva facilities at Olkiluoto were still under operating-licence review.
 
@@ -194,7 +230,7 @@ For three EU decommissioning programmes involving older, early-closed reactors, 
 
 ## 12. SMRs have not proved their case at scale
 
-**The claim:** “Small modular reactors have solved nuclear power’s cost and speed problems.”
+**Decision factor:** Small modular reactors
 
 SMRs already operate in Russia and China. What is missing is a track record of repeatable, competitively priced deployment. The promised savings depend on standard designs, factory production and a large order book, while smaller reactors lose some economies of scale.
 

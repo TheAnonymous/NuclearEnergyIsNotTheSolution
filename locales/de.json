@@ -4,8 +4,8 @@
   "name": "Deutsch",
   "meta": {
     "title": "Kernenergie ist nicht die Lösung",
-    "description": "Quellenbasierte Gründe, warum neue Kernkraftwerke bei Klimainvestitionen nicht automatisch Vorrang haben sollten.",
-    "ogDescription": "Warum neue Kernkraftwerke bei Klimainvestitionen nicht automatisch Vorrang haben sollten. Mit Quellen belegt."
+    "description": "Eine quellenbasierte Prüfung von Bauzeit, Kosten, Systemnutzen und Risiken neuer Kernkraftwerke in Europa und Nordamerika.",
+    "ogDescription": "Sollten neue Kernkraftwerke beim Klimaschutz Vorrang haben? Eine sachliche Prüfung von Bauzeit, Kosten, Systemnutzen und Risiken."
   },
   "ui": {
     "skipToContent": "Zum Hauptinhalt springen",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Die vollständige geprüfte Fassung und alle Quellen stehen im Faktencheck-Dokument.",
     "factCheckLink": "Faktencheck-Dokument öffnen",
     "scopeHeading": "Geltungsbereich",
-    "argumentsHeading": "Probleme neuer Kernkraftwerke",
-    "argumentsIntroduction": "Zuerst die Fakten. Danach folgen auf jeder Karte unsere Schlussfolgerung und der wichtigste Vorbehalt.",
-    "claim": "Die Behauptung",
+    "argumentsHeading": "Das vollständige Argumentedossier",
+    "argumentsIntroduction": "Im Mittelpunkt stehen Bauzeit und Finanzierung. Die weiteren Karten behandeln Systemfragen, langfristige Pflichten und zusätzliche Risiken.",
+    "claim": "Entscheidungsfaktor",
+    "coreArgument": "Kernargument",
     "why": "Warum dies für Neubauten relevant ist",
     "context": "Was zu berücksichtigen ist",
     "sources": "Quellen",
@@ -49,10 +50,42 @@
     "correctionSource": "Vorgeschlagene Quelle oder Korrektur:"
   },
   "page": {
-    "title": "Kernenergie ist nicht die Lösung.",
-    "introduction": "Kernenergie erzeugt CO₂-armen Strom. In manchen Fällen ist es wirtschaftlich sinnvoll, einen bestehenden Reaktor weiterzubetreiben. Bei einem Neubau stellen sich andere Fragen: Wann liefert er Strom? Was kostet er? Wer trägt das finanzielle Risiko? Und wie werden Brennstoffversorgung, Abfall und Sicherheitsanforderungen geregelt? Nach diesen Kriterien sollten neue Kernkraftwerke beim Klimaschutz nicht automatisch an erster Stelle stehen. Dafür nennen wir unsere Gründe.",
+    "title": "Neue Kernkraftwerke sollten beim Klimaschutz nicht an erster Stelle stehen.",
+    "introduction": "Kernenergie liefert CO₂-armen Strom. Auch der Weiterbetrieb sicherer Anlagen kann sinnvoll sein. Bei einem Neubau geht es jedoch um eine andere Entscheidung: Wann kommt der Strom, was kostet er bis dahin und wer trägt das Risiko, wenn das Projekt teurer wird oder später fertig ist? Diese Seite erklärt, warum neue Reaktoren in Europa und Nordamerika nach den bisher vorliegenden Belegen nicht automatisch Vorrang erhalten sollten.",
     "scope": "Hier geht es uns um den Ausbau, insbesondere um neue Reaktoren in Europa und Nordamerika. Wir behaupten weder, dass Kernenergie CO₂-intensiv ist, noch, dass jeder bestehende Reaktor jetzt abgeschaltet werden sollte. Weiterbetrieb und Laufzeitverlängerungen müssen jeweils im Einzelfall geprüft werden.",
-    "method": "Wir halten es für falsch, neue Reaktoren in Europa zu einer Priorität des Klimaschutzes zu machen. Dabei erkennen wir an, dass Kernenergie über ihren gesamten Lebenszyklus geringe Emissionen verursacht und dass sich der Weiterbetrieb mancher Anlagen lohnt. Jedes Argument verweist auf die zugrunde liegenden Belege, nennt Ort und Zeitraum und erklärt unsere Schlussfolgerung. Wir führen auch Fakten an, die gegen unsere Position sprechen. Bitte sagen Sie uns Bescheid, wenn eine Quelle falsch oder veraltet ist."
+    "method": "Wir halten es für falsch, neue Reaktoren in Europa zu einer Priorität des Klimaschutzes zu machen. Dabei erkennen wir an, dass Kernenergie über ihren gesamten Lebenszyklus geringe Emissionen verursacht und dass sich der Weiterbetrieb mancher Anlagen lohnt. Jedes Argument verweist auf die zugrunde liegenden Belege, nennt Ort und Zeitraum und erklärt unsere Schlussfolgerung. Wir führen auch Fakten an, die gegen unsere Position sprechen. Bitte sagen Sie uns Bescheid, wenn eine Quelle falsch oder veraltet ist.",
+    "summary": {
+      "heading": "Kurzfassung in 60 Sekunden",
+      "introduction": "Kernenergie kann Teil eines CO₂-armen Stromsystems sein. Daraus folgt aber nicht, dass ein neuer Reaktor die beste nächste Investition ist. Dafür sind vor allem drei Fragen wichtig.",
+      "points": [
+        "Zeit: Ein Reaktor senkt Emissionen erst, wenn er Strom ins Netz einspeist. Für Klimaziele zählt deshalb auch der Fertigstellungstermin.",
+        "Kosten und Risiko: Neubauten benötigen viel Kapital, lange bevor sie Einnahmen erzielen. Verzögerungen erhöhen die Finanzierungskosten und werfen die Frage auf, wer die Mehrkosten trägt.",
+        "Alternativen: Ein fairer Vergleich muss mit demselben Budget, Zieljahr und Anspruch an die Versorgungssicherheit vollständige Stromsysteme gegenüberstellen."
+      ]
+    },
+    "balance": {
+      "heading": "Was für Kernenergie spricht",
+      "text": "Kernenergie hat echte Vorteile, die in einer fairen Bewertung berücksichtigt werden müssen.",
+      "strengths": [
+        "Ihre Treibhausgasemissionen über den gesamten Lebenszyklus sind niedrig.",
+        "Reaktoren liefern weitgehend wetterunabhängig Strom und erreichen häufig eine hohe jährliche Verfügbarkeit.",
+        "Ihr Flächenbedarf ist im Verhältnis zur erzeugten Strommenge vergleichsweise gering.",
+        "Uran ist kompakt und lässt sich leichter bevorraten als Erdgas."
+      ],
+      "position": "Diese Vorteile bestreiten wir nicht. Unsere Frage ist, ob sie bei einem konkreten Neubau die Bauzeit, das Finanzierungsrisiko und die langfristigen Verpflichtungen überwiegen und besser abschneiden als realistische Alternativen."
+    },
+    "test": {
+      "heading": "Wann Kernenergie sinnvoll sein kann",
+      "text": "Kernenergie kann eine vernünftige Entscheidung sein, wenn die Bedingungen am konkreten Standort stimmen.",
+      "criteria": [
+        "Eine sichere Bestandsanlage kann zu vertretbaren Kosten weiterbetrieben werden.",
+        "Ein Land baut wiederholt denselben erprobten Entwurf und verfügt über Fachkräfte, Lieferanten und eine erfahrene Aufsicht.",
+        "Ein unabhängiger Systemvergleich zeigt, dass der Reaktor das gesetzte Klimaziel rechtzeitig und zu konkurrenzfähigen Gesamtkosten erreicht.",
+        "Finanzierung, Haftung, Brennstoffversorgung, Rückbau und Abfallentsorgung sind für die gesamte Laufzeit nachvollziehbar geregelt."
+      ],
+      "changeHeading": "Was würde unsere Einschätzung ändern?",
+      "changeText": "Wir würden unsere Einschätzung überprüfen, wenn eine wiederholbare Serie vergleichbarer Neubauten in Europa oder Nordamerika weitgehend im veröffentlichten Kosten- und Zeitrahmen fertiggestellt wird und faire Systemvergleiche einen rechtzeitigen Vorteil zeigen. Auch SMR sollten an mehreren abgeschlossenen Projekten mit überprüfbaren Kosten gemessen werden. Eine Ankündigung oder ein einzelnes Pilotprojekt reicht dafür nicht."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Hitze führte im Juni und Juli 2026 zu einer anderen gemeinsamen Einschränkung. Grenzwerte für die Erwärmung von Flüssen und für Wärmeeinleitungen machten französische Reaktoren an Flüssen vollständig oder teilweise unverfügbar. RTE ermittelte Ende Juni einen effektiven Verfügbarkeitsverlust von bis zu etwa 8 GW und um die Julimitte von etwa 9 GW."
       ],
       "why": "Ein Stromnetz mit vielen ähnlichen Großreaktoren benötigt ausreichende Reserven, Verbindungsleitungen und Ersatzkapazitäten, um seltene, aber umfangreiche Ausfälle aufzufangen.",
-      "context": "Frankreich hielt die Stromversorgung 2022 aufrecht, und die Verfügbarkeit der Kernkraftwerke erholte sich später. Laut RTE blieb der hitzebedingte Produktionsverlust 2026 im Verhältnis zur Gesamtproduktion des Reaktorparks begrenzt. Frankreich verfügte weiterhin über positive Leistungsreserven. Wie stark ein Standort betroffen ist, hängt auch vom Kühlsystem ab."
+      "context": "Frankreich hielt die Stromversorgung 2022 aufrecht, und der Reaktorpark erholte sich. RTE nennt für 2025 eine Verfügbarkeit von 74,0 % und eine Kernenergieproduktion von 373,0 TWh, nahe dem Niveau vor der Krise. Laut RTE blieb der hitzebedingte Produktionsverlust 2026 im Verhältnis zur Gesamtproduktion des Reaktorparks begrenzt. Frankreich verfügte weiterhin über positive Leistungsreserven. Wie stark ein Standort betroffen ist, hängt auch vom Kühlsystem ab."
     },
     "grid-reserves": {
       "navTitle": "Netzreserve",
@@ -153,7 +186,7 @@
       "title": "Das volle Unfallrisiko steht nicht in der Versicherungspolice",
       "claim": "Betreiber oder Versicherer tragen sämtliche Unfallkosten.",
       "evidence": [
-        "Das revidierte Pariser Übereinkommen setzt die Mindesthaftung des Betreibers auf 700 Millionen Euro. Im Brüsseler System ergänzen öffentliche Mittel die verfügbare Entschädigung auf mindestens 1,5 Milliarden Euro. Deutschland ist strenger: Die Betreiberhaftung ist grundsätzlich unbegrenzt, die vorgeschriebene Deckungsvorsorge aber auf 2,5 Milliarden Euro begrenzt."
+        "Das revidierte Pariser Übereinkommen setzt die Mindesthaftung des Betreibers auf 700 Millionen Euro. Im Brüsseler System ergänzen öffentliche Mittel die verfügbare Entschädigung auf mindestens 1,5 Milliarden Euro. Nach den aktuellen deutschen Regeln beträgt die vorgeschriebene Deckungsvorsorge bis zu 2,5 Milliarden Euro."
       ],
       "why": "Die vorab abgesicherte Summe ist nicht dasselbe wie der mögliche finanzielle Schaden eines schweren regionalen Unfalls. Staat und Gesellschaft behalten einen Teil des Risikos.",
       "context": "Die Regeln unterscheiden sich je nach Staat, und 700 Millionen Euro sind ein Mindestwert statt einer allgemeinen Obergrenze. Die gebündelte verschuldensunabhängige Haftung gibt Geschädigten einen klar bestimmten haftenden Betreiber. Staaten dürfen eine höhere Deckung verlangen."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Abschnitt 6.4.2.4 behandelt Bauzeiten, Kosten- und Terminüberschreitungen, Anfangsinvestitionen und regionale Gegenbeispiele.",
     "iea-new-era": "Die Zusammenfassung behandelt Finanzierung, Umsetzungsrisiken, die Konzentration im Brennstoffkreislauf und an Bedingungen geknüpfte SMR-Szenarien.",
     "iea-secure-transitions": "Die Zusammenfassung bewertet die Wirtschaftlichkeit von Laufzeitverlängerungen bestehender Reaktoren getrennt von Neubauten.",
-    "rte-france-2022": "Der Abschnitt zur Kernenergie nennt eine Verfügbarkeit des Reaktorparks von 54 %, den Vergleichswert für 2015–2019, die Ursachen und das Ergebnis für das Stromsystem.",
+    "rte-france-2022": "Der Abschnitt zur Kernenergie nennt 54 % Verfügbarkeit im Jahr 2022, 74,0 % im Jahr 2025, eine Produktion von 373,0 TWh im Jahr 2025 sowie Ursachen und Folgen für das Stromsystem.",
     "rte-france-h1-2026": "PDF, S. 22–23, im Anschluss an Abbildung 10: hitzebedingter Verlust der effektiven Verfügbarkeit von Kernkraftwerken im Juni und Juli, Grenzwerte für Wärmeeinleitungen und Systemreserven.",
     "iaea-pris": "Globale Daten zur Reaktorverfügbarkeit. Abgerufen am 16. Juli 2026.",
     "euratom-market-2025": "Herkunft des Urans in der EU, Schwachstellen bei Konversion, Anreicherung und Brennstofffertigung sowie Bestände der Versorgungsunternehmen. Abgerufen am 16. Juli 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Wissenschaftlicher Anhang A, Absatz 76, dokumentiert vorsorgliche und gezielte Evakuierungen und erläutert die ungefähre Gesamtzahl.",
     "who-fukushima-health-2016": "Der Abschnitt zur öffentlichen Gesundheit unterscheidet Strahlenfolgen von den sozialen und gesundheitlichen Folgen der Evakuierung und Umsiedlung.",
     "nea-liability-2022": "Erläutert die Betreiber-Mindesthaftung von 700 Millionen Euro und die öffentlichen Stufen bis zu mindestens 1,5 Milliarden Euro verfügbarer Entschädigung.",
-    "bundestag-liability-2010": "PDF-S. 8–10 erläutern die unbegrenzte rechtliche Haftung in Deutschland, 2,5 Milliarden Euro Deckungsvorsorge und die Lücke bei Insolvenz.",
+    "bundestag-liability-2010": "§ 9 setzt die vorgeschriebene Deckungsvorsorge für Reaktoren auf höchstens 2,5 Milliarden Euro fest.",
     "eca-decommissioning-2016": "Absätze 72–85 und 113–115 dokumentieren geänderte Kostenschätzungen und die Finanzierungslücke ohne Endlagerung."
   }
 }

@@ -4,8 +4,8 @@
   "name": "Dansk",
   "meta": {
     "title": "Atomkraft er ikke løsningen",
-    "description": "Dokumenterede grunde til, at ny atomkraft ikke bør være førstevalget for klimainvesteringer.",
-    "ogDescription": "En dokumenteret argumentation imod ny atomkraft som førstevalg for klimainvesteringer."
+    "description": "En kildebaseret gennemgang af byggetid, omkostninger, systemværdi og risici ved nye reaktorer i Europa og Nordamerika.",
+    "ogDescription": "Bør nye reaktorer prioriteres i klimapolitikken? En fair gennemgang af byggetid, omkostninger, systemværdi og risici."
   },
   "ui": {
     "skipToContent": "Gå til hovedindhold",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Faktatjekdokumentet indeholder den fulde gennemgåede tekst og alle kilder.",
     "factCheckLink": "Åbn faktatjekdokumentet",
     "scopeHeading": "Afgrænsning",
-    "argumentsHeading": "Problemer ved ny atomkraft",
-    "argumentsIntroduction": "Først fakta. Derefter giver hvert kort vores konklusion og det vigtigste forbehold.",
-    "claim": "Påstanden",
+    "argumentsHeading": "Det samlede dokumentationsgrundlag",
+    "argumentsIntroduction": "Byggetid og finansiering udgør hovedargumenterne. De øvrige kort undersøger systemspørgsmål, langsigtede forpligtelser og yderligere risici.",
+    "claim": "Beslutningsfaktor",
+    "coreArgument": "Hovedargument",
     "why": "Hvorfor det er vigtigt for nybyggeri",
     "context": "Hvad man bør være opmærksom på",
     "sources": "Kilder",
@@ -49,10 +50,42 @@
     "correctionSource": "Foreslået kilde eller rettelse:"
   },
   "page": {
-    "title": "Atomkraft er ikke løsningen.",
-    "introduction": "Atomkraft producerer elektricitet med lave CO₂-udledninger. I nogle tilfælde giver det økonomisk mening at holde en eksisterende reaktor i drift. At bygge et nyt værk rejser andre spørgsmål. Hvornår begynder det at producere? Hvad kommer det til at koste? Hvem bærer den økonomiske risiko? Og hvordan håndteres brændselsforsyning, affald og sikkerhedskrav? Ud fra den vurdering bør ny atomkraft ikke være førstevalget på klimaområdet. Her er vores grunde.",
+    "title": "Nye reaktorer bør ikke komme først i klimapolitikken.",
+    "introduction": "Atomkraft producerer elektricitet med lave CO₂-udledninger. Det kan også give mening at holde en sikker eksisterende reaktor i drift. Et nybyggeri er en anden beslutning: Hvornår kommer strømmen, hvad vil den have kostet til den tid, og hvem bærer risikoen, hvis projektet bliver forsinket eller overskrider budgettet? Dette websted forklarer, hvorfor den tilgængelige dokumentation ikke taler for automatisk at prioritere nye reaktorer i Europa og Nordamerika.",
     "scope": "Her beskæftiger vi os med udbygning, især nye reaktorer i Europa og Nordamerika. Vi hævder ikke, at atomkraft har høje CO₂-udledninger, eller at alle eksisterende reaktorer skal lukke nu. Fortsat drift og levetidsforlængelser kræver en konkret vurdering i hvert enkelt tilfælde.",
-    "method": "Vi mener ikke, at Europa bør gøre nye reaktorer til en klimaprioritet. Vi anerkender, at atomkraft har lave udledninger over hele livscyklussen, og at nogle eksisterende værker med fordel kan holdes i drift. Hvert argument henviser til den underliggende dokumentation, angiver, hvor og hvornår det gælder, og forklarer vores konklusion. Vi medtager også fakta, der taler imod vores synspunkt. Giv os besked, hvis en kilde er forkert eller forældet."
+    "method": "Vi mener ikke, at Europa bør gøre nye reaktorer til en klimaprioritet. Vi anerkender, at atomkraft har lave udledninger over hele livscyklussen, og at nogle eksisterende værker med fordel kan holdes i drift. Hvert argument henviser til den underliggende dokumentation, angiver, hvor og hvornår det gælder, og forklarer vores konklusion. Vi medtager også fakta, der taler imod vores synspunkt. Giv os besked, hvis en kilde er forkert eller forældet.",
+    "summary": {
+      "heading": "Argumentet på 60 sekunder",
+      "introduction": "Atomkraft kan indgå i et elsystem med lave CO₂-udledninger. Det betyder ikke, at en ny reaktor er den bedste næste investering. Tre spørgsmål er vigtigst.",
+      "points": [
+        "Tid: En reaktor reducerer først udledningerne, når den leverer strøm til nettet. Færdiggørelsesdatoen har derfor betydning for klimamålene.",
+        "Omkostninger og risiko: Nye værker kræver store mængder kapital, længe før de giver indtægter. Forsinkelser øger finansieringsomkostningerne og kræver en beslutning om, hvem der betaler budgetoverskridelserne.",
+        "Alternativer: En fair sammenligning skal holde komplette elsystemer op mod hinanden med samme budget, målår og krav til forsyningssikkerhed."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenterne for atomkraft",
+      "text": "Atomkraft har reelle fordele, som en fair vurdering skal medtage.",
+      "strengths": [
+        "Udledningen af drivhusgasser gennem hele livscyklussen er lav.",
+        "Reaktorer leverer strøm stort set uafhængigt af vejret og opnår ofte høj årlig tilgængelighed.",
+        "Arealforbruget er relativt lavt i forhold til den producerede mængde elektricitet.",
+        "Uran er kompakt og lettere at lagre end naturgas."
+      ],
+      "position": "Vi bestrider ikke disse fordele. Spørgsmålet er, om de ved et konkret nybyggeri opvejer byggetiden, finansieringsrisikoen og de langsigtede forpligtelser, og om projektet klarer sig bedre end realistiske alternativer."
+    },
+    "test": {
+      "heading": "Hvornår atomkraft kan give mening",
+      "text": "Atomkraft kan være et fornuftigt valg, når forholdene på et bestemt sted er de rette.",
+      "criteria": [
+        "Et sikkert eksisterende værk kan fortsætte driften til en acceptabel pris.",
+        "Et land bygger gentagne gange det samme afprøvede design med kvalificerede medarbejdere, etablerede leverandører og en erfaren tilsynsmyndighed.",
+        "En uafhængig sammenligning af hele systemet viser, at reaktoren kan opfylde klimamålet til tiden og til konkurrencedygtige samlede omkostninger.",
+        "Finansiering, ansvar, brændselsforsyning, nedlukning og affaldshåndtering er tilrettelagt gennemsigtigt for hele levetiden."
+      ],
+      "changeHeading": "Hvad ville ændre vores vurdering?",
+      "changeText": "Vi ville genoverveje vores vurdering, hvis en gentagelig serie af sammenlignelige nye projekter i Europa eller Nordamerika stort set blev færdiggjort inden for de offentliggjorte budgetter og tidsplaner, og fair systemsammenligninger viste en rettidig fordel. SMR bør ligeledes vurderes ud fra flere færdige projekter med verificerbare omkostninger. En meddelelse eller et enkelt pilotprojekt er ikke nok."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Varme skabte en anden fælles begrænsning i juni og juli 2026. Grænseværdier for opvarmning af floder og termiske udledninger gjorde franske reaktorer langs floder helt eller delvist utilgængelige. RTE målte et effektivt tilgængelighedstab på op til cirka 8 GW sidst i juni og cirka 9 GW omkring midten af juli."
       ],
       "why": "Et elnet med mange ens store reaktorer har brug for tilstrækkelige reserver, netforbindelser og reservekapacitet til at dække sjældne, men omfattende udfald.",
-      "context": "Frankrig opretholdt elforsyningen i 2022, og reaktorparkens tilgængelighed blev senere genoprettet. RTE oplyser, at det varmerelaterede produktionstab i 2026 forblev begrænset i forhold til parkens samlede produktion, og at Frankrig fastholdt positive marginer. Hvor udsat et anlæg er, afhænger af placeringen og kølesystemet."
+      "context": "Frankrig opretholdt elforsyningen i 2022, og reaktorparken kom sig. RTE oplyser, at tilgængeligheden var 74,0 %, og at atomkraftproduktionen var 373,0 TWh i 2025, tæt på niveauet før krisen. Ifølge RTE forblev det varmerelaterede produktionstab i 2026 begrænset i forhold til parkens samlede produktion, og Frankrig fastholdt positive marginer. Hvor udsat et anlæg er, afhænger af placeringen og kølesystemet."
     },
     "grid-reserves": {
       "navTitle": "Netreserver",
@@ -153,7 +186,7 @@
       "title": "Forsikringen dækker ikke den fulde ulykkesrisiko",
       "claim": "Operatøren eller dennes forsikringsselskab bærer alle omkostninger ved en ulykke.",
       "evidence": [
-        "Den reviderede Pariskonvention fastsætter operatørens ansvar til mindst 700 millioner euro. Under Bruxelles-systemet supplerer offentlige midler den tilgængelige erstatning til mindst 1,5 milliarder euro. Tyskland er strengere: Operatørens ansvar er principielt ubegrænset, men den obligatoriske finansielle sikkerhed er begrænset til 2,5 milliarder euro."
+        "Den reviderede Pariskonvention fastsætter operatørens ansvar til mindst 700 millioner euro. Under Bruxelles-systemet supplerer offentlige midler den tilgængelige erstatning til mindst 1,5 milliarder euro. De gældende tyske regler kræver finansiel sikkerhed på op til 2,5 milliarder euro."
       ],
       "why": "Det beløb, der er sikret på forhånd, er ikke det samme som det økonomiske tab, en alvorlig regional ulykke kan skabe; staten og samfundet beholder en del af risikoen.",
       "context": "De nationale regler varierer, og 700 millioner euro er et minimum, ikke et universelt maksimum. Objektivt og kanaliseret ansvar giver skadelidte én ansvarlig operatør, og stater kan kræve større dækning."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Afsnit 6.4.2.4 omhandler byggetider, projektoverskridelser, startinvesteringer og regionale modeksempler.",
     "iea-new-era": "Resuméet omhandler finansiering, leveringsrisiko, koncentration i brændselskredsløbet og betingede SMR-scenarier.",
     "iea-secure-transitions": "Resuméet vurderer økonomien i at forlænge eksisterende reaktorers levetid adskilt fra nybyggeri.",
-    "rte-france-2022": "Afsnittet om atomkraft angiver en tilgængelighed i reaktorparken på 54 %, sammenligningen med 2015–2019, årsagerne og resultatet for elsystemet.",
+    "rte-france-2022": "Afsnittet om atomkraft angiver en tilgængelighed i reaktorparken på 54 % i 2022 og 74,0 % i 2025, en produktion på 373,0 TWh i 2025 samt årsagerne og virkningerne for elsystemet.",
     "rte-france-h1-2026": "PDF s. 22–23, efter figur 10, omhandler det varmerelaterede tab af effektiv tilgængelighed for atomkraft i juni og juli, grænser for termiske udledninger og systemmarginer.",
     "iaea-pris": "Globale data om reaktortilgængelighed. Tilgået 16. juli 2026.",
     "euratom-market-2025": "Oprindelsen af EU’s uran, sårbarheder ved konvertering, berigelse og fremstilling af brændsel samt forsyningsselskabernes lagre. Tilgået 16. juli 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Videnskabeligt bilag A, afsnit 76, registrerer forebyggende og planlagt evakuering og forklarer det omtrentlige antal.",
     "who-fukushima-health-2016": "Afsnittet om folkesundhed skelner mellem strålingseffekter og de sociale og sundhedsmæssige følger af evakuering og flytning.",
     "nea-liability-2022": "Forklarer operatørens minimum på 700 millioner euro og de offentlige niveauer, der bringer den tilgængelige erstatning op på mindst 1,5 milliarder euro.",
-    "bundestag-liability-2010": "PDF s. 8–10 forklarer Tysklands ubegrænsede juridiske ansvar, den finansielle sikkerhed på 2,5 milliarder euro og hullet ved insolvens.",
+    "bundestag-liability-2010": "§ 9 fastsætter obligatorisk finansiel sikkerhed for reaktorer på op til 2,5 milliarder euro.",
     "eca-decommissioning-2016": "Afsnit 72–85 og 113–115 dokumenterer reviderede omkostningsoverslag og finansieringsgabet, eksklusive endelig deponering."
   }
 }

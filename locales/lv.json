@@ -4,8 +4,8 @@
   "name": "Latviešu",
   "meta": {
     "title": "Kodolenerģija nav risinājums",
-    "description": "Avotos balstīti iemesli, kāpēc jaunu kodolstaciju būvniecībai nevajadzētu būt klimata investīciju pamatizvēlei.",
-    "ogDescription": "Avotos balstīti argumenti pret jaunu kodolstaciju būvniecību kā klimata investīciju pamatizvēli."
+    "description": "Avotos balstīts pārskats par jaunu reaktoru būvniecības ilgumu, izmaksām, sistēmas vērtību un riskiem Eiropā un Ziemeļamerikā.",
+    "ogDescription": "Vai klimata politikā priekšroka jādod jauniem reaktoriem? Godīgs pārskats par būvniecības ilgumu, izmaksām, sistēmas vērtību un riskiem."
   },
   "ui": {
     "skipToContent": "Pāriet uz galveno saturu",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Pilns pārbaudītais teksts un visi avoti ir pieejami faktu pārbaudes dokumentā.",
     "factCheckLink": "Atvērt faktu pārbaudes dokumentu",
     "scopeHeading": "Tvērums",
-    "argumentsHeading": "Problēmas ar jaunu kodolstaciju būvniecību",
-    "argumentsIntroduction": "Vispirms fakti. Pēc tam katrā kartītē sniegts mūsu secinājums un būtiskākā atruna.",
-    "claim": "Apgalvojums",
+    "argumentsHeading": "Pilnais pierādījumu kopums",
+    "argumentsIntroduction": "Būvniecības ilgums un finansējums ir galvenie argumenti. Pārējās kartītes aplūko sistēmas jautājumus, ilgtermiņa saistības un papildu riskus.",
+    "claim": "Lēmuma faktors",
+    "coreArgument": "Galvenais arguments",
     "why": "Kāpēc tas ir svarīgi jaunu staciju būvniecībai",
     "context": "Kas jāņem vērā",
     "sources": "Avoti",
@@ -49,10 +50,42 @@
     "correctionSource": "Ieteiktais avots vai labojums:"
   },
   "page": {
-    "title": "Kodolenerģija nav risinājums.",
-    "introduction": "Kodolenerģija ļauj ražot mazoglekļa elektroenerģiju. Dažos gadījumos esoša reaktora ekspluatācijas turpināšana ir ekonomiski pamatota. Jaunas stacijas būvniecība ir cits jautājums. Mums jāzina, kad tā sāks ražot elektroenerģiju, cik tā maksās, kurš uzņemsies finansiālo risku un kā tiks nodrošināta degvielas piegāde un risināti atkritumu un drošības jautājumi. Pēc šiem kritērijiem jaunu kodolstaciju būvniecībai nevajadzētu būt klimata politikas pamatizvēlei. Lūk, mūsu iemesli.",
+    "title": "Jauniem reaktoriem nevajadzētu būt pirmajai izvēlei klimata politikā.",
+    "introduction": "Kodolenerģija ļauj ražot mazoglekļa elektroenerģiju. Var būt pamatoti arī turpināt droša esoša reaktora ekspluatāciju. Jauna būvniecība ir cits lēmums: Kad būs pieejama elektroenerģija, cik tā tobrīd maksās un kurš uzņemsies risku, ja projekts kavēsies vai pārsniegs budžetu? Šajā vietnē izskaidrots, kāpēc pieejamie pierādījumi nepamato automātisku priekšrokas došanu jauniem reaktoriem Eiropā un Ziemeļamerikā.",
     "scope": "Šeit pievēršamies kodolenerģijas paplašināšanai, īpaši jauniem reaktoriem Eiropā un Ziemeļamerikā. Mēs neapgalvojam, ka kodolenerģija rada lielas oglekļa emisijas vai ka ikviens esošais reaktors būtu jāslēdz tagad. Darbības turpināšana un ekspluatācijas laika pagarināšana jāizvērtē katrā gadījumā atsevišķi.",
-    "method": "Mēs uzskatām, ka Eiropai nevajadzētu noteikt jaunus reaktorus par klimata politikas prioritāti. Atzīstam, ka kodolenerģijas dzīves cikla emisijas ir zemas un ka dažu esošo staciju darbību ir vērts turpināt. Katrs arguments norāda uz tā pamatā esošajiem pierādījumiem, precizē, kur un kad tas ir piemērojams, un izskaidro mūsu secinājumu. Iekļaujam arī faktus, kas runā pret mūsu nostāju. Ja kāds avots ir kļūdains vai novecojis, lūdzu, informējiet mūs."
+    "method": "Mēs uzskatām, ka Eiropai nevajadzētu noteikt jaunus reaktorus par klimata politikas prioritāti. Atzīstam, ka kodolenerģijas dzīves cikla emisijas ir zemas un ka dažu esošo staciju darbību ir vērts turpināt. Katrs arguments norāda uz tā pamatā esošajiem pierādījumiem, precizē, kur un kad tas ir piemērojams, un izskaidro mūsu secinājumu. Iekļaujam arī faktus, kas runā pret mūsu nostāju. Ja kāds avots ir kļūdains vai novecojis, lūdzu, informējiet mūs.",
+    "summary": {
+      "heading": "Argumenti 60 sekundēs",
+      "introduction": "Kodolenerģija var būt daļa no mazoglekļa elektroenerģijas sistēmas. Tas nenozīmē, ka jauns reaktors ir labākais nākamais ieguldījums. Vissvarīgākie ir trīs jautājumi.",
+      "points": [
+        "Laiks: Reaktors sāk samazināt emisijas tikai pēc elektroenerģijas piegādes tīklam. Tāpēc pabeigšanas datumam ir nozīme klimata mērķu sasniegšanā.",
+        "Izmaksas un risks: Jaunām stacijām vajadzīgs liels kapitāls ilgi pirms ieņēmumu gūšanas. Kavējumi palielina finansēšanas izmaksas un liek izlemt, kurš segs sadārdzinājumu.",
+        "Alternatīvas: Godīgā salīdzinājumā pilnas elektroenerģijas sistēmas jāvērtē ar vienādu budžetu, mērķa gadu un drošuma standartu."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenti par kodolenerģiju",
+      "text": "Kodolenerģijai ir patiesas priekšrocības, kas jāiekļauj godīgā novērtējumā.",
+      "strengths": [
+        "Tās siltumnīcefekta gāzu emisijas visā dzīves ciklā ir zemas.",
+        "Reaktori nodrošina elektroenerģiju, kas lielā mērā nav atkarīga no laikapstākļiem, un tiem bieži ir augsta gada pieejamība.",
+        "To zemes izmantojums ir salīdzinoši neliels pret saražotās elektroenerģijas daudzumu.",
+        "Urāns ir kompakts un vieglāk uzkrājams nekā dabasgāze."
+      ],
+      "position": "Mēs neapstrīdam šīs priekšrocības. Jautājums ir, vai tās atsver konkrēta jaunā projekta būvniecības ilgumu, finansēšanas risku un ilgtermiņa saistības un vai šis projekts pārspēj reālas alternatīvas."
+    },
+    "test": {
+      "heading": "Kad kodolenerģija var būt pamatota",
+      "text": "Kodolenerģija var būt saprātīga izvēle, ja konkrētajā vietā ir piemēroti apstākļi.",
+      "criteria": [
+        "Droša esošā stacija var turpināt darbu par pieņemamām izmaksām.",
+        "Valsts atkārtoti būvē vienu un to pašu pārbaudīto projektu ar kvalificētiem darbiniekiem, pieredzējušiem piegādātājiem un kompetentu regulatoru.",
+        "Neatkarīgs visas sistēmas salīdzinājums rāda, ka reaktors var laikus sasniegt klimata mērķi par konkurētspējīgām kopējām izmaksām.",
+        "Finansējums, atbildība, degvielas piegāde, ekspluatācijas izbeigšana un atkritumu apglabāšana ir pārredzami sakārtota visam darbmūžam."
+      ],
+      "changeHeading": "Kas mainītu mūsu viedokli?",
+      "changeText": "Mēs pārskatītu savu vērtējumu, ja Eiropā vai Ziemeļamerikā atkārtojama salīdzināmu jaunu projektu sērija kopumā tiktu pabeigta publicētā budžeta un grafika ietvaros un godīgi sistēmu salīdzinājumi uzrādītu laika priekšrocību. Arī SMR jāvērtē pēc vairākiem pabeigtiem projektiem ar pārbaudāmām izmaksām. Ar paziņojumu vai vienu izmēģinājuma projektu nepietiek."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "2026. gada jūnijā un jūlijā karstums radīja cita veida kopīgu ierobežojumu. Noteikumi, kas ierobežo upju sasilšanu un siltuma novadīšanu, izraisīja Francijas upju krastos esošo reaktoru pilnīgu vai daļēju nepieejamību. RTE jūnija beigās izmērīja faktiskās pieejamības zudumu līdz aptuveni 8 GW, bet ap jūlija vidu aptuveni 9 GW."
       ],
       "why": "Elektrotīklam ar daudziem līdzīgiem lieliem reaktoriem vajag pietiekamas rezerves, starpsavienojumus un aizvietojošu jaudu, lai segtu retus, bet lielus darbības pārtraukumus.",
-      "context": "Francija 2022. gadā nodrošināja nepārtrauktu elektroapgādi, un kodolenerģijas pieejamība vēlāk atjaunojās. RTE norāda, ka 2026. gada karstuma izraisītais ražošanas zudums bija ierobežots salīdzinājumā ar visa reaktoru parka izlaidi un Francija saglabāja pozitīvas sistēmas rezerves. Ietekme atšķiras atkarībā no objekta un dzesēšanas sistēmas."
+      "context": "Francija 2022. gadā nodrošināja nepārtrauktu elektroapgādi, un reaktoru parks atguvās. RTE ziņo par 74,0 % pieejamību un 373,0 TWh kodolenerģijas ražošanu 2025. gadā, kas ir tuvu pirmskrīzes līmenim. RTE norāda, ka 2026. gada karstuma izraisītais ražošanas zudums bija ierobežots salīdzinājumā ar visa reaktoru parka izlaidi un Francija saglabāja pozitīvas sistēmas rezerves. Ietekme atšķiras atkarībā no objekta un dzesēšanas sistēmas."
     },
     "grid-reserves": {
       "navTitle": "Tīkla rezerves",
@@ -153,7 +186,7 @@
       "title": "Apdrošināšana nesedz visu avārijas risku",
       "claim": "Operators vai tā apdrošinātājs sedz visas avārijas izmaksas.",
       "evidence": [
-        "Pārskatītā Parīzes konvencija nosaka operatora atbildības minimumu 700 miljonu eiro apmērā. Briseles sistēmā publiskie līdzekļi papildina pieejamo kompensāciju vismaz līdz 1,5 miljardiem eiro. Vācijā noteikumi ir stingrāki: operatora atbildība principā ir neierobežota, bet obligātais finansiālais nodrošinājums ir ierobežots līdz 2,5 miljardiem eiro."
+        "Pārskatītā Parīzes konvencija nosaka operatora atbildības minimumu 700 miljonu eiro apmērā. Briseles sistēmā publiskie līdzekļi papildina pieejamo kompensāciju vismaz līdz 1,5 miljardiem eiro. Pašreizējie Vācijas noteikumi pieprasa finansiālu nodrošinājumu līdz 2,5 miljardiem eiro."
       ],
       "why": "Iepriekš nodrošinātā summa nav tas pats, kas finansiālie zaudējumi, ko var radīt smaga reģionāla avārija; daļu riska joprojām uzņemas valsts un sabiedrība.",
       "context": "Valstu noteikumi atšķiras, un 700 miljoni eiro ir minimums, nevis vispārējs maksimums. Stingra un operatoram novirzīta atbildība prasītājiem nosaka vienu atbildīgo operatoru, un valstis var prasīt lielāku segumu."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "6.4.2.4. sadaļā aplūkots būvniecības ilgums, projektu izmaksu pārsniegumi, sākotnējie ieguldījumi un reģionālie pretpiemēri.",
     "iea-new-era": "Kopsavilkumā aplūkota finansēšana, īstenošanas risks, degvielas cikla koncentrācija un nosacīti SMR scenāriji.",
     "iea-secure-transitions": "Kopsavilkumā esošo reaktoru ekspluatācijas laika pagarināšanas ekonomika vērtēta atsevišķi no jaunas būvniecības.",
-    "rte-france-2022": "Kodolenerģijas sadaļā norādīta reaktoru parka 54% pieejamība, salīdzinājums ar 2015.–2019. gadu, cēloņi un ietekme uz sistēmu.",
+    "rte-france-2022": "Kodolenerģijas sadaļā norādīta reaktoru parka 54% pieejamība 2022. gadā, 74,0 % 2025. gadā, 373,0 TWh ražošana 2025. gadā, kā arī cēloņi un ietekme uz sistēmu.",
     "rte-france-h1-2026": "PDF 22.–23. lpp. pēc 10. attēla aplūkots jūnija–jūlija karstuma izraisītais faktiskās kodolenerģijas pieejamības zudums, siltuma novadīšanas ierobežojumi un sistēmas jaudas rezerves.",
     "iaea-pris": "Dati par reaktoru pieejamību pasaulē. Skatīts 2026. gada 16. jūlijā.",
     "euratom-market-2025": "ES urāna izcelsme, konversijas, bagātināšanas un degvielas izgatavošanas neaizsargātība, kā arī enerģētikas uzņēmumu krājumi. Skatīts 2026. gada 16. jūlijā.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Zinātniskā pielikuma A 76. punktā reģistrēta piesardzības un plānotā evakuācija un izskaidrots aptuvenais kopskaits.",
     "who-fukushima-health-2016": "Sabiedrības veselības sadaļā radiācijas ietekme nošķirta no evakuācijas un pārvietošanas sociālajām un veselības sekām.",
     "nea-liability-2022": "Paskaidro 700 miljonu eiro operatora atbildības minimumu un publiskā finansējuma līmeņus, kas palielina pieejamo kompensāciju vismaz līdz 1,5 miljardiem eiro.",
-    "bundestag-liability-2010": "PDF 8.–10. lpp. paskaidrota Vācijas neierobežotā juridiskā atbildība, 2,5 miljardu eiro finansiālais nodrošinājums un maksātnespējas radītais iztrūkums.",
+    "bundestag-liability-2010": "9. sadaļā noteikts obligāts reaktoru finansiālais nodrošinājums līdz 2,5 miljardiem eiro.",
     "eca-decommissioning-2016": "72.–85. un 113.–115. punktā dokumentētas pārskatītas izmaksu aplēses un finansējuma iztrūkums, neiekļaujot galīgo apglabāšanu."
   }
 }

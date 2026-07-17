@@ -4,8 +4,8 @@
   "name": "Norsk bokmål",
   "meta": {
     "title": "Kjernekraft er ikke løsningen",
-    "description": "Kildebelagte grunner til at ny kjernekraft ikke bør være førstevalget for klimainvesteringer.",
-    "ogDescription": "En kildebelagt begrunnelse mot ny kjernekraft som førstevalg for klimainvesteringer."
+    "description": "En kildebasert vurdering av byggetid, kostnader, systemverdi og risiko ved nye reaktorer i Europa og Nord-Amerika.",
+    "ogDescription": "Bør nye reaktorer prioriteres i klimapolitikken? En rettferdig vurdering av byggetid, kostnader, systemverdi og risiko."
   },
   "ui": {
     "skipToContent": "Gå til hovedinnholdet",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Hele den gjennomgåtte teksten og alle kildene finnes i faktasjekkdokumentet.",
     "factCheckLink": "Åpne faktasjekkdokumentet",
     "scopeHeading": "Avgrensning",
-    "argumentsHeading": "Problemer med ny kjernekraft",
-    "argumentsIntroduction": "Fakta kommer først. Deretter gir hvert kort vår konklusjon og det viktigste forbeholdet.",
-    "claim": "Påstanden",
+    "argumentsHeading": "Hele dokumentasjonsgrunnlaget",
+    "argumentsIntroduction": "Byggetid og finansiering er kjernen i argumentet. De øvrige kortene undersøker systemspørsmål, langsiktige forpliktelser og ytterligere risiko.",
+    "claim": "Beslutningsfaktor",
+    "coreArgument": "Hovedargument",
     "why": "Hvorfor dette er viktig for nye anlegg",
     "context": "Dette bør tas med i vurderingen",
     "sources": "Kilder",
@@ -49,10 +50,42 @@
     "correctionSource": "Foreslått kilde eller rettelse:"
   },
   "page": {
-    "title": "Kjernekraft er ikke løsningen.",
-    "introduction": "Kjernekraft produserer strøm med lave karbonutslipp. I noen tilfeller er det økonomisk fornuftig å holde en eksisterende reaktor i drift. Å bygge et nytt anlegg reiser andre spørsmål. Når begynner det å produsere? Hva vil det koste? Hvem bærer den økonomiske risikoen? Og hvordan skal brenselforsyning, avfall og sikkerhetskrav håndteres? Ut fra disse kriteriene bør ikke ny kjernekraft være førstevalget i klimapolitikken. Her er våre grunner.",
+    "title": "Nye reaktorer bør ikke komme først i klimapolitikken.",
+    "introduction": "Kjernekraft produserer strøm med lave karbonutslipp. Det kan også være fornuftig å holde en trygg eksisterende reaktor i drift. Nybygg er en annen beslutning: Når kommer strømmen, hva vil den koste da, og hvem bærer risikoen hvis prosjektet blir forsinket eller overskrider budsjettet? Denne siden forklarer hvorfor den tilgjengelige dokumentasjonen ikke støtter at nye reaktorer automatisk skal prioriteres i Europa og Nord-Amerika.",
     "scope": "Her er vi opptatt av utbygging, særlig nye reaktorer i Europa og Nord-Amerika. Vi hevder ikke at kjernekraft har høye karbonutslipp, eller at alle eksisterende reaktorer bør stenges nå. Videre drift og levetidsforlengelser må vurderes fra sak til sak.",
-    "method": "Vi argumenterer for at Europa ikke bør prioritere nye reaktorer som klimatiltak. Vi anerkjenner at kjernekraft har lave utslipp gjennom livsløpet, og at noen eksisterende anlegg er verdt å holde i drift. Hvert argument viser til dokumentasjonen det bygger på, sier hvor og når det gjelder, og forklarer konklusjonen vår. Vi tar også med fakta som taler mot vårt syn. Gi oss beskjed hvis en kilde er feil eller utdatert."
+    "method": "Vi argumenterer for at Europa ikke bør prioritere nye reaktorer som klimatiltak. Vi anerkjenner at kjernekraft har lave utslipp gjennom livsløpet, og at noen eksisterende anlegg er verdt å holde i drift. Hvert argument viser til dokumentasjonen det bygger på, sier hvor og når det gjelder, og forklarer konklusjonen vår. Vi tar også med fakta som taler mot vårt syn. Gi oss beskjed hvis en kilde er feil eller utdatert.",
+    "summary": {
+      "heading": "Saken på 60 sekunder",
+      "introduction": "Kjernekraft kan være en del av et kraftsystem med lave utslipp. Det betyr ikke at en ny reaktor er den beste neste investeringen. Tre spørsmål er viktigst.",
+      "points": [
+        "Tid: En reaktor kutter først utslipp etter at den leverer strøm til nettet. Ferdigstillelsesdatoen er derfor viktig for klimamålene.",
+        "Kostnad og risiko: Nye anlegg trenger mye kapital lenge før de gir inntekter. Forsinkelser øker finansieringskostnadene og tvinger fram en beslutning om hvem som betaler overskridelsene.",
+        "Alternativer: En rettferdig sammenligning må bruke samme budsjett, målår og krav til forsyningssikkerhet når hele kraftsystemer sammenlignes."
+      ]
+    },
+    "balance": {
+      "heading": "Argumentene for kjernekraft",
+      "text": "Kjernekraft har reelle fordeler som må inngå i en rettferdig vurdering.",
+      "strengths": [
+        "Utslippene av klimagasser gjennom hele livsløpet er lave.",
+        "Reaktorer leverer strøm som i stor grad er uavhengig av været, og har ofte høy årlig tilgjengelighet.",
+        "Arealbruken er relativt lav i forhold til mengden strøm som produseres.",
+        "Uran er kompakt og enklere å lagre enn naturgass."
+      ],
+      "position": "Vi bestrider ikke disse fordelene. Spørsmålet er om de oppveier byggetiden, finansieringsrisikoen og de langsiktige forpliktelsene ved et bestemt nybygg, og om prosjektet gjør det bedre enn realistiske alternativer."
+    },
+    "test": {
+      "heading": "Når kjernekraft kan være fornuftig",
+      "text": "Kjernekraft kan være et rimelig valg når forholdene på et bestemt sted ligger til rette for det.",
+      "criteria": [
+        "Et trygt eksisterende anlegg kan fortsette driften til en akseptabel kostnad.",
+        "Et land bygger gjentatte ganger den samme utprøvde konstruksjonen med kvalifiserte arbeidstakere, etablerte leverandører og en erfaren tilsynsmyndighet.",
+        "En uavhengig sammenligning av hele kraftsystemet viser at reaktoren kan nå klimamålet i tide og til en konkurransedyktig totalkostnad.",
+        "Finansiering, ansvar, brenselforsyning, avvikling og avfallshåndtering er ordnet på en åpen måte for hele levetiden."
+      ],
+      "changeHeading": "Hva ville endret vårt syn?",
+      "changeText": "Vi ville vurdert saken på nytt dersom en repeterbar serie sammenlignbare nybygg i Europa eller Nord-Amerika i hovedsak ble ferdigstilt innenfor offentliggjorte budsjetter og tidsplaner, og rettferdige systemsammenligninger viste en tidsmessig fordel. SMR-er bør på samme måte vurderes ut fra flere ferdigstilte prosjekter med etterprøvbare kostnader. En kunngjøring eller ett pilotprosjekt er ikke nok."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Varmen ga en annen felles begrensning i juni og juli 2026. Grenseverdier for oppvarming av elver og termiske utslipp førte til at franske reaktorer ved elver var helt eller delvis utilgjengelige. RTE målte et effektivt tilgjengelighetstap på opptil rundt 8 GW i slutten av juni og rundt 9 GW ved midten av juli."
       ],
       "why": "Et strømnett med mange like, store reaktorer trenger tilstrekkelige reserver, overføringsforbindelser og erstatningskraft til å dekke sjeldne, men omfattende utfall.",
-      "context": "Frankrike opprettholdt strømforsyningen i 2022, og tilgjengeligheten i reaktorparken tok seg senere opp igjen. RTE sier at produksjonstapet knyttet til varmen i 2026 var begrenset sammenlignet med parkens samlede produksjon, og at Frankrike opprettholdt positive marginer. Hvor utsatt et anlegg er, varierer med plassering og kjølesystem."
+      "context": "Frankrike opprettholdt strømforsyningen i 2022, og reaktorparken hentet seg inn igjen. RTE oppgir 74,0 % tilgjengelighet og 373,0 TWh kjernekraftproduksjon i 2025, nær nivået før krisen. RTE sier at produksjonstapet knyttet til varmen i 2026 var begrenset sammenlignet med parkens samlede produksjon, og at Frankrike opprettholdt positive marginer. Hvor utsatt et anlegg er, varierer med plassering og kjølesystem."
     },
     "grid-reserves": {
       "navTitle": "Nettreserver",
@@ -153,7 +186,7 @@
       "title": "Forsikringen dekker ikke hele ulykkesrisikoen",
       "claim": "Operatøren eller forsikringsselskapet bærer alle kostnadene ved en ulykke.",
       "evidence": [
-        "Den reviderte Pariskonvensjonen fastsetter operatørens ansvar til minst 700 millioner euro. Under Brussel-systemet supplerer offentlige midler den tilgjengelige erstatningen til minst 1,5 milliarder euro. Tyskland er strengere: Operatørens ansvar er i prinsippet ubegrenset, men den obligatoriske økonomiske sikkerheten er begrenset til 2,5 milliarder euro."
+        "Den reviderte Pariskonvensjonen fastsetter operatørens ansvar til minst 700 millioner euro. Under Brussel-systemet supplerer offentlige midler den tilgjengelige erstatningen til minst 1,5 milliarder euro. Gjeldende tyske regler krever økonomisk sikkerhet på opptil 2,5 milliarder euro."
       ],
       "why": "Beløpet som er sikret på forhånd, er ikke det samme som det økonomiske tapet en alvorlig regional ulykke kan skape; staten og samfunnet beholder en del av risikoen.",
       "context": "Nasjonale regler varierer, og 700 millioner euro er et minimum, ikke et universelt maksimum. Objektivt og kanalisert ansvar gir skadelidte én ansvarlig operatør, og stater kan kreve større dekning."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Del 6.4.2.4 dekker byggetider, prosjektoverskridelser, forhåndsinvesteringer og regionale moteksempler.",
     "iea-new-era": "Sammendraget dekker finansiering, gjennomføringsrisiko, konsentrasjon i brenselskretsløpet og betingede SMR-scenarioer.",
     "iea-secure-transitions": "Sammendraget vurderer økonomien i å forlenge levetiden til eksisterende reaktorer separat fra nybygg.",
-    "rte-france-2022": "Kjernekraftdelen oppgir 54 % tilgjengelighet i reaktorparken, sammenligningen med 2015–2019, årsakene og utfallet for kraftsystemet.",
+    "rte-france-2022": "Kjernekraftdelen oppgir 54 % tilgjengelighet i reaktorparken i 2022, 74,0 % i 2025, 373,0 TWh produksjon i 2025, årsakene og virkningene for kraftsystemet.",
     "rte-france-h1-2026": "PDF s. 22–23, etter figur 10, dekker tapet av faktisk tilgjengelig kjernekraft på grunn av varmen i juni–juli, grensene for termiske utslipp og systemmarginene.",
     "iaea-pris": "Globale data for reaktortilgjengelighet. Åpnet 16. juli 2026.",
     "euratom-market-2025": "Opprinnelsen til uran i EU, sårbarheter innen konvertering, anrikning og brenselsproduksjon samt kraftselskapenes lagre. Åpnet 16. juli 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Vitenskapelig vedlegg A, avsnitt 76, registrerer forebyggende og planlagt evakuering og forklarer det omtrentlige antallet.",
     "who-fukushima-health-2016": "Folkehelsedelen skiller strålingseffekter fra de sosiale og helsemessige konsekvensene av evakuering og flytting.",
     "nea-liability-2022": "Forklarer operatørens minimum på 700 millioner euro og de offentlige nivåene som øker den tilgjengelige erstatningen til minst 1,5 milliarder euro.",
-    "bundestag-liability-2010": "PDF s. 8–10 forklarer Tysklands ubegrensede juridiske ansvar, den økonomiske sikkerheten på 2,5 milliarder euro og gapet ved insolvens.",
+    "bundestag-liability-2010": "Paragraf 9 fastsetter obligatorisk økonomisk sikkerhet for reaktorer på opptil 2,5 milliarder euro.",
     "eca-decommissioning-2016": "Avsnitt 72–85 og 113–115 dokumenterer reviderte kostnadsanslag og finansieringsgapet, uten endelig deponering."
   }
 }

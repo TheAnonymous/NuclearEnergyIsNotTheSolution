@@ -4,8 +4,8 @@
   "name": "Italiano",
   "meta": {
     "title": "L’energia nucleare non è la soluzione",
-    "description": "Ragioni documentate per cui il nuovo nucleare non dovrebbe essere la scelta scontata per gli investimenti sul clima.",
-    "ogDescription": "Un’analisi documentata contro il nuovo nucleare come scelta scontata per gli investimenti sul clima."
+    "description": "Un’analisi documentata dei tempi di costruzione, dei costi, del valore per il sistema e dei rischi dei nuovi reattori in Europa e Nord America.",
+    "ogDescription": "I nuovi reattori dovrebbero avere la priorità nella politica climatica? Un’analisi equilibrata dei tempi, dei costi, del valore per il sistema e dei rischi."
   },
   "ui": {
     "skipToContent": "Vai al contenuto principale",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Il documento di verifica contiene il testo completo rivisto e tutte le fonti.",
     "factCheckLink": "Apri il documento di verifica",
     "scopeHeading": "Ambito",
-    "argumentsHeading": "Problemi del nuovo nucleare",
-    "argumentsIntroduction": "Prima i fatti. Ogni scheda presenta poi la nostra conclusione e la riserva più importante.",
-    "claim": "L’affermazione",
+    "argumentsHeading": "Il dossier completo con dati e fonti",
+    "argumentsIntroduction": "I tempi di costruzione e il finanziamento sono gli argomenti centrali. Le altre schede esaminano questioni di sistema, obblighi a lungo termine e rischi aggiuntivi.",
+    "claim": "Fattore decisionale",
+    "coreArgument": "Argomento centrale",
     "why": "Perché è importante per le nuove centrali",
     "context": "Cosa tenere presente",
     "sources": "Fonti",
@@ -49,10 +50,42 @@
     "correctionSource": "Fonte o correzione proposta:"
   },
   "page": {
-    "title": "L’energia nucleare non è la soluzione.",
-    "introduction": "L’energia nucleare produce elettricità a basse emissioni di carbonio. In alcuni casi, mantenere in funzione un reattore esistente ha senso dal punto di vista economico. Costruire una nuova centrale è un’altra questione. Quando inizierà a produrre? Quanto costerà? Chi sosterrà il rischio finanziario? Come saranno gestiti l’approvvigionamento del combustibile, i rifiuti e le esigenze di sicurezza? Sulla base di questi criteri, il nuovo nucleare non dovrebbe essere la scelta scontata per il clima. Ecco le nostre ragioni.",
+    "title": "I nuovi reattori non dovrebbero avere la priorità nella politica climatica.",
+    "introduction": "L’energia nucleare produce elettricità a basse emissioni di carbonio. Può anche avere senso mantenere in funzione un reattore esistente sicuro. Una nuova costruzione è una decisione diversa: quando arriverà l’elettricità, quanto sarà costata a quel punto e chi sosterrà il rischio se il progetto sarà in ritardo o supererà il budget? Questo sito spiega perché le prove disponibili non giustificano una priorità automatica per i nuovi reattori in Europa e Nord America.",
     "scope": "Qui ci occupiamo dell’espansione, in particolare dei nuovi reattori in Europa e Nord America. Non sosteniamo che l’energia nucleare abbia elevate emissioni di carbonio o che ogni reattore esistente debba chiudere subito. La prosecuzione dell’esercizio e le estensioni della vita utile richiedono una valutazione caso per caso.",
-    "method": "Riteniamo che l’Europa non debba fare dei nuovi reattori una priorità climatica. Riconosciamo che l’energia nucleare ha basse emissioni nell’intero ciclo di vita e che vale la pena mantenere in funzione alcune centrali esistenti. Ogni argomento rimanda alle fonti su cui si basa, indica dove e quando si applica e spiega la nostra conclusione. Riportiamo anche fatti contrari alla nostra posizione. Se una fonte è errata o non aggiornata, segnalatecelo."
+    "method": "Riteniamo che l’Europa non debba fare dei nuovi reattori una priorità climatica. Riconosciamo che l’energia nucleare ha basse emissioni nell’intero ciclo di vita e che vale la pena mantenere in funzione alcune centrali esistenti. Ogni argomento rimanda alle fonti su cui si basa, indica dove e quando si applica e spiega la nostra conclusione. Riportiamo anche fatti contrari alla nostra posizione. Se una fonte è errata o non aggiornata, segnalatecelo.",
+    "summary": {
+      "heading": "L’argomento in 60 secondi",
+      "introduction": "L’energia nucleare può far parte di un sistema elettrico a basse emissioni di carbonio. Ciò non significa che un nuovo reattore sia il miglior investimento successivo. Tre domande contano più di tutte.",
+      "points": [
+        "Tempo: Un reattore riduce le emissioni solo dopo aver iniziato a fornire elettricità alla rete. La data di completamento è quindi rilevante per gli obiettivi climatici.",
+        "Costi e rischio: Le nuove centrali richiedono grandi capitali molto prima di produrre ricavi. I ritardi aumentano i costi di finanziamento e impongono di decidere chi pagherà gli sforamenti.",
+        "Alternative: Un confronto equo deve mettere a confronto sistemi elettrici completi con lo stesso budget, lo stesso anno obiettivo e lo stesso standard di affidabilità."
+      ]
+    },
+    "balance": {
+      "heading": "Le ragioni a favore dell’energia nucleare",
+      "text": "L’energia nucleare presenta vantaggi reali che una valutazione equilibrata deve considerare.",
+      "strengths": [
+        "Le sue emissioni di gas serra nell’intero ciclo di vita sono basse.",
+        "I reattori forniscono elettricità in gran parte indipendente dalle condizioni meteorologiche e spesso raggiungono un’elevata disponibilità annua.",
+        "Il loro uso del suolo è relativamente basso rispetto alla quantità di elettricità generata.",
+        "L’uranio è compatto e più facile da stoccare del gas naturale."
+      ],
+      "position": "Non contestiamo questi vantaggi. La domanda è se superino i tempi di costruzione, il rischio finanziario e gli obblighi a lungo termine di uno specifico nuovo progetto e se quel progetto dia risultati migliori rispetto ad alternative realistiche."
+    },
+    "test": {
+      "heading": "Quando l’energia nucleare può avere senso",
+      "text": "L’energia nucleare può essere una scelta ragionevole quando le condizioni di un sito specifico sono adatte.",
+      "criteria": [
+        "Una centrale esistente sicura può continuare a funzionare a un costo accettabile.",
+        "Un paese costruisce ripetutamente lo stesso progetto collaudato con lavoratori qualificati, fornitori consolidati e un’autorità di regolamentazione esperta.",
+        "Un confronto indipendente dell’intero sistema mostra che il reattore può raggiungere l’obiettivo climatico nei tempi previsti e a un costo totale competitivo.",
+        "Finanziamento, responsabilità, approvvigionamento del combustibile, disattivazione e smaltimento dei rifiuti sono organizzati in modo trasparente per l’intera vita utile."
+      ],
+      "changeHeading": "Che cosa cambierebbe la nostra valutazione?",
+      "changeText": "Rivedremmo la nostra valutazione se una serie replicabile di nuovi progetti comparabili in Europa o Nord America fosse completata in linea generale entro i budget e i tempi pubblicati e se confronti equi tra sistemi mostrassero un vantaggio tempestivo. Anche gli SMR dovrebbero essere giudicati sulla base di diversi progetti completati con costi verificabili. Un annuncio o un singolo progetto pilota non bastano."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Il caldo ha imposto un altro vincolo comune nel giugno e luglio 2026. I limiti al riscaldamento dei fiumi e agli scarichi termici hanno reso alcuni reattori francesi lungo i fiumi totalmente o parzialmente indisponibili. RTE ha misurato una perdita di disponibilità effettiva fino a circa 8 GW a fine giugno e di circa 9 GW intorno alla metà di luglio."
       ],
       "why": "Una rete con molti grandi reattori simili ha bisogno di riserve, interconnessioni e capacità di riserva sufficienti a coprire interruzioni rare ma estese.",
-      "context": "Nel 2022 la Francia ha mantenuto la fornitura di elettricità e in seguito la disponibilità del parco nucleare si è ripresa. RTE afferma che nel 2026 la perdita di produzione legata al caldo è rimasta limitata rispetto alla produzione totale del parco e che la Francia ha conservato margini positivi. Il grado di esposizione varia a seconda del sito e del sistema di raffreddamento."
+      "context": "Nel 2022 la Francia ha mantenuto la fornitura di elettricità e in seguito il parco nucleare si è ripreso. RTE indica per il 2025 una disponibilità del 74,0% e una produzione nucleare di 373,0 TWh, vicine ai livelli precedenti alla crisi. Secondo RTE, nel 2026 la perdita di produzione legata al caldo è rimasta limitata rispetto alla produzione totale del parco e la Francia ha conservato margini positivi. Il grado di esposizione varia a seconda del sito e del sistema di raffreddamento."
     },
     "grid-reserves": {
       "navTitle": "Riserve di rete",
@@ -153,7 +186,7 @@
       "title": "La polizza assicurativa non copre l’intero rischio di incidente",
       "claim": "L’esercente o il suo assicuratore sostiene tutti i costi di un incidente.",
       "evidence": [
-        "La convenzione di Parigi riveduta fissa la responsabilità dell’esercente ad almeno 700 milioni di euro. Nel sistema di Bruxelles, i fondi pubblici integrano il risarcimento disponibile fino ad almeno 1,5 miliardi di euro. La Germania è più rigorosa: la responsabilità dell’esercente è in linea di principio illimitata, ma la garanzia finanziaria obbligatoria è limitata a 2,5 miliardi di euro."
+        "La convenzione di Parigi riveduta fissa la responsabilità dell’esercente ad almeno 700 milioni di euro. Nel sistema di Bruxelles, i fondi pubblici integrano il risarcimento disponibile fino ad almeno 1,5 miliardi di euro. Le norme tedesche vigenti richiedono una garanzia finanziaria fino a 2,5 miliardi di euro."
       ],
       "why": "La somma garantita in anticipo non equivale alla perdita finanziaria che potrebbe causare un grave incidente regionale; lo Stato e la società conservano una parte del rischio.",
       "context": "Le norme nazionali variano e 700 milioni di euro sono un minimo, non un massimo universale. La responsabilità oggettiva e canalizzata offre a chi chiede un risarcimento un unico esercente responsabile, e gli Stati possono richiedere una copertura maggiore."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "La sezione 6.4.2.4 tratta i tempi di costruzione, gli sforamenti dei progetti, l’investimento iniziale e i controesempi regionali.",
     "iea-new-era": "La sintesi tratta il finanziamento, il rischio di realizzazione, la concentrazione del ciclo del combustibile e gli scenari condizionati per gli SMR.",
     "iea-secure-transitions": "La sintesi valuta gli aspetti economici dell’estensione dei reattori esistenti separatamente dalle nuove costruzioni.",
-    "rte-france-2022": "La sezione sul nucleare indica una disponibilità del parco del 54 %, il confronto con il 2015–2019, le cause e l’esito per il sistema elettrico.",
+    "rte-france-2022": "La sezione sul nucleare indica una disponibilità del parco del 54% nel 2022 e del 74,0% nel 2025, una produzione di 373,0 TWh nel 2025, le cause e gli effetti sul sistema elettrico.",
     "rte-france-h1-2026": "PDF pp. 22–23, dopo la figura 10, tratta la perdita di disponibilità nucleare effettiva legata al caldo in giugno e luglio, i limiti agli scarichi termici e i margini del sistema.",
     "iaea-pris": "Dati globali sulla disponibilità dei reattori. Consultato il 16 luglio 2026.",
     "euratom-market-2025": "Origine dell’uranio dell’UE, vulnerabilità nella conversione, nell’arricchimento e nella fabbricazione del combustibile, e scorte delle aziende energetiche. Consultato il 16 luglio 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "L’allegato scientifico A, paragrafo 76, registra le evacuazioni precauzionali e deliberate e spiega il totale approssimativo.",
     "who-fukushima-health-2016": "La sezione sulla sanità pubblica distingue gli effetti delle radiazioni dalle conseguenze sociali e sanitarie dell’evacuazione e del trasferimento.",
     "nea-liability-2022": "Spiega il minimo di 700 milioni di euro per l’esercente e le quote pubbliche che portano il risarcimento disponibile ad almeno 1,5 miliardi di euro.",
-    "bundestag-liability-2010": "Le pp. 8–10 del PDF spiegano la responsabilità legale illimitata della Germania, la garanzia finanziaria di 2,5 miliardi di euro e il divario in caso di insolvenza.",
+    "bundestag-liability-2010": "Il § 9 stabilisce per i reattori una garanzia finanziaria obbligatoria fino a 2,5 miliardi di euro.",
     "eca-decommissioning-2016": "I paragrafi 72–85 e 113–115 documentano le stime dei costi riviste e il deficit di finanziamento, escluso lo smaltimento definitivo."
   }
 }

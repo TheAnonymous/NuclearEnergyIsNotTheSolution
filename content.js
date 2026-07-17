@@ -1,10 +1,14 @@
 globalThis.SITE_CONTENT = {
-  schemaVersion: 2,
-  reviewedAt: "2026-07-16",
+  schemaVersion: 3,
+  reviewedAt: "2026-07-17",
   siteUrl: "https://nuclearenergyisnotthesolution.com",
   repository: {
     url: "https://github.com/TheAnonymous/NuclearEnergyIsNotTheSolution",
     issuesUrl: "https://github.com/TheAnonymous/NuclearEnergyIsNotTheSolution/issues/new"
+  },
+  sections: {
+    summaryTargets: ["cost-and-finance", "construction-time", "decision-test"],
+    balanceSources: ["iea-new-era", "ipcc-ar6-nuclear"]
   },
   sources: {
     "ipcc-ar6-nuclear": {
@@ -20,8 +24,8 @@ globalThis.SITE_CONTENT = {
       url: "https://www.iea.org/reports/nuclear-power-and-secure-energy-transitions/executive-summary"
     },
     "rte-france-2022": {
-      title: "RTE, French Annual Electricity Review 2022",
-      url: "https://analysesetdonnees.rte-france.com/en/electricity-review-keyfindings"
+      title: "RTE, French Annual Electricity Review 2025",
+      url: "https://analysesetdonnees.rte-france.com/en/annual-review-2025/generation"
     },
     "rte-france-h1-2026": {
       title: "RTE, First-Half 2026 Electricity System Review",
@@ -108,8 +112,8 @@ globalThis.SITE_CONTENT = {
       url: "https://www.oecd-nea.org/jcms/pl_63006/new-treaties-to-strengthen-rights-of-people-affected-by-nuclear-accidents"
     },
     "bundestag-liability-2010": {
-      title: "German Bundestag Research Services, Nuclear liability and financial security (2010)",
-      url: "https://www.bundestag.de/resource/blob/412752/5782d652a8e25945c65d84744d314b88/WD-3-330-10-pdf.pdf"
+      title: "German Federal Ministry of Justice, Section 9 of the Nuclear Financial Security Ordinance",
+      url: "https://www.gesetze-im-internet.de/atdeckv_1977/__9.html"
     },
     "eca-decommissioning-2016": {
       title: "European Court of Auditors, EU nuclear decommissioning assistance programmes (2016)",
@@ -119,6 +123,7 @@ globalThis.SITE_CONTENT = {
   cards: [
     {
       id: "cost-and-finance",
+      core: true,
       image: {
         src: "/assets/images/editorial/cost.avif",
         fallback: "/assets/images/editorial/cost.webp",
@@ -129,6 +134,7 @@ globalThis.SITE_CONTENT = {
     },
     {
       id: "construction-time",
+      core: true,
       image: {
         src: "/assets/images/editorial/time.avif",
         fallback: "/assets/images/editorial/time.webp",

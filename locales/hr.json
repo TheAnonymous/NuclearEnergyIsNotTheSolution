@@ -4,8 +4,8 @@
   "name": "Hrvatski",
   "meta": {
     "title": "Nuklearna energija nije rješenje",
-    "description": "Razlozi potkrijepljeni izvorima zbog kojih nove nuklearne elektrane ne bi trebale biti prvi izbor za ulaganja u zaštitu klime.",
-    "ogDescription": "Izvorima potkrijepljeni argumenti protiv toga da nove nuklearne elektrane postanu prvi izbor za ulaganja u zaštitu klime."
+    "description": "Izvorima potkrijepljen pregled vremena izgradnje, troškova, vrijednosti za sustav i rizika novih reaktora u Europi i Sjevernoj Americi.",
+    "ogDescription": "Trebaju li novi reaktori imati prednost u klimatskoj politici? Uravnotežen pregled vremena izgradnje, troškova, vrijednosti za sustav i rizika."
   },
   "ui": {
     "skipToContent": "Prijeđi na glavni sadržaj",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Cijeli pregledani tekst i svi izvori dostupni su u dokumentu za provjeru činjenica.",
     "factCheckLink": "Otvori dokument za provjeru činjenica",
     "scopeHeading": "Opseg",
-    "argumentsHeading": "Problemi novih nuklearnih elektrana",
-    "argumentsIntroduction": "Činjenice su na prvome mjestu. Svaka kartica zatim donosi naš zaključak i najvažniju napomenu.",
-    "claim": "Tvrdnja",
+    "argumentsHeading": "Cjeloviti dosje s dokazima",
+    "argumentsIntroduction": "Vrijeme izgradnje i financiranje ključni su argumenti. Ostale kartice razmatraju pitanja sustava, dugoročne obveze i dodatne rizike.",
+    "claim": "Čimbenik pri odlučivanju",
+    "coreArgument": "Ključni argument",
     "why": "Važnost za nove projekte",
     "context": "Što treba imati na umu",
     "sources": "Izvori",
@@ -49,10 +50,42 @@
     "correctionSource": "Predloženi izvor ili ispravak:"
   },
   "page": {
-    "title": "Nuklearna energija nije rješenje.",
-    "introduction": "Nuklearne elektrane proizvode električnu energiju s niskim emisijama ugljika. U nekim slučajevima nastavak rada postojećeg reaktora ima ekonomskog smisla. Izgradnja nove elektrane zasebno je pitanje. Moramo znati kada će početi proizvoditi, koliko će stajati, tko će snositi financijski rizik te kako će biti osigurana opskrba gorivom, zbrinut otpad i ispunjeni sigurnosni zahtjevi. Prema tim mjerilima nove nuklearne elektrane ne bi trebale biti prvi izbor klimatske politike. Ovo su naši razlozi.",
+    "title": "Novi reaktori ne bi trebali biti prvi izbor klimatske politike.",
+    "introduction": "Nuklearne elektrane proizvode električnu energiju s niskim emisijama ugljika. Razumno može biti i zadržati siguran postojeći reaktor u pogonu. Nova izgradnja drukčija je odluka: Kada će električna energija biti dostupna, koliko će do tada stajati i tko snosi rizik ako projekt kasni ili prekorači proračun? Ova stranica objašnjava zašto dostupni dokazi ne podupiru automatsko davanje prednosti novim reaktorima u Europi i Sjevernoj Americi.",
     "scope": "Ovdje se bavimo širenjem nuklearne energetike, osobito novim reaktorima u Europi i Sjevernoj Americi. Ne tvrdimo da nuklearna energija ima visoke emisije ugljika niti da sada treba zatvoriti svaki postojeći reaktor. Nastavak rada i produljenje radnog vijeka zahtijevaju zasebnu procjenu svakog pojedinog slučaja.",
-    "method": "Tvrdimo da Europa nove reaktore ne bi trebala odrediti kao prioritet klimatske politike. Prihvaćamo da nuklearna energija ima niske emisije tijekom cijelog životnog ciklusa i da neke postojeće elektrane vrijedi zadržati u pogonu. Svaki argument vodi do izvornih dokaza, navodi gdje i kada vrijedi te objašnjava naš zaključak. Uključujemo i činjenice koje ne idu u prilog našem stajalištu. Ako je neki izvor pogrešan ili zastario, obavijestite nas."
+    "method": "Tvrdimo da Europa nove reaktore ne bi trebala odrediti kao prioritet klimatske politike. Prihvaćamo da nuklearna energija ima niske emisije tijekom cijelog životnog ciklusa i da neke postojeće elektrane vrijedi zadržati u pogonu. Svaki argument vodi do izvornih dokaza, navodi gdje i kada vrijedi te objašnjava naš zaključak. Uključujemo i činjenice koje ne idu u prilog našem stajalištu. Ako je neki izvor pogrešan ili zastario, obavijestite nas.",
+    "summary": {
+      "heading": "Argument u 60 sekundi",
+      "introduction": "Nuklearna energija može biti dio elektroenergetskog sustava s niskim emisijama ugljika. To ne znači da je novi reaktor najbolja sljedeća investicija. Tri su pitanja najvažnija.",
+      "points": [
+        "Vrijeme: Reaktor smanjuje emisije tek kada počne isporučivati električnu energiju mreži. Datum završetka zato je važan za klimatske ciljeve.",
+        "Trošak i rizik: Nove elektrane trebaju mnogo kapitala znatno prije nego što počnu ostvarivati prihod. Kašnjenja povećavaju troškove financiranja i nameću odluku o tome tko plaća prekoračenja.",
+        "Alternative: Poštena usporedba mora usporediti cjelovite elektroenergetske sustave s istim proračunom, ciljnom godinom i standardom pouzdanosti."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenti u prilog nuklearnoj energiji",
+      "text": "Nuklearna energija ima stvarne prednosti koje pravedna procjena mora uzeti u obzir.",
+      "strengths": [
+        "Emisije stakleničkih plinova tijekom cijelog životnog ciklusa niske su.",
+        "Reaktori proizvode električnu energiju uglavnom neovisno o vremenskim prilikama i često postižu visoku godišnju raspoloživost.",
+        "Zauzimaju razmjerno malo zemljišta s obzirom na količinu proizvedene električne energije.",
+        "Uranij je kompaktan i lakše ga je skladištiti od prirodnog plina."
+      ],
+      "position": "Ne osporavamo te prednosti. Pitanje je nadmašuju li u konkretnom novom projektu vrijeme izgradnje, financijski rizik i dugoročne obveze te postiže li taj projekt bolje rezultate od realnih alternativa."
+    },
+    "test": {
+      "heading": "Kada nuklearna energija može imati smisla",
+      "text": "Nuklearna energija može biti razuman izbor kada su uvjeti na određenoj lokaciji odgovarajući.",
+      "criteria": [
+        "Sigurna postojeća elektrana može nastaviti s radom uz prihvatljiv trošak.",
+        "Država opetovano gradi isti provjereni projekt s kvalificiranim radnicima, etabliranim dobavljačima i iskusnim regulatorom.",
+        "Neovisna usporedba cijelog sustava pokazuje da reaktor može na vrijeme ispuniti klimatski cilj uz konkurentan ukupni trošak.",
+        "Financiranje, odgovornost, opskrba gorivom, razgradnja i zbrinjavanje otpada transparentno su uređeni za cijeli radni vijek."
+      ],
+      "changeHeading": "Što bi promijenilo našu procjenu?",
+      "changeText": "Preispitali bismo svoju procjenu ako bi se ponovljiva serija usporedivih novih projekata u Europi ili Sjevernoj Americi dovršila uglavnom unutar objavljenih proračuna i rokova, a poštene usporedbe sustava pokazale pravodobnu prednost. SMR također treba ocjenjivati prema više dovršenih projekata s provjerljivim troškovima. Najava ili jedan pilot-projekt nisu dovoljni."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Vrućina je u lipnju i srpnju 2026. donijela drugo zajedničko ograničenje. Pravila o zagrijavanju rijeka i toplinskim ispuštanjima uzrokovala su potpunu ili djelomičnu neraspoloživost francuskih reaktora uz rijeke. RTE je izmjerio gubitak raspoložive snage do približno 8 GW krajem lipnja i približno 9 GW oko sredine srpnja."
       ],
       "why": "Mreža s mnogo sličnih velikih reaktora treba dovoljno pričuve, međusustavnih veza i zamjenskih izvora kako bi pokrila rijetke, ali velike ispade.",
-      "context": "Francuska je 2022. održala opskrbu električnom energijom, a raspoloživost nuklearnih elektrana poslije se oporavila. RTE navodi da je gubitak proizvodnje zbog vrućine 2026. ostao ograničen u odnosu na ukupnu proizvodnju flote te da je Francuska zadržala pozitivnu rezervu snage. Opseg ograničenja razlikuje se ovisno o lokaciji i sustavu hlađenja."
+      "context": "Francuska je 2022. održala opskrbu električnom energijom, a nuklearna flota poslije se oporavila. RTE za 2025. navodi raspoloživost od 74,0 % i nuklearnu proizvodnju od 373,0 TWh, blizu razine prije krize. Prema RTE-u, gubitak proizvodnje zbog vrućine 2026. ostao je ograničen u odnosu na ukupnu proizvodnju flote te je Francuska zadržala pozitivnu rezervu snage. Opseg ograničenja razlikuje se ovisno o lokaciji i sustavu hlađenja."
     },
     "grid-reserves": {
       "navTitle": "Mrežna pričuva",
@@ -153,7 +186,7 @@
       "title": "Cjelokupan rizik nesreće nije obuhvaćen policom osiguranja",
       "claim": "Operator ili njegov osiguravatelj snosi svaki trošak nesreće.",
       "evidence": [
-        "Izmijenjena Pariška konvencija utvrđuje odgovornost operatora na najmanje €700 milijuna. Prema Bruxelleskom sustavu, javna sredstva dopunjuju raspoloživu naknadu do najmanje €1.5 milijardi. Njemačka je stroža: odgovornost operatora načelno je neograničena, ali obvezno financijsko jamstvo ograničeno je na €2.5 milijardi."
+        "Izmijenjena Pariška konvencija utvrđuje odgovornost operatora na najmanje €700 milijuna. Prema Bruxelleskom sustavu, javna sredstva dopunjuju raspoloživu naknadu do najmanje €1,5 milijardi. Važeća njemačka pravila zahtijevaju financijsko jamstvo do €2,5 milijardi."
       ],
       "why": "Iznos osiguran unaprijed nije jednak financijskom gubitku koji bi mogla prouzročiti teška regionalna nesreća; država i društvo zadržavaju dio rizika.",
       "context": "Nacionalna pravila razlikuju se, a €700 milijuna minimum je, a ne opći maksimum. Stroga odgovornost usmjerena na operatora daje podnositeljima zahtjeva jednog odgovornog operatora, a države mogu zahtijevati veće pokriće."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Odjeljak 6.4.2.4 obuhvaća vrijeme izgradnje, prekoračenja troškova i rokova, početna ulaganja te regionalne protuprimjere.",
     "iea-new-era": "Izvršni sažetak obuhvaća financiranje, rizik provedbe, koncentraciju gorivnog ciklusa i uvjetne scenarije za SMR-ove.",
     "iea-secure-transitions": "Izvršni sažetak zasebno od nove izgradnje procjenjuje ekonomsku opravdanost produljenja rada postojećih reaktora.",
-    "rte-france-2022": "Odjeljak o nuklearnoj energiji navodi raspoloživost flote od 54 %, usporedbu s razdobljem 2015–2019, uzroke i ishod za sustav.",
+    "rte-france-2022": "Odjeljak o nuklearnoj energiji navodi raspoloživost flote od 54 % u 2022. i 74,0 % u 2025., proizvodnju od 373,0 TWh u 2025., uzroke i učinke na sustav.",
     "rte-france-h1-2026": "PDF str. 22–23, nakon slike 10, obuhvaća gubitak raspoložive snage nuklearnih elektrana zbog vrućine u lipnju i srpnju, ograničenja toplinskih ispuštanja i rezerve sustava.",
     "iaea-pris": "Globalni podatci o raspoloživosti reaktora. Pristupljeno 16. srpnja 2026.",
     "euratom-market-2025": "Podrijetlo urana u EU-u, konverzija, obogaćivanje, ranjivosti proizvodnje goriva i zalihe energetskih poduzeća. Pristupljeno 16. srpnja 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Znanstveni prilog A, odlomak 76, bilježi preventivnu i namjernu evakuaciju te objašnjava približan ukupan broj.",
     "who-fukushima-health-2016": "Odjeljak o javnom zdravlju razlikuje učinke zračenja od društvenih i zdravstvenih posljedica evakuacije i preseljenja.",
     "nea-liability-2022": "Objašnjava minimum odgovornosti operatora od €700 milijuna i javne razine koje raspoloživu naknadu povećavaju na najmanje €1.5 milijardi.",
-    "bundestag-liability-2010": "PDF str. 8–10 objašnjava neograničenu pravnu odgovornost Njemačke, financijsko jamstvo od €2.5 milijardi i manjak u slučaju nesolventnosti.",
+    "bundestag-liability-2010": "§ 9 propisuje obvezno financijsko jamstvo za reaktore do €2,5 milijardi.",
     "eca-decommissioning-2016": "Odlomci 72–85 i 113–115 dokumentiraju revidirane procjene troškova i manjak financiranja, bez konačnog odlaganja."
   }
 }

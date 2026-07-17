@@ -4,8 +4,8 @@
   "name": "Polski",
   "meta": {
     "title": "Energia jądrowa nie jest rozwiązaniem",
-    "description": "Poparte źródłami powody, dla których nowe elektrownie jądrowe nie powinny być pierwszym wyborem wśród inwestycji na rzecz klimatu.",
-    "ogDescription": "Poparte źródłami argumenty przeciwko traktowaniu nowych elektrowni jądrowych jako pierwszego wyboru wśród inwestycji na rzecz klimatu."
+    "description": "Oparty na źródłach przegląd czasu budowy, kosztów, wartości systemowej i ryzyka nowych reaktorów w Europie i Ameryce Północnej.",
+    "ogDescription": "Czy nowe reaktory powinny mieć pierwszeństwo w polityce klimatycznej? Rzetelny przegląd czasu budowy, kosztów, wartości systemowej i ryzyka."
   },
   "ui": {
     "skipToContent": "Przejdź do głównej treści",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Pełny zweryfikowany tekst i wszystkie źródła są dostępne w dokumencie z weryfikacją faktów.",
     "factCheckLink": "Otwórz dokument z weryfikacją faktów",
     "scopeHeading": "Zakres",
-    "argumentsHeading": "Problemy związane z nowymi elektrowniami jądrowymi",
-    "argumentsIntroduction": "Najpierw fakty. Każda karta przedstawia następnie nasz wniosek oraz najważniejsze zastrzeżenie.",
-    "claim": "Twierdzenie",
+    "argumentsHeading": "Pełny materiał dowodowy",
+    "argumentsIntroduction": "Czas budowy i finansowanie stanowią sedno argumentacji. Pozostałe karty analizują kwestie systemowe, zobowiązania długoterminowe i dodatkowe ryzyka.",
+    "claim": "Czynnik decyzyjny",
+    "coreArgument": "Główny argument",
     "why": "Znaczenie dla nowych inwestycji",
     "context": "O czym trzeba pamiętać",
     "sources": "Źródła",
@@ -49,10 +50,42 @@
     "correctionSource": "Sugerowane źródło lub sprostowanie:"
   },
   "page": {
-    "title": "Energia jądrowa nie jest rozwiązaniem.",
-    "introduction": "Energia jądrowa wytwarza niskoemisyjną energię elektryczną. W niektórych przypadkach dalsza eksploatacja istniejącego reaktora ma uzasadnienie ekonomiczne. Budowa nowej elektrowni to odrębna kwestia. Musimy wiedzieć, kiedy zacznie wytwarzać energię, ile będzie kosztować, kto poniesie ryzyko finansowe oraz jak zostaną zapewnione dostawy paliwa, zagospodarowane odpady i spełnione wymogi bezpieczeństwa. Według tych kryteriów nowe elektrownie jądrowe nie powinny być pierwszym wyborem w polityce klimatycznej. Oto nasze powody.",
+    "title": "Nowe reaktory nie powinny być pierwszym wyborem w polityce klimatycznej.",
+    "introduction": "Energia jądrowa wytwarza niskoemisyjną energię elektryczną. Dalsza eksploatacja bezpiecznego istniejącego reaktora również może mieć sens. Budowa nowego obiektu to inna decyzja: Kiedy energia trafi do sieci, ile będzie wtedy kosztować i kto poniesie ryzyko, jeśli projekt się opóźni lub przekroczy budżet? Ta strona wyjaśnia, dlaczego dostępne dowody nie uzasadniają automatycznego przyznawania nowym reaktorom pierwszeństwa w Europie i Ameryce Północnej.",
     "scope": "Zajmujemy się tutaj rozbudową energetyki jądrowej, zwłaszcza nowymi reaktorami w Europie i Ameryce Północnej. Nie twierdzimy, że energia jądrowa jest wysokoemisyjna ani że każdy istniejący reaktor należy teraz wyłączyć. Dalsza eksploatacja i wydłużanie okresu eksploatacji wymagają osobnej oceny każdego przypadku.",
-    "method": "Uważamy, że Europa nie powinna traktować nowych reaktorów jako priorytetu polityki klimatycznej. Przyjmujemy, że energia jądrowa ma niskie emisje w całym cyklu życia i że część istniejących elektrowni warto pozostawić w eksploatacji. Każdy argument odsyła do materiału źródłowego, wskazuje, gdzie i kiedy ma zastosowanie, oraz wyjaśnia nasz wniosek. Uwzględniamy także fakty przemawiające przeciwko naszemu stanowisku. Jeśli źródło jest błędne lub nieaktualne, prosimy o informację."
+    "method": "Uważamy, że Europa nie powinna traktować nowych reaktorów jako priorytetu polityki klimatycznej. Przyjmujemy, że energia jądrowa ma niskie emisje w całym cyklu życia i że część istniejących elektrowni warto pozostawić w eksploatacji. Każdy argument odsyła do materiału źródłowego, wskazuje, gdzie i kiedy ma zastosowanie, oraz wyjaśnia nasz wniosek. Uwzględniamy także fakty przemawiające przeciwko naszemu stanowisku. Jeśli źródło jest błędne lub nieaktualne, prosimy o informację.",
+    "summary": {
+      "heading": "Argumentacja w 60 sekund",
+      "introduction": "Energia jądrowa może być częścią niskoemisyjnego systemu elektroenergetycznego. Nie oznacza to, że nowy reaktor jest najlepszą kolejną inwestycją. Najważniejsze są trzy pytania.",
+      "points": [
+        "Czas: Reaktor zaczyna ograniczać emisje dopiero po dostarczeniu energii do sieci. Dlatego termin ukończenia ma znaczenie dla celów klimatycznych.",
+        "Koszt i ryzyko: Nowe elektrownie potrzebują znacznego kapitału na długo przed uzyskaniem przychodów. Opóźnienia zwiększają koszty finansowania i wymuszają decyzję, kto zapłaci za przekroczenia kosztów.",
+        "Alternatywy: Rzetelne porównanie całych systemów elektroenergetycznych musi opierać się na tym samym budżecie, roku docelowym i standardzie niezawodności."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenty za energią jądrową",
+      "text": "Energia jądrowa ma rzeczywiste zalety, które należy uwzględnić w rzetelnej ocenie.",
+      "strengths": [
+        "Jej emisje gazów cieplarnianych w całym cyklu życia są niskie.",
+        "Reaktory dostarczają energię w dużej mierze niezależnie od pogody i często osiągają wysoką roczną dyspozycyjność.",
+        "Zajmują stosunkowo mało terenu w porównaniu z ilością wytwarzanej energii elektrycznej.",
+        "Uran jest zwarty i łatwiejszy do magazynowania niż gaz ziemny."
+      ],
+      "position": "Nie kwestionujemy tych zalet. Pytanie brzmi, czy przeważają one nad czasem budowy, ryzykiem finansowym i długoterminowymi zobowiązaniami konkretnego nowego projektu oraz czy projekt ten wypada lepiej niż realistyczne alternatywy."
+    },
+    "test": {
+      "heading": "Kiedy energia jądrowa może mieć sens",
+      "text": "Energia jądrowa może być rozsądnym wyborem, gdy warunki w konkretnej lokalizacji są odpowiednie.",
+      "criteria": [
+        "Bezpieczna istniejąca elektrownia może nadal działać przy akceptowalnych kosztach.",
+        "Państwo wielokrotnie buduje ten sam sprawdzony projekt, korzystając z wykwalifikowanych pracowników, ugruntowanych dostawców i doświadczonego organu regulacyjnego.",
+        "Niezależne porównanie całych systemów pokazuje, że reaktor może osiągnąć cel klimatyczny na czas i przy konkurencyjnym koszcie całkowitym.",
+        "Finansowanie, odpowiedzialność, dostawy paliwa, likwidacja i składowanie odpadów są przejrzyście uregulowane na cały okres eksploatacji."
+      ],
+      "changeHeading": "Co zmieniłoby nasze stanowisko?",
+      "changeText": "Dokonalibyśmy ponownej oceny, gdyby powtarzalna seria porównywalnych nowych projektów w Europie lub Ameryce Północnej została ukończona zasadniczo w ramach opublikowanych budżetów i harmonogramów, a rzetelne porównania systemów wykazały przewagę czasową. SMR-y również należy oceniać na podstawie kilku ukończonych projektów o weryfikowalnych kosztach. Zapowiedź lub jeden projekt pilotażowy nie wystarczą."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Upały przyniosły inne wspólne ograniczenie w czerwcu i lipcu 2026 r. Przepisy dotyczące ogrzewania rzek i zrzutów cieplnych spowodowały całkowitą lub częściową niedyspozycyjność francuskich reaktorów położonych nad rzekami. RTE odnotował ubytek dyspozycyjnej mocy sięgający około 8 GW pod koniec czerwca i około 9 GW w połowie lipca."
       ],
       "why": "Sieć z wieloma podobnymi dużymi reaktorami potrzebuje wystarczających rezerw, połączeń międzysystemowych i mocy zastępczych, aby pokryć rzadkie, lecz rozległe przestoje.",
-      "context": "W 2022 r. Francja utrzymała ciągłość dostaw energii, a dyspozycyjność elektrowni jądrowych później wzrosła. Według RTE spadek produkcji spowodowany upałami w 2026 r. pozostał ograniczony w stosunku do całkowitej produkcji floty, a Francja zachowała dodatnie rezerwy mocy. Skala ograniczeń zależy od lokalizacji i systemu chłodzenia."
+      "context": "W 2022 r. Francja utrzymała ciągłość dostaw energii, a flota reaktorów odzyskała sprawność. RTE podaje dyspozycyjność na poziomie 74,0% i produkcję energii jądrowej wynoszącą 373,0 TWh w 2025 r., blisko poziomu sprzed kryzysu. Według RTE spadek produkcji spowodowany upałami w 2026 r. pozostał ograniczony w stosunku do całkowitej produkcji floty, a Francja zachowała dodatnie rezerwy mocy. Skala ograniczeń zależy od lokalizacji i systemu chłodzenia."
     },
     "grid-reserves": {
       "navTitle": "Rezerwy sieci",
@@ -153,7 +186,7 @@
       "title": "Polisa nie obejmuje pełnego ryzyka awarii",
       "claim": "Każdy koszt awarii ponosi operator lub jego ubezpieczyciel.",
       "evidence": [
-        "Zmieniona konwencja paryska ustala minimalną odpowiedzialność operatora na 700 milionów euro. W systemie brukselskim środki publiczne uzupełniają dostępne odszkodowania do co najmniej 1,5 miliarda euro. Niemcy stosują surowsze zasady: odpowiedzialność operatora jest co do zasady nieograniczona, ale obowiązkowe zabezpieczenie finansowe jest ograniczone do 2,5 miliarda euro."
+        "Zmieniona konwencja paryska ustala minimalną odpowiedzialność operatora na 700 milionów euro. W systemie brukselskim środki publiczne uzupełniają dostępne odszkodowania do co najmniej 1,5 miliarda euro. Obecne przepisy niemieckie wymagają zabezpieczenia finansowego do 2,5 miliarda euro."
       ],
       "why": "Kwota zabezpieczona z góry nie jest tym samym co straty finansowe, które może spowodować poważna awaria regionalna; część ryzyka pozostaje po stronie państwa i społeczeństwa.",
       "context": "Przepisy krajowe są różne, a 700 milionów euro to minimum, nie powszechny pułap maksymalny. Ścisła odpowiedzialność przypisana operatorowi daje poszkodowanym jednego odpowiedzialnego operatora, a państwa mogą wymagać większego pokrycia."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Sekcja 6.4.2.4 omawia czas budowy, przekroczenia kosztów i terminów, nakłady początkowe oraz regionalne kontrprzykłady.",
     "iea-new-era": "Streszczenie wykonawcze omawia finansowanie, ryzyko realizacji, koncentrację cyklu paliwowego i warunkowe scenariusze SMR.",
     "iea-secure-transitions": "Streszczenie wykonawcze ocenia ekonomikę przedłużania eksploatacji istniejących reaktorów oddzielnie od nowych inwestycji.",
-    "rte-france-2022": "Sekcja dotycząca energetyki jądrowej podaje dyspozycyjność floty na poziomie 54%, porównanie z latami 2015–2019, przyczyny i wynik dla systemu.",
+    "rte-france-2022": "Sekcja dotycząca energetyki jądrowej podaje dyspozycyjność floty na poziomie 54% w 2022 r., 74,0% w 2025 r., produkcję 373,0 TWh w 2025 r., przyczyny i skutki dla systemu.",
     "rte-france-h1-2026": "PDF, s. 22–23, po rysunku 10, omawia czerwcowo-lipcowy spadek rzeczywistej dyspozycyjności elektrowni jądrowych spowodowany upałami, ograniczenia zrzutów cieplnych i rezerwy systemu.",
     "iaea-pris": "Globalne dane dotyczące dyspozycyjności reaktorów. Dostęp 16 lipca 2026 r.",
     "euratom-market-2025": "Pochodzenie uranu w UE, konwersja, wzbogacanie, podatność produkcji paliwa na zakłócenia oraz zapasy przedsiębiorstw energetycznych. Dostęp 16 lipca 2026 r.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Aneks naukowy A, akapit 76, odnotowuje ewakuację zapobiegawczą i planową oraz wyjaśnia przybliżoną liczbę ogółem.",
     "who-fukushima-health-2016": "Sekcja zdrowia publicznego rozróżnia skutki promieniowania od społecznych i zdrowotnych następstw ewakuacji oraz przesiedlenia.",
     "nea-liability-2022": "Wyjaśnia minimalną odpowiedzialność operatora wynoszącą 700 milionów euro oraz publiczne poziomy finansowania zwiększające dostępne odszkodowanie do co najmniej 1,5 miliarda euro.",
-    "bundestag-liability-2010": "Strony 8–10 pliku PDF wyjaśniają nieograniczoną odpowiedzialność prawną w Niemczech, zabezpieczenie finansowe w wysokości 2,5 miliarda euro oraz lukę w razie niewypłacalności.",
+    "bundestag-liability-2010": "Paragraf 9 określa obowiązkowe zabezpieczenie finansowe dla reaktorów do 2,5 miliarda euro.",
     "eca-decommissioning-2016": "Akapity 72–85 i 113–115 dokumentują zmienione szacunki kosztów i lukę finansową, bez uwzględnienia ostatecznego składowania."
   }
 }

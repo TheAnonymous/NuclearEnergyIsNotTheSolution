@@ -4,8 +4,8 @@
   "name": "Lietuvių",
   "meta": {
     "title": "Branduolinė energetika nėra išeitis",
-    "description": "Šaltiniais pagrįstos priežastys, kodėl naujų branduolinių elektrinių statyba neturėtų būti pagrindinė investavimo į klimato apsaugą kryptis.",
-    "ogDescription": "Šaltiniais pagrįsti argumentai prieš naujų branduolinių elektrinių statybą kaip pagrindinę investavimo į klimato apsaugą kryptį."
+    "description": "Šaltiniais pagrįsta naujų reaktorių statybos trukmės, sąnaudų, vertės elektros sistemai ir rizikos Europoje bei Šiaurės Amerikoje apžvalga.",
+    "ogDescription": "Ar naujiems reaktoriams turėtų būti teikiama pirmenybė klimato politikoje? Sąžininga statybos trukmės, sąnaudų, vertės sistemai ir rizikos apžvalga."
   },
   "ui": {
     "skipToContent": "Pereiti prie pagrindinio turinio",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Visas patikrintas tekstas ir visi šaltiniai pateikti faktų patikros dokumente.",
     "factCheckLink": "Atverti faktų patikros dokumentą",
     "scopeHeading": "Apimtis",
-    "argumentsHeading": "Naujų branduolinių elektrinių problemos",
-    "argumentsIntroduction": "Pirmiausia pateikiami faktai. Tada kiekvienoje kortelėje nurodoma mūsų išvada ir svarbiausia išlyga.",
-    "claim": "Teiginys",
+    "argumentsHeading": "Visas įrodymų rinkinys",
+    "argumentsIntroduction": "Statybos trukmė ir finansavimas yra pagrindiniai argumentai. Likusiose kortelėse nagrinėjami sistemos klausimai, ilgalaikiai įsipareigojimai ir papildoma rizika.",
+    "claim": "Sprendimo veiksnys",
+    "coreArgument": "Pagrindinis argumentas",
     "why": "Kodėl tai svarbu naujiems projektams",
     "context": "Ką reikėtų turėti omenyje",
     "sources": "Šaltiniai",
@@ -49,10 +50,42 @@
     "correctionSource": "Siūlomas šaltinis arba pataisa:"
   },
   "page": {
-    "title": "Branduolinė energetika nėra išeitis.",
-    "introduction": "Branduolinės elektrinės gamina mažo anglies dioksido pėdsako elektros energiją. Kai kuriais atvejais ekonomiškai pagrįsta palikti esamą reaktorių veikti. Naujos elektrinės statyba yra kitas klausimas. Turime žinoti, kada ji pradės gaminti energiją, kiek kainuos, kas prisiims finansinę riziką ir kaip bus užtikrintas kuro tiekimas bei sprendžiami atliekų ir saugumo klausimai. Pagal šiuos kriterijus nauja branduolinė energetika neturėtų būti pagrindinis klimato politikos pasirinkimas. Štai mūsų priežastys.",
+    "title": "Nauji reaktoriai neturėtų būti pirmasis klimato politikos pasirinkimas.",
+    "introduction": "Branduolinė energetika gamina mažo anglies dioksido pėdsako elektros energiją. Taip pat gali būti prasminga toliau eksploatuoti saugų esamą reaktorių. Naujos elektrinės statyba yra kitas sprendimas: Kada bus pradėta tiekti elektra, kiek ji tuomet kainuos ir kas prisiims riziką, jei projektas vėluos arba viršys biudžetą? Šioje svetainėje paaiškinama, kodėl turimi įrodymai nepagrindžia automatinės pirmenybės naujiems reaktoriams Europoje ir Šiaurės Amerikoje.",
     "scope": "Čia nagrinėjame plėtrą, ypač naujus reaktorius Europoje ir Šiaurės Amerikoje. Neteigiame, kad branduolinė energetika išskiria daug anglies dioksido arba kad dabar reikėtų uždaryti kiekvieną esamą reaktorių. Tolesnę eksploataciją ir eksploatavimo trukmės pratęsimą reikia vertinti kiekvienu konkrečiu atveju.",
-    "method": "Teigiame, kad Europa neturėtų naujų reaktorių laikyti klimato politikos prioritetu. Pripažįstame, kad branduolinės energetikos viso gyvavimo ciklo emisijos yra mažos ir kad kai kurias esamas elektrines verta palikti veikti. Prie kiekvieno argumento pateikiami jį pagrindžiantys įrodymai, nurodoma, kur ir kada jis taikytinas, ir paaiškinama mūsų išvada. Taip pat įtraukiame mūsų pozicijai prieštaraujančius faktus. Jei šaltinis yra klaidingas arba pasenęs, praneškite mums."
+    "method": "Teigiame, kad Europa neturėtų naujų reaktorių laikyti klimato politikos prioritetu. Pripažįstame, kad branduolinės energetikos viso gyvavimo ciklo emisijos yra mažos ir kad kai kurias esamas elektrines verta palikti veikti. Prie kiekvieno argumento pateikiami jį pagrindžiantys įrodymai, nurodoma, kur ir kada jis taikytinas, ir paaiškinama mūsų išvada. Taip pat įtraukiame mūsų pozicijai prieštaraujančius faktus. Jei šaltinis yra klaidingas arba pasenęs, praneškite mums.",
+    "summary": {
+      "heading": "Argumentai per 60 sekundžių",
+      "introduction": "Branduolinė energetika gali būti mažo anglies dioksido pėdsako elektros sistemos dalis. Tai nereiškia, kad naujas reaktorius yra geriausia kita investicija. Svarbiausi yra trys klausimai.",
+      "points": [
+        "Laikas: Reaktorius pradeda mažinti emisijas tik tada, kai tiekia elektrą į tinklą. Todėl užbaigimo data svarbi klimato tikslams.",
+        "Sąnaudos ir rizika: Naujoms elektrinėms reikia daug kapitalo gerokai anksčiau, nei jos pradeda gauti pajamas. Vėlavimai didina finansavimo sąnaudas ir verčia spręsti, kas apmokės išlaidų viršijimą.",
+        "Alternatyvos: Sąžiningai lyginant visas elektros sistemas turi būti taikomas toks pats biudžetas, tiksliniai metai ir patikimumo standartas."
+      ]
+    },
+    "balance": {
+      "heading": "Argumentai už branduolinę energetiką",
+      "text": "Branduolinė energetika turi tikrų pranašumų, kuriuos būtina įtraukti į sąžiningą vertinimą.",
+      "strengths": [
+        "Jos šiltnamio efektą sukeliančių dujų emisijos per visą gyvavimo ciklą yra mažos.",
+        "Reaktoriai tiekia nuo oro sąlygų beveik nepriklausomą elektrą ir dažnai pasižymi dideliu metiniu parengties koeficientu.",
+        "Jų užimamas žemės plotas yra palyginti mažas, atsižvelgiant į pagaminamos elektros kiekį.",
+        "Uranas yra kompaktiškas ir jį lengviau kaupti nei gamtines dujas."
+      ],
+      "position": "Šių pranašumų neginčijame. Klausimas yra tas, ar jie atsveria konkretaus naujo projekto statybos trukmę, finansavimo riziką ir ilgalaikius įsipareigojimus, ir ar tas projektas yra pranašesnis už realias alternatyvas."
+    },
+    "test": {
+      "heading": "Kada branduolinė energetika gali būti prasminga",
+      "text": "Branduolinė energetika gali būti pagrįstas pasirinkimas, kai konkrečios vietos sąlygos yra tinkamos.",
+      "criteria": [
+        "Saugi esama elektrinė gali toliau veikti priimtinomis sąnaudomis.",
+        "Šalis pakartotinai stato tą patį patikrintą projektą, pasitelkdama kvalifikuotus darbuotojus, įsitvirtinusius tiekėjus ir patyrusią reguliavimo instituciją.",
+        "Nepriklausomas visos sistemos palyginimas rodo, kad reaktorius gali laiku pasiekti klimato tikslą konkurencingomis bendrosiomis sąnaudomis.",
+        "Finansavimas, atsakomybė, kuro tiekimas, eksploatavimo nutraukimas ir atliekų šalinimas skaidriai numatyti visam eksploatavimo laikui."
+      ],
+      "changeHeading": "Kas pakeistų mūsų nuomonę?",
+      "changeText": "Savo vertinimą persvarstytume, jei Europoje ar Šiaurės Amerikoje būtų nuosekliai įgyvendinta palyginamų naujų projektų serija, iš esmės laikantis paskelbtų biudžetų ir grafikų, o sąžiningi sistemų palyginimai parodytų laiko pranašumą. SMR taip pat turėtų būti vertinami pagal kelis užbaigtus projektus, kurių sąnaudas galima patikrinti. Vien pranešimo ar vieno bandomojo projekto nepakanka."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "2026 m. birželį ir liepą karštis sukėlė kitokį bendrą apribojimą. Upių šilimą ir šilumos išleidimą ribojančios taisyklės lėmė visišką arba dalinį Prancūzijos paupiuose esančių reaktorių neprieinamumą. RTE nustatė, kad birželio pabaigoje faktinis parengties praradimas siekė iki maždaug 8 GW, o apie liepos vidurį maždaug 9 GW."
       ],
       "why": "Elektros tinklui, kuriame veikia daug panašių didelių reaktorių, reikia pakankamų rezervų, jungčių ir pakaitinių pajėgumų retiems, bet dideliems veiklos sutrikimams kompensuoti.",
-      "context": "2022 m. Prancūzijai pavyko išlaikyti elektros tiekimą, o vėliau branduolinių pajėgumų parengtis atsigavo. RTE teigia, kad 2026 m. karščio sukeltas gamybos praradimas buvo ribotas, palyginti su bendra reaktorių parko gamyba, ir Prancūzija išlaikė teigiamą galios rezervą. Poveikis skiriasi pagal vietą ir aušinimo sistemą."
+      "context": "2022 m. Prancūzijai pavyko išlaikyti elektros tiekimą, o reaktorių parkas atsigavo. RTE nurodo, kad 2025 m. parengties koeficientas siekė 74,0 %, o branduolinės elektros gamyba sudarė 373,0 TWh, taigi beveik grįžo į prieškrizinį lygį. RTE teigia, kad 2026 m. karščio sukeltas gamybos praradimas buvo ribotas, palyginti su bendra reaktorių parko gamyba, ir Prancūzija išlaikė teigiamą galios rezervą. Poveikis skiriasi pagal vietą ir aušinimo sistemą."
     },
     "grid-reserves": {
       "navTitle": "Tinklo rezervai",
@@ -153,7 +186,7 @@
       "title": "Draudimas neapima visos avarijos rizikos",
       "claim": "Visas avarijos išlaidas padengia operatorius arba jo draudikas.",
       "evidence": [
-        "Peržiūrėtoje Paryžiaus konvencijoje nustatyta minimali 700 milijonų eurų operatoriaus atsakomybė. Pagal Briuselio sistemą viešosios lėšos padidina prieinamą kompensaciją bent iki 1,5 milijardo eurų. Vokietijoje taisyklės griežtesnės: operatoriaus atsakomybė iš esmės neribota, tačiau privaloma finansinė garantija ribojama 2,5 milijardo eurų."
+        "Peržiūrėtoje Paryžiaus konvencijoje nustatyta minimali 700 milijonų eurų operatoriaus atsakomybė. Pagal Briuselio sistemą viešosios lėšos padidina prieinamą kompensaciją bent iki 1,5 milijardo eurų. Pagal dabartines Vokietijos taisykles reikalaujama iki 2,5 milijardo eurų finansinės garantijos."
       ],
       "why": "Iš anksto užtikrinta suma nėra tas pats, kas finansiniai nuostoliai, kuriuos gali sukelti sunki regioninė avarija; dalį rizikos pasilieka valstybė ir visuomenė.",
       "context": "Nacionalinės taisyklės skiriasi, o 700 milijonų eurų yra minimumas, ne visuotinė aukščiausia riba. Griežta operatoriui priskirta atsakomybė suteikia ieškovams vieną atsakingą operatorių, o valstybės gali reikalauti didesnio draudimo."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "6.4.2.4 skyriuje aptariama statybos trukmė, projektų biudžeto viršijimas, pradinės investicijos ir regioniniai priešingi pavyzdžiai.",
     "iea-new-era": "Santraukoje aptariamas finansavimas, projektų įgyvendinimo rizika, kuro ciklo koncentracija ir sąlyginiai SMR scenarijai.",
     "iea-secure-transitions": "Santraukoje esamų reaktorių eksploatavimo trukmės pratęsimo ekonomika vertinama atskirai nuo naujų statybų.",
-    "rte-france-2022": "Branduolinės energetikos skyriuje nurodomas 54% reaktorių parko parengties koeficientas, palyginimas su 2015–2019 m., priežastys ir poveikis sistemai.",
+    "rte-france-2022": "Branduolinės energetikos skyriuje nurodomas 54% reaktorių parko parengties koeficientas 2022 m., 74,0 % 2025 m., 373,0 TWh gamyba 2025 m., taip pat priežastys ir poveikis sistemai.",
     "rte-france-h1-2026": "PDF 22–23 p., po 10 pav., aptariamas birželio–liepos karščio sukeltas faktinio branduolinių pajėgumų parengties praradimas, šiluminių išmetimų ribos ir sistemos galios rezervas.",
     "iaea-pris": "Pasauliniai reaktorių parengties duomenys. Žiūrėta 2026 m. liepos 16 d.",
     "euratom-market-2025": "ES urano kilmė, konversijos, sodrinimo ir kuro gamybos pažeidžiamumas bei energetikos bendrovių atsargos. Žiūrėta 2026 m. liepos 16 d.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Mokslinio A priedo 76 pastraipoje fiksuojama atsargumo ir planuota evakuacija bei paaiškinamas apytikslis bendras skaičius.",
     "who-fukushima-health-2016": "Visuomenės sveikatos skyriuje radiacijos poveikis atskiriamas nuo socialinių ir sveikatos pasekmių dėl evakuacijos ir perkėlimo.",
     "nea-liability-2022": "Paaiškinama minimali 700 milijonų eurų operatoriaus atsakomybė ir viešojo finansavimo pakopos, kurios padidina prieinamą kompensaciją bent iki 1,5 milijardo eurų.",
-    "bundestag-liability-2010": "PDF 8–10 p. paaiškinama neribota Vokietijos teisinė atsakomybė, 2,5 milijardo eurų finansinė garantija ir nemokumo spraga.",
+    "bundestag-liability-2010": "9 skirsnyje nustatyta iki 2,5 milijardo eurų privaloma reaktorių finansinė garantija.",
     "eca-decommissioning-2016": "72–85 ir 113–115 pastraipose pateikiamos peržiūrėtos išlaidų sąmatos ir finansavimo trūkumas, neįskaitant galutinio atliekų šalinimo."
   }
 }

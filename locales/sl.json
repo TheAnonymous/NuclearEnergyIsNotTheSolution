@@ -4,8 +4,8 @@
   "name": "Slovenščina",
   "meta": {
     "title": "Jedrska energija ni rešitev",
-    "description": "Z viri podprti razlogi, zakaj nove jedrske elektrarne ne bi smele biti samoumevna izbira za podnebne naložbe.",
-    "ogDescription": "Z viri podprti argumenti proti temu, da bi nove jedrske elektrarne postale samoumevna izbira za podnebne naložbe."
+    "description": "Z viri podprt pregled časa gradnje, stroškov, sistemske vrednosti in tveganj novih reaktorjev v Evropi in Severni Ameriki.",
+    "ogDescription": "Ali bi morali imeti novi reaktorji prednost v podnebni politiki? Pošten pregled časa gradnje, stroškov, sistemske vrednosti in tveganj."
   },
   "ui": {
     "skipToContent": "Preskoči na glavno vsebino",
@@ -21,9 +21,10 @@
     "factCheckAvailable": "Celotno pregledano besedilo in vsi viri so na voljo v dokumentu za preverjanje dejstev.",
     "factCheckLink": "Odpri dokument za preverjanje dejstev",
     "scopeHeading": "Obseg",
-    "argumentsHeading": "Težave novih jedrskih elektrarn",
-    "argumentsIntroduction": "Najprej dejstva. Vsaka kartica nato navede naš sklep in najpomembnejši pomislek.",
-    "claim": "Trditev",
+    "argumentsHeading": "Celoten sklop dokazov",
+    "argumentsIntroduction": "Čas gradnje in financiranje sta jedro argumentacije. Preostale kartice obravnavajo sistemska vprašanja, dolgoročne obveznosti in dodatna tveganja.",
+    "claim": "Dejavnik odločanja",
+    "coreArgument": "Ključni argument",
     "why": "Pomen za nove projekte",
     "context": "Kaj je treba upoštevati",
     "sources": "Viri",
@@ -49,10 +50,42 @@
     "correctionSource": "Predlagani vir ali popravek:"
   },
   "page": {
-    "title": "Jedrska energija ni rešitev.",
-    "introduction": "Jedrska energija proizvaja nizkoogljično elektriko. V nekaterih primerih je nadaljnje obratovanje obstoječega reaktorja ekonomsko smiselno. Gradnja nove elektrarne je drugo vprašanje. Vedeti moramo, kdaj bo začela proizvajati, koliko bo stala, kdo bo nosil finančno tveganje ter kako bodo zagotovljeni oskrba z gorivom, ravnanje z odpadki in varnost. Po teh merilih nove jedrske elektrarne ne bi smele biti samoumevna podnebna izbira. To so naši razlogi.",
+    "title": "Novi reaktorji ne bi smeli biti prva izbira podnebne politike.",
+    "introduction": "Jedrska energija proizvaja nizkoogljično elektriko. Smiselno je lahko tudi nadaljnje obratovanje varnega obstoječega reaktorja. Novogradnja je drugačna odločitev: Kdaj bo elektrika na voljo, koliko bo takrat stala in kdo bo prevzel tveganje, če projekt zamuja ali preseže proračun? To spletišče pojasnjuje, zakaj razpoložljivi dokazi ne upravičujejo samodejne prednosti novih reaktorjev v Evropi in Severni Ameriki.",
     "scope": "Tu obravnavamo širitev jedrske energetike, zlasti nove reaktorje v Evropi in Severni Ameriki. Ne trdimo, da ima jedrska energija visoke izpuste ogljika ali da je treba zdaj zapreti vsak obstoječi reaktor. Nadaljnje obratovanje in podaljšanje življenjske dobe zahtevata ločeno presojo vsakega primera.",
-    "method": "Trdimo, da Evropa novih reaktorjev ne bi smela obravnavati kot podnebno prednostno nalogo. Sprejemamo, da ima jedrska energija nizke izpuste v celotnem življenjskem ciklu in da je nekatere obstoječe elektrarne smiselno ohraniti v obratovanju. Vsak argument vodi do izvornih dokazov, pove, kje in kdaj velja, ter pojasni naš sklep. Vključujemo tudi dejstva, ki govorijo proti našemu stališču. Če je kateri od virov napačen ali zastarel, nam to sporočite."
+    "method": "Trdimo, da Evropa novih reaktorjev ne bi smela obravnavati kot podnebno prednostno nalogo. Sprejemamo, da ima jedrska energija nizke izpuste v celotnem življenjskem ciklu in da je nekatere obstoječe elektrarne smiselno ohraniti v obratovanju. Vsak argument vodi do izvornih dokazov, pove, kje in kdaj velja, ter pojasni naš sklep. Vključujemo tudi dejstva, ki govorijo proti našemu stališču. Če je kateri od virov napačen ali zastarel, nam to sporočite.",
+    "summary": {
+      "heading": "Argumenti v 60 sekundah",
+      "introduction": "Jedrska energija je lahko del nizkoogljičnega elektroenergetskega sistema. To ne pomeni, da je novi reaktor najboljša naslednja naložba. Najpomembnejša so tri vprašanja.",
+      "points": [
+        "Čas: Reaktor začne zmanjševati izpuste šele, ko dobavlja elektriko v omrežje. Datum dokončanja je zato pomemben za podnebne cilje.",
+        "Stroški in tveganje: Nove elektrarne potrebujejo veliko kapitala precej pred prvimi prihodki. Zamude povečujejo stroške financiranja in zahtevajo odločitev, kdo bo plačal prekoračitve.",
+        "Alternative: Poštena primerjava mora pri primerjavi celotnih elektroenergetskih sistemov uporabiti enak proračun, ciljno leto in standard zanesljivosti."
+      ]
+    },
+    "balance": {
+      "heading": "Argumenti za jedrsko energijo",
+      "text": "Jedrska energija ima resnične prednosti, ki jih mora poštena presoja upoštevati.",
+      "strengths": [
+        "Njeni izpusti toplogrednih plinov v celotnem življenjskem ciklu so nizki.",
+        "Reaktorji zagotavljajo elektriko, ki je večinoma neodvisna od vremena, in pogosto dosegajo visoko letno razpoložljivost.",
+        "Njihova raba zemljišč je glede na količino proizvedene elektrike razmeroma majhna.",
+        "Uran je kompakten in ga je lažje skladiščiti kot zemeljski plin."
+      ],
+      "position": "Teh prednosti ne zanikamo. Vprašanje je, ali odtehtajo čas gradnje, finančno tveganje in dolgoročne obveznosti določenega novega projekta ter ali je ta projekt uspešnejši od realističnih alternativ."
+    },
+    "test": {
+      "heading": "Kdaj je jedrska energija lahko smiselna",
+      "text": "Jedrska energija je lahko razumna izbira, kadar so razmere na določeni lokaciji ustrezne.",
+      "criteria": [
+        "Varna obstoječa elektrarna lahko še naprej obratuje po sprejemljivih stroških.",
+        "Država večkrat gradi enako preverjeno zasnovo z usposobljenimi delavci, uveljavljenimi dobavitelji in izkušenim regulatorjem.",
+        "Neodvisna primerjava celotnih sistemov pokaže, da lahko reaktor pravočasno doseže podnebni cilj po konkurenčnih skupnih stroških.",
+        "Financiranje, odgovornost, oskrba z gorivom, razgradnja in odlaganje odpadkov so pregledno urejeni za celotno življenjsko dobo."
+      ],
+      "changeHeading": "Kaj bi spremenilo naše stališče?",
+      "changeText": "Svojo presojo bi spremenili, če bi bila ponovljiva serija primerljivih novih projektov v Evropi ali Severni Ameriki večinoma dokončana v okviru objavljenih proračunov in časovnic, poštene sistemske primerjave pa bi pokazale časovno prednost. Tudi SMR je treba presojati na podlagi več dokončanih projektov s preverljivimi stroški. Napoved ali en sam pilotni projekt ne zadostujeta."
+    }
   },
   "cards": {
     "cost-and-finance": {
@@ -86,7 +119,7 @@
         "Vročina je junija in julija 2026 prinesla drugačno skupno omejitev. Predpisi o segrevanju rek in toplotnih izpustih so povzročili popolno ali delno nerazpoložljivost francoskih reaktorjev ob rekah. RTE je izmeril izpad razpoložljive moči do približno 8 GW konec junija in približno 9 GW okoli sredine julija."
       ],
       "why": "Omrežje s številnimi podobnimi velikimi reaktorji potrebuje dovolj rezerv, medomrežnih povezav in nadomestnih virov, da pokrije redke, vendar velike izpade.",
-      "context": "Francija je leta 2022 ohranila oskrbo z elektriko, razpoložljivost jedrskih elektrarn pa se je pozneje izboljšala. RTE navaja, da je izguba proizvodnje zaradi vročine leta 2026 ostala omejena glede na skupno proizvodnjo flote in da je Francija ohranila pozitivno rezervo moči. Obseg omejitev se razlikuje glede na lokacijo in hladilni sistem."
+      "context": "Francija je leta 2022 ohranila oskrbo z elektriko in njena reaktorska flota si je opomogla. RTE za leto 2025 navaja 74,0-odstotno razpoložljivost in 373,0 TWh jedrske proizvodnje, kar je blizu ravni pred krizo. RTE navaja, da je izguba proizvodnje zaradi vročine leta 2026 ostala omejena glede na skupno proizvodnjo flote in da je Francija ohranila pozitivno rezervo moči. Obseg omejitev se razlikuje glede na lokacijo in hladilni sistem."
     },
     "grid-reserves": {
       "navTitle": "Omrežne rezerve",
@@ -153,7 +186,7 @@
       "title": "Zavarovanje ne krije celotnega tveganja nesreče",
       "claim": "Vse stroške nesreče nosi upravljavec ali njegova zavarovalnica.",
       "evidence": [
-        "Revidirana Pariška konvencija določa minimalno odgovornost upravljavca v višini 700 milijonov evrov. V bruseljskem sistemu javna sredstva dopolnjujejo razpoložljivo odškodnino na najmanj 1,5 milijarde evrov. Nemčija ima strožja pravila: odgovornost upravljavca je načeloma neomejena, obvezno finančno jamstvo pa je omejeno na 2,5 milijarde evrov."
+        "Revidirana Pariška konvencija določa minimalno odgovornost upravljavca v višini 700 milijonov evrov. V bruseljskem sistemu javna sredstva dopolnjujejo razpoložljivo odškodnino na najmanj 1,5 milijarde evrov. Sedanja nemška pravila zahtevajo finančno jamstvo do 2,5 milijarde evrov."
       ],
       "why": "Vnaprej zavarovani znesek ni enak finančni izgubi, ki jo lahko povzroči huda regionalna nesreča; del tveganja ostane državi in družbi.",
       "context": "Nacionalna pravila se razlikujejo, 700 milijonov evrov pa je minimum, ne splošna najvišja meja. Stroga odgovornost, usmerjena na upravljavca, daje oškodovancem enega odgovornega upravljavca, države pa lahko zahtevajo večje kritje."
@@ -184,7 +217,7 @@
     "ipcc-ar6-nuclear": "Oddelek 6.4.2.4 obravnava čas gradnje, prekoračitve stroškov in rokov, začetne naložbe ter regionalne nasprotne primere.",
     "iea-new-era": "Povzetek obravnava financiranje, tveganje izvedbe, koncentracijo gorivnega cikla in pogojne scenarije SMR.",
     "iea-secure-transitions": "Povzetek ločeno od nove gradnje ocenjuje ekonomiko podaljšanja obratovanja obstoječih reaktorjev.",
-    "rte-france-2022": "Oddelek o jedrski energiji navaja razpoložljivost flote v višini 54 %, primerjavo z obdobjem 2015–2019, vzroke in rezultat za sistem.",
+    "rte-france-2022": "Oddelek o jedrski energiji navaja 54-odstotno razpoložljivost flote leta 2022, 74,0-odstotno leta 2025, proizvodnjo 373,0 TWh leta 2025 ter vzroke in učinke na sistem.",
     "rte-france-h1-2026": "PDF str. 22–23 za sliko 10 obravnava izgubo dejanske razpoložljivosti jedrskih elektrarn zaradi vročine v juniju in juliju, omejitve toplotnih izpustov in sistemske rezerve.",
     "iaea-pris": "Svetovni podatki o razpoložljivosti reaktorjev. Dostop 16. julija 2026.",
     "euratom-market-2025": "Izvor urana v EU, pretvorba, bogatenje, ranljivost izdelave goriva in zaloge energetskih podjetij. Dostop 16. julija 2026.",
@@ -206,7 +239,7 @@
     "unscear-fukushima-2013": "Znanstvena priloga A, odstavek 76, beleži previdnostno in načrtovano evakuacijo ter pojasnjuje približno skupno število.",
     "who-fukushima-health-2016": "Oddelek o javnem zdravju razlikuje učinke sevanja od družbenih in zdravstvenih posledic evakuacije ter preselitve.",
     "nea-liability-2022": "Pojasnjuje minimalno odgovornost upravljavca v višini 700 milijonov evrov in ravni javnega financiranja, ki razpoložljivo odškodnino povečajo na najmanj 1,5 milijarde evrov.",
-    "bundestag-liability-2010": "Strani 8–10 datoteke PDF pojasnjujejo neomejeno pravno odgovornost v Nemčiji, finančno jamstvo v višini 2,5 milijarde evrov in vrzel ob insolventnosti.",
+    "bundestag-liability-2010": "Oddelek 9 določa obvezno finančno jamstvo za reaktorje do 2,5 milijarde evrov.",
     "eca-decommissioning-2016": "Odstavki 72–85 in 113–115 dokumentirajo popravljene ocene stroškov in vrzel v financiranju brez končnega odlaganja."
   }
 }
